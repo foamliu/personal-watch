@@ -1,4 +1,63 @@
-﻿# WATCH_RESEARCH_TASK.md — 观察哨 · research agent 任务书
+# WATCH_RESEARCH_TASK.md — 观察哨 · research agent 任务书
+
+> 🔴 **用户令 · 2026-12-27（21:5x）— 阅读 `doc/idea/EDA_Agent_Specializing_Harness_V7.html`，针对「§07 领域多模态感知」与「§09 持续学习」结合近期论文，给出意见和建议**
+>
+> **用户原话**：「安排 research 阅读 EDA_Agent_Specializing_Harness_V7.html，针对 第7节领域多模态感知 和 第9节持续学习 结合近期论文，给出意见和建议。」
+>
+> **输入文档**：`doc/idea/EDA_Agent_Specializing_Harness_V7.html`（61,761 B · mtime 2026-12-27 21:30）。**开工前先通读全文**（V7 共 10 节：01 基模竞争分化 / 02 RSI / 03 烛龙 / 04 三层评测 / 05 L1 / 06 L2 / 07 领域多模态感知 / 08 价值评价 / 09 持续学习 / 10 领域特化 Harness）。本次**只聚焦两节**（其余节只作上下文）：
+>
+> - **§07 领域多模态感知**（HTML 锚点 `#vision`，小节眉标 `07 / DOMAIN PERCEPTION`）："结构化优先 / 视觉补位" 原则；四类工程对象（波形·时序 / 原理图 / 版图 / SEM 图像）的「关键信息 → 优先技术路径 → 感知输出」表；**Engineering State**（观测事实及来源、关联设计约束、异常位置/时间窗、测量值与单位、置信度、未确认假设）；"感知器由 Harness 按需调用、不替代主模型诊断与规划"；验证标准（不能只看图像问答准确率，要看是否改善后续诊断、减少错误归因与无效仿真 → 提升 L3 工作流成功率、缩短收敛时间）；引 "DeepSeek 官方 ApexBench 加入视觉模块后 Pass@1 26.2→36.5"。
+> - **§09 持续学习**（HTML 锚点 `#learning`，`09 / CONTINUAL LEARNING`）："持续学习 ≠ 不断积累上下文，也 ≠ 把每次成功对话保存成 Skill"；三问（什么值得学 / 如何验证 / 如何避免错误经验传播）；四类资产（**API Memory / Skill / Workflow·Trace / Negative Experience**）；晋升流程（候选经验 → 核对工具文档·日志·工程事实 → 同条件复现 → 主动找反例 → 跨任务迁移评测 → 才进生产知识库）；引 "Self-Evolving Beyond Human-Crafted Experience for EDA Scripting 的事实锚定、反证过滤和治理机制"；三个时间尺度（任务内适应 / 跨任务积累 / 参数内化）；治理与长期评测（逐级对照：无经验 / 只给原始轨迹检索 / 给验证后知识·Skill / 再加策略更新或参数内化）；5 项评价指标（跨任务迁移增益 / 经验命中率 / 错误经验率 / 重复探索减少率 / 长期能力曲线）。
+>
+> **你的角色（research 线）= 从论文与文献侧给证据、挑毛病、提改进**，且**只提 research 线自己能落地的建议**。
+>
+> **必须做（硬要求）**：
+> 1. **逐条对照 §07 / §09 的关键主张 → 给证据等级**（已证实 / 有争议 / 未见证据 / 有反例），每条附 **1–3 篇近期论文**（2026 年优先，其次 2024–2025 里程碑）支持或反驳。**§07 不少于 6 条、§09 不少于 6 条**（可增删；建议覆盖下列，但不限于）：
+>    - §07 候选：「结构化接口优先、多模态仅补位」是否成立（有无 vision-first 的 EDA/VLSI 反证）· 「原始采样/网表·版图数据库 + 视觉模型互补」各自的能力上限 · 「感知结果应落成 Engineering State」有无可引的 schema / representation 先例 · 「感知器按需调用、不替代主模型」 vs end-to-end MLLM 的对比证据 · 「ApexBench 26.2→36.5」的原文出处与口径（是否同设置、是否可比）· 「感知收益要看下游 L3 成功率而非 VQA 准确率」有无实证 · 「波形先读原始采样、必要时再视觉」的技术前提。
+>    - §09 候选：「经验先验证再入长期知识（复现 + 反例 + 迁移）」有无方法论先例（self-evolving / experience verification / negative experience）· 四类资产分层（API Memory / Skill / Workflow / Negative Experience）有无工作对应 · 「不建 API Memory 也能训出能力」的边界 · 「三时间尺度（任务内 / 跨任务 / 参数内化）」的典型工作 · 「错误经验传播」的量化证据与缓解手段 · 「学习必须有治理 + held-out 长期评测」的社区最佳实践 · 「参数内化不能直接用在线轨迹」有无反例（在线 RL / 自我训练）· 「经验检索命中率 / 重复探索减少率」这类指标是否有可复用的测量协议。
+> 2. **结合近期论文**：先查本线已有资产（`research/papers.jsonl`、`SEEN.md`、`classic/PAPERS.md`、`TOP_K*`、近 7 天日报）避免重复；再用 web search 补 arXiv（2026-06 之后优先）/ 顶会 / 官方博客 / 模型卡。**查不到就写 `TODO(BLOCKED: 原因)`，禁止编造**。每个引用带可点链接 + 日期 + 来源类型 + arXiv 号（有则给）。
+> 3. **意见和建议（可执行、可定位）**：每条给 `编号｜对应 V7 哪一节哪一句（引原句可定位）｜现状｜问题/缺口（带证据）｜建议改法（具体到可执行的 1 步）｜证据或出处｜优先级（P0/P1/P2）｜预期收益/风险`。
+> 4. **额外一小节「最小评测方案建议」**：针对 §07 的"验证标准"与 §09 的"逐级对照 + 5 项指标"，给可落地的设计（held-out 任务怎么选、预算怎么控、指标怎么算、公开 benchmark/数据集可用哪些、有哪些坑），可参考 V7 §05/§06 的 L2/L3 与现有 `L3` 设计。
+> 5. **不编造**：数字必须带来源与口径；V7 没有的不要装作 V7 有；推断明确标「推断」；引 V7 原句时给节号/小节标题（可定位）。
+>
+> **交付**：一份中文 HTML 报告，落 **`doc/personal-watch/run/research/reports/report_v7_s07_s09_research_zh.html`**（报告头部写明路径）；**自包含 HTML（内联 CSS，0 script / CDN / 外链图片）**；含 ①摘要（≤10 行）②§07 主张×证据对照表 ③§09 主张×证据对照表 ④意见和建议表（含优先级）⑤最小评测方案建议 ⑥参考文献（可点链接）⑦自查清单（哪些查证过、哪些 BLOCKED）。完成后在 `research/<date>.md` / 日报里记一行链接，并**更新 MEMORY_RESEARCH.md 快照**。
+> **WAITING: 0（与每日 5 篇 / 日报 / 译介 / 视频并列，不挤掉它们；本轮内完成）**。
+>
+> ⚠️ 本令写在本文件顶部（**用户资产**：loop 不应把它当本线文件提交）。若再被 auto-commit 覆盖删除，请以 git 历史恢复本段。
+
+
+
+
+> 🔴 **用户令 · 2026-12-27 — 阅读 `doc/idea/从基模差距到Specializing_Harness_EDA_Agent_下一步_V4.html`，产出一份「可执行、可定位、不编造」的中文 HTML 改进建议报告**
+>
+> **用户原话**：「安排 research 和 data 各自阅读 doc/idea/从基模差距到Specializing_Harness_EDA_Agent_下一步_V4.html，善用 web search 工具，产出一份可执行、可定位、不编造的中文 HTML 改进建议报告」。
+>
+> **输入文档**：`C:\Users\liuyu\super_intelligence_2035\doc\idea\从基模差距到Specializing_Harness_EDA_Agent_下一步_V4.html`（10,817 字纯文本 / 43,928 B）。**开工前先通读全文**（含其 10 节：基模竞争分化 / RSI / 烛龙 / 三层评测 / Qiming / 大小模型协作 / 领域多模态 / 价值评价 / 领域特化 Harness / 参考文献）。
+>
+> **你的角色（research 线）= 从论文与文献侧挑毛病、补证据、给改进**：你的报告聚焦 **学界/业界最新证据能不能支持或反驳 V4 的论断**，并且**只提 research 线自己能落地的改进**。
+>
+> **必须做（硬要求）**：
+> 1. **逐条对照 V4 的关键论断 → 给证据等级**：例如「Qiming vs Cline 同模型 SWE-bench Verified 差 +29.0/+11.2/−1.6pp」（V4 §05）、「Analog Design Bench 与 DeepSWE Spearman ρ=0.90」（V4 §04 注）、「AECI 两年 133→186、2028 底 >300 情景 69%」（§01）、「Anthropic 2026-02 拦 2.4 万账号/1600 万次交互」（§01）、「DeepSWE 与 Terminal-Bench 相关性」（§04）、「Ilya 价值函数」（§06/§08）、「DeepSeek-V4-Flash ApexBench 26.2→36.5」（§06 注）等。**每一条：原citation 是否找得到原文/原文口径是否一致/有无更强或相反证据**。
+> 2. **善用 web search**：arXiv / Semantic Scholar / OpenAlex / Crossref / Google Scholar / 官方博客 / 公司报告 都要查；**查不到就写 `TODO(BLOCKED: 原因)`，禁止编造**。每个引用带可点链接 + 日期 + 来源类型。
+> 3. **改进建议必须可执行、可定位**：每条建议给 `编号｜对应 V4 哪一节哪一句｜现状｜问题/缺口（带证据）｜建议改法（具体到可执行的 1 步）｜证据或出处｜优先级（P0/P1/P2）｜预期收益/风险`；**可定位 = 能指到 V4 的行/小节 + 能指到原文 citation**。
+> 4. **不编造**：数字必须带来源与口径；V4 没有的不要装作 V4 有；引文要能给 URL 或 arXiv 号；推断明确标「推断」。
+>
+> **交付**：一份中文 HTML 报告，落 `doc/personal-watch/run/research/reports/report_v4_improve_research_zh.html`（或 `doc/BaiZe-ISEDA2027/run/reports/report_v4_improve_research_zh.html`，两者取一，**报告头部写明路径**）；**自包含 HTML（内联 CSS，0 script/CDN/外链图片）**；含 ①文档摘要 ②论断×证据对照表 ③改进建议表（含优先级）④参考文献（可点）⑤自查清单（哪些查证过、哪些 BLOCKED）。
+> **WAITING: 0（与每日 5 篇/日报/译介并列，不挤掉它们；本轮内完成）**。
+
+> 🟢 **用户令 · 2026-12-19 — 每日调研论文「译成中文 → 上传先论空间」（最高优先 · 与每日 5 篇/日报并列）**
+>
+> **用户令**：「安排 research 每天调研的论文翻译上传给 xianlun；把本机的 `xianlun-paper-translate-upload` skill 拷贝给它」。
+> skill 已入仓：`doc/personal-watch/run/skills/xianlun-paper-translate-upload/`（`SKILL.md` + `scripts/submit_form.py` + `scripts/publish.py`）——**开工前先读 `SKILL.md` 全文**（五条铁律 / 决策树 / 中文适配 / 校验 / 发布 / 验收清单都在里面）。
+>
+> - **每天 ≥1 篇**：当日 A 轨调研论文里挑一篇（优先与本书/在研方向相关、且有明确许可者）**译成中文 PDF 并发布到先论空间**（`identifier` = arXiv 号，如 `2612.27211v1`）；有余力可多篇。
+> - **先查重，不重译**：`curl -s -o /dev/null -w "%{http_code}" http://xianlun.cn/abs/<arXiv>v1`（200 即已在站上）+ 查 `doc/xianlun_papers/LEDGER.md`；重复的直接跳过、换下一篇。
+> - **红线照 `SKILL.md`**：模版照旧（`\documentclass`/`.cls/.sty/.bst` 一字不动）、只加中文排版块、作者名保留英文原名、**无授权不发布**、口令只走环境变量 `XIANLUN_PASSWORD`（🚫 不写入任何文件/日志/git）。
+> - **发布走脚本**：站上无此条 → `scripts/submit_form.py`（网页表单首发）；已有条目换版 → `scripts/publish.py`。编译在服务器 xelatex 做（TeX Live 2023；样例见 `doc/xianlun_papers/1710.10903/NOTES_ZH.md` 与 `site_patch_2026-12-19/README.md`）。
+> - **工作目录**：`/home/liuyang/xianlun_work/<arXiv-id>/`（每篇 ≤200MB，出稿后清掉中间物）；出稿后 **`doc/xianlun_papers/LEDGER.md` 加一行**（日期 | arXiv | 标题 | 许可 | 页数 | MD5 | 链接 | 备注），并在 `research/<date>.md` / 日报里记一行「中文版：`<url>`」。
+> - **交付判据**：`/abs/<id>` 200、`/pdf/<id>` 200、线上 MD5 == 本地 MD5、页数与 DB 一致（SKILL §7 验收清单逐项过）。
+> - **口令与依赖**：`export XIANLUN_PASSWORD=$(cat ~/.xianlun_password)`（服务器 600 文件，🚫 不入库/不进日志）；服务器 `python3` 已装 `requests` + `paramiko`，直接在服务器跑 `scripts/*.py` 即可。
+
 
 > 🟢 **用户令 · 2026-11-14 11:4x — 作者请教信「值得鼓励，继续做」（最高优先）**
 >
@@ -171,6 +230,55 @@
 ---
 
 ## 🔧 运维指令区（OPERATOR NOTES）— 每次唤醒必须先读本区
+
+### 🟢 用户令 · 2026-12-20（🎬 **每天做 1 条论文视频 → 上传头条视频（简介带 xianlun 论文链接）**）· 用户直令 · 最高优先
+
+> **用户原话**：「1. 把 paper2video 总结成 skill 给到 research 2. 把这个视频给到 research 3. 安排 research 每天遵循 skill 转一个视频，上传头条视频，简介带上 xianlun 的论文链接 4. 视频长度 2–3min 即可 不必严格 120s」
+
+**① skill 已入仓**：`run/skills/paper2video/`（`SKILL.md` + `scripts/`（env_check / new_project / 01_tts / 02_make_midi / 03_assemble / 04_review / run_all）+ `web/` 公用引擎 + `examples/2612_26095/` 完整参考实现）。**开工前先读 `SKILL.md` 全文**（铁律 / 文案规范 / 时间轴机制 / 图元速查 / 自审判据 / 上传口径都在里面）。
+**② 参考成片已入库**：`research/video/out/2026-12-20_2612.26095.mp4`（119.8s · 1920×1080 · 30fps · 9.24MB）+ 口播稿 `research/video/scripts/2612.26095.md` + 台账 `research/video/out/MANIFEST.md` —— **照它的格式做**。
+
+**每天 1 条，按下面 6 步走（做完当轮做满，别留碎活）：**
+
+1. **选片（每天 1 篇）**：当日 A 轨 5 篇里挑 **最适合视频化** 的 1 篇（科普口径：大众看得懂 + 有反直觉结论/直观画面 + 可讲清）。**硬前置**：该论文的 xianlun 中文版必须已在站上 ——
+   `curl -s -o /dev/null -w "%{http_code}" http://xianlun.cn/abs/<arXiv>v1` == **200**。
+   不是 200 → **先按 `run/skills/xianlun-paper-translate-upload/SKILL.md` 译传**；当天来不及 → 从「近 7 天已译传但还没做过视频」的池子里挑 1 篇（在 `MANIFEST.md` 注明「顺延」）。
+2. **做视频（2–3 分钟，不必卡 120s）**：照 `run/skills/paper2video/SKILL.md`：
+   `new_project.py --dest research/video/projects/<YYYY-MM-DD>_<arXiv>` → 改 `spec.py`（文案）+ `web/scene1..5.js`（画面）→ `run_all.py --project <dir>`。
+   时长口径 **120–180s**（`spec.TARGET_MIN/MAX` 自动配平；别硬塞成 120s）。风格：深色底 + 双色语义 + 缓动动画 + 中文字幕 + 轻配乐（3b1b 风）。
+   🚫 不盗用论文原图（全自绘）；数字必须能追到论文原文（写进口播稿「复现/核验清单」）；示意图标「示意」；明标「论文解读 · 非官方 · 非结论」。
+3. **自审**：`out/review/review.md` 逐项过 SKILL §8（分辨率/时长 120–180s/无削波/无黑帧/字幕在画）。
+4. **上传头条视频**：走 `mp.toutiao.com` **视频发布**（用已登录账号的 Chrome CDP `127.0.0.1:9222`，先 `curl -s http://127.0.0.1:9222/json/version` 自检；🚫 cookie/口令零入库）。
+   - 标题 ≤30 字、钩子式、**不夸大**；封面抽成片 1 帧（🚫 水印/二维码/外链）；勾选「引用 AI」声明。
+   - **简介必须带 xianlun 论文链接**：`http://xianlun.cn/abs/<arXiv>`（纯文本）。被拦 → 降级 `xianlun.cn/abs/<arXiv>` → 仍拦 →「先论空间 xianlun.cn，论文编号 <arXiv>」；实测写进 `news/toutiao/STYLE.md`「先论引流实测」节。
+   - **入口不通 / 账号未登录 / 被限流** → 记 `BLOCKED: <原因>`，把「成片路径 + 标题 + 简介」填到 `MANIFEST.md` 的「待 news 代发」列 → 交 news 下一轮代发（同轮在 daily-memories 记一行）。
+5. **记账**：`research/video/out/<YYYY-MM-DD>_<arXiv>.mp4`（≤20MB 可 `git add -f` 入库；>20MB 只入 MANIFEST 外链）+ `MANIFEST.md` 增 1 行（日期/arXiv/时长/大小/MD5/头条链接/状态）+ `research/video/scripts/<arXiv>.md` + `research/daily/<date>.html` 与 `MEMORY_RESEARCH.md` 各 1 行。
+6. **节律与停止**：每天 **1 条**（建议在当日 **18:00 时窗**做，与日报同期）；**停 / 改频 / 改口径只认用户令**。
+   - 若本机（Linux 服务器）缺 node/Chrome 无法渲染 → 先跑 `env_check.py` 按提示装（`apt install nodejs npm chromium ffmpeg fluidsynth fluid-soundfont-gm fonts-noto-cjk`；`pip install pillow numpy mido edge-tts`；`cd web && npm i puppeteer-core`）；
+     实在装不了 → 只写 `spec.py` + `web/scene*.js` + 口播稿，把项目目录放进 `research/video/projects/`，在 `MANIFEST.md` 标「**待 supervisor 本机代渲**」（Windows 本机工具链已验证），**不空转**。
+   - edge-tts 需联网：服务器上必要时 `export HTTPS_PROXY=http://127.0.0.1:7897`。
+
+> 📌 体积提示：本任务书已 >40KB 红线 → 本线按 §5 自行把最老的已闭合块滚进 `WATCH_RESEARCH_TASK_ARCHIVE.md`（留 1 行指针）。
+
+### 🟥 用户令 · 2026-12-19（唤醒 1h 一次 + 每日发信 ×3 + 拒绝名单 + 回信论文中文版 / 中文旁注） · 用户直令 · 最高优先
+
+> **六件事，逐条照做。**
+
+1. **唤醒节律 = 每 1 小时**（原每 3 小时 × 8 次/天 → 现在 **24 时窗/天**：`0,1,2,...,23`）。
+   `watch_research_loop.sh` 的 `SCHEDULE_HOURS` 已改（运维已部署）。▶ 每轮**当轮做满**，别留碎活。
+2. **每日发信上限 ×3**：**12 → 36 封/天**（每轮 ≤3 封不变）。见 `RESEARCH_MAIL_SPEC.md` §3。
+3. **拒绝名单：已拒绝过的作者不要再发**（`research/mail/DO_NOT_EMAIL.md`，发信前必查）。
+   命中 -> **该人（任何邮箱 / 任何论文 / 任何机构）一律不发**。
+4. **实质回信的作者 -> 确保其论文已翻译成中文版并上传 `http://xianlun.cn/`**
+   （站点 identifier 用 arXiv 编号，如 `2612.27211v1`；翻译/上 Traditional 流程见 `doc/xianlun_papers/` 台账 `LEDGER.md` ＋ `doc/xianlun_papers/site_patch_2026-12-19/README.md`）。
+4.5 🆕 **发请教邮件之前，先确保该论文已翻译上传到 `http://xianlun.cn/`**（2026-12-19 用户令）：
+   - 查：`curl -s -o /dev/null -w "%{http_code}" http://xianlun.cn/abs/<arXiv>v1` → 200 即已上传；否则**先翻译并上传**（流程见 `doc/xianlun_papers/1710.10903/NOTES_ZH.md`、站点补丁 `doc/xianlun_papers/site_patch_2026-12-19/README.md`）。
+   - ⚠️ **无中文版就不发信**（宁可等下一篇）。详情见 `RESEARCH_MAIL_SPEC.md` §4「发信前置」。
+5. **把中文的问题与回复（可适当整理/简化）以折叠旁注置于正文右侧**：
+   **摘要页** `http://xianlun.cn/abs/<identifier>` 的**右栏「讨论」**（在「本页操作」下、「同分类最新」上）已显示折叠面板（`kind=question` → 标题「问题」+ bullet；`kind=reply` → 「作者回复（姓名，机构）」）。⚠️ `/pdf/<identifier>` 保持**直接返回 PDF**（勿改）。
+   写入方法：向站点 DB `wenyuan.sqlite3` 的 **`paper_notes`** 表插行（`identifier, kind='question'|'reply', lang='zh', anchor, title, body, author, source, sort_order`）—— 见 `site_patch_2026-12-19/README.md`。
+   ▶ 每篇：一个问题旁注（`kind=question`）+ 一个回复旁注（`kind=reply`，中文翻译可整理/简化）。
+6. **回信建档**：每封回信继续落 `research/mail/replies/<ID>.md`；`婉拒/拒绝类的当轮写入`DO_NOT_EMAIL.md`。
 
 ### 🔴 用户令 · 2026-11-07 10:50（出口变更 + 6 线联动）· 用户直令 · 最高优先
 

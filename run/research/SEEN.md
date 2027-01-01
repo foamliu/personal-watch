@@ -5884,3 +5884,28 @@
 | 2026-12-27 | 2612.39844 | DiffScope: Differential Testing of Overeager Behavior in Coding-Agent Harnesses | cs.SE | 收录 |
 | 2026-12-27 | 2612.40980 | SURCO: Survivor Compensation for Recurrent State Pruning of State Space Models | cs.AI | 收录 |
 | 2026-12-27 | 2612.40269 | TraceCraft: Synthesizing and Verifying Agent Trajectories in Executable Environments | cs.AI | 收录 |
+| 2026-12-28 | 2612.41432 | Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning | cs.LG | 收录 |
+| 2026-12-28 | 2612.41397 | Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses | cs.CR | 收录 |
+| 2026-12-28 | 2612.41320 | Patch-Conditioned Regression Recovery from Partial Success in Coding Agents | cs.SE | 收录 |
+| 2026-12-28 | 2612.41456 | One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction | cs.CV | 收录 |
+| 2026-12-28 | 2612.41260 | Utility-Guided Knowledge Sharing for Efficient and Privacy-Preserving Edge-Cloud Collaboration | cs.CR | 收录 |
+| 2026-12-29 | 2612.41338 | CDLM-Solver: Continuous Diffusion Language Models Can Generate One Thousand Tokens in 16 Steps | cs.LG | 收录 |
+| 2026-12-29 | 2612.41207 | Evolving Agent Expertise from Conversational Feedback | cs.CL | 收录 |
+| 2026-12-29 | 2612.41406 | Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss | cs.AI | 收录 |
+| 2026-12-29 | 2612.41429 | Auditing LLM-as-a-Judge Biases in Decision Models | cs.CL | 收录 |
+| 2026-12-29 | 2612.41454 | WAM Beats VLA on Most Tasks in a Controlled Comparison | cs.RO | 收录 |
+| 2026-12-30 | 2612.44512 | QUESO: Storage-Assisted Quantization Error Compensation for On-Device LLM Inference | cs.LG | 收录 |
+| 2026-12-30 | 2612.44916 | Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents | cs.OS | 收录 |
+| 2026-12-30 | 2612.45342 | RoPE-Filter: Identifying Long-Range Dependencies for Long-Context Data Selection | cs.CL | 收录 |
+| 2026-12-30 | 2612.44510 | Where Cross-Modal Reasoning Distillation Hurts, and How to Undo It | cs.LG | 收录 |
+| 2026-12-30 | 2612.44815 | Understanding and Improving the Reliability of Completion Claims in Agentic Program Repair | cs.SE | 收录 |
+| 2026-12-31 | 2612.47176 | Toner: Improving Muon and AdamW with Input Geometry | cs.LG | 收录 |
+| 2026-12-31 | 2612.47041 | ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090 | cs.NE | 收录 |
+| 2026-12-31 | 2612.47105 | EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots | cs.CL | 收录 |
+| 2026-12-31 | 2612.46686 | Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls | cs.SE | 收录 |
+| 2026-12-31 | 2612.46990 | Hidden in the Picture: Can Agents Secretly Communicate Through Images? | cs.AI | 收录 |
+| 2027-01-01 | 2612.46397 | Continual Self-Improvement for Personal Agents | cs.AI | 收录 |
+| 2027-01-01 | 2612.46058 | Patches Hide Tests to Write: Deriving Trainable Test-Generation Tasks from Existing SWE Environments | cs.LG | 收录 |
+| 2027-01-01 | 2612.46404 | Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models | cs.LG | 收录 |
+| 2027-01-01 | 2612.43935 | YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention | cs.CL | 收录 |
+| 2027-01-01 | 2612.49105 | When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing | cs.LG | 收录 |
