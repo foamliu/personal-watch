@@ -176,7 +176,8 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
-> **当前计数（2027-01-01 12:xx · r712 · 12:00 时窗）**：作者 **5102** 人（编号最大 **5102**，本轮 **+8**）：`#1698 Don't Stop Pretraining` → 新 **#5095 Ana Marasović / #5096 Swabha Swayamdipta / #5097 Doug Downey**（3；论文时 Allen Institute for AI / University of Washington〔PDF v3 首页〕；只建档；既有 **Suchin Gururangan #3866 / Kyle Lo #3973 / Iz Beltagy #145 / Noah A. Smith #202** 增补 #1698 代表作）；`#1699 PackNet` → 新 **#5098 Arun Mallya / #5099 Svetlana Lazebnik**（2；论文时 UIUC；只建档）；`#1700 TimesNet` → 新 **#5100 Tengge Hu / #5101 Yong Liu / #5102 Hang Zhou**（3；论文时 Tsinghua University；只建档；既有 **Haixu Wu #4275 / Jianmin Wang #4277 / Mingsheng Long #4278** 增补 #1700 代表作）；X 已核验 **252**（不变）；新作者均只建档，X 未找到（不猜）。
+> **当前计数（2027-01-01 17:xx · r717 · 17:00 时窗）**：作者 **5128** 人（编号最大 **5128**，本轮 **+7**）：`#1704 Efficient Lifelong Learning with A-GEM` → 新 **#5122 Arslan Chaudhry**（1；论文时 University of Oxford；只建档；既有 **Marc'Aurelio Ranzato #2391 / Marcus Rohrbach #3071 / Mohamed Elhoseiny #519** 增补 #1704 代表作）；`#1705 Progress & Compress` → 新 **#5123 Jelena Luketina**（1；论文时 University of Oxford；只建档；既有 **Jonathan Schwarz #3903 / Wojciech M. Czarnecki #2357 / Agnieszka Grabska-Barwińska #4526 / Yee Whye Teh #600 / Razvan Pascanu #677 / Raia Hadsell #2925** 增补 #1705 代表作）；`#1706 Large Scale Incremental Learning（BiC）` → 新 **#5124 Yinpeng Chen / #5125 Yuancheng Ye / #5126 Yandong Guo / #5127 Yun Fu / #5128 Yue Wu**（5；论文时 Microsoft Research / CUNY / Northeastern University；只建档；既有 **Zicheng Liu #3268 / Lijuan Wang #3269** 增补 #1706 代表作）；⚠️ #5128 Yue Wu（Northeastern）与既有 #2648 Yue Wu（Huawei Noah's Ark Lab）/ #3735 Yue Wu（Microsoft Research）同名不同人、不合并；X 已核验 **252**（不变）；新作者均只建档，X 未找到（不猜）。
+> 📦 r712 计数快照 + 早期作者条目全文（35 条，#1806–#1840）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r717 体积滚动归档」；原文不改。
 > 📦 r711 计数快照 + 早期作者条目全文（35 条，#1771–#1805）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r712 体积滚动归档」；原文不改。
 > 📦 r710 计数快照 + 早期作者条目全文（35 条，#1736–#1770）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r711 体积滚动归档」；原文不改。
 > 📦 r709 计数快照 + 早期作者条目全文（35 条，#1701–#1735）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r710 体积滚动归档」；原文不改。
@@ -7207,7 +7208,7 @@
 |:--|:--|
 | 姓名 | Mohamed Elhoseiny（`语言=英文(判据=姓名族属无中文/日韩信号 + 沙特 KAUST 机构；英文兜底)`） |
 | 机构 | **King Abdullah University of Science and Technology (KAUST)**（Visual Computing Center；MiniGPT-4 `2304.10592` 末位作者；2023） |
-| 代表论文 | MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models（arXiv `2304.10592`，B 轨 **#554**，末位/通讯；共 5 位，一作 Deyao Zhu） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 三作；ECCV 2018，arXiv:1711.09601v4；论文时 Facebook AI Research）
+| 代表论文 | MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models（arXiv `2304.10592`，B 轨 **#554**，末位/通讯；共 5 位，一作 Deyao Zhu） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 三作；ECCV 2018，arXiv:1711.09601v4；论文时 Facebook AI Research）  · **Efficient Lifelong Learning with A-GEM**（**#1704** 末作；ICLR 2019，arXiv:1812.00420v2；论文时 Facebook AI Research） |
 | 邮箱 | **A 级** `mohamed.elhoseiny@kaust.edu.sa`（arXiv `2304.10592v2` 首页明文；2026-12-02 03:0x 复核 PDF `200` / 3,698,200 B / `%PDF-` / `pdftotext` 可解析） |
 | 主页 | **未核到本人可访问主页**（不猜域名） |
 | X 账号 | **未找到 X**（不猜 handle） |
@@ -8261,7 +8262,7 @@
 |:--|:--|
 | 姓名 | Yee Whye Teh（郑义威；语言=中文(判据=华文姓名族属 + 英国机构 University of Oxford；姓名族属优先；已发信 #393)） |
 | 机构 | **University of Oxford**（Department of Statistics / OxCSML 教授）· **Google DeepMind**（Research Director） |
-| 代表论文 | **Set Transformer**（`1810.00825`，B 轨 **#637**，末位资深作者，ICML 2019）· **A Fast Learning Algorithm for Deep Belief Nets**（**#974**，Neural Computation 18(7):1527–1554，2006，三作） |
+| 代表论文 | **Set Transformer**（`1810.00825`，B 轨 **#637**，末位资深作者，ICML 2019）· **A Fast Learning Algorithm for Deep Belief Nets**（**#974**，Neural Computation 18(7):1527–1554，2006，三作）  · **Progress & Compress: A scalable framework for continual learning**（**#1705** 五作；ICML 2018，arXiv:1805.06370v2；论文时 DeepMind London / University of Oxford） |
 | 邮箱 | `y.w.teh@stats.ox.ac.uk`（**A 级**：Oxford Statistics 官方主页 `https://www.stats.ox.ac.uk/~teh/` `HTTP 200` / 4,378 B，Contact 段明文 `Email: y.w.teh@domain` + `domain = stats.ox.ac.uk`，2026-12-19 09:0x 核验） |
 | 主页 | <https://www.stats.ox.ac.uk/~teh/>（`200` / 4,378 B） |
 | X 账号 | **@yeewhye**（`x.com/yeewhye` 经代理 `200`；`og:title` = `Yee Whye Teh (@yeewhye) on X`；`og:description` = `Professor at @OxCSML, @oxfordstats and Research Director at @GoogleDeepMind` ⇒ 姓名 + 机构一致） |
@@ -9264,7 +9265,7 @@
 |:--|:--|
 | 姓名 | Razvan Pascanu（`语言=英文(判据=罗马尼亚姓名 Pascanu，但机构 DeepMind〔英国〕、以英文发表；罗马尼亚语不在"母语问候"清单内 ⇒ 英文兜底)`） |
 | 机构 | **Google DeepMind**（EWC 二作；曾提出梯度裁剪经典工作；OpenAlex 机构核 = Google DeepMind） |
-| 代表论文 | **Overcoming catastrophic forgetting in neural networks**（EWC，arXiv `1612.00796`，B 轨 #713，第二作者 / 共 9 人，PNAS 2017，被引 OpenAlex 13,467 / Crossref 6,961） · **Progressive Neural Networks（#1336 七作；arXiv:1606.04671v4；论文时 Google DeepMind）** · **A simple neural network module for relational reasoning（#1594 五作；NeurIPS 2017，arXiv:1706.01427v1）** |
+| 代表论文 | **Overcoming catastrophic forgetting in neural networks**（EWC，arXiv `1612.00796`，B 轨 #713，第二作者 / 共 9 人，PNAS 2017，被引 OpenAlex 13,467 / Crossref 6,961） · **Progressive Neural Networks（#1336 七作；arXiv:1606.04671v4；论文时 Google DeepMind）** · **A simple neural network module for relational reasoning（#1594 五作；NeurIPS 2017，arXiv:1706.01427v1）**  · **Progress & Compress: A scalable framework for continual learning**（**#1705** 六作/共同末位；ICML 2018，arXiv:1805.06370v2；论文时 DeepMind London） |
 | 邮箱 | 未找到（不猜；DeepMind 未公开个人邮箱） |
 | 主页 | 未单独核（以 OpenAlex 机构 + arXiv 作者为据；个人站点 GET 未见明文邮箱） |
 | X 账号 | 未找到 X（`x.com/rpascanu` GET `404` ⇒ 不猜） |
@@ -22457,461 +22458,6 @@
 | 备注 | **机器学习 / 文本挖掘 / 信息检索 / NAS** → serves **pretrain / zhulong / designflow / harness / data / vision / posttrain**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
 
 
-### 1806. Dumitru Erhan（待跟踪（只建档）· Intriguing properties of neural networks #1116 五作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Dumitru Erhan（`语言=英文(判据=罗马尼亚语系姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
-| 代表论文 | Intriguing properties of neural networks（**#1116** 五作；arXiv:1312.6199v4 / ICLR 2014） | · **Show and Tell: A Neural Image Caption Generator（#1245，四作；arXiv:1411.4555v2；CVPR 2015；论文时 Google）**
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**对抗样本 / 视觉表征可解释性** → serves **vision / harness / pretrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1807. Ligeng Zhu（待跟踪（只建档）· Deep Leakage from Gradients #1117 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Ligeng Zhu（`语言=中文(判据=拼音姓名族属 + 美国 MIT 机构；未发信)`） |
-| 机构 | 论文时 Massachusetts Institute of Technology〔PDF 首页〕；现况未核 |
-| 代表论文 | Deep Leakage from Gradients（**#1117** 一作；arXiv:1906.08935v2 / NeurIPS 2019） · **ProxylessNAS（#1523，二作；ICLR 2019，arXiv:1812.00332v2）** |
-| 邮箱 | PDF 首页 2019 旧邮箱 `ligeng@mit.edu`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**梯度泄漏 / 隐私攻击 / 分布式训练安全** → serves **data / harness / pretrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1808. Zhijian Liu（待跟踪（只建档）· Deep Leakage from Gradients #1117 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Zhijian Liu（`语言=中文(判据=拼音姓名族属 + 美国 MIT 机构；未发信)`） |
-| 机构 | 论文时 Massachusetts Institute of Technology〔PDF 首页〕；现况未核 |
-| 代表论文 | Deep Leakage from Gradients（**#1117** 二作；arXiv:1906.08935v2 / NeurIPS 2019） · BEVFusion（**#1549** 一作；ICRA 2023，arXiv:2205.13542v3） |
-| 邮箱 | PDF 首页 2019 旧邮箱 `zhijian@mit.edu`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**梯度隐私 / 高效模型与视觉系统** → serves **vision / data / harness / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1809. Tianyu Gu（待跟踪（只建档）· BadNets #1118 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Tianyu Gu（`语言=中文(判据=拼音姓名族属 + 美国 NYU 机构；未发信)`） |
-| 机构 | 论文时 New York University, Brooklyn〔PDF 首页〕；现况未核 |
-| 代表论文 | BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain（**#1118** 一作；arXiv:1708.06733v2 / 2017） |
-| 邮箱 | PDF 首页 2017 旧邮箱 `tg1553@nyu.edu`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**后门攻击 / 模型供应链安全** → serves **data / harness / zhulong / vision**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1810. Brendan Dolan-Gavitt（待跟踪（只建档）· BadNets #1118 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Brendan Dolan-Gavitt（`语言=英文(判据=英文姓名族属 + 美国 NYU 机构；未发信)`） |
-| 机构 | 论文时 New York University, Brooklyn〔PDF 首页〕；现况未核 |
-| 代表论文 | BadNets: Identifying Vulnerabilities in the Machine Learning Model Supply Chain（**#1118** 二作；arXiv:1708.06733v2 / 2017） · **#1659 Benchmarking Large Language Models for Automated Verilog RTL Code Generation**（第 7 作者；DATE 2023，arXiv:2212.11140v1） |
-| 邮箱 | PDF 首页 2017 旧邮箱 `brendandg@nyu.edu`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**系统安全 / 二进制分析 / ML 供应链** → serves **harness / designflow / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1811. David McAllester（待跟踪（只建档）· Policy Gradient Methods #1119 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | David McAllester（`语言=英文(判据=英文姓名族属 + 美国 AT&T Labs 机构；未发信)`） |
-| 机构 | 论文时 AT&T Labs–Research, Florham Park, NJ〔PDF 首页〕；现况未核 |
-| 代表论文 | Policy Gradient Methods for Reinforcement Learning with Function Approximation（**#1119** 二作；NIPS 12:1057–1063，1999；无 arXiv/DOI） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**策略梯度定理 / 兼容函数逼近 / actor-critic** → serves **posttrain / zhulong / pretrain / harness / data / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1812. Satinder Pal Singh（待跟踪（只建档）· Policy Gradient Methods #1119 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Satinder Pal Singh（`语言=英文(判据=印度姓名族属 + 美国 AT&T Labs 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 AT&T Labs–Research, Florham Park, NJ〔PDF 首页〕；现况未核 |
-| 代表论文 | Policy Gradient Methods for Reinforcement Learning with Function Approximation（**#1119** 三作；NIPS 12:1057–1063，1999；无 arXiv/DOI） · **Reward is enough（#1216 二作；Artificial Intelligence 299:103535，2021，DOI 10.1016/j.artint.2021.103535）** |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**策略梯度 / 强化学习与函数逼近** → serves **posttrain / zhulong / pretrain / harness / data / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1813. Yishay Mansour（待跟踪（只建档）· Policy Gradient Methods #1119 四作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Yishay Mansour（`语言=英文(判据=希伯来姓名族属 + 美国 AT&T Labs 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 AT&T Labs–Research, Florham Park, NJ〔PDF 首页〕；现况未核 |
-| 代表论文 | Policy Gradient Methods for Reinforcement Learning with Function Approximation（**#1119** 四作；NIPS 12:1057–1063，1999；无 arXiv/DOI） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**策略梯度 / 在线学习与强化学习理论** → serves **posttrain / zhulong / pretrain / harness / data / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1814. Sham M. Kakade（待跟踪（只建档）· A Natural Policy Gradient #1120 独著 / Approximately Optimal Approximate RL #1121 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Sham M. Kakade（`语言=英文(判据=印度姓名族属 + 英国 Gatsby 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Gatsby Computational Neuroscience Unit, 17 Queen Square, London, UK WC1N 3AR〔#1120 PDF 首页〕；#1121 论文时机构未核（OpenAlex 未列 / PDF 乱码） |
-| 代表论文 | A Natural Policy Gradient（**#1120** 独著；NIPS 14:1531–1538，2001；无 arXiv/DOI）· Approximately Optimal Approximate Reinforcement Learning（**#1121** 一作；ICML 2002 pp.267–274，2002；无 arXiv/DOI） |
-| 邮箱 | PDF 首页 2001 旧邮箱 `sham@gatsby.ucl.ac.uk`（不用于联系）；未找到 A 级明文现行邮箱 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**自然梯度 / Fisher 信息矩阵 / 策略梯度 / 保守策略迭代（TRPO、RLHF、GRPO 的理论源头）** → serves **posttrain / zhulong / pretrain / harness / data / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1815. Justin Johnson（待跟踪（只建档）· CLEVR #1122 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Justin Johnson（`语言=英文(判据=英语姓名族属 + 美国 Stanford / FAIR 机构；未发信)`） |
-| 机构 | 论文时 Stanford University / Facebook AI Research〔PDF 首页〕；第一作者标注工作完成于 FAIR 实习期间；现况未核 |
-| 代表论文 | CLEVR: A Diagnostic Dataset for Compositional Language and Elementary Visual Reasoning（**#1122** 一作；CVPR 2017 pp.1988–1997，arXiv:1612.06890v1）· **Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations**（**#1125** 四作；IJCV 123(1):32–73，2017，arXiv:1602.07332v1） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（`web.eecs.umich.edu/~justincj/` 本轮 `404` / `justinjohnson.org` 超时；不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**组合式视觉推理 / 诊断数据集 / 功能程序与去偏** → serves **vision / data / harness / designflow / posttrain / zhulong / pretrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1816. James Martens（待跟踪（只建档）· K-FAC #1123 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | James Martens（`语言=英文(判据=英语姓名族属 + 加拿大多伦多大学机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Department of Computer Science, University of Toronto〔PDF 首页〕；现况未核 |
-| 代表论文 | Optimizing Neural Networks with Kronecker-factored Approximate Curvature（**#1123** 一作；ICML 2015 / PMLR 37:2408–2417，arXiv:1503.05671v7） |
-| 邮箱 | PDF v7 首页明文 `jmartens@cs.toronto.edu`（仅记录，不用于联系）；未找到 A 级现行明文邮箱 |
-| 主页 | <https://www.cs.toronto.edu/~jmartens/>（本轮 `200` / 2,901 B；页内无明文邮箱） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**二阶优化 / 自然梯度 / Fisher 信息矩阵 / K-FAC** → serves **pretrain / posttrain / zhulong / harness / data / designflow / vision**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1817. Roger Grosse（待跟踪（只建档）· K-FAC #1123 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Roger Grosse（`语言=英文(判据=德裔姓名族属 + 加拿大多伦多大学机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Department of Computer Science, University of Toronto〔PDF 首页〕；现况未核 |
-| 代表论文 | Optimizing Neural Networks with Kronecker-factored Approximate Curvature（**#1123** 二作；ICML 2015 / PMLR 37:2408–2417，arXiv:1503.05671v7） · **Sleeper Agents（#1199，二十四作；arXiv:2401.05566v3，2024 预印本）** · The Reversible Residual Network: Backpropagation Without Storing Activations（**#1536** 四作/末位；NeurIPS 2017，arXiv:1707.04585v1） |
-| 邮箱 | PDF v7 首页明文 `rgrosse@cs.toronto.edu`（仅记录，不用于联系）；未找到 A 级现行明文邮箱 |
-| 主页 | <https://www.cs.toronto.edu/~rgrosse/>（本轮 `200` / 9,569 B；页内无明文邮箱） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**二阶优化 / 自然梯度 / 曲率近似 / 深度学习训练** → serves **pretrain / posttrain / zhulong / harness / data / designflow / vision**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1818. Yi Tay（待跟踪（只建档）· Long Range Arena #1124 一作〔共同一作〕）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Yi Tay（`语言=中文(判据=华人姓名族属〔Tay 为闽南语姓氏罗马化 + Yi〕 + Google Research 美国机构；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页 / OpenAlex〕；现况未核 |
-| 代表论文 | Long Range Arena: A Benchmark for Efficient Transformers（**#1124** 一作〔共同一作 *〕；ICLR 2021，arXiv:2011.04006v1） · **Efficient Transformers: A Survey（#1662，一作；ACM Computing Surveys 2022，vol.55 no.6 pp.1–28，DOI 10.1145/3530811，arXiv:2009.06732v3）** |
-| 邮箱 | PDF 首页 2020 旧邮箱 `yitay@google.com`（仅记录，不用于联系）；未找到 A 级现行明文邮箱 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**长上下文高效 Transformer / 统一基准 / 注意力跨度与效率评测** → serves **pretrain / harness / zhulong / vision / data / designflow / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1819. Samira Abnar（待跟踪（只建档）· Long Range Arena #1124 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Samira Abnar（`语言=英文(判据=非中/日/韩姓名族属 + Google Research / University of Amsterdam 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research / University of Amsterdam〔PDF 首页 / OpenAlex〕；现况未核 |
-| 代表论文 | Long Range Arena: A Benchmark for Efficient Transformers（**#1124** 三作；ICLR 2021，arXiv:2011.04006v1） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**高效 Transformer / 长上下文基准 / 可解释性** → serves **pretrain / harness / zhulong / vision / data / designflow / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1820. Yikang Shen（待跟踪（只建档）· Long Range Arena #1124 四作 · **Parallelizing Linear Transformers with the Delta Rule over Sequence Length**（**#1693** 四作；NeurIPS 2024，arXiv:2406.06484v6））
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Yikang Shen（`语言=中文(判据=拼音姓名族属 + Google Research / Université de Montréal 机构；未发信)`） |
-| 机构 | 论文时 Google Research / Université de Montréal〔#1124 PDF 首页 / OpenAlex〕；#1683 论文时 MIT-IBM Watson AI Lab〔PDF v6 首页；同名同一人疑似未核〕；现况未核 |
-| 代表论文 | Long Range Arena: A Benchmark for Efficient Transformers（**#1124** 四作；ICLR 2021，arXiv:2011.04006v1）· **Gated Linear Attention Transformers with Hardware-Efficient Training（#1683 三作；ICML 2024，arXiv:2312.06635v6）** · **Parallelizing Linear Transformers with the Delta Rule over Sequence Length**（**#1693** 四作；NeurIPS 2024，arXiv:2406.06484v6） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**高效 Transformer / 长上下文基准 / 结构化推理** → serves **pretrain / harness / zhulong / vision / data / designflow / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1821. Dara Bahri（待跟踪（只建档）· Long Range Arena #1124 五作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Dara Bahri（`语言=英文(判据=非中/日/韩姓名族属 + Google Research 美国机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页 / OpenAlex〕；现况未核 |
-| 代表论文 | Long Range Arena: A Benchmark for Efficient Transformers（**#1124** 五作；ICLR 2021，arXiv:2011.04006v1） · **Efficient Transformers: A Survey（#1662，第 3 作者；ACM Computing Surveys 2022，vol.55 no.6 pp.1–28，DOI 10.1145/3530811，arXiv:2009.06732v3）** |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**高效 Transformer / 长上下文基准** → serves **pretrain / harness / zhulong / vision / data / designflow / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1822. Philip Pham（待跟踪（只建档）· Long Range Arena #1124 六作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Philip Pham（`语言=英文(判据=越南姓名族属 + Google Research 美国机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页 / OpenAlex〕；现况未核 |
-| 代表论文 | Long Range Arena: A Benchmark for Efficient Transformers（**#1124** 六作；ICLR 2021，arXiv:2011.04006v1） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**高效 Transformer / 长上下文基准** → serves **pretrain / harness / zhulong / vision / data / designflow / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1823. Jinfeng Rao（待跟踪（只建档）· Long Range Arena #1124 七作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Jinfeng Rao（`语言=中文(判据=拼音姓名族属 + Google Research / University of Maryland 机构；未发信)`） |
-| 机构 | 论文时 Google Research / University of Maryland, College Park〔PDF 首页 / OpenAlex〕；现况未核 |
-| 代表论文 | Long Range Arena: A Benchmark for Efficient Transformers（**#1124** 七作；ICLR 2021，arXiv:2011.04006v1） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**高效 Transformer / 长上下文检索与文档匹配基准** → serves **pretrain / harness / zhulong / data / vision / designflow / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1824. Liu Yang（待跟踪（只建档）· Long Range Arena #1124 八作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Liu Yang（`语言=中文(判据=拼音姓名族属 + Google Research 美国机构；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页 / OpenAlex〕；现况未核 |
-| 代表论文 | Long Range Arena: A Benchmark for Efficient Transformers（**#1124** 八作；ICLR 2021，arXiv:2011.04006v1） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**高效 Transformer / 长上下文基准 / 信息检索** → serves **pretrain / harness / zhulong / data / vision / designflow / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1825. Donald Metzler（待跟踪（只建档）· Long Range Arena #1124 末位）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Donald Metzler（`语言=英文(判据=英语姓名族属 + Google Research 美国机构；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页 / OpenAlex〕；现况未核 |
-| 代表论文 | Long Range Arena: A Benchmark for Efficient Transformers（**#1124** 末位；ICLR 2021，arXiv:2011.04006v1） · **Efficient Transformers: A Survey（#1662，末位；ACM Computing Surveys 2022，vol.55 no.6 pp.1–28，DOI 10.1145/3530811，arXiv:2009.06732v3）** |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**信息检索 / 长上下文高效 Transformer / 评测基准** → serves **pretrain / harness / zhulong / data / vision / designflow / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1826. Ranjay Krishna（待跟踪（只建档）· Visual Genome #1125 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Ranjay Krishna（`语言=英文(判据=印度姓名族属 + 美国 Stanford 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Stanford University〔PDF 首页〕；现况未核 |
-| 代表论文 | Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations（**#1125** 一作；IJCV 123(1):32–73，2017，arXiv:1602.07332v1） · **Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes（#1622，第 7 作；Findings of ACL 2023，arXiv:2305.02301v2）** · **BLINK: Multimodal Large Language Models Can See but Not Perceive（#1649 末位；ECCV 2024，arXiv:2404.12390v4）** |
-| 邮箱 | PDF 首页明文 2016 旧邮箱 `ranjaykrishna@cs.stanford.edu`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**密集视觉标注 / 场景图 / 视觉问答** → serves **vision / data / harness / designflow / posttrain / zhulong / pretrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1827. Yuke Zhu（待跟踪（只建档）· Visual Genome #1125 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Yuke Zhu（`语言=中文(判据=拼音姓名族属 + 美国 Stanford 机构；未发信)`） |
-| 机构 | 论文时 Stanford University〔PDF 首页〕；现况未核 |
-| 代表论文 | Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations（**#1125** 二作；IJCV 123(1):32–73，2017，arXiv:1602.07332v1） · MineDojo: Building Open-Ended Embodied Agents with Internet-Scale Knowledge（**#1298**，九作；NeurIPS 2022 pp.18343–18362，DOI `10.52202/068431-1333`，arXiv:2206.08853v2） · Eureka: Human-Level Reward Design via Coding Large Language Models（**#1314** 七作；ICLR 2024，arXiv:2310.12931v2） · VIMA: General Robot Manipulation with Multimodal Prompts（**#1427** 九作 / 共同指导 ‡；ICML 2023 PMLR v202 pp.14975–15022，arXiv:2210.03094v2） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**机器人视觉 / 密集场景理解 / 场景图** → serves **vision / data / harness / designflow / posttrain / zhulong / pretrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1828. Oliver Groth（待跟踪（只建档）· Visual Genome #1125 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Oliver Groth（`语言=德文称谓问候+英文正文(判据=德文姓名族属 + 德国 TU Dresden 机构；未发信)`） |
-| 机构 | 论文时 Technische Universität Dresden（Dresden University of Technology）〔PDF 首页〕；现况未核 |
-| 代表论文 | Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations（**#1125** 三作；IJCV 123(1):32–73，2017，arXiv:1602.07332v1） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**视觉关系 / 密集标注 / 场景图** → serves **vision / data / harness / designflow / posttrain / zhulong / pretrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1829. Kenji Hata（待跟踪（只建档）· Visual Genome #1125 五作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Kenji Hata（`语言=日文(判据=日语姓名族属 + 美国 Stanford 机构；未发信)`） |
-| 机构 | 论文时 Stanford University〔PDF 首页〕；现况未核 |
-| 代表论文 | Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations（**#1125** 五作；IJCV 123(1):32–73，2017，arXiv:1602.07332v1） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**密集图像标注 / 视觉问答数据** → serves **vision / data / harness / designflow / posttrain / zhulong / pretrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1830. Joshua Kravitz（待跟踪（只建档）· Visual Genome #1125 六作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Joshua Kravitz（`语言=英文(判据=英语姓名族属 + 美国 Stanford 机构；未发信)`） |
-| 机构 | 论文时 Stanford University〔PDF 首页〕；现况未核 |
-| 代表论文 | Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations（**#1125** 六作；IJCV 123(1):32–73，2017，arXiv:1602.07332v1） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**密集视觉标注 / 场景图数据** → serves **vision / data / harness / designflow / posttrain / zhulong / pretrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1831. Stephanie Chen（待跟踪（只建档）· Visual Genome #1125 七作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Stephanie Chen（`语言=中文(判据=华裔姓氏 Chen + 美国 Stanford 机构；未发信)`） |
-| 机构 | 论文时 Stanford University〔PDF 首页〕；现况未核 |
-| 代表论文 | Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations（**#1125** 七作；IJCV 123(1):32–73，2017，arXiv:1602.07332v1） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**密集视觉标注 / 场景图数据** → serves **vision / data / harness / designflow / posttrain / zhulong / pretrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1832. Yannis Kalantidis（待跟踪（只建档）· Visual Genome #1125 八作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Yannis Kalantidis（`语言=英文(判据=希腊姓名族属 + 美国 Yahoo 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Yahoo Inc.〔PDF 首页〕；现况未核 |
-| 代表论文 | Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations（**#1125** 八作；IJCV 123(1):32–73，2017，arXiv:1602.07332v1） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**视觉检索 / 密集标注 / 场景图** → serves **vision / data / harness / designflow / posttrain / zhulong / pretrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1833. David A. Shamma（待跟踪（只建档）· Visual Genome #1125 十作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | David A. Shamma（`语言=英文(判据=中东姓名族属 + 美国 Yahoo 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Yahoo Inc.〔PDF 首页〕；现况未核 |
-| 代表论文 | Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations（**#1125** 十作；IJCV 123(1):32–73，2017，arXiv:1602.07332v1） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**多媒体 / 视觉数据与标注** → serves **vision / data / harness / designflow / posttrain / zhulong / pretrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1834. Michael S. Bernstein（待跟踪（只建档）· Visual Genome #1125 十一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Michael S. Bernstein（`语言=英文(判据=英语姓名族属 + 美国 Stanford 机构；未发信)`） |
-| 机构 | 论文时 Stanford University〔PDF 首页〕；现况未核 |
-| 代表论文 | Visual Genome: Connecting Language and Vision Using Crowdsourced Dense Image Annotations（**#1125** 十一作；IJCV 123(1):32–73，2017，arXiv:1602.07332v1） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**人机交互 / 众包标注 / 数据质量** → serves **data / harness / designflow / vision / posttrain / zhulong / pretrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1835. Timothy Lillicrap（待跟踪（只建档）· Matching Networks #1126 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Timothy Lillicrap（`语言=英文(判据=英语姓名族属 + 英国 Google DeepMind 机构；未发信)`） |
-| 机构 | 论文时 Google DeepMind〔PDF 首页〕；现况未核 |
-| 代表论文 | Matching Networks for One Shot Learning（**#1126** 三作；NeurIPS 2016 29:3637–3645，arXiv:1606.04080v2） · Mastering Atari with Discrete World Models（**#1425** 二作；ICLR 2021，arXiv:2010.02193v4） · **Learning Latent Dynamics for Planning from Pixels（#1468 二作；ICML 2019 PMLR 97，arXiv:1811.04551v5）** · **A simple neural network module for relational reasoning（#1594 七作；NeurIPS 2017，arXiv:1706.01427v1）** |
-| 邮箱 | PDF v2 首页明文 2016/2017 旧邮箱 `countzero@google.com`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**深度 RL / 注意力记忆 / 小样本学习** → serves **posttrain / vision / harness / pretrain / zhulong / data / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1836. Daan Wierstra（待跟踪（只建档）· Matching Networks #1126 五作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Daan Wierstra（`语言=荷兰语称谓问候+英文正文(判据=荷兰姓名族属 + 英国 Google DeepMind 机构；未发信)`） |
-| 机构 | 论文时 Google DeepMind〔PDF 首页〕；现况未核 |
-| 代表论文 | Matching Networks for One Shot Learning（**#1126** 五作；NeurIPS 2016 29:3637–3645，arXiv:1606.04080v2）· **Deterministic Policy Gradient Algorithms**（**#1128** 五作；ICML 2014 / PMLR 32(1):387–395） · **Neural scene representation and rendering（#1599 第20作；Science 360(6394):1204–1210，2018，DOI 10.1126/science.aar6170）** |
-| 邮箱 | PDF 首页明文 2016 旧邮箱 `wierstra@google.com`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**强化学习 / 生成模型 / 变分推断 / 注意力与记忆** → serves **posttrain / pretrain / zhulong / vision / harness / data / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1837. Julien Mairal（待跟踪（只建档）· SwAV #1127 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Julien Mairal（`语言=法文称谓问候+英文正文(判据=法文姓名族属 + 法国 Inria 机构；未发信)`） |
-| 机构 | 论文时 Inria（Univ. Grenoble Alpes, Inria, CNRS, Grenoble INP, LJK）〔PDF 首页〕；现况未核 |
-| 代表论文 | Unsupervised Learning of Visual Features by Contrasting Cluster Assignments (SwAV)（**#1127** 三作；NeurIPS 2020 33:9912–9924，arXiv:2006.09882v5） |
-| 邮箱 | PDF v5 首页仅通讯邮箱 `mathilde@fb.com`〔2021 旧邮箱，不用于联系〕；个人明文邮箱未见（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**自监督表征 / 在线聚类 / 优化与稀疏编码** → serves **vision / pretrain / data / zhulong / harness / posttrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1838. Priya Goyal（待跟踪（只建档）· SwAV #1127 四作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Priya Goyal（`语言=英文(判据=印度姓名族属 + 美国 Facebook AI Research 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Facebook AI Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Unsupervised Learning of Visual Features by Contrasting Cluster Assignments (SwAV)（**#1127** 四作；NeurIPS 2020 33:9912–9924，arXiv:2006.09882v5）· **Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour**（**#1210** 一作；arXiv:1706.02677v2；论文时 Facebook） |
-| 邮箱 | PDF v5 首页未见其个人邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**大规模训练工程 / 自监督视觉 / 分布式训练** → serves **vision / pretrain / harness / data / zhulong / posttrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1839. Piotr Bojanowski（待跟踪（只建档）· SwAV #1127 五作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Piotr Bojanowski（`语言=英文(判据=波兰姓名族属 + 法国 Inria / 美国 FAIR 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Facebook AI Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Unsupervised Learning of Visual Features by Contrasting Cluster Assignments (SwAV)（**#1127** 五作；NeurIPS 2020 33:9912–9924，arXiv:2006.09882v5）· **Bag of Tricks for Efficient Text Classification**（**#1129** 三作；EACL 2017 pp.427–431，DOI `10.18653/v1/E17-2068`）· **Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture（I-JEPA）**（**#1133** 四作；CVPR 2023 pp.15619–15629，arXiv:2301.08243v3）· Unsupervised Dense Information Retrieval with Contrastive Learning（Contriever；**#1283** 五作；TMLR 08/2022，arXiv:2112.09118v4） |
-| 邮箱 | PDF v5 首页未见其个人邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**自监督表征 / 聚类对比学习 / 多模态** → serves **vision / pretrain / data / zhulong / harness / posttrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1840. Guy Lever（待跟踪（只建档）· DPG #1128 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Guy Lever（`语言=英文(判据=英语姓名族属 + 英国 University College London / DeepMind；未发信)`） |
-| 机构 | 论文时 University College London, UK〔PDF 首页〕；现况未核 |
-| 代表论文 | Deterministic Policy Gradient Algorithms（**#1128** 二作；ICML 2014 / PMLR 32(1):387–395） · **Human-level performance in 3D multiplayer games with population-based reinforcement learning（#1578 第五作；Science 364(6443):859–865，2019，DOI 10.1126/science.aau6249；arXiv:1807.01281v1）** |
-| 邮箱 | PDF 首页明文 2014 旧邮箱 `guy.lever@ucl.ac.uk`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**确定性策略梯度 / off-policy actor-critic / 连续控制** → serves **posttrain / zhulong / pretrain / harness / data / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
 ### 1841. Nicolas Heess（待跟踪（只建档）· DPG #1128 三作）
 
 | 字段 | 内容 |
@@ -29760,7 +29306,7 @@
 |:--|:--|
 | 姓名 | Wojciech M. Czarnecki（`语言=英文(判据=波兰姓名族属 + 英国 DeepMind 机构；英文兜底；未发信)`） |
 | 机构 | 论文时 DeepMind, London, UK〔PDF 首页〕；现况未核 |
-| 代表论文 | Population Based Training of Neural Networks（**#1232** 四作；arXiv:1711.09846v2） · **Human-level performance in 3D multiplayer games with population-based reinforcement learning（#1578 共同一作；Science 364(6443):859–865，2019，DOI 10.1126/science.aau6249；arXiv:1807.01281v1）** |
+| 代表论文 | Population Based Training of Neural Networks（**#1232** 四作；arXiv:1711.09846v2） · **Human-level performance in 3D multiplayer games with population-based reinforcement learning（#1578 共同一作；Science 364(6443):859–865，2019，DOI 10.1126/science.aau6249；arXiv:1807.01281v1）**  · **Progress & Compress: A scalable framework for continual learning**（**#1705** 三作；ICML 2018，arXiv:1805.06370v2；论文时 DeepMind London） |
 | 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -30201,7 +29747,7 @@
 |:--|:--|
 | 姓名 | Marc'Aurelio Ranzato（`语言=意大利语称谓问候+英文正文(判据=意大利姓名族属 Ranzato + 美国 Google Inc. 机构；未发信)`） |
 | 机构 | 论文时 Google Inc., Mountain View, CA〔PDF 首页〕；现况未核 |
-| 代表论文 | Large Scale Distributed Deep Networks（**#1241** 八作；NIPS 2012 pp.1223–1231；论文时 Google Inc.） |
+| 代表论文 | Large Scale Distributed Deep Networks（**#1241** 八作；NIPS 2012 pp.1223–1231；论文时 Google Inc.）  · **Efficient Lifelong Learning with A-GEM**（**#1704** 二作；ICLR 2019，arXiv:1812.00420v2；论文时 Facebook AI Research） |
 | 邮箱 | PDF 首页仅明文 `{jeff,gcorrado}@google.com`，个人邮箱未明文（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -37146,7 +36692,7 @@
 |:--|:--|
 | 姓名 | Raia Hadsell（`语言=英文(判据=英语姓名族属 + Google DeepMind London)；未发信`） |
 | 机构 | 论文时 Google DeepMind London〔PDF 首页〕；现况未核 |
-| 代表论文 | Progressive Neural Networks（**#1336** 第 8 位共作（末位）（共 8 位）；arXiv 预印本 2016（v4 2022-10-22），arXiv:1606.04671v4） |
+| 代表论文 | Progressive Neural Networks（**#1336** 第 8 位共作（末位）（共 8 位）；arXiv 预印本 2016（v4 2022-10-22），arXiv:1606.04671v4）  · **Progress & Compress: A scalable framework for continual learning**（**#1705** 末作/共同末位；ICML 2018，arXiv:1805.06370v2；论文时 DeepMind London） |
 | 邮箱 | `raia@google.com` / B（PDF 首页明文 2016 旧邮箱，仅记录；未找到 A 级现行明文邮箱） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -39044,7 +38590,7 @@
 |:--|:--|
 | 姓名 | Marcus Rohrbach（`语言=英文(判据=德文姓名族属 + 美国 UC Berkeley/ICSI 机构；机构非德语国家 ⇒ 英文兜底)；未发信`） |
 | 机构 | 论文时 UC Berkeley EECS / International Computer Science Institute〔PDF 首页〕；现况未核 |
-| 代表论文 | Long-term Recurrent Convolutional Networks for Visual Recognition and Description（**#1377** 三作；CVPR 2015 / TPAMI 2017，arXiv:1411.4389v4） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 四作；ECCV 2018，arXiv:1711.09601v4；论文时 Facebook AI Research）
+| 代表论文 | Long-term Recurrent Convolutional Networks for Visual Recognition and Description（**#1377** 三作；CVPR 2015 / TPAMI 2017，arXiv:1411.4389v4） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 四作；ECCV 2018，arXiv:1711.09601v4；论文时 Facebook AI Research）  · **Efficient Lifelong Learning with A-GEM**（**#1704** 三作；ICLR 2019，arXiv:1812.00420v2；论文时 Facebook AI Research） |
 | 邮箱 | PDF 未列邮箱（仅记录无明文地址）；未找到 A 级现行明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -41606,7 +41152,7 @@
 |:--|:--|
 | 姓名 | Zicheng Liu（`语言=中文(判据=拼音姓名族属 + Microsoft 机构)；未发信`） |
 | 机构 | 论文时 Microsoft Corporation〔PDF 首页〕；现况未核 |
-| 代表论文 | The Dawn of LMMs: Preliminary Explorations with GPT-4V(ision)（**#1410** 六作；arXiv:2309.17421v2 / arXiv 预印本 2023） · GIT: A Generative Image-to-text Transformer for Vision and Language（**#1432** 七作；TMLR 2022，arXiv:2205.14100v5） |
+| 代表论文 | The Dawn of LMMs: Preliminary Explorations with GPT-4V(ision)（**#1410** 六作；arXiv:2309.17421v2 / arXiv 预印本 2023） · GIT: A Generative Image-to-text Transformer for Vision and Language（**#1432** 七作；TMLR 2022，arXiv:2205.14100v5）  · **Large Scale Incremental Learning**（**#1706** 五作；CVPR 2019 pp.374–382，arXiv:1905.13260v1；论文时 Microsoft Research） |
 | 邮箱 | PDF 首页未列个人明文邮箱（不猜）；GIT #1432 PDF 首页明文 2022 旧邮箱 `zliu@microsoft.com`（仅记录，不用于发信） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -41619,7 +41165,7 @@
 |:--|:--|
 | 姓名 | Lijuan Wang（`语言=中文(判据=拼音姓名族属 + Microsoft 机构)；未发信`） |
 | 机构 | 论文时 Microsoft Corporation〔PDF 首页〕；现况未核 |
-| 代表论文 | The Dawn of LMMs: Preliminary Explorations with GPT-4V(ision)（**#1410** 七作 / Project Lead；arXiv:2309.17421v2 / arXiv 预印本 2023） · GIT: A Generative Image-to-text Transformer for Vision and Language（**#1432** 九作；TMLR 2022，arXiv:2205.14100v5） · Oscar: Object-Semantics Aligned Pre-training for Vision-Language Tasks（**#1435** 七作；ECCV 2020 LNCS pp.121–137，DOI `10.1007/978-3-030-58577-8_8`，arXiv:2004.06165v5） · VinVL: Revisiting Visual Representations in Vision-Language Models（**#1487** 六作；CVPR 2021 pp.5575–5584，arXiv:2101.00529v2） · Grounded Language-Image Pre-training（**#1535** 七作；CVPR 2022，arXiv:2112.03857v2） |
+| 代表论文 | The Dawn of LMMs: Preliminary Explorations with GPT-4V(ision)（**#1410** 七作 / Project Lead；arXiv:2309.17421v2 / arXiv 预印本 2023） · GIT: A Generative Image-to-text Transformer for Vision and Language（**#1432** 九作；TMLR 2022，arXiv:2205.14100v5） · Oscar: Object-Semantics Aligned Pre-training for Vision-Language Tasks（**#1435** 七作；ECCV 2020 LNCS pp.121–137，DOI `10.1007/978-3-030-58577-8_8`，arXiv:2004.06165v5） · VinVL: Revisiting Visual Representations in Vision-Language Models（**#1487** 六作；CVPR 2021 pp.5575–5584，arXiv:2101.00529v2） · Grounded Language-Image Pre-training（**#1535** 七作；CVPR 2022，arXiv:2112.03857v2）  · **Large Scale Incremental Learning**（**#1706** 三作；CVPR 2019 pp.374–382，arXiv:1905.13260v1；论文时 Microsoft Research） |
 | 邮箱 | PDF 首页未列个人明文邮箱（不猜）；GIT #1432 PDF 首页明文 2022 旧邮箱 `lijuanw@microsoft.com`（仅记录，不用于发信） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -49881,7 +49427,7 @@
 |:--|:--|
 | 姓名 | Jonathan Schwarz（`语言=英文(判据=英语姓名族属 + 英国 DeepMind 机构；未发信)`） |
 | 机构 | 论文时 DeepMind〔PDF v2 首页〕；现况未核 |
-| 代表论文 | Experience Replay for Continual Learning（**#1503** 三作；NeurIPS 2019，arXiv:1811.11682v2） |
+| 代表论文 | Experience Replay for Continual Learning（**#1503** 三作；NeurIPS 2019，arXiv:1811.11682v2）  · **Progress & Compress: A scalable framework for continual learning**（**#1705** 一作；ICML 2018，arXiv:1805.06370v2；论文时 DeepMind London / University of Oxford） |
 | 邮箱 | PDF 首页明文 `schwarzjn@google.com`（2019 旧邮箱，未核现行、不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -58803,7 +58349,7 @@
 |:--|:--|
 | 姓名 | Agnieszka Grabska-Barwińska（`语言=波兰语称谓问候+英文正文(判据=波兰语姓名族属 + 英国 DeepMind 机构；未发信)`） |
 | 机构 | DeepMind, London, UK（论文时） |
-| 代表论文 | Hybrid computing using a neural network with dynamic external memory（**#1593** 第6作；Nature 538:471–476，2016，DOI 10.1038/nature20101） |
+| 代表论文 | Hybrid computing using a neural network with dynamic external memory（**#1593** 第6作；Nature 538:471–476，2016，DOI 10.1038/nature20101）  · **Progress & Compress: A scalable framework for continual learning**（**#1705** 四作；ICML 2018，arXiv:1805.06370v2；论文时 DeepMind London） |
 | 邮箱 | 未找到（Nature 付费墙未列；不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -67148,3 +66694,111 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+
+---
+
+### 5122. Arslan Chaudhry（待跟踪（只建档）· Efficient Lifelong Learning with A-GEM #1704 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Arslan Chaudhry（`语言=英文(判据=南亚/英语姓名族属 + 英国 University of Oxford 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **University of Oxford**〔PDF v2 首页〕 |
+| 代表论文 | **Efficient Lifelong Learning with A-GEM**（**#1704** 一作；ICLR 2019，arXiv:1812.00420v2） |
+| 邮箱 | PDF 明文 `arslan.chaudhry@eng.ox.ac.uk`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1704（A-GEM / 单遍评估 / episodic memory）；未发信：xianlun 无中文版（`/abs/1812.00420`、`v1`–`v4` 404 已核）+ PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5123. Jelena Luketina（待跟踪（只建档）· Progress & Compress #1705 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jelena Luketina（`语言=英文(判据=斯拉夫/英语姓名族属 + 英国 University of Oxford 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **University of Oxford**（Department of Computer Science）〔PDF v2 首页〕 |
+| 代表论文 | **Progress & Compress: A scalable framework for continual learning**（**#1705** 二作；ICML 2018，arXiv:1805.06370v2） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1705（Progress & Compress）；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5124. Yinpeng Chen（待跟踪（只建档）· Large Scale Incremental Learning #1706 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yinpeng Chen（`语言=中文(判据=拼音姓名族属 + 美国 Microsoft Research 机构；未发信)`） |
+| 机构 | 论文时 **Microsoft Research**〔PDF v1 首页〕 |
+| 代表论文 | **Large Scale Incremental Learning**（**#1706** 二作；CVPR 2019 pp.374–382，arXiv:1905.13260v1） |
+| 邮箱 | PDF 明文 `yiche@microsoft.com`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1706（BiC 偏置校正 / 大规模类增量）；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5125. Yuancheng Ye（待跟踪（只建档）· Large Scale Incremental Learning #1706 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yuancheng Ye（`语言=中文(判据=拼音姓名族属 + 美国 City University of New York 机构；未发信)`） |
+| 机构 | 论文时 **City University of New York**〔PDF v1 首页〕 |
+| 代表论文 | **Large Scale Incremental Learning**（**#1706** 四作；CVPR 2019 pp.374–382，arXiv:1905.13260v1） |
+| 邮箱 | PDF 明文 `yye@gradcenter.cuny.edu`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1706；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5126. Yandong Guo（待跟踪（只建档）· Large Scale Incremental Learning #1706 六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yandong Guo（`语言=中文(判据=拼音姓名族属 + 美国 Microsoft Research 机构；未发信)`） |
+| 机构 | 论文时 **Microsoft Research**〔PDF v1 首页〕 |
+| 代表论文 | **Large Scale Incremental Learning**（**#1706** 六作；CVPR 2019 pp.374–382，arXiv:1905.13260v1） |
+| 邮箱 | PDF 明文 `yandong.guo@live.com`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1706；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5127. Yun Fu（待跟踪（只建档）· Large Scale Incremental Learning #1706 末作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yun Fu（`语言=中文(判据=拼音姓名族属 + 美国 Northeastern University 机构；未发信)`） |
+| 机构 | 论文时 **Northeastern University**〔PDF v1 首页〕 |
+| 代表论文 | **Large Scale Incremental Learning**（**#1706** 末作；CVPR 2019 pp.374–382，arXiv:1905.13260v1） |
+| 邮箱 | PDF 明文 `yunfu@ece.neu.edu`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1706；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5128. Yue Wu（待跟踪（只建档）· Large Scale Incremental Learning #1706 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yue Wu（`语言=中文(判据=拼音姓名族属 + 美国 Northeastern University 机构；未发信)`） |
+| 机构 | 论文时 **Northeastern University**〔PDF v1 首页〕 |
+| 代表论文 | **Large Scale Incremental Learning**（**#1706** 一作；CVPR 2019 pp.374–382，arXiv:1905.13260v1） |
+| 邮箱 | PDF 明文 `yuewu@ece.neu.edu`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1706（BiC 偏置校正）；⚠️ 与既有 #2648 Yue Wu（Huawei Noah's Ark Lab，PixArt-α）及 #3735 Yue Wu（Microsoft Research，Phi-4）同名不同人，不合并；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---

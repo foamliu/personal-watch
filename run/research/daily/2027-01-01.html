@@ -896,8 +896,47 @@
   <tr><td>r715 增量</td><td>A 轨 0 新收（今日 5/5 已满，r699）；B 轨 +3 → 1703（#1701 Are Transformers Effective for Time Series Forecasting? / #1702 Memory Aware Synapses / #1703 Chronos）；OpenAlex 3/3 <code>200</code>（6,890 / 2,595 / 2,419）；Crossref DOI 2/3 <code>200</code>（3,517 / 1,208）+ Chronos arXiv DOI <code>404</code>；Crossref arXiv DOI 3/3 <code>404</code>；S2 <code>429</code> / <code>200</code> 2,338（influential 249）/ <code>429</code>；arXiv API 3/3 <code>200</code> + atom；abs 3/3 <code>200</code>（42,686 / 44,396 / 45,224 B）；PDF 3/3 <code>200</code>（15 / 24 / 43 页；9,585 / 12,089 / 23,426 词；1,584,902 / 1,346,118 / 2,919,325 B，均 &lt;5MiB 仅 /tmp）；归档 #1695–#1697 后 PAPERS <b>5,233,837 B</b> &lt; 5 MiB（余 9,043 B）；AUTHORS <b>5,210,606 B</b> &lt; 5 MiB（余 32,274 B）；PAPERS ARCHIVE <b>2,184,842 B</b>；AUTHORS ARCHIVE <b>689,453 B</b>；xianlun 三篇 <code>/abs</code> 与 <code>v1</code>–<code>v4</code> 全 <code>404</code>；DO_NOT_EMAIL 0 命中；作者网 +19 → 5121（X 252）；发信 0 → 413；IMAP 126（与 r712 一致、无增；0 实质回信）。V7 §07/§09 报告 <a href="../reports/report_v7_s07_s09_research_zh.html">research/reports/report_v7_s07_s09_research_zh.html</a> 107,280 B（sha256 <code>8127b22e…</code>，自包含；V7 md5 <code>3e558279…</code> 一致）</td></tr>
 </table>
 
+
+<h3 class="sec">r717 增量经典论文（B 轨 +3 → 1706 · #1704–#1706）</h3>
+
+<div class="card">
+  <h4>#1704 Efficient Lifelong Learning with A-GEM <span class="tag b">经典</span></h4>
+  <p class="kv"><span>arXiv:1812.00420v2</span><span>2018-12-02（v2 2019-01-09）</span><span>cs.LG</span><span>Arslan Chaudhry / Marc'Aurelio Ranzato / Marcus Rohrbach 等 4 位</span><span>OA 2,232</span><span>ICLR 2019</span></p>
+  <p><b>一句话</b>：A-GEM：提出单遍评估协议（每样本只看一次 + disjoint 超参集）与 Learning Accuracy 指标；把 GEM 的 t−1 个旧任务约束换成 1 条 episodic-memory 平均梯度约束（无需矩阵 G / QP / 内积即可），训练时间从 GEM 3,442/5,238s 降到 477/449s（MNIST/CIFAR，Table 7），4 基准（Permuted MNIST / Split CIFAR / Split CUB / Split AWA）上取得最佳平均准确率（除 Permuted MNIST）。<b>serves</b> §09 / harness / zhulong / posttrain / data / designflow。</p>
+</div>
+
+<div class="card">
+  <h4>#1705 Progress &amp; Compress: A scalable framework for continual learning <span class="tag b">经典</span></h4>
+  <p class="kv"><span>arXiv:1805.06370v2</span><span>2018-05-16（v2 2018-07-02）</span><span>stat.ML</span><span>Jonathan Schwarz / Jelena Luketina / Wojciech M. Czarnecki 等 7 位</span><span>OA 1,250</span><span>ICML 2018</span></p>
+  <p><b>一句话</b>：Progress &amp; Compress：knowledge base + active column 双组件；progress 学当前任务、compress 用 online EWC 保护旧知识并把活跃列蒸馏进知识库；参数常数、无结构增长、不存旧数据。50 个 Omniglot 字母序列（最多 5 次回访）：P&amp;C 70.32→82.84（659K 参数）vs online EWC 69.99→79.15 / 单任务模型 88.34；Atari 6 游戏与 3D maze 上正向迁移。<b>serves</b> §09 / harness / zhulong / vision / posttrain / pretrain / SLM。</p>
+</div>
+
+<div class="card">
+  <h4>#1706 Large Scale Incremental Learning <span class="tag b">经典</span></h4>
+  <p class="kv"><span>arXiv:1905.13260v1</span><span>2019-05-30</span><span>cs.CV</span><span>Yue Wu / Yinpeng Chen / Lijuan Wang 等 7 位</span><span>OA 2,027 / CR 1,115</span><span>CVPR 2019</span></p>
+  <p><b>一句话</b>：BiC（Bias Correction）：面向大规模类增量学习，两阶段训练 + 仅 2 个偏置参数的线性校正层，校正最后一层 FC 对新类的强偏置；ImageNet-1000（10×100 类）94.1→73.2 vs iCaRL 90.0→44.0 / EEIL 95.0→52.0；Celeb-10000（10×1000 类）95.90→87.98 vs iCaRL 94.31→65.56；摘要称超 SOTA 11.1% / 13.2%。<b>serves</b> §09 / harness / vision / data / zhulong / posttrain / designflow。</p>
+</div>
+
+<h3 class="sec">r717 增量建议（B 轨 #1704–#1706）</h3>
+<table class="lines">
+  <tr><th>线</th><th>可执行建议（r717 增量）</th></tr>
+  <tr><td>pretrain</td><td>多阶段/持续预训练的旧能力保护参考 P&amp;C 的 online EWC + 蒸馏（无 replay、常数参数；Omniglot 82.84 仍低于单任务 88.34 ⇒ 必须报回退）；新域持续学习评测采用 A-GEM 单遍 + disjoint 超参选择 + LA/遗忘双口径。</td></tr>
+  <tr><td>vision</td><td>视觉/字符增量学习评测卡加 ImageNet-1000（10×100 类）与 Celeb-10000（10×1000 类）协议 + BiC 两参数偏置校正基线；视觉多任务持续适配加 50 Omniglot 序列 + 参数量对照（659K vs 108,000K）；原文 CV 分类 ⇒ 仅借鉴。</td></tr>
+  <tr><td>harness</td><td>持续学习评测卡补齐三协议：#1704 单遍 + LA/遗忘 + 4 基准；#1705 50 Omniglot + Atari 6 游戏 + 3D maze + 参数量；#1706 ImageNet-1000/Celeb-10000 最终/平均增量精度；成本表列 GEM 3,442/5,238s vs A-GEM 477/449s 与内存复杂度。</td></tr>
+  <tr><td>data</td><td>exemplar 固定记忆预算下旧类每类 exemplar 递减需登记策略与预算（#1706）；单遍数据流 + episodic memory 采样协议（#1704）；P&amp;C 无旧数据/无任务存储协议（#1705）。</td></tr>
+  <tr><td>zhulong</td><td>成本表对照 GEM vs A-GEM 训练时间（3,442→477s MNIST、5,238→449s CIFAR）与内存复杂度；参数量对照 P&amp;C 659K / online EWC 446K / EWC 11,100K / ProgNets 108,000K；BiC 2 参数校正层 + exemplars 存储。</td></tr>
+  <tr><td>designflow</td><td>多阶段工具/流程适配可参考梯度约束 / 在线参数保护 / 线性偏置校正，原文均未测 EDA ⇒ 仅方法借鉴；类别不平衡线性校正可借鉴到良率/缺陷分类。</td></tr>
+  <tr><td>posttrain / SLM</td><td>posttrain：新任务微调须报旧任务回退（A-GEM 遗忘 / P&amp;C 低于单任务 / BiC 增量精度）；SLM：P&amp;C 常数参数 659K 作低算力持续学习对照；均为作者自报、未复现。</td></tr>
+</table>
+
+<h3 class="sec">附 · r717 增量核验</h3>
+<table class="lines">
+  <tr><th>项目</th><th>结果</th></tr>
+  <tr><td>r717 增量</td><td>A 轨 0 新收（今日 5/5 已满，r699）；B 轨 +3 → 1706（#1704 Efficient Lifelong Learning with A-GEM / #1705 Progress &amp; Compress / #1706 Large Scale Incremental Learning）；OpenAlex 3/3 <code>200</code>（2,232 / 1,250 / 2,027）；Crossref DOI 1/3 <code>200</code>（BiC 1,115）+ A-GEM/P&amp;C arXiv DOI <code>404</code>；S2 3/3 <code>429</code>；arXiv API 3/3 <code>200</code> + atom；abs 3/3 <code>200</code>（44,470 / 41,316 / 42,994 B）；PDF 3/3 <code>200</code>（20 / 13 / 9 页；10,491 / 8,441 / 7,047 词；3,218,684 / 2,007,093 / 1,657,187 B，均 &lt;5MiB 仅 /tmp）；归档 #1698–#1703 后 PAPERS <b>5,216,261 B</b> &lt; 5 MiB（余 26,619 B）；AUTHORS <b>5,182,119 B</b> &lt; 5 MiB（余 60,761 B）；PAPERS ARCHIVE <b>2,223,985 B</b>；AUTHORS ARCHIVE <b>727,547 B</b>；xianlun 三篇 <code>/abs</code> 与 <code>v1</code>–<code>v4</code> 全 <code>404</code>；DO_NOT_EMAIL 0 命中；作者网 +7 → 5128（X 252）；发信 0 → 413；IMAP 126（与 r712/r715 一致、无增；0 实质回信）。V7 §07/§09 报告 <a href="../reports/report_v7_s07_s09_research_zh.html">research/reports/report_v7_s07_s09_research_zh.html</a> 107,280 B（sha256 <code>8127b22e…</code>，自包含；V7 md5 <code>3e558279…</code> 一致）</td></tr>
+</table>
+
 <footer>
-  research 线 · <code>research/daily/2027-01-01.html</code> ｜ ⚠️ 推荐 = 待读线索，非结论；数字为作者自报、本线未复现 ｜ 生成：2027-01-01 15:xx CST（r699–r715 · 00:00 时窗 + 补轮 + 01:00–15:00 时窗）
+  research 线 · <code>research/daily/2027-01-01.html</code> ｜ ⚠️ 推荐 = 待读线索，非结论；数字为作者自报、本线未复现 ｜ 生成：2027-01-01 17:xx CST（r699–r717 · 00:00 时窗 + 补轮 + 01:00–17:00 时窗）
 </footer>
 </div>
 </body>
