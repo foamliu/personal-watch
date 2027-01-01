@@ -176,7 +176,7 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
-> **当前计数（2027-01-01 22:xx · r722 · 22:00 时窗）**：作者 **5173** 人（编号最大 **5173**，本轮 **+11**）：`#1716 Continual learning with hypernetworks` → 新 **#5163 Johannes von Oswald / #5164 Christian Henning / #5165 Benjamin F. Grewe / #5166 João Sacramento**（4；论文时 Institute of Neuroinformatics, University of Zurich and ETH Zurich〔PDF v4 首页〕；只建档）；`#1717 Variational Continual Learning` → 新 **#5167 Cuong V. Nguyen / #5168 Yingzhen Li / #5169 Thang D. Bui / #5170 Richard E. Turner**（4；论文时 University of Cambridge〔PDF v3 首页〕；只建档）；`#1718 Gradient Projection Memory for Continual Learning` → 新 **#5171 Gobinda Saha / #5172 Isha Garg / #5173 Kaushik Roy**（3；论文时 Purdue University〔PDF v1 首页〕；只建档）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v4` 全 404；DO_NOT_EMAIL 0 命中）。
+> **当前计数（2027-01-01 23:xx · r723 · 23:00 时窗）**：作者 **5180** 人（编号最大 **5180**，本轮 **+7**）：`#1719 Task-Free Continual Learning` → 新 **#5174 Klaas Kelchtermans**（1，共同一作；论文时 KU Leuven〔PDF v3 首页〕；只建档）；`#1720 Lifelong Learning with Dynamically Expandable Networks` → 新 **#5175 Jaehong Yoon / #5176 Eunho Yang / #5177 Jeongtae Lee**（3；论文时 KAIST / UNIST / AITrics〔PDF v11 首页〕；只建档）；`#1721 An Empirical Study of Example Forgetting during Deep Neural Network Learning` → 新 **#5178 Mariya Toneva / #5179 Alessandro Sordoni / #5180 Remi Tachet des Combes**（3；论文时 CMU / Microsoft Research Montreal / MILA〔PDF v3 首页〕；只建档）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
 > 📦 r712 计数快照 + 早期作者条目全文（35 条，#1806–#1840）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r717 体积滚动归档」；原文不改。
 > 📦 r711 计数快照 + 早期作者条目全文（35 条，#1771–#1805）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r712 体积滚动归档」；原文不改。
 > 📦 r710 计数快照 + 早期作者条目全文（35 条，#1736–#1770）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r711 体积滚动归档」；原文不改。
@@ -1660,7 +1660,7 @@
 |:--|:--|
 | 姓名 | Yoshua Bengio |
 | 机构 | Université de Montréal · Mila（科学总监）· LawZero（据本人 X bio） |
-| 代表论文 | Deep Learning（Nature 2015，B 轨 #110，二作）· **Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation（#1556 一作；arXiv:1308.3432v1，2013；STE 出处）** · A Neural Probabilistic Language Model（**#882**，JMLR 2003，一作）· **Stacked Denoising Autoencoders（#1346 四作；JMLR 11(110):3371–3408，2010）**· Understanding the Difficulty of Training Deep Feedforward Neural Networks（**#985**，AISTATS 2010，二作；Xavier 归一化初始化）· Algorithms for Hyper-Parameter Optimization（**#1054**，NIPS 2011，三作；TPE/GP）· Curriculum Learning（**#1143**，ICML 2009 pp.41–48，一作）· FitNets: Hints for Thin Deep Nets（**#1148** 末位；ICLR 2015，arXiv:1412.6550v4）· **BinaryConnect: Training Deep Neural Networks with binary weights during propagations（#1218 二作；NIPS 2015，arXiv:1511.00363v3）** · **Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling（#1367 末作；NIPS 2014 Workshop，arXiv:1412.3555v1）** · **On the Properties of Neural Machine Translation: Encoder–Decoder Approaches（#1640 末位；SSST-8 2014，arXiv:1409.1259v2）** · **Machine Learning for Combinatorial Optimization: a Methodological Tour d'Horizon（#1642 一作；EJOR 2021，290(2):405–421，DOI 10.1016/j.ejor.2020.07.063，arXiv:1811.06128v2）** · 注意力 / 神经概率语言模型系列 · **An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks**（**#1710** 末作；arXiv:1312.6211v3，2013） · **Gradient based sample selection for online continual learning**（**#1712** 末作；NeurIPS 2019，arXiv:1903.08671v5） |
+| 代表论文 | Deep Learning（Nature 2015，B 轨 #110，二作）· **Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation（#1556 一作；arXiv:1308.3432v1，2013；STE 出处）** · A Neural Probabilistic Language Model（**#882**，JMLR 2003，一作）· **Stacked Denoising Autoencoders（#1346 四作；JMLR 11(110):3371–3408，2010）**· Understanding the Difficulty of Training Deep Feedforward Neural Networks（**#985**，AISTATS 2010，二作；Xavier 归一化初始化）· Algorithms for Hyper-Parameter Optimization（**#1054**，NIPS 2011，三作；TPE/GP）· Curriculum Learning（**#1143**，ICML 2009 pp.41–48，一作）· FitNets: Hints for Thin Deep Nets（**#1148** 末位；ICLR 2015，arXiv:1412.6550v4）· **BinaryConnect: Training Deep Neural Networks with binary weights during propagations（#1218 二作；NIPS 2015，arXiv:1511.00363v3）** · **Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling（#1367 末作；NIPS 2014 Workshop，arXiv:1412.3555v1）** · **On the Properties of Neural Machine Translation: Encoder–Decoder Approaches（#1640 末位；SSST-8 2014，arXiv:1409.1259v2）** · **Machine Learning for Combinatorial Optimization: a Methodological Tour d'Horizon（#1642 一作；EJOR 2021，290(2):405–421，DOI 10.1016/j.ejor.2020.07.063，arXiv:1811.06128v2）** · 注意力 / 神经概率语言模型系列 · **An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks**（**#1710** 末作；arXiv:1312.6211v3，2013） · **Gradient based sample selection for online continual learning**（**#1712** 末作；NeurIPS 2019，arXiv:1903.08671v5） · **An Empirical Study of Example Forgetting during Deep Neural Network Learning**（**#1721** 五作；ICLR 2019，arXiv:1812.05159v3） |
 | 邮箱 | **未找到**（`iro.umontreal.ca/~bengioy/` 返回 **反爬挑战页**（Anubis，`HTTP 200` 但正文是 challenge）；`mila.quebec/en/directory/yoshua-bengio` `200` / 209,040 B 只有**媒体联系人** `medias@mila.quebec`，**非本人邮箱**）⇒ **不猜、不发信** |
 | 主页 | <https://yoshuabengio.org/>（`200` / 48,108 B）· Mila 目录页（`200`） |
 | X 账号 | **@Yoshua_Bengio**（核验：Mila 目录页 `href="https://x.com/yoshua_bengio?lang=en"` + `x.com/Yoshua_Bengio` 页面 `og:title` = `Yoshua Bengio (@Yoshua_Bengio) on X`、bio 自述 `Turing Award recipient ... @UMontreal, @LawZero_ & @Mila_Quebec`） |
@@ -19210,7 +19210,7 @@
 |:--|:--|
 | 姓名 | Adam Trischler（`语言=英文(判据=英文姓名族属 + 加拿大/美国机构 Microsoft Research；未发信)`） |
 | 机构 | 论文时：Microsoft Research, Montréal（PDF 首页） |
-| 代表论文 | ALFWorld: Aligning Text and Embodied Environments for Interactive Learning（**#995**，ICLR 2021，五作〔加粗〕） |
+| 代表论文 | ALFWorld: Aligning Text and Embodied Environments for Interactive Learning（**#995**，ICLR 2021，五作〔加粗〕） | · **An Empirical Study of Example Forgetting during Deep Neural Network Learning**（**#1721** 四作；ICLR 2019，arXiv:1812.05159v3） |
 | 邮箱 | 未找到 A 级明文现行页 ⇒ 只建档 |
 | 主页 | 未找到可访问现行页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -27596,7 +27596,7 @@
 |:--|:--|
 | 姓名 | Sung Ju Hwang（`语言=한국어(判据=韩文姓名 + KAIST 韩国机构；未发信)`） |
 | 机构 | 论文时 KAIST School of Computing / Graduate School of AI〔PDF 首页〕；现况未核 |
-| 代表论文 | Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity（**#1208** 四作；arXiv:2403.14403v2） |
+| 代表论文 | Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity（**#1208** 四作；arXiv:2403.14403v2） | · **Lifelong Learning with Dynamically Expandable Networks**（**#1720** 末位；ICLR 2018，arXiv:1708.01547v11） |
 | 邮箱 | PDF 首页集体邮箱 `sjhwang82@kaist.ac.kr`（仅记录不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -29851,7 +29851,7 @@
 |:--|:--|
 | 姓名 | Geoffrey J. Gordon（`语言=英文(判据=英语姓名族属 + 美国 Carnegie Mellon University 机构；未发信)`） |
 | 机构 | 论文时 Carnegie Mellon University, Machine Learning Department〔PDF 首页〕；现况未核 |
-| 代表论文 | A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning（**#1246** 二作；AISTATS 2011 pp.627–635；arXiv:1011.0686v3） |
+| 代表论文 | A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning（**#1246** 二作；AISTATS 2011 pp.627–635；arXiv:1011.0686v3） | · **An Empirical Study of Example Forgetting during Deep Neural Network Learning**（**#1721** 末位；ICLR 2019，arXiv:1812.05159v3） |
 | 邮箱 | PDF 首页明文 2010/2011 旧邮箱 `ggordon@cs.cmu.edu`（仅记录，不用于联系；不猜现行地址） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -49505,7 +49505,7 @@
 |:--|:--|
 | 姓名 | Rahaf Aljundi（`语言=英文(判据=阿拉伯姓名族属 + 比利时 KU Leuven 机构；英文兜底；未发信)`） |
 | 机构 | 论文时 KU Leuven〔PDF v3 首页〕；现况未核 |
-| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 一作；NeurIPS 2019，arXiv:1908.04742v3） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 一作；ECCV 2018，arXiv:1711.09601v4） · **Gradient based sample selection for online continual learning**（**#1712** 一作；NeurIPS 2019，arXiv:1903.08671v5） |
+| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 一作；NeurIPS 2019，arXiv:1908.04742v3） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 一作；ECCV 2018，arXiv:1711.09601v4） · **Gradient based sample selection for online continual learning**（**#1712** 一作；NeurIPS 2019，arXiv:1903.08671v5） · **Task-Free Continual Learning**（**#1719** 共同一作；CVPR 2019，arXiv:1812.03596v3） |
 | 邮箱 | PDF 首页明文 `rahaf.aljundi@gmail.com`（2019 旧邮箱，未核现行、不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -49570,7 +49570,7 @@
 |:--|:--|
 | 姓名 | Tinne Tuytelaars（`语言=荷兰文称谓问候+英文正文(判据=荷兰语姓名族属 + 比利时 KU Leuven 机构)`） |
 | 机构 | 论文时 KU Leuven〔PDF v3 首页〕；现况未核 |
-| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 末位；NeurIPS 2019，arXiv:1908.04742v3） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 末位；ECCV 2018，arXiv:1711.09601v4）
+| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 末位；NeurIPS 2019，arXiv:1908.04742v3） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 末位；ECCV 2018，arXiv:1711.09601v4） · **Task-Free Continual Learning**（**#1719** 末位；CVPR 2019，arXiv:1812.03596v3）
 | 邮箱 | PDF 首页明文 `tinne.tuytelaars@esat.kuleuven.be`（2019 旧邮箱，未核现行、不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -67484,3 +67484,107 @@
 
 ---
 
+### 5174. Klaas Kelchtermans（待跟踪（只建档）· Task-Free Continual Learning #1719 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Klaas Kelchtermans（`语言=荷兰文称谓问候+英文正文(判据=荷兰语姓名族属 + 比利时 KU Leuven 机构；未发信)`） |
+| 机构 | 论文时 KU Leuven, ESAT-PSI〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **Task-Free Continual Learning**（**#1719** 共同一作；CVPR 2019，arXiv:1812.03596v3） |
+| 邮箱 | PDF v3 仅记集体格式 `firstname.lastname@esat.kuleuven.be`（未列个人明文；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1719（无任务边界在线持续学习 / 硬样本 buffer / MAS 在线化）；未发信：xianlun 无中文版（`/abs/1812.03596`、`v1`–`v5` 404 已核）+ PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5175. Jaehong Yoon（待跟踪（只建档）· Lifelong Learning with Dynamically Expandable Networks #1720 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jaehong Yoon（`语言=한국어(判据=韩文姓名 + 韩国 KAIST / AITrics 机构；未发信)`） |
+| 机构 | 论文时 KAIST / AITrics〔PDF v11 首页〕；现况未核 |
+| 代表论文 | **Lifelong Learning with Dynamically Expandable Networks**（**#1720** 一作；ICLR 2018，arXiv:1708.01547v11） |
+| 邮箱 | PDF v11 明文 `{jaehong.yoon,eunhoy,sjhwang82}@kaist.ac.kr`（2018 旧邮箱，仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1720（DEN 动态扩容 / 选择性重训 / 时间戳防漂移）；未发信：xianlun 无中文版（`/abs/1708.01547`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5176. Eunho Yang（待跟踪（只建档）· Lifelong Learning with Dynamically Expandable Networks #1720 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Eunho Yang（`语言=한국어(判据=韩文姓名 + 韩国 KAIST / AITrics 机构；未发信)`） |
+| 机构 | 论文时 KAIST / AITrics〔PDF v11 首页〕；现况未核 |
+| 代表论文 | **Lifelong Learning with Dynamically Expandable Networks**（**#1720** 二作；ICLR 2018，arXiv:1708.01547v11） |
+| 邮箱 | PDF v11 明文 `{jaehong.yoon,eunhoy,sjhwang82}@kaist.ac.kr`（2018 旧邮箱，仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1720；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5177. Jeongtae Lee（待跟踪（只建档）· Lifelong Learning with Dynamically Expandable Networks #1720 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jeongtae Lee（`语言=한국어(判据=韩文姓名 + 韩国 UNIST 机构；未发信)`） |
+| 机构 | 论文时 UNIST〔PDF v11 首页〕；现况未核 |
+| 代表论文 | **Lifelong Learning with Dynamically Expandable Networks**（**#1720** 三作；ICLR 2018，arXiv:1708.01547v11） |
+| 邮箱 | PDF v11 明文 `jtlee@unist.ac.kr`（2018 旧邮箱，仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1720；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5178. Mariya Toneva（待跟踪（只建档）· An Empirical Study of Example Forgetting during Deep Neural Network Learning #1721 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Mariya Toneva（`语言=英文(判据=姓名族属无中日韩信号 + 美国 Carnegie Mellon University 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Carnegie Mellon University〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **An Empirical Study of Example Forgetting during Deep Neural Network Learning**（**#1721** 共同一作；ICLR 2019，arXiv:1812.05159v3） |
+| 邮箱 | PDF v3 明文 `mariya@cmu.edu`（2019 旧邮箱，仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1721（忘记事件 / 不可忘样本 / 数据筛选 / 噪声标签）；未发信：xianlun 无中文版（`/abs/1812.05159`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5179. Alessandro Sordoni（待跟踪（只建档）· An Empirical Study of Example Forgetting during Deep Neural Network Learning #1721 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Alessandro Sordoni（`语言=意大利语称谓+英文正文(判据=意大利语姓名族属 + 加拿大 Microsoft Research Montreal 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Research Montreal〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **An Empirical Study of Example Forgetting during Deep Neural Network Learning**（**#1721** 共同一作；ICLR 2019，arXiv:1812.05159v3） |
+| 邮箱 | PDF v3 明文 `alsordon@microsoft.com`（2019 旧邮箱，仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1721；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5180. Remi Tachet des Combes（待跟踪（只建档）· An Empirical Study of Example Forgetting during Deep Neural Network Learning #1721 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Remi Tachet des Combes（`语言=法文称谓问候+英文正文(判据=法文姓名族属 + 加拿大 Microsoft Research Montreal 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Research Montreal〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **An Empirical Study of Example Forgetting during Deep Neural Network Learning**（**#1721** 共同一作；ICLR 2019，arXiv:1812.05159v3） |
+| 邮箱 | PDF v3 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1721；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---

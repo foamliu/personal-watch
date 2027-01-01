@@ -6207,3 +6207,63 @@
 
 ---
 
+
+
+# r723 体积滚动全文归档（2027-01-01）
+
+## 1716. Continual learning with hypernetworks（HNET · 任务条件超网络按任务嵌入生成目标网络权重 · 只存低维任务描述符/权重实现而非旧数据 · 正则保护旧任务权重实现 + 可扩到生成式回放 HNET+R · PermutedMNIST-100 训练后仍 96.18% · ICLR 2020）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Continual learning with hypernetworks |
+| 作者（前 3） | **Johannes von Oswald**（共同一作）· **Christian Henning**（共同一作）· **Benjamin F. Grewe**（共 **4** 位：+ **João Sacramento**；论文时 **Institute of Neuroinformatics, University of Zurich and ETH Zurich**〔瑞士〕〔PDF v4 首页〕；PDF 明文邮箱 `{voswaldj,henningc,bgrewe,rjoao}@ethz.ch`〔仅记录；未发信〕；**均为新作者 #5163 Johannes von Oswald / #5164 Christian Henning / #5165 Benjamin F. Grewe / #5166 João Sacramento**） |
+| 年份 | **2019**（arXiv:1906.00695v4，published **2019-06-03**T10:45:08Z / v4 updated **2022-04-11**T14:58:15Z，primary cs.LG；comment `Published at ICLR 2020`；PDF v4 **28 页**） |
+| 会议 / 期刊 | **ICLR 2020**（International Conference on Learning Representations；PDF 页眉 `Published as a conference paper at ICLR 2020`；OpenAlex `conference-paper` W2946894912；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **468**（W2946894912；conference-paper；2020；查询日 **2027-01-01**） / Crossref arXiv DOI `404`（查询日 2027-01-01；题名查询 `200` 但最近匹配为无关论文，不采用；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— OA <500，按「**开创范式 / 奠基**」收（任务条件超网络：用低维任务描述符生成权重实现，把「保旧数据」换成「保旧权重实现」） |
+| arXiv / DOI | <https://arxiv.org/abs/1906.00695v4>（`200`，44,898 B；PDF v4 `200`，**3,272,642 B / 28 页 / 15,499 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.1906.00695>（OpenAlex DOI） |
+| 一句话贡献 | 据摘要/PDF（§1–§6、Table 1–5、Fig. 3–4 已核）：提出**任务条件超网络（task-conditioned hypernetwork）**——超网络 f_h(e, Θ_h) 以任务嵌入 e 为输入、直接生成目标网络权重 Θ；持续学习不再回放旧任务的输入-输出对，而只需保住各任务的**权重实现**（每任务一个低维任务描述符 + 正则约束），可大幅省记忆；进一步扩展为 **HNET+R**（超网络保护 VAE + 生成式回放）。实验（作者自报，n=20 或 5）：① Table 1（PermutedMNIST-10 / SplitMNIST 三种 CL 设定）：P10-CL3 HNET+TIR **97.59±0.01** vs EWC 33.88±0.49 / SI 29.31±0.62 / DGR 96.38±0.03；S-CL3 HNET+R **95.30±0.13** vs EWC 19.96±0.07 / SI 19.99±0.06 / DGR 91.79±0.32；② Table 2 显示 HNET+R 接近回放上界 RPL-UB（S-CL3 94.97 vs 98.38）；③ Table 4（**PermutedMNIST-100**，100 个任务，n=5）：HNET+TIR 训练中 96.12±0.08 → 训练后 **96.18±0.09**（几乎零遗忘）；④ Table 5（Split CIFAR-10/100）：ResNet-32 82.36→82.34、ZenkeNet 74.75→71.29；⑤ 任务嵌入空间可视化显示 2D 嵌入可迁移（§4）。局限：作者自报、本线未复现；MNIST/CIFAR 小规模、需任务推断（CL2/CL3 依赖 HNET+TIR 任务识别）；超网络本身有训练开销；非 LLM/EDA。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 参数内化与经验压缩）**：给「不靠存原始轨迹、而靠低维任务描述符/权重实现保存经验」一个强先例——对应 V7 §09「参数内化」与「API Memory / Skill / Workflow」之外的**参数化记忆**边界：每任务只存一个嵌入即可长时保鲜（P100 96.18 vs 96.12），但前提是任务边界/任务身份可判。<br>**harness（主 · 长期序列评测）**：PermutedMNIST-100（100 任务）+ SplitMNIST 三设定（CL1/2/3）+ 训练中/训练后对照表，可直接作 §09「长期能力曲线」的协议模板。<br>**data（主 · 记忆预算）**：把「存数据」换成「存权重实现」的记忆节省口径，对照回放上界 RPL-UB 可量化「压缩经验」的代价。<br>**posttrain（辅 · 顺序适配）**：任务条件适配器/超网络生成权重的思路可对照 LoRA/适配器式持续后训练；原文非 LLM。<br>**zhulong（辅 · 成本口径）**：超网络训练开销需计入成本表，不能只报精度。<br>**vision（辅 · 持续图像分类）**：Split CIFAR-10/100、SplitMNIST 结果可作视觉小实验对照。<br>**pretrain / SLM / designflow**：无直接建议（原文无对应实验，显式写「无」）。 |
+| 首次收录 | **2027-01-01**（r722） |
+| 核验状态 | 条目级查重 0（`1906.00695` / `Continual learning with hypernetworks` 在 PAPERS.md、ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2019-06-03T10:45:08Z / v4 updated 2022-04-11T14:58:15Z / cs.LG / 4 作者 / comment ICLR 2020）；abs `200`（44,898 B）；OpenAlex `200`（468 / W2946894912 / conference-paper / 2020）；Crossref arXiv DOI `404`；Crossref 题名 `200`（最近匹配无关，不采用）；Semantic Scholar `429`；PDF v4 `200`（3,272,642 B / 28 页 / 15,499 词；`%PDF-` + `pdftotext` 核 task-conditioned hypernetwork / HNET+TIR / HNET+R / 97.87 / 97.59 / 95.30 / 96.18 / Table 1–5）；xianlun `/abs/1906.00695`、`v1`–`v4` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：HNET（任务条件超网络；存任务描述符而非旧数据；正则保护旧权重实现；HNET+R 生成式回放；P10-CL3 97.59 vs EWC 33.88/SI 29.31；S-CL3 95.30 vs EWC 19.96；P100 96.18≈96.12；ICLR 2020；OA 468，按奠基收）→ serves **§09 / harness / data / posttrain / zhulong / vision**；语言（判据=姓名族属 + 机构）：Johannes von Oswald / Christian Henning / Benjamin F. Grewe 德语称谓问候+英文正文（德语姓名族属 + 瑞士苏黎世机构），João Sacramento 葡萄牙语称谓问候+英文正文（葡萄牙语姓名族属 + 瑞士苏黎世机构）；未发信：xianlun 无中文版（`/abs/1906.00695`、`v1`–`v4` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+## 1717. Variational Continual Learning（VCL · 在线变分推断 + 旧后验作新先验的贝叶斯持续学习 · 自动平衡稳定性-可塑性 · 可扩 coreset 记忆 · Permuted MNIST 10 任务 90% vs EWC 84%/SI 86%/LP 82%；Split MNIST 97.0% · ICLR 2018）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Variational Continual Learning |
+| 作者（前 3） | **Cuong V. Nguyen** · **Yingzhen Li** · **Thang D. Bui**（共 **4** 位：+ **Richard E. Turner**；论文时 **Department of Engineering, University of Cambridge**〔英国〕〔PDF v3 首页〕；PDF 明文邮箱 `{vcn22,yl494,tdb40,ret26}@cam.ac.uk`〔仅记录；未发信〕；**均为新作者 #5167 Cuong V. Nguyen / #5168 Yingzhen Li / #5169 Thang D. Bui / #5170 Richard E. Turner**） |
+| 年份 | **2017**（arXiv:1710.10628v3，published **2017-10-29**T15:30:58Z / v3 updated **2018-05-20**T14:51:43Z，primary stat.ML；comment `Published at International Conference on Learning Representations (ICLR) 2018`；PDF v3 **18 页**） |
+| 会议 / 期刊 | **ICLR 2018**（International Conference on Learning Representations；PDF 页眉 `Published as a conference paper at ICLR 2018`；OpenAlex `preprint` W2963577698；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **492**（W2963577698；preprint；2017；查询日 **2027-01-01**） / Crossref arXiv DOI `404`（查询日 2027-01-01；题名查询 `200` 但最近匹配为无关论文，不采用；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— OA <500，按「**开创范式 / 奠基**」收（贝叶斯持续学习：把旧任务后验当新任务先验，自动权衡稳定/可塑性） |
+| arXiv / DOI | <https://arxiv.org/abs/1710.10628v3>（`200`，40,035 B；PDF v3 `200`，**1,756,849 B / 18 页 / 9,763 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.1710.10628>（OpenAlex DOI） |
+| 一句话贡献 | 据摘要/PDF（§1–§6、Fig. 2–5 已核）：提出 **Variational Continual Learning（VCL）**——把持续学习直接写成**贝叶斯递推**：上一个任务的后验当作下一个任务的先验，与当前数据似然相乘再归一化；用**在线变分推断 + 神经网络 Monte Carlo VI** 近似，无需为每个任务手调正则/重要性超参，可同时训练**判别模型**与**生成模型**；并可与 **coreset**（K-center/随机子集）结合加入少量记忆。实验（作者自报）：① Permuted MNIST 10 任务：VCL **90%** 平均准确率 vs EWC 84% / SI 86% / LP 82%；加 coreset 达 **93%**，coreset 5,000 例/任务时 **95.5%**；② Split MNIST（5 个二分类任务）：VCL **97.0%** vs EWC 63.1% / SI 98.9% / LP 61.2%；加 coreset **98.4%**；③ Split notMNIST（更深网络、5 任务）：VCL **92%** vs EWC 71% / SI 94% / LP 63%；加随机 coreset **96%**；④ 生成模型实验（§6.3）显示 VCL 可持续训练 VAE。局限：作者自报、本线未复现；MNIST/notMNIST 小规模与小网络；MFVI 近似/校准未在 LLM/EDA 验证；coreset 仍需存少量旧样本；未覆盖错误经验治理。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 旧知识作先验 / 置信度与治理）**：给「经验先验证再入长期知识」一个**概率化先例**——旧后验约束新学习，相当于对已验证知识加「先验强度」；也提示**置信度/不确定性**应成为经验资产字段（对应 V7 §07 Engineering State 的置信度与 §09 错误经验率）。<br>**harness（主 · 评测设定）**：Permuted MNIST / Split MNIST / Split notMNIST 三协议 + coreset 大小扫描 + 与 EWC/SI/LP 的同设置对照，可作 §09「任务顺序敏感性」与「记忆预算」模板。<br>**data（主 · 记忆预算）**：coreset 选样（K-center vs 随机）与规模扫描（60→5,000）是可复用的「小样本经验库」协议。<br>**posttrain（辅 · 顺序适配）**：把旧后验当先验 = 顺序微调的正则化先例；原文非 LLM。<br>**vision（辅 · 持续图像分类）**：Split MNIST/notMNIST 设定可作视觉小实验基线。<br>**zhulong（辅 · 成本口径）**：MC VI 采样/coreset 开销需计入成本表。<br>**pretrain / SLM / designflow**：无直接建议（原文无对应实验，显式写「无」）。 |
+| 首次收录 | **2027-01-01**（r722） |
+| 核验状态 | 条目级查重 0（`1710.10628` / `Variational Continual Learning` 在 PAPERS.md、ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2017-10-29T15:30:58Z / v3 updated 2018-05-20T14:51:43Z / stat.ML / 4 作者 / comment ICLR 2018）；abs `200`（40,035 B）；OpenAlex `200`（492 / W2963577698 / preprint / 2017）；Crossref arXiv DOI `404`；Crossref 题名 `200`（最近匹配无关，不采用）；Semantic Scholar `429`；PDF v3 `200`（1,756,849 B / 18 页 / 9,763 词；`%PDF-` + `pdftotext` 核 Variational Continual Learning / online variational inference / coreset / 90% / 95.5% / 97.0% / 98.4% / 92% / 96%）；xianlun `/abs/1710.10628`、`v1`–`v4` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：VCL（在线 VI + 旧后验作先验；自动稳定性-可塑性；coreset 可扩；Permuted MNIST 90% vs EWC 84%/SI 86%；Split MNIST 97.0%；ICLR 2018；OA 492，按奠基收）→ serves **§09 / harness / data / posttrain / vision / zhulong**；语言（判据=姓名族属 + 机构）：Cuong V. Nguyen / Thang D. Bui 越南语姓名族属（按规则无专条，默认英文），Yingzhen Li 中文（拼音姓名族属 + 英国剑桥机构），Richard E. Turner 英文（英文姓名族属 + 英国剑桥机构）；未发信：xianlun 无中文版（`/abs/1710.10628`、`v1`–`v4` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+## 1718. Gradient Projection Memory for Continual Learning（GPM · 梯度空间分解为 Core/Residual 两正交子空间 · 新任务梯度投影到旧任务重要子空间之外 · 每任务后用激活 SVD 一次性存基、不存旧数据/旧梯度 · PMNIST 93.91% BWT -0.03；10-Split CIFAR-100 72.48% BWT 0.00；20-Split miniImageNet 60.41% BWT 0.00 · ICLR 2021 Oral）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Gradient Projection Memory for Continual Learning |
+| 作者（前 3） | **Gobinda Saha** · **Isha Garg** · **Kaushik Roy**（共 **3** 位；论文时 **School of Electrical and Computer Engineering, Purdue University**〔美国〕〔PDF v1 首页〕；PDF 明文邮箱 `gsaha@purdue.edu` / `gargi@purdue.edu` / `kaushik@purdue.edu`〔仅记录；未发信〕；**均为新作者 #5171 Gobinda Saha / #5172 Isha Garg / #5173 Kaushik Roy**） |
+| 年份 | **2021**（arXiv:2103.09762v1，published **2021-03-17**T16:31:29Z / updated 同，primary cs.LG；comment `Accepted for Oral Presentation at ICLR 2021 https://openreview.net/forum?id=3AOj0RCNC2`；PDF v1 **18 页**） |
+| 会议 / 期刊 | **ICLR 2021**（International Conference on Learning Representations，**Oral**；PDF 页眉 `Published as a conference paper at ICLR 2021`；OpenAlex `conference-paper` W3123155632；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **617**（W3123155632；conference-paper；2021；查询日 **2027-01-01**） / Crossref arXiv DOI `404`（查询日 2027-01-01；题名查询 `200` 但最近匹配为无关论文，不采用；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/2103.09762v1>（`200`，41,995 B；PDF v1 `200`，**602,736 B / 18 页 / 10,427 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.2103.09762>（OpenAlex DOI） |
+| 一句话贡献 | 据摘要/PDF（§1–§7、Table 1–3、Fig. 2–4 已核）：提出 **Gradient Projection Memory（GPM）**——每学完一个任务，对网络激活做 **SVD**，把梯度空间划分为 **Core Gradient Space（CGS，对旧任务重要）** 与 **Residual Gradient Space（RGS）**，把基向量存进 GPM 记忆；学新任务时把梯度**投影到 RGS 正交方向**，从源头减少对旧任务的干扰；不存旧数据、也不存旧梯度（不同于 GEM/A-GEM/ER/EWC）。实验（作者自报，Table 1，5 次平均）：① **PMNIST**（single-head）：GPM **93.91%**、BWT **-0.03** vs EWC 89.97/-0.04 / ER Res 87.24/-0.11 / GEM 83.38/-0.15；只用了 69% GPM Max 记忆、比 OGD 记忆少约 400×；单 epoch 在线设定 91.74±0.15%；② **10-Split CIFAR-100**（multi-head）：GPM **72.48%**、BWT **0.00** vs HAT 72.06/-0.00 / ER Res 71.73/-0.06 / A-GEM 63.98/-0.15，记忆少 45%；③ **20-Split miniImageNet**（ResNet18）：GPM **60.41%**、BWT **0.00** vs HAT 59.78/-0.03 / ER Res 58.94/-0.07 / A-GEM 57.24/-0.12，用 76% GPM Max；④ 5-Datasets：GPM 91.22 vs HAT 91.32 / multitask 上界 91.54（略低，与作者「better or on-par」口径一致）；⑤ 20-task CIFAR-100 Superclass：57.72±0.37%、BWT -0.01，比 RCL/APD 少 84%/30% 参数；⑥ 耗时：GPM 更新（SVD）分别占总训练 0.2%/3%/6%（PMNIST/CIFAR-100/5-Datasets），miniImageNet 上为 30%。局限：作者自报、本线未复现；每任务需边界做 SVD；多为 multi-head 设定；class-IL 下数据回放仍更好（作者 appendix D.3 自述）；GPM 大小受架构容量限制；CV-only、非 LLM/EDA。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 错误经验传播的结构性缓解）**：给「避免旧知识被新经验冲掉」一个**不依赖回放原始轨迹**的结构性约束（正交梯度子空间），与 V7 §09「Negative Experience / 错误经验率 / 跨任务迁移」直接对照：GPM 用 BWT≈0 量化「负迁移」并证明其可压到近零，但以任务边界与容量为代价。<br>**harness（主 · 评测卡）**：ACC + BWT + 5 次平均 + single-head/multi-head 说明 + 5 个数据集（PMNIST/CIFAR-100/miniImageNet/5-Datasets/CIFAR-100 Superclass），可直接做成 §09 逐级对照的实验矩阵。<br>**data（主 · 记忆预算）**：以「GPM Max 的百分比」度量记忆（69%/45%/76%），比「存多少条样本」更可跨方法比较。<br>**zhulong（辅 · 成本口径）**：逐任务 SVD 开销与 0.2%–30% 时间占比，提醒把「学后整理记忆」的算力计入成本表。<br>**posttrain（辅 · 顺序微调）**：正交梯度投影可作顺序 SFT 的参数约束对照；原文非 LLM。<br>**vision（辅 · 持续图像分类）**：Split CIFAR-100/miniImageNet/5-Datasets 协议可复用。<br>**pretrain / SLM / designflow**：无直接建议（原文无对应实验，显式写「无」）。 |
+| 首次收录 | **2027-01-01**（r722） |
+| 核验状态 | 条目级查重 0（`2103.09762` / `Gradient Projection Memory for Continual Learning` 在 PAPERS.md、ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2021-03-17T16:31:29Z / v1 updated 同 / cs.LG / 3 作者 / comment ICLR 2021 Oral）；abs `200`（41,995 B）；OpenAlex `200`（617 / W3123155632 / conference-paper / 2021）；Crossref arXiv DOI `404`；Crossref 题名 `200`（最近匹配无关，不采用）；Semantic Scholar `429`；PDF v1 `200`（602,736 B / 18 页 / 10,427 词；`%PDF-` + `pdftotext` 核 Gradient Projection Memory / Core Gradient Space / Residual Gradient Space / 93.91 / 72.48 / 60.41 / 91.22 / Table 1）；xianlun `/abs/2103.09762`、`v1`–`v4` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：GPM（正交梯度投影；CGS/RGS；每任务激活 SVD 存基；不存旧数据；BWT≈0；PMNIST 93.91%、CIFAR-100 72.48%、miniImageNet 60.41%；ICLR 2021 Oral；OA 617）→ serves **§09 / harness / data / posttrain / vision / zhulong**；语言（判据=姓名族属 + 机构）：Gobinda Saha / Isha Garg / Kaushik Roy 印度姓名族属（按规则无专条，默认英文）+ 美国 Purdue 机构；未发信：xianlun 无中文版（`/abs/2103.09762`、`v1`–`v4` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
