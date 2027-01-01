@@ -5427,3 +5427,70 @@
 
 ---
 
+---
+
+## r708 体积滚动全文归档（2027-01-01）
+
+## 1680. Matryoshka Representation Learning（多粒度嵌套表示 · M={8,16,…,2048} 分维线性头 + 权重共享 MRL-E · 同等精度嵌入小 14× · 检索提速 14× · NeurIPS 2022）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Matryoshka Representation Learning |
+| 作者（前 3） | **Aditya Kusupati**∗†⋄ · **Gantavya Bhatt**∗† · **Aniket Rege**∗†（共 **11** 位：+ **Matthew Wallingford** · **Aditya Sinha** · **Vivek Ramanujan** · **William Howard-Snyder** · **Kaifeng Chen** · **Sham Kakade** · **Prateek Jain** · **Ali Farhadi**；∗ 表示同等贡献；论文时 **University of Washington / Google Research / Harvard University**〔PDF v4 首页〕；PDF 明文 `{kusupati,ali}@cs.washington.edu` / `prajain@google.com`〔仅记录；未发信〕；新增 **#5009 Aditya Kusupati / #5010 Gantavya Bhatt / #5011 Aniket Rege / #5012 Matthew Wallingford / #5013 Aditya Sinha / #5014 Vivek Ramanujan / #5015 William Howard-Snyder / #5016 Kaifeng Chen / #5017 Sham Kakade / #5018 Prateek Jain**；既有 **#205 Ali Farhadi** 增补 #1680 代表作） |
+| 年份 | **2022**（arXiv:2205.13147v4，published **2022-05-26**T04:33:56Z / v4 updated **2024-02-08**T03:21:26Z，primary cs.LG；comment `Edited related work to include intrinsic dimensionality works`；PDF v4 首页标注 `36th Conference on Neural Information Processing Systems (NeurIPS 2022)`；PDF v4 **35 页**） |
+| 会议 / 期刊 | **NeurIPS 2022**（Advances in Neural Information Processing Systems 35，pp.30233–30249，DOI `10.52202/068431-2192`；OpenAlex `conference-paper` W7133214597 / Crossref `proceedings-article` 200；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **819**（W7133214597；conference-paper；2022；查询日 **2027-01-01**） / Crossref **96**（DOI `10.52202/068431-2192`；crossref 200；查询日 2027-01-01；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/2205.13147v4>（`200`，45,840 B；PDF v4 `200`，**7,006,007 B / 35 页 / 19,331 词**〔>5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.52202/068431-2192>（Crossref `200`）｜ arXiv DOI `10.48550/arXiv.2205.13147`（Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§3–§4、Table 1/3/17、Fig. 2–7 已核）：提出 **Matryoshka Representation Learning（MRL）**——对同一嵌入 z=F(x;θ_F) 在嵌套维度集合 M（<⌊log(d)⌋ 个，通常逐级折半；ResNet50 ImageNet-1K d=2048 时 M={8,16,…,1024,2048}）上各自接线性分类头 W(m)∈R^{L×m}、损失按 c_m≥0 加权求和（主实验全设 c_m=1，式(1)）；**MRL-E** 共享权重 W(m)=W_{1:m} 几乎省半分类头内存；MLM/对比学习可直接适配（对比学习两侧嵌入都做 MRL，归一化按各嵌套维度独立处理）。结果（作者自报）：① **自适应分类（MRL-AC）** 在 ImageNet-1K 上同等 76.30% 精度仅需期望 ~**37** 维 vs 固定特征 FF-512（约 **14×** 更小表示，仅比 FF-2048 低 0.8% 精度；Table 3 期望维度 13.43→118.85 对应 73.79→76.56%）；MRL-E 从 16 维起与 FF 差距在 1% 内；② **自适应检索（AR）**：先用前几维短列表再逐级重排，理论省 **128×** FLOPs、实测 HNSW 墙钟 **~14×**（ImageNet-1K 1.3M DB / 50K query 与 ImageNet-4K 4.2M / 200K，单位归一化 + L2）；③ 长尾/少样本分类最高 **+2%** 精度；④ 鲁棒性：ImageNet-A **+0.6%**（相对 +20%），检索用 ImageNetV2 查询 mAP@10 最高 +3%；⑤ 跨模态/网络规模有效：ViT-B/16 on JFT-300M、ALIGN（ViT-B/16+BERT）、BERT MLM（与 FF 差 <0.5%）。局限：作者自报、本线未复现；主战场为分类/检索表示，非生成；多线性头带来额外训练/推理计算（MRL-E 缓解）；最优嵌套集合/权重 c_m 依任务；未测 EDA/代码任务。 |
+| 与我们工作的关系 | **vision（主 · 多粒度视觉表示）**：ResNet50/ViT 嵌入按 MRL 训练，对比 FF-2048 vs MRL 在低维（8–256）检索/分类精度、表示体积与索引大小；记录嵌套维度集合 M 与是否 MRL-E。<br>**data（主 · 嵌入索引与存储成本）**：索引/向量库可存一份 Matryoshka 嵌入全局缩放到不同维度，报检索召回@短列表维度、索引字节、构建/查询延迟；禁止跨数据集比较。<br>**harness（主 · 自适应分类/检索评测口径）**：评测卡报「精度-平均维度」Pareto、阈值化级联预期维度（Table 3）、短列表→重排分阶段 recall/mAP@10 与 FLOPs/墙钟双口径；固定 HNSW 参数与查询集。<br>**SLM（主/辅 · 端侧紧凑嵌入）**：小模型/端侧用低维前缀（如 32/64/128）部署，报精度-内存-索引体积与嵌入维度可调带来的弹性；对比独立训练低维模型。<br>**designflow（辅 · 规格/文档多粒度检索）**：规格书、数据手册、RTL/脚本检索可先低维短列表再高维重排，按 MRL 协议做「维度-召回-延迟」曲线；原文未测 EDA ⇒ 仅方法借鉴，需另立小规模配对实验。<br>**pretrain（辅 · 表示学习目标）**：预训练嵌入/对比学习阶段可加嵌套维度损失（c_m=1），评估是否损害全维精度；记录 M 与 MRL-E 开关。<br>**zhulong（主 · 成本口径）**：成本表分列嵌入维度、短列表维度、重排维度、索引显存/磁盘、查询延迟与理论 FLOPs（128× 为理论、14× 为实测 HNSW 墙钟）；多线性头额外显存单列。<br>**posttrain（辅 · 表示微调）**：微调/蒸馏后是否保留 Matryoshka 结构（低维前缀仍可用）单列消融；记录 base 与训练轮次。<br>**vision 额外说明**：MRL 原文已验证 ResNet50（ImageNet-1K）、ViT-B/16（JFT-300M）、ALIGN 与 BERT，可直接迁移至视觉线；本线未复现。 |
+| 首次收录 | **2027-01-01**（r706） |
+| 核验状态 | 条目级查重 0（`2205.13147` / `Matryoshka Representation Learning` 在 PAPERS.md、ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2022-05-26T04:33:56Z / v4 updated 2024-02-08T03:21:26Z / cs.LG / 11 作者 / comment）；abs `200`（45,840 B）；OpenAlex `200`（819 / W7133214597 / conference-paper / 2022 / NeurIPS / DOI 10.52202/068431-2192 / pp.30233–30249）；Crossref DOI `200`（96）、arXiv DOI `404`；Semantic Scholar `429`；PDF v4 `200`（7,006,007 B / 35 页 / 19,331 词；`%PDF-` + `pdftotext` 核 14× / 128× / 37 / 512 / 76.30% / 0.8% / 2% / 0.6% / 0.5% / Table 1/3 / M={8,16,…}）；xianlun `/abs/2205.13147`、`v1`–`v4` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：MRL（嵌套维 M={8,16,…,2048}+分维线性头，c_m=1；MRL-E 权重共享；同等 76.30% 精度期望 ~37 维 vs FF-512 约 14× 小；检索 128× 理论 / ~14× 墙钟；长尾 +2%；ImageNet-A +0.6%；BERT MLM 差 <0.5%；NeurIPS 2022；OA 819 / CR 96）→ serves **vision / data / harness / SLM / designflow / pretrain / zhulong / posttrain**；语言（判据=姓名族属+机构）：Aditya Kusupati / Gantavya Bhatt / Aniket Rege / Aditya Sinha / Vivek Ramanujan / Sham Kakade / Prateek Jain 印度姓名族属（英文兜底）、Matthew Wallingford / William Howard-Snyder 英文（英语姓名族属）、Kaifeng Chen 中文（拼音姓名族属 + Google Research；不因美国机构判英文）、Ali Farhadi 波斯语族（既有 #205 条目沿用英文）；未发信：xianlun 无中文版（`/abs/2205.13147`、`v1`–`v4` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+---
+
+## 1681. Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates（子词正则化 · 训练期按 unigram 语言模型采样多种子词切分 · SentencePiece 前身 · BLEU +1~2 · ACL 2018）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates |
+| 作者（前 3） | **Taku Kudo**（工藤拓）（共 **1** 位；论文时 **Google Inc.**〔PDF v1 首页〕；PDF 明文 `taku@google.com`〔仅记录；未发信〕；既有 **#359 Taku Kudo** 增补 #1681 代表作；作者网 +0 新） |
+| 年份 | **2018**（arXiv:1804.10959v1，published **2018-04-29**T16:13:44Z，v1 updated 同，primary cs.CL；comment `Accepted as a long paper at ACL2018`；PDF v1 **10 页**） |
+| 会议 / 期刊 | **ACL 2018**（Proceedings of the 56th Annual Meeting of the ACL (Volume 1: Long Papers)，pp.66–75，DOI `10.18653/v1/P18-1007`；OpenAlex `conference-paper` W2897105542 / Crossref `proceedings-article` 200；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **1,966**（W2897105542；conference-paper；2018；查询日 **2027-01-01**） / Crossref **471**（DOI `10.18653/v1/P18-1007`；crossref 200；查询日 2027-01-01；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/1804.10959v1>（`200`，41,388 B；PDF v1 `200`，**329,533 B / 10 页 / 5,825 词**〔<5 MiB〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.18653/v1/P18-1007>（Crossref `200`）｜ arXiv DOI `10.48550/arXiv.1804.10959`（Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§2–§5、Table 1–5、Fig. 1 已核）：① **subword regularization**——同一句子用同一子词词表存在多种合法切分，训练时按概率**在线采样多个子词切分**（on-the-fly data sampling / 数据增强与正则化，可作用于源/目标或双语两侧），推理时支持 one-best 与 n-best 解码；② 提出基于 **unigram 语言模型**的子词切分算法：假设句子切分概率为 ∏p(x_i)、p(x_i) 由 EM 估计，用「删去子词使语料对数似然下降量」为准则从种子词表剪枝到目标词表大小，可从同一词表概率采样多种切分（采样用前向过滤 Viterbi 取 l-best，或 l=∞ 全采样）；③ 实验：NMT（Transformer）IWSLT15/17、KFTT、ASPEC、WMT14 多语向，BPE vs unigram（l=1）基线几乎持平；开启 SR（l=64, α=0.1 或 l=∞, α=0.2/0.5）后除 WMT14 en→cs 外 **BLEU +1~2 分**，尤其低资源（KFTT en→ja 27.85→31.46；ASPEC en→ja 40.62→41.87；WMT14 en→de 24.53→25.04）；域外语料（Web/patents/query）增益更大（**+2 分**，如 WMT14 en→de 22.71→26.02、de→en 26.42→29.63）；n-best 解码需 SR 配合否则会掉分；SentencePiece 开源实现。局限：作者自报、本线未复现；主实验为 NMT；l、α 需按语料调；大语料增益较小；未测 LLM 预训练/EDA。 |
+| 与我们工作的关系 | **data（主 · 分词与语料切分）**：词表/分词器选型记 unigram vs BPE、词表大小（16k–32k 背景）、种子词表、剪枝准则与采样参数（l/α）；训练语料切分采样必须固定随机种子与采样策略以便复现。<br>**pretrain（主 · 分词器与预训练输入）**：预训练/继续预训练采用 unigram 分词器时，登记是否开启训练期子词采样、源/目标哪侧采样、l 与 α；对比「固定切分 vs 子词采样」在验证损失/下游的收益并报 token 数变化（采样不改变期望 token 数但增方差）。<br>**harness（主 · 评测切分一致性）**：评测集分词必须与训练同词表、固定切分与最大长度；用 n-best 解码时同时报 one-best 与 n-best，记录是否训练时启过 SR（否会掉分）。<br>**SLM（主 · 小词表与小模型）**：小模型/端侧用小词表（如 8k–16k）时子词采样可提升跨域鲁棒性；报词表大小、嵌入层参数、BLEU/下游与吞吐对照。<br>**zhulong（主 · 消融口径）**：预注册 l（1/64/∞）、α（0.1/0.2/0.5）、采样侧（src/tgt/both）消融；n-best 解码成本（候选数、rerank）单列，报与 one-best 的 BLEU-延迟权衡。<br>**posttrain（辅 · 领域 SFT 的分词）**：领域微调（如 Verilog/EDA 文本）词表扩充/重训时，登记是否启用子词采样与词表冻结策略，避免评测分词不一致。<br>**vision**：无直接建议（显式写「无」；纯文本 NMT/子词切分，未涉及视觉）。<br>**designflow**：无直接建议（显式写「无」；未涉及 EDA 设计流；若 RTL/规格文本分词可参考 unigram 词表与采样，但原文未测）。 |
+| 首次收录 | **2027-01-01**（r706） |
+| 核验状态 | 条目级查重 0（`1804.10959` / `Subword Regularization` 在 PAPERS.md、ARCHIVE 均 0 命中；作者 Taku Kudo 既有 #359）；arXiv API `200` + atom（published 2018-04-29T16:13:44Z / cs.CL / 1 作者 / comment Accepted as a long paper at ACL2018）；abs `200`（41,388 B）；OpenAlex `200`（1,966 / W2897105542 / conference-paper / 2018 / ACL / DOI 10.18653/v1/P18-1007 / pp.66–75）；Crossref DOI `200`（471）、arXiv DOI `404`；Semantic Scholar `429`；PDF v1 `200`（329,533 B / 10 页 / 5,825 词；`%PDF-` + `pdftotext` 核 +1~2 / 25.04 / 24.53 / 41.87 / 40.62 / 31.46 / 27.85 / 26.02 / 22.71 / Table 3–4 / SentencePiece）；xianlun `/abs/1804.10959`、`v1`–`v4` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：Subword Regularization（unigram 语言模型多候选切分 + 训练期采样；BLEU +1~2、域外 +2；SentencePiece 前身；ACL 2018；OA 1,966 / CR 471）→ serves **data / pretrain / harness / SLM / zhulong / posttrain**；语言（判据=姓名族属+机构）：Taku Kudo 日本語（既有 #359 已核；日文姓名族属 + Google）；未发信：xianlun 无中文版（`/abs/1804.10959`、`v1`–`v4` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+---
+
+## 1682. CommonsenseQA: A Question Answering Challenge Targeting Commonsense Knowledge（常识问答基准 · ConceptNet 众包构建 12,247 题 5 选 1 · BERT-Large 55.9% vs 人类 88.9% · NAACL 2019）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | CommonsenseQA: A Question Answering Challenge Targeting Commonsense Knowledge |
+| 作者（前 3） | **Alon Talmor**∗¹² · **Jonathan Herzig**∗¹ · **Nicholas Lourie**²（共 **4** 位：+ **Jonathan Berant**¹²；∗ 表示同等贡献；论文时 ¹ School of Computer Science, Tel-Aviv University · ² Allen Institute for Artificial Intelligence〔PDF v2 首页〕；PDF 明文 `{alontalmor@mail,jonathan.herzig@cs,joberant@cs}.tau.ac.il` / `nicholasl@allenai.org`〔仅记录；未发信〕；新增 **#5019 Alon Talmor / #5020 Nicholas Lourie**；既有 **#2439 Jonathan Herzig / #2459 Jonathan Berant** 增补 #1682 代表作） |
+| 年份 | **2019**（arXiv:1811.00937v2，published **2018-11-02**T15:34:29Z / v2 updated **2019-03-15**T18:02:58Z，primary cs.CL；comment `accepted as a long paper at NAACL 2019`；PDF v2 **10 页**） |
+| 会议 / 期刊 | **NAACL-HLT 2019**（Proceedings of NAACL-HLT 2019, Volume 1 (Long and Short Papers)，pp.4149–4158，DOI `10.18653/v1/N19-1421`；OpenAlex `conference-paper` W2963995027 / Crossref `proceedings-article` 200；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **3,362**（W2963995027；conference-paper；2019；查询日 **2027-01-01**） / Crossref **154**（DOI `10.18653/v1/N19-1421`；crossref 200；查询日 2027-01-01；禁跨源比较） / Semantic Scholar **2,939**（`200`；venue NAACL；2019；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA/S2 双源） |
+| arXiv / DOI | <https://arxiv.org/abs/1811.00937v2>（`200`，41,887 B；PDF v2 `200`，**1,340,746 B / 10 页 / 6,588 词**〔<5 MiB〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.18653/v1/N19-1421>（Crossref `200`）｜ arXiv DOI `10.48550/arXiv.1811.00937`（Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§2–§6、Table 1–6、Fig. 1 已核）：提出 **CommonsenseQA**——面向常识的多选问答基准（每题 5 个候选、1 正确 + 4 干扰，3 个干扰由 ConceptNet 同关系目标概念产生、1 个由众包工人手写）。构建流程：从 ConceptNet 取源概念与 3 个同关系目标概念 → 工人围绕源概念写 3 问、每题仅一个目标为答案 → 再加 1 手写干扰 → 另一组工人核验（每题 2 人、至少 1 人答对才保留，过滤 15%）。规模：**16,242** 题起草 → **12,247** 题最终，单题成本 **$0.33**；统计（Table 1）：2,254 个不同问句概念节点、12,094 个答案概念节点、12,107 节点、22 种关系、平均问题 13.41 token、>20 token 占 10.3%、平均答案 1.5 token、44% 答案 >1 token、问题词 14,754、答案词 4,911。划分 80/10/10，提供 random split（主）与 question-concept split（概念不重叠）；随机猜 20%，最好基线 **BERT-Large 55.9%**（random）/ 63.6%（concept split）、GPT 45.5% / 55.5%、人类 **88.9%**（多数投票）；加 500 条 Google 网页 snippet 的阅读模型（BiDAF++）帮助有限。局限：作者自报、本线未复现；英文静态基准、众包偏差；最新模型已远超该分数（本表只记论文原始口径）；未测 EDA/专业领域。 |
+| 与我们工作的关系 | **harness（主 · 评测基准设计）**：造题/判分协议借鉴——强制人工核验（2 人复核 + 至少 1 人答对）、提供随机/概念不重叠双划分、报随机下界与人类上限；评测卡登记题数、选项数、平均长度与划分方法，避免只报单一准确率。<br>**data（主 · 常识/干扰项数据构造）**：知识源（ConceptNet）→ 源/目标概念 → 众包造题 → 干扰项 → 核验过滤；记录每题成本、丢弃率（16,242→12,247）、答案长度分布与词表统计，便于复现与估算造题成本。<br>**zhulong（主 · 消融与基线口径）**：随机 split vs 概念 split 双口径报告（差约 5 分），防「记忆题面概念」被误读为推理能力；预注册基线：随机 20%、人类上限、同算力基线。<br>**posttrain（辅 · 指令微调评测）**：指令/后训练模型评估常识问答时同报 random 与 question-concept split，单列专业领域失败；注意本基准分数饱和后需换用更新基准。<br>**SLM（辅 · 小模型评测）**：小模型与端侧在 5 选 1 常识题上报准确率 + 随机下界 + 人类上限，记录 prompt/选项顺序/是否 CoT，避免选项位置偏置。<br>**pretrain（辅 · 语言模型能力评测）**：预训练 checkpoint 可用本题集做下游探针，但需防基准泄漏（去污染）；本基准为公开英文数据，训练语料可能含题面/答案。<br>**vision**：无直接建议（显式写「无」；纯文本问答基准，未涉及视觉）。<br>**designflow**：无直接建议（显式写「无」；未涉及 EDA 设计流；造题/人工核验流程可借鉴，但内容不适用）。 |
+| 首次收录 | **2027-01-01**（r706） |
+| 核验状态 | 条目级查重 0（`1811.00937` / `CommonsenseQA` 在 PAPERS.md、ARCHIVE 均 0 命中；作者 Herzig/Berant 既有 #2439/#2459）；arXiv API `200` + atom（published 2018-11-02T15:34:29Z / v2 updated 2019-03-15T18:02:58Z / cs.CL / 4 作者 / comment NAACL 2019）；abs `200`（41,887 B）；OpenAlex `200`（3,362 / W2963995027 / conference-paper / 2019 / NAACL-HLT / DOI 10.18653/v1/N19-1421 / pp.4149–4158）；Crossref DOI `200`（154）、arXiv DOI `404`；Semantic Scholar `200`（2,939 / NAACL / 2019）；PDF v2 `200`（1,340,746 B / 10 页 / 6,588 词；`%PDF-` + `pdftotext` 核 12,247 / 16,242 / $0.33 / 80/10/10 / 55.9% / 63.6% / 88.9% / Table 1/5）；xianlun `/abs/1811.00937`、`v1`–`v4` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：CommonsenseQA（12,247 题 5 选 1；ConceptNet 众包 + 2 人核验；80/10/10 随机/概念双划分；BERT-Large 55.9% vs 人类 88.9%；NAACL 2019；OA 3,362 / S2 2,939）→ serves **harness / data / zhulong / posttrain / SLM / pretrain**；语言（判据=姓名族属+机构）：Alon Talmor 希伯来姓名族属（英文兜底）、Jonathan Herzig 希伯来姓名族属（既有 #2439 英文兜底）、Nicholas Lourie 英文（英语姓名族属）、Jonathan Berant 希伯来姓名族属（既有 #2459 英文兜底）；未发信：xianlun 无中文版（`/abs/1811.00937`、`v1`–`v4` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+---
+
