@@ -176,7 +176,7 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
-> **当前计数（2027-01-02 01:xx · r725 · 01:00 时窗）**：作者 **5200** 人（编号最大 **5200**，本轮 **+10**）：`#1725 FigureQA` → 新 **#5191 Vincent Michalski / #5192 Adam Atkinson / #5193 Ákos Kádár**（3；论文时 Université de Montréal, MILA / Microsoft Research Montréal / Tilburg University〔PDF v2 首页〕；只建档；既有 **Samira Ebrahimi Kahou #1952 / Adam Trischler #1442 / Yoshua Bengio #110** 增补 #1725 代表作）；`#1726 SelfCheckGPT` → 新 **#5194 Potsawee Manakul / #5195 Adian Liusie / #5196 Mark J. F. Gales**（3；论文时 University of Cambridge〔PDF v3 首页〕；只建档）；`#1727 K-Adapter` → 新 **#5197 Ruize Wang / #5198 Zhongyu Wei / #5199 Jianshu Ji / #5200 Guihong Cao**（4；论文时 Fudan University / Microsoft〔PDF v5 首页〕；只建档；既有 **Duyu Tang #1891 / Nan Duan #1893 / Xuanjing Huang #3174 / Daxin Jiang #1902 / Ming Zhou #1903** 增补 #1727 代表作）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
+> **当前计数（2027-01-02 02:xx · r726 · 02:00 时窗）**：作者 **5214** 人（编号最大 **5214**，本轮 **+14**）：`#1728 InfographicVQA` → 新 **#5201 Viraj Bagal / #5202 Rubèn Pérez Tito / #5203 Dimosthenis Karatzas / #5204 Ernest Valveny**（4；论文时 IISER Pune / CVC, Universitat Autònoma de Barcelona〔PDF v2 首页〕；只建档；既有 **Minesh Mathew #518 / C. V. Jawahar #3524** 增补 #1728 代表作）；`#1729 LEMA` → 新 **#5205 Shengnan An / #5206 Zexiong Ma / #5207 Zeqi Lin / #5208 Nanning Zheng**（4；论文时 Xi'an Jiaotong University / Peking University / Microsoft〔PDF v4 首页〕；只建档；既有 **Jian-Guang Lou #4516 / Weizhu Chen #2324** 增补 #1729 代表作）；`#1730 RE-WARM` → 新 **#5209 Kshitij Gupta / #5210 Benjamin Thérien / #5211 Adam Ibrahim / #5212 Mats L. Richter / #5213 Quentin Anthony / #5214 Timothée Lesort**（6；论文时 Université de Montréal / Mila / EleutherAI〔PDF v2 首页〕；只建档；既有 **Eugene Belilovsky #3911 / Irina Rish #5153** 增补 #1730 代表作）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
 > 📦 r712 计数快照 + 早期作者条目全文（35 条，#1806–#1840）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r717 体积滚动归档」；原文不改。
 > 📦 r711 计数快照 + 早期作者条目全文（35 条，#1771–#1805）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r712 体积滚动归档」；原文不改。
 > 📦 r710 计数快照 + 早期作者条目全文（35 条，#1736–#1770）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r711 体积滚动归档」；原文不改。
@@ -7195,7 +7195,7 @@
 |:--|:--|
 | 姓名 | Minesh Mathew（`语言=英文(判据=姓名族属无中文/日韩信号 + 印度 IIIT Hyderabad 机构)`） |
 | 机构 | **CVIT, IIIT Hyderabad**（India；DocVQA `2007.00398` 一作；WACV 2021） |
-| 代表论文 | DocVQA: A Dataset for VQA on Document Images（arXiv `2007.00398`，B 轨 **#552**，**一作**；共 3 位，末位 C. V. Jawahar） |
+| 代表论文 | DocVQA: A Dataset for VQA on Document Images（arXiv `2007.00398`，B 轨 **#552**，**一作**；共 3 位，末位 C. V. Jawahar）；另 **#1728** InfographicVQA 一作（WACV 2022） |
 | 邮箱 | **A 级** `minesh.mathew@research.iiit.ac.in`（arXiv `2007.00398v3` 首页明文；2026-12-02 03:0x 复核 PDF `200` / 12,489,241 B / `%PDF-` / `pdftotext` 可解析） |
 | 主页 | **未核到本人可访问主页**（不猜域名） |
 | X 账号 | **未找到 X**（不猜 handle） |
@@ -28360,7 +28360,7 @@
 |:--|:--|
 | 姓名 | Weizhu Chen（`语言=中文(判据=拼音姓名族属 + 美国 Microsoft 机构；未发信)`） |
 | 机构 | 论文时 Microsoft Azure AI〔PDF 首页〕；现况未核 |
-| 代表论文 | AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning（**#1229** 七作；ICLR 2023，arXiv:2303.10512v2） |
+| 代表论文 | AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning（**#1229** 七作；ICLR 2023，arXiv:2303.10512v2）；另 **#1729** LEMA 末位（arXiv:2310.20689） |
 | 邮箱 | PDF 首页明文 2023 旧邮箱 `wzchen@microsoft.com`（仅记录，不用于发信） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -43963,7 +43963,7 @@
 |:--|:--|
 | 姓名 | C. V. Jawahar（`语言=英文(判据=印度姓名族属 + 印度 IIIT Hyderabad 机构；未发信)`） |
 | 机构 | 论文时 International Institute of Information Technology, Hyderabad〔PDF 首页〕；现况未核 |
-| 代表论文 | Ego4D: Around the World in 3,000 Hours of Egocentric Video（**#1431** 七十一作；CVPR 2022 pp.18973–18990，DOI `10.1109/CVPR52688.2022.01842`，arXiv:2110.07058v3） |
+| 代表论文 | Ego4D: Around the World in 3,000 Hours of Egocentric Video（**#1431** 七十一作；CVPR 2022 pp.18973–18990，DOI `10.1109/CVPR52688.2022.01842`，arXiv:2110.07058v3）；另 **#1728** InfographicVQA 末位（WACV 2022） |
 | 邮箱 | PDF 未列个人明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -49001,7 +49001,7 @@
 |:--|:--|
 | 姓名 | Lucas Caccia（`语言=英文(判据=意/法混合姓名族属 + 加拿大 Mila 机构；判据冲突→英文兜底；未发信)`） |
 | 机构 | 论文时 Mila〔PDF v3 首页〕；现况未核 |
-| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 共同一作；NeurIPS 2019，arXiv:1908.04742v3） |
+| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 共同一作；NeurIPS 2019，arXiv:1908.04742v3）；另 **#1730** (re)warm 六作（arXiv:2308.04014） |
 | 邮箱 | PDF 首页明文 `lucas.page-caccia@mail.mcgill.ca`（2019 旧邮箱，未核现行、不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -57702,7 +57702,7 @@
 |:--|:--|
 | 姓名 | Jian-Guang Lou（`语言=中文(判据=姓名族属+机构；未发信)`） |
 | 机构 | Microsoft Corporation〔PDF 首页〕 |
-| 代表论文 | RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation（**#1589** 第8作；EMNLP 2023，arXiv:2303.12570v3） |
+| 代表论文 | RepoCoder: Repository-Level Code Completion Through Iterative Retrieval and Generation（**#1589** 第8作；EMNLP 2023，arXiv:2303.12570v3）；另 **#1729** LEMA 五作（arXiv:2310.20689） |
 | 邮箱 | PDF 明文 `jlou@microsoft.com`（仅记录、不据此发信） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -66658,7 +66658,7 @@
 |:--|:--|
 | 姓名 | Irina Rish（`语言=俄语称谓问候+英文正文(判据=俄文姓名族属 + 美国 IBM Research 机构；未发信)`） |
 | 机构 | 论文时 IBM Research / MIT-IBM Watson AI Lab〔PDF v3 首页〕；现况未核 |
-| 代表论文 | **Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference**（**#1713** 五作；ICLR 2019，arXiv:1810.11910v3） |
+| 代表论文 | **Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference**（**#1713** 五作；ICLR 2019，arXiv:1810.11910v3）；另 **#1730** (re)warm 七作（arXiv:2308.04014） |
 | 邮箱 | PDF v3 未列个人明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -67369,5 +67369,189 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档；语言=中文（判据=华人姓名族属 + Microsoft 机构）。 |
+
+---
+
+### 5201. Viraj Bagal（待跟踪（只建档）· InfographicVQA #1728 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Viraj Bagal（`语言=英文(判据=印度姓名族属 + 印度 IISER Pune 机构；未发信)`） |
+| 机构 | 论文时 IISER Pune, India（PDF v2 首页）；现况未核 |
+| 代表论文 | **InfographicVQA**（**#1728** 二作；WACV 2022，arXiv:2104.12756v2） |
+| 邮箱 | PDF 明文邮箱 `viraj.bagal@students.iiserpune.ac.in`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1728；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+### 5202. Rubèn Pérez Tito（待跟踪（只建档）· InfographicVQA #1728 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Rubèn Pérez Tito（`语言=西班牙语称谓问候+英文正文(判据=西语姓名族属 + 西班牙 CVC/UAB 机构；未发信)`） |
+| 机构 | 论文时 CVC, Universitat Autònoma de Barcelona, Spain（PDF v2 首页）；现况未核 |
+| 代表论文 | **InfographicVQA**（**#1728** 三作；WACV 2022，arXiv:2104.12756v2） |
+| 邮箱 | PDF 明文邮箱 `rperez@cvc.uab.cat`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1728；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+### 5203. Dimosthenis Karatzas（待跟踪（只建档）· InfographicVQA #1728 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Dimosthenis Karatzas（`语言=英文(判据=希腊姓名族属 + 西班牙 CVC/UAB 机构；规则无专条，英文兜底；未发信)`） |
+| 机构 | 论文时 CVC, Universitat Autònoma de Barcelona, Spain（PDF v2 首页）；现况未核 |
+| 代表论文 | **InfographicVQA**（**#1728** 四作；WACV 2022，arXiv:2104.12756v2） |
+| 邮箱 | PDF 提取未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1728；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+### 5204. Ernest Valveny（待跟踪（只建档）· InfographicVQA #1728 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ernest Valveny（`语言=西班牙语称谓问候+英文正文(判据=西语/加泰罗尼亚姓名族属 + 西班牙 CVC/UAB 机构；未发信)`） |
+| 机构 | 论文时 CVC, Universitat Autònoma de Barcelona, Spain（PDF v2 首页）；现况未核 |
+| 代表论文 | **InfographicVQA**（**#1728** 五作；WACV 2022，arXiv:2104.12756v2） |
+| 邮箱 | PDF 提取未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1728；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+### 5205. Shengnan An（待跟踪（只建档）· LEMA #1729 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shengnan An（`语言=中文(判据=华人姓名族属 + 西安交通大学/Microsoft 机构；未发信)`） |
+| 机构 | 论文时 IAIR, Xi'an Jiaotong University / Microsoft Corporation（PDF v4 首页）；现况未核 |
+| 代表论文 | **Learning From Mistakes Makes LLM Better Reasoner**（**#1729** 共同一作；arXiv:2310.20689v4） |
+| 邮箱 | PDF 提取未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1729；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+### 5206. Zexiong Ma（待跟踪（只建档）· LEMA #1729 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zexiong Ma（`语言=中文(判据=华人姓名族属 + 北京大学/Microsoft 机构；未发信)`） |
+| 机构 | 论文时 Peking University / Microsoft Corporation（PDF v4 首页）；现况未核 |
+| 代表论文 | **Learning From Mistakes Makes LLM Better Reasoner**（**#1729** 共同一作；arXiv:2310.20689v4） |
+| 邮箱 | PDF 明文邮箱 `mazexiong@stu.pku.edu.cn`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1729；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+### 5207. Zeqi Lin（待跟踪（只建档）· LEMA #1729 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zeqi Lin（`语言=中文(判据=华人姓名族属 + Microsoft 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Corporation（PDF v4 首页）；现况未核 |
+| 代表论文 | **Learning From Mistakes Makes LLM Better Reasoner**（**#1729** 三作；arXiv:2310.20689v4） |
+| 邮箱 | PDF 提取未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1729；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+### 5208. Nanning Zheng（待跟踪（只建档）· LEMA #1729 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Nanning Zheng（`语言=中文(判据=华人姓名族属 + 西安交通大学机构；未发信)`） |
+| 机构 | 论文时 IAIR, Xi'an Jiaotong University（PDF v4 首页）；现况未核 |
+| 代表论文 | **Learning From Mistakes Makes LLM Better Reasoner**（**#1729** 四作；arXiv:2310.20689v4） |
+| 邮箱 | PDF 提取未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1729；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+### 5209. Kshitij Gupta（待跟踪（只建档）· (re)warm #1730 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Kshitij Gupta（`语言=英文(判据=印度姓名族属 + 加拿大 Université de Montréal/Mila 机构；未发信)`） |
+| 机构 | 论文时 Université de Montréal / Mila, Canada（PDF v2 首页）；现况未核 |
+| 代表论文 | **Continual Pre-Training of Large Language Models: How to (re)warm your model?**（**#1730** 共同一作；arXiv:2308.04014v2） |
+| 邮箱 | PDF 提取未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1730；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+### 5210. Benjamin Thérien（待跟踪（只建档）· (re)warm #1730 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Benjamin Thérien（`语言=法语称谓问候+英文正文(判据=法语姓名族属 + 加拿大 Université de Montréal/Mila 机构；未发信)`） |
+| 机构 | 论文时 Université de Montréal / Mila, Canada（PDF v2 首页）；现况未核 |
+| 代表论文 | **Continual Pre-Training of Large Language Models: How to (re)warm your model?**（**#1730** 共同一作；arXiv:2308.04014v2） |
+| 邮箱 | PDF 明文通讯邮箱 `benjamin.therien@umontreal.ca`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1730；未发信：xianlun 无中文版 + PDF 明文通讯邮箱仅记录 ⇒ 只建档。 |
+
+### 5211. Adam Ibrahim（待跟踪（只建档）· (re)warm #1730 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Adam Ibrahim（`语言=英文(判据=英文/阿拉伯姓名族属 + 加拿大 Université de Montréal/Mila 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Université de Montréal / Mila, Canada（PDF v2 首页）；现况未核 |
+| 代表论文 | **Continual Pre-Training of Large Language Models: How to (re)warm your model?**（**#1730** 共同一作；arXiv:2308.04014v2） |
+| 邮箱 | PDF 提取未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1730；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+### 5212. Mats L. Richter（待跟踪（只建档）· (re)warm #1730 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Mats L. Richter（`语言=德语称谓问候+英文正文(判据=德语姓名族属 + 加拿大 Université de Montréal/Mila 机构；未发信)`） |
+| 机构 | 论文时 Université de Montréal / Mila, Canada（PDF v2 首页）；现况未核 |
+| 代表论文 | **Continual Pre-Training of Large Language Models: How to (re)warm your model?**（**#1730** 四作；arXiv:2308.04014v2） |
+| 邮箱 | PDF 提取未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1730；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+### 5213. Quentin Anthony（待跟踪（只建档）· (re)warm #1730 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Quentin Anthony（`语言=英文(判据=英文姓名族属 + 加拿大 Université de Montréal/Mila / EleutherAI 机构；未发信)`） |
+| 机构 | 论文时 Université de Montréal / Mila / EleutherAI, Canada（PDF v2 首页）；现况未核 |
+| 代表论文 | **Continual Pre-Training of Large Language Models: How to (re)warm your model?**（**#1730** 五作；arXiv:2308.04014v2） |
+| 邮箱 | PDF 提取未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1730；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+### 5214. Timothée Lesort（待跟踪（只建档）· (re)warm #1730 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Timothée Lesort（`语言=法语称谓问候+英文正文(判据=法语姓名族属 + 加拿大 Université de Montréal/Mila 机构；未发信)`） |
+| 机构 | 论文时 Université de Montréal / Mila, Canada（PDF v2 首页）；现况未核 |
+| 代表论文 | **Continual Pre-Training of Large Language Models: How to (re)warm your model?**（**#1730** 末位；arXiv:2308.04014v2） |
+| 邮箱 | PDF 提取未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1730；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
 
 ---

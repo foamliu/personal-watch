@@ -6379,3 +6379,65 @@
 | 备注 | 价值点：CODA-Prompt（无回放 CL；提示组件 + 注意力端到端组装；正交正则/冻结/可扩展；ImageNet-R A_N 76.51/75.45/72.37 vs DualPrompt 73.05/71.32/67.87；CIFAR-100 86.25；DomainNet 73.24；双漂移 71.35；CVPR 2023；OA 1,005）→ serves **§09 / harness / vision / data / posttrain / zhulong**；语言（判据=姓名族属 + 机构）：James Seale Smith 英文（美国 Georgia Tech），Leonid Karlinsky 俄语姓名族属（俄语称谓+英文正文；美国/以色列 IBM），Vyshnavi Gutta 印度姓名族属 + 美国 Georgia Tech（英文兜底），Paola Cascante-Bonilla 西班牙语姓名族属（西语称谓+英文正文；美国 Rice/MIT-IBM），Donghyun Kim 韩语姓名族属（한국어；美国 MIT-IBM），Assaf Arbelle 希伯来语姓名族属（规则无专条，英文兜底；IBM Research），Rogerio Feris 葡萄牙语姓名族属（规则无专条，英文兜底；IBM Research），Zsolt Kira 匈牙利语姓名族属（规则无专条，英文兜底；美国 Georgia Tech），Rameswar Panda 沿用 #5022；未发信：xianlun 无中文版（`/abs/2211.13218`、`v1`–`v5` 404 已核）+ PDF 未列个人邮箱 ⇒ 只建档。 |
 
 ---\n\n---\n
+
+---
+
+## r726 体积滚动全文归档（2027-01-02）
+
+## 1725. FigureQA: An Annotated Figure Dataset for Visual Reasoning（FigureQA · 合成科学图表视觉推理基准：100,000+ 图 / >1M QA 对 · 5 类图（折线/点线/竖柱/横柱/饼图）× 15 问型（max/min/中位/AUC/平滑/相交）· 附数值底表 + 边界框 side data · Relation Network 测试 72.40%/76.52% · ICLR 2018 Workshop）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | FigureQA: An Annotated Figure Dataset for Visual Reasoning |
+| 作者（前 3） | **Samira Ebrahimi Kahou**（共同一作） · **Vincent Michalski**（共同一作） · **Adam Atkinson**（共 **6** 位：+ **Ákos Kádár** · **Adam Trischler** · **Yoshua Bengio**；论文时 **Microsoft Research Montréal** / **Université de Montréal, MILA** / **Tilburg University**〔PDF v2 首页〕；PDF 未列个人明文邮箱（不猜）；既有 **Samira Ebrahimi Kahou #1952 / Adam Trischler #1442 / Yoshua Bengio #110** 增补 #1725 代表作；新增 **#5191 Vincent Michalski / #5192 Adam Atkinson / #5193 Ákos Kádár**） |
+| 年份 | **2017**（arXiv:1710.07300v2，published **2017-10-19**T18:01:38Z / v2 updated **2018-02-22**T22:50:42Z，primary cs.CV；comment `workshop paper at ICLR 2018`；PDF v2 **20 页**） |
+| 会议 / 期刊 | **ICLR 2018 Workshop track**（PDF 页眉 `Workshop track - ICLR 2018`；无会议 DOI；OpenAlex `preprint` W2766732270；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **583**（W2766732270；preprint；2017；查询日 **2027-01-02**） / Crossref arXiv DOI `404`（查询日 2027-01-02；题名查询无精确匹配） / Semantic Scholar `429`（限速未取得；查询日 2027-01-02；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/1710.07300v2>（`200`，43,781 B；PDF v2 `200`，**905,272 B / 20 页 / 7,039 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.1710.07300>（OpenAlex DOI） |
+| 一句话贡献 | 据摘要/PDF（§1–§4、Table 1–2 已核）：提出 **FigureQA**——**>1M 问答对、>100,000 张合成科学风格图表**（5 类：折线图、点线图、竖柱图、横柱图、饼图）；问题由 **15 个模板**生成，考察最大值/最小值/中位数/AUC/平滑度/相交等关系，答案均为 yes/no（需综合空间上分散的多个图元）；附带 **side data**（生成图表的原始数值数据 + 所有图元边界框），可做辅助监督；数据规模：训练集 **100,000 图 / 1.3M 题**，验证集与测试集各 **20,000 图 / >250,000 题**（PDF §3）；基线 Relation Network（RN）在测试集 **72.40% / 76.52%**（分别对应「交替配色方案」与「不换色测试集」，PDF §1）；作者称初步结果显示该任务仍是显著挑战。局限：合成图、yes/no 题、作者自报、本线未复现；非 EDA。 |
+| 与我们工作的关系 | **§07 领域多模态感知（主 · 图表/曲线感知基准 + 结构化底数据优先）**：给 V7「结构化优先 / 视觉补位」一个直接对照——FigureQA 同时提供**数值底表（结构化）与图像（视觉）**，可用来量化「读底表 vs 视觉读图」的精度差；RN 72.40%/76.52% 也提示纯视觉读图仍有显著错误率，支持把视觉输出降级为待核验观测而非精确测量值。<br>**harness（主 · 感知评测协议）**：15 问型 × 5 图类的分层评测 + side data 辅助监督，可作「图表/波形感知器」的公开评测集与消融（有/无底表、有/无边界框、有/无 CoT）。<br>**vision（主 · 图表视觉推理）**：合成数据 + 可程序化生成，适合做领域预训练/数据增广与受控消融。<br>**data（辅 · 结构化数据卡）**：数值底表 + 边界框的 side data 格式可作为「Engineering State 观测事实 + 来源」的 schema 参考。<br>**designflow（辅 · 可验证判分）**：yes/no 模板问答可自动判分，适合作为设计流程报告图表的回归测试。<br>**zhulong（辅 · 成本口径）**：视觉读图 vs 直接读结构化数据的 token/步数成本应分别记账。<br>**pretrain / posttrain / SLM**：无直接建议（原文未做预训练/指令微调/小模型实验，显式写「无」）。 |
+| 首次收录 | **2027-01-02**（r725） |
+| 核验状态 | 条目级查重 0（`1710.07300` / `FigureQA: An Annotated Figure Dataset for Visual Reasoning` 在 PAPERS.md、ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2017-10-19T18:01:38Z / v2 updated 2018-02-22T22:50:42Z / cs.CV / 6 作者 / comment workshop paper at ICLR 2018）；abs v2 `200`（43,781 B）；OpenAlex `200`（583 / W2766732270 / preprint / 2017）；Crossref arXiv DOI `404`；Crossref 题名查询无精确匹配；Semantic Scholar `429`；PDF v2 `200`（905,272 B / 20 页 / 7,039 词；`%PDF-` + `pdftotext` 核 FigureQA / 15 question / 100,000 / 1.3 million / 72.40 / 76.52）；xianlun `/abs/1710.07300`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：FigureQA（合成科学图表视觉推理基准；100,000+ 图 / >1M QA；5 类图 × 15 问型；附数值底表 + 边界框 side data；训练 100,000 图 / 1.3M 题、验证/测试各 20,000 图 / >250,000 题；RN 72.40%/76.52%；ICLR 2018 Workshop；OA 583）→ serves **§07 / harness / vision / data / designflow / zhulong**；语言（判据=姓名族属 + 机构）：Samira Ebrahimi Kahou 沿用 #1952（英文兜底），Vincent Michalski 波兰语姓名族属（规则无专条）+ 加拿大 Montreal（英文兜底），Adam Atkinson 英文，Ákos Kádár 匈牙利语姓名族属（规则无专条）+ 荷兰 Tilburg（英文兜底），Adam Trischler 英文（沿用 #1442），Yoshua Bengio（沿用 #110）；未发信：xianlun 无中文版（`/abs/1710.07300`、`v1`–`v5` 404 已核）+ PDF 未列个人邮箱 ⇒ 只建档。 |
+
+
+---
+
+## 1726. SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models（SelfCheckGPT · 黑盒零资源幻觉检测：采样多份回答做句级一致性（BERTScore / QA / n-gram / NLI / LLM Prompt）· WikiBio-GPT-3 1,908 句 · Prompt 版 AUC-PR 93.42（NonFact）/ Pearson 78.32 · EMNLP 2023）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models |
+| 作者（前 3） | **Potsawee Manakul** · **Adian Liusie** · **Mark J. F. Gales**（共 **3** 位；论文时 **ALTA Institute, Department of Engineering, University of Cambridge**〔PDF v3 首页〕；PDF 明文邮箱 `pm574@cam.ac.uk` / `al826@cam.ac.uk` / `mjfg@eng.cam.ac.uk`〔仅记录；未发信〕；新增 **#5194 Potsawee Manakul / #5195 Adian Liusie / #5196 Mark J. F. Gales**） |
+| 年份 | **2023**（arXiv:2303.08896v3，published **2023-03-15**T19:31:21Z / v3 updated **2023-10-11**T17:43:28Z，primary cs.CL；comment `EMNLP 2023 (main conference)`；PDF v3 **14 页**） |
+| 会议 / 期刊 | **EMNLP 2023**（Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing，pp.9004–9017；DOI `10.18653/v1/2023.emnlp-main.557`；OpenAlex `conference-paper` W4389520749；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **3,120**（W4389520749；conference-paper；2023；查询日 **2027-01-02**） / Crossref **705**（DOI `10.18653/v1/2023.emnlp-main.557`；查询日 **2027-01-02**） / Semantic Scholar `429`（限速未取得；查询日 2027-01-02；禁跨源比较）— ≥500 ✔（OA/CR） |
+| arXiv / DOI | <https://arxiv.org/abs/2303.08896v3>（`200`，42,304 B；PDF v3 `200`，**903,117 B / 14 页 / 8,198 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.18653/v1/2023.emnlp-main.557>（会议版；OpenAlex DOI） |
+| 一句话贡献 | 据摘要/PDF（§1–§7、Table 1–3、Fig.1–6 已核）：提出 **SelfCheckGPT**——对黑盒 LLM 采样多份回答，用**句级一致性**做零外部资源的事实核查（不依赖输出概率、不依赖外部数据库/检索）：若模型掌握某概念，多次采样应一致；若为幻觉，采样间会发散/矛盾。实现五种一致性度量：BERTScore、QA（MQAG 自动生成多选题问答）、n-gram、NLI（DeBERTa-v3-large MNLI）、LLM Prompt。在 GPT-3（`text-davinci-003`）生成的 WikiBio 人物段落上人工标注：**238 段 / 1,908 句**（Major-Inaccurate 761=39.9% / Minor 631=33.1% / Accurate 516=27.0%）。结果（作者自报，AUC-PR）：SelfCheckGPT w/ **Prompt** NonFact **93.42** / NonFact* **53.19** / Factual **67.09**，passage-level Pearson **78.32**；w/ NLI **92.50 / 45.17 / 66.08**，Pearson 74.14；均优于 grey-box 的 GPT-3 Avg(−logp)（83.21 / 38.89 / 53.97）。局限：多采样成本、依赖人工标注数据集、仅英文 WikiBio 场景；非 EDA。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 候选经验验证 / 错误经验过滤）**：给 V7「候选经验 → 核对 → 找反例 → 才进知识库」与「错误经验率」一个可落地协议——对同一候选经验多次重采样/多问法验证，**一致性低的候选判为不可信**，可作进入知识库前的 gating；也支撑「同条件复现 + 主动找反例」的量化实现。<br>**harness（主 · 验证器与成本审计）**：把「采样一致性验证」做成可插拔 verifier，记录采样数/成本/阈值，并把 false-green（高置信错误）纳入错误经验率统计。<br>**data（辅 · 标注与判分数据卡）**：3 类标注（major/minor/accurate）与句子级标注流程可作为「经验真值标签」的标注规范参考。<br>**zhulong（辅 · 成本口径）**：N 次采样验证的 token/时延成本须单独记账（与单次推理区分）。<br>**posttrain / pretrain / vision / SLM / designflow**：无直接建议（原文未做预训练/多模态/EDA 实验，显式写「无」）。 |
+| 首次收录 | **2027-01-02**（r725） |
+| 核验状态 | 条目级查重 0（`2303.08896` / `SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models` 在 PAPERS.md、ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2023-03-15T19:31:21Z / v3 updated 2023-10-11T17:43:28Z / cs.CL / 3 作者 / comment EMNLP 2023 main）；abs v3 `200`（42,304 B）；OpenAlex `200`（3,120 / W4389520749 / conference-paper / 2023）；Crossref `200`（705 / DOI / pp.9004–9017 / 3 作者）；Semantic Scholar `429`；PDF v3 `200`（903,117 B / 14 页 / 8,198 词；`%PDF-` + `pdftotext` 核 SelfCheckGPT / 1,908 / 93.42 / 78.32 / 238）；xianlun `/abs/2303.08896`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：SelfCheckGPT（黑盒零资源幻觉检测；多采样一致性；BERTScore/QA/n-gram/NLI/Prompt 五法；WikiBio-GPT-3 238 段 1,908 句；Prompt 版 AUC-PR 93.42/53.19/67.09、Pearson 78.32；EMNLP 2023；OA 3,120 / CR 705）→ serves **§09 / harness / data / zhulong**；语言（判据=姓名族属 + 机构）：Potsawee Manakul 泰语姓名族属（规则无专条）+ 英国剑桥大学（英文兜底），Adian Liusie 英文兜底（英国剑桥大学），Mark J. F. Gales 英文（英国剑桥大学）；未发信：xianlun 无中文版（`/abs/2303.08896`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+
+---
+
+## 1727. K-Adapter: Infusing Knowledge into Pre-Trained Models with Adapters（K-Adapter · 冻结 RoBERTa + 每类知识一个独立 adapter（Fact / Ling）· 5.5M Wikipedia-Wikidata 关系句 + 依存句法 · 每 adapter ~42M 参数（<355M）· 可并行/持续注入不冲掉旧知识 · Findings ACL 2021）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | K-Adapter: Infusing Knowledge into Pre-Trained Models with Adapters |
+| 作者（前 3） | **Ruize Wang** · **Duyu Tang** · **Nan Duan**（共 **9** 位：+ **Zhongyu Wei** · **Xuanjing Huang** · **Jianshu Ji** · **Guihong Cao** · **Daxin Jiang** · **Ming Zhou**；论文时 **Fudan University** / **Microsoft**〔PDF v5 首页〕；PDF 明文邮箱 `{rzwang18,zywei,xjhuang}@fudan.edu.cn` / `{dutang,nanduan,jianshuj,gucao,djiang,mingzhou}@microsoft.com`〔仅记录；未发信〕；既有 **Duyu Tang #1891 / Nan Duan #1893 / Xuanjing Huang #3174 / Daxin Jiang #1902 / Ming Zhou #1903** 增补 #1727 代表作；新增 **#5197 Ruize Wang / #5198 Zhongyu Wei / #5199 Jianshu Ji / #5200 Guihong Cao**） |
+| 年份 | **2020**（arXiv:2002.01808v5，published **2020-02-05**T14:30:49Z / v5 updated **2020-12-28**T06:07:06Z，primary cs.CL；comment 空；PDF v5 **14 页**） |
+| 会议 / 期刊 | **Findings of ACL-IJCNLP 2021**（Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021，pp.1405–1418；DOI `10.18653/v1/2021.findings-acl.121`；OpenAlex `conference-paper` W3175604467；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **753**（W3175604467；conference-paper；2021；查询日 **2027-01-02**） / Crossref **195**（DOI `10.18653/v1/2021.findings-acl.121`；查询日 **2027-01-02**） / Semantic Scholar `429`（限速未取得；查询日 2027-01-02；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/2002.01808v5>（`200`，44,562 B；PDF v5 `200`，**1,361,925 B / 14 页 / 7,669 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.18653/v1/2021.findings-acl.121>（会议版；OpenAlex DOI） |
+| 一句话贡献 | 据摘要/PDF（§1–§5、Table 2–5、Fig.2 已核）：提出 **K-Adapter**——**冻结 RoBERTa-Large（355M）原始参数**，为每类注入知识挂一个独立神经网络 adapter（插件式、adapter 间无信息流、可分布式并行训练）：① **Fact adapter**：从 T-REx-rc（Wikipedia 摘要 ↔ Wikidata 三元组对齐）取 **430 个关系 / 5.5M 句**做关系分类预训练；② **Ling adapter**：用 Stanford 依存句法做依存关系预测。每个 adapter 插在层 {0,11,23}，**~42M 参数**（远小于 355M 主干），不同 adapter 不共享参数、不冲掉旧知识，可继续注入新知识。三任务结果（作者自报）：OpenEntity 相对 WKLM macro F1 **+2.88%** / micro F1 **+2.54%** / acc **+1.60%**；CosmosQA 相对 RoBERTa acc **+1.24%**；开放域 QA 相对 WKLM：SearchQA **+4.01% F1**、Quasar-T **+3.1% F1**；TACRED F1 **72.04**（RoBERTa 71.25）；消融显示 F+L 组合优于单 adapter。局限：作者自报、本线未复现；2019–2020 年 NLP 任务、非 LLM/EDA。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 参数内化 / 模块化知识注入 / 防遗忘）**：给 V7「三时间尺度（参数内化）」与「经验分层（API Memory / Skill / Workflow / Negative Experience）」一个经典对照——把外部知识**内化为独立参数模块（adapter）**而不改主干，且新知识模块不覆盖旧模块；支撑「参数内化可以模块化、可增量、可卸载」的设计，也说明参数化成本（每 adapter ~42M）。<br>**harness（主 · 正交/持续注入评测）**：单 adapter vs 多 adapter 组合、以及「新知识不冲掉旧知识」的对照，可做 §09 长期评测的架构级基线。<br>**posttrain（辅 · 适配器路线）**：冻结主干 + 小模块注入是参数内化的低成本路线，可作全参 SFT 的对照。<br>**data（辅 · 知识三元组数据卡）**：T-REx-rc 的 430 关系 / 5.5M 句是知识数据清洗与规模口径的参考。<br>**pretrain（辅 · 冻结主干）**：不改预训练参数，仅外挂适配；对 pretrain 线无改动目标。<br>**zhulong（辅 · 成本）**：参数量（~42M/adapter）与并行训练成本须计入。<br>**vision / SLM / designflow**：无直接建议（原文无对应实验，显式写「无」）。 |
+| 首次收录 | **2027-01-02**（r725） |
+| 核验状态 | 条目级查重 0（`2002.01808` / `K-Adapter: Infusing Knowledge into Pre-Trained Models with Adapters` 在 PAPERS.md、ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2020-02-05T14:30:49Z / v5 updated 2020-12-28T06:07:06Z / cs.CL / 9 作者 / comment 空）；abs v5 `200`（44,562 B）；OpenAlex `200`（753 / W3175604467 / conference-paper / 2021）；Crossref `200`（195 / DOI / pp.1405–1418 / 9 作者）；Semantic Scholar `429`；PDF v5 `200`（1,361,925 B / 14 页 / 7,669 词；`%PDF-` + `pdftotext` 核 K-Adapter / 5.5M / 42M / 72.04 / 84.87）；xianlun `/abs/2002.01808`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：K-Adapter（冻结 RoBERTa + 知识专属 adapter；5.5M 事实关系句 + 依存句法；~42M/ adapter；adapter 间无信息流可持续注入；OpenEntity +2.88 macro F1 vs WKLM、CosmosQA +1.24%、SearchQA +4.01 F1、Quasar-T +3.1 F1、TACRED 72.04；Findings ACL 2021；OA 753）→ serves **§09 / harness / posttrain / data / pretrain / zhulong**；语言（判据=姓名族属 + 机构）：Ruize Wang / Zhongyu Wei / Jianshu Ji / Guihong Cao 华人姓名族属 + 复旦/Microsoft（中文），Duyu Tang / Nan Duan / Xuanjing Huang / Daxin Jiang / Ming Zhou 沿用既有条目；未发信：xianlun 无中文版（`/abs/2002.01808`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
