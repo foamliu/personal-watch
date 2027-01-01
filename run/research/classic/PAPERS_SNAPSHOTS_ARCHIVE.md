@@ -5624,3 +5624,74 @@
 
 ---
 
+
+
+---
+
+# r711 体积滚动全文归档（2027-01-01）
+
+> （保留原文，不改）
+
+## 1689. Prometheus: Inducing Fine-grained Evaluation Capability in Language Models（开源细粒度评估 LLM · Feedback Collection 1K rubric + 20K 指令 + 100K 回复/反馈 · 13B Llama-2-Chat 微调 · 45 rubric Pearson 0.897 接近 GPT-4 0.882 · ICLR 2024）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Prometheus: Inducing Fine-grained Evaluation Capability in Language Models |
+| 作者（前 3） | **Seungone Kim**¹²∗ · **Jamin Shin**²³∗ · **Yejin Cho**¹∗（共 **11** 位：+ **Joel Jang**⁴ · **Shayne Longpre**⁵ · **Hwaran Lee**²³ · **Sangdoo Yun**²³ · **Seongjin Shin**³ · **Sungdong Kim**¹²³ · **James Thorne**¹ · **Minjoon Seo**¹；∗ 表示同等贡献；论文时 ¹ KAIST AI · ² NAVER AI Lab · ³ NAVER Cloud · ⁴ University of Washington · ⁵ MIT〔PDF v2 首页〕；PDF 明文 `{seungone, minjoon}@kaist.ac.kr` / `jamin.shin@outlook.com`〔仅记录；未发信〕；新增 **#5033 Seungone Kim / #5034 Jamin Shin / #5035 Yejin Cho / #5036 Joel Jang / #5037 Shayne Longpre / #5038 Hwaran Lee / #5039 Seongjin Shin / #5040 Sungdong Kim**；既有 **Sangdoo Yun / James Thorne #63 / Minjoon Seo** 增补 #1689 代表作） |
+| 年份 | **2024**（arXiv:2310.08491v2，published **2023-10-12**T16:50:08Z / v2 updated **2024-03-09**T10:44:58Z，primary cs.CL；comment `ICLR 2024`；PDF v2 **37 页**） |
+| 会议 / 期刊 | **ICLR 2024**（The Twelfth International Conference on Learning Representations，pp.29927–29962；OpenAlex `conference-paper` W4387635896 / Crossref arXiv DOI `404`；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **944**（W4387635896；conference-paper；2024；查询日 **2027-01-01**） / Crossref arXiv DOI `404`（无精确记录；查询日 2027-01-01；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/2310.08491v2>（`200`，44,780 B；PDF v2 `200`，**35,824,528 B / 37 页 / 16,146 词**〔>5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.2310.08491>（OpenAlex DOI；Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§3–§5、Table 3–4、Fig. 4 已核）：提出 **Prometheus**——全开源细粒度评估 LLM：构造 **Feedback Collection**（**1K** 细粒度评分 rubric + **20K** 指令 + **100K** 回复与语言反馈；反馈由 GPT-4 生成），微调 Llama-2-Chat 7B/13B 得到评估器（主打 13B）；评估时给 **score rubric + 参考材料（reference answer / score rubric）**，按用户自定义标准给长文本打分并给反馈。作者自报：① 在 45 个自定义 rubric（MT Bench / Vicuna Bench / Feedback Bench）上对人工评分的 **Pearson 0.897**，与 GPT-4 **0.882** 相当，远超 ChatGPT（GPT-3.5-Turbo）**0.392**；② pairwise 反馈质量人类偏好：对 GPT-4 胜率 **58.62%**（摘要/引言写 58.67%，正文 §5.1 写 58.62%，原文两处略有出入）、对 GPT-3.5-Turbo **79.57%**；③ 与 GPT-4 评估在 **1,222** 个自定义 rubric（MT Bench / Vicuna Bench / Feedback Bench / FLASK Eval）上同趋势；④ 在两个未见人类偏好基准（MT Bench Human Judgments、HHH Alignment）上超过两个开源 reward model 与 GPT-3.5-Turbo，作者称具 universal reward model 潜力。消融：粗粒度 rubric 训练（Llama-2-Chat-13B + Coarse）亦提升但不如细粒度；FLASK Eval 上 Llama-2-Chat-13B + Coarse（直接在该数据集训练）优于 Prometheus。局限：作者自报、本线未复现；依赖 GPT-4 生成反馈；45 rubric 的 Pearson 样本较小；未测 EDA。 |
+| 与我们工作的关系 | **harness（主 · 评测/LLM-as-judge 协议）**：评测卡登记 score rubric + reference answer 条件、Pearson/Kendall/Spearman、pairwise 胜率、裁判与被评模型分离、裁判偏差与人类一致率；可复用到 L2/L3 自动判分（rubric 版本化）。<br>**zhulong（主 · 自动评估与消融）**：预注册 coarse vs fine rubric、有/无 reference 双轴消融；成本表登记 rubric 数、API 费用 vs 本地 13B 推理（原文称 GPT-4 评估 4 变体 × 4 规模 × 1000 实例可超 $2000）。<br>**data（辅 · rubric 与反馈数据构造）**：1K rubric → 20K 指令 → 100K 反馈的扩充流程；记录来源与许可。<br>**designflow（辅 · 可验证判分）**：rubric + reference answer 的可解释判分卡模板，原文未测 EDA ⇒ 仅方法借鉴。<br>**posttrain（辅 · 评估器微调）**：自训领域裁判可照 Feedback Collection 配方并做 held-out rubric 划分。<br>**SLM（辅 · 评估器成本）**：13B/7B 本地评估器 vs 专有 API 的成本/可复现对比。<br>**pretrain（辅 · 评估探针）**：checkpoint 评估可借 rubric 评测框架。<br>**vision**：无直接建议（显式写「无」；纯文本评估 LLM，未涉及视觉）。 |
+| 首次收录 | **2027-01-01**（r709） |
+| 核验状态 | 条目级查重 0（`2310.08491` / `Prometheus: Inducing` 在 PAPERS.md、ARCHIVE 均 0 命中；既有 Sangdoo Yun / James Thorne #63 / Minjoon Seo）；arXiv API `200` + atom（published 2023-10-12T16:50:08Z / v2 updated 2024-03-09T10:44:58Z / cs.CL / 11 作者 / comment ICLR 2024）；abs `200`（44,780 B）；OpenAlex `200`（944 / W4387635896 / conference-paper / 2024 / ICLR / pp.29927–29962）；Crossref arXiv DOI `404`；Semantic Scholar `429`；PDF v2 `200`（35,824,528 B / 37 页 / 16,146 词；`%PDF-` + `pdftotext` 核 1K / 20K / 100K / 0.897 / 0.882 / 0.392 / 58.62% / 79.57% / 1222 / 45 / $2000 / Table 3–4 / Fig. 4）；xianlun `/abs/2310.08491`、`v1`–`v3` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：Prometheus（细粒度 rubric + 参考材料 + 开源 13B 评估器；1K rubric/20K 指令/100K 反馈；45 rubric Pearson 0.897 接近 GPT-4 0.882；ICLR 2024；OA 944）→ serves **harness / zhulong / data / designflow / posttrain / SLM / pretrain**；语言（判据=姓名族属+机构）：Seungone Kim / Jamin Shin / Yejin Cho / Joel Jang / Hwaran Lee / Sangdoo Yun / Seongjin Shin / Sungdong Kim / Minjoon Seo 韩文（韩语姓名族属 + KAIST/NAVER），Shayne Longpre 英文，James Thorne 英文（既有 #63）；未发信：xianlun 无中文版（`/abs/2310.08491`、`v1`–`v3` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+---
+## 1690. JudgeLM: Fine-tuned Large Language Models are Scalable Judges（微调 LLM 当可扩展裁判 · 105K 种子题 + 100K 训练/5K 验证 · 7B/13B/33B · 交换增强/参考支持/参考丢弃消偏 · 与教师一致 >90% · ICLR 2025）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | JudgeLM: Fine-tuned Large Language Models are Scalable Judges |
+| 作者（前 3） | **Lianghui Zhu**¹²∗ · **Xinggang Wang**¹† · **Xinlong Wang**²†（共 **3** 位；∗ 实习期间完成；论文时 ¹ School of EIC, Huazhong University of Science & Technology · ² Beijing Academy of Artificial Intelligence〔PDF v2 首页〕；PDF 明文 `xgwang@hust.edu.cn` / `wangxinlong@baai.ac.cn`〔仅记录；未发信〕；3 位均既有 **Lianghui Zhu / Xinggang Wang / Xinlong Wang**，增补 #1690 代表作） |
+| 年份 | **2025**（arXiv:2310.17631v2，published **2023-10-26**T17:48:58Z / v2 updated **2025-03-01**T17:06:43Z，primary cs.CL；comment `JudgeLM is accepted by ICLR2025. Code is available at https://github.com/baaivision/JudgeLM`；PDF v2 **40 页**） |
+| 会议 / 期刊 | **ICLR 2025**（pp.51257–51296；OpenAlex `conference-paper` W4387994739 / Crossref arXiv DOI `404`；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **560**（W4387994739；conference-paper；2025；查询日 **2027-01-01**） / Crossref arXiv DOI `404`（无精确记录；查询日 2027-01-01；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/2310.17631v2>（`200`，42,143 B；PDF v2 `200`，**2,919,221 B / 40 页 / 18,510 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.2310.17631>（OpenAlex DOI；Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§3–§4、Fig. 1 已核）：提出 **JudgeLM**——把开源 LLM 微调成可扩展裁判：从 Alpaca-GPT4 / Dolly-15K / GPT4All-LAION / ShareGPT 采 **105K** 指令种子题，聚合 11 个开源 LLM 的答案对交教师 GPT-4（含/不含参考回答两套模板）生成判断，构造 **100K 训练 / 5K 验证** 数据集（作者称训练集 2× PandaLM、验证集 29× PandaLM）；训练 7B/13B/33B 裁判。系统分析三类裁判偏差并给对应技术：**position bias → swap augmentation**（训练期交换答案位置并同步交换 GPT-4 分数/题号）、**knowledge bias → reference support**（给参考回答）、**format bias → reference drop**（训练期随机丢弃参考回答；阈值 α=0.5、β=0.5）。作者自报：在 PandaLM 与自建基准上 SOTA；与教师 GPT-4 一致率 **>90%**（超过 MT-bench 人类-人类最高一致率 **82%**）；**JudgeLM-7B 用 8×A100 仅 3 分钟判 5K 对回答**；可扩展到单回答、多模态、多回答、多轮等判断。局限：作者自报、本线未复现；教师为 GPT-4（可能继承教师偏差）；未测 EDA。 |
+| 与我们工作的关系 | **harness（主 · LLM-as-judge 与偏差控制）**：评测卡登记裁判模型/教师版本、swap augmentation、reference support/drop、一致率（>90%）与人-人上限（82%）口径；单列位置/知识/格式三类偏差测试。<br>**zhulong（主 · 自动判分成本与一致性）**：成本表分列 7B/13B/33B、8×A100 3 分钟/5K 对、与 GPT-4 一致率；预注册偏差消融（swap / ref / drop）。<br>**data（主 · judge 数据构造）**：105K 种子 → 11 模型答案混合 → GPT-4 双模板判断 → 100K/5K 划分；记录答案来源与参考回答。<br>**posttrain（辅 · 裁判模型微调）**：可照 JudgeLM 配方训练领域裁判，做 held-out 验证。<br>**SLM（辅 · 7B 本地裁判）**：7B 裁判吞吐/显存/成本口径，与 API 裁判对比。<br>**designflow（辅 · 判分协议借鉴）**：偏差测试与一致率口径可迁移到设计流判分；原文未测 EDA ⇒ 仅方法借鉴。<br>**pretrain（辅 · 评估探针）**：checkpoint 评估可用 JudgeLM 式一致率口径。<br>**vision**：无直接建议（显式写「无」；主实验为文本裁判；原文仅称支持多模态裁判的扩展，未给多模态主结果）。 |
+| 首次收录 | **2027-01-01**（r709） |
+| 核验状态 | 条目级查重 0（`2310.17631` / `JudgeLM: Fine-tuned` 在 PAPERS.md、ARCHIVE 均 0 命中；3 位作者均既有）；arXiv API `200` + atom（published 2023-10-26T17:48:58Z / v2 updated 2025-03-01T17:06:43Z / cs.CL / 3 作者 / comment ICLR 2025）；abs `200`（42,143 B）；OpenAlex `200`（560 / W4387994739 / conference-paper / 2025 / ICLR / pp.51257–51296）；Crossref arXiv DOI `404`；Semantic Scholar `429`；PDF v2 `200`（2,919,221 B / 40 页 / 18,510 词；`%PDF-` + `pdftotext` 核 105K / 100K / 5K / 7B / 13B / 33B / 3 minutes / 8 A100 / 90% / 82% / PandaLM / swap augmentation / reference support / reference drop / α 0.5 / β 0.5 / Fig. 1）；xianlun `/abs/2310.17631`、`v1`–`v3` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：JudgeLM（105K 种子/100K 训练/5K 验证；7B–33B 裁判；swap/reference support/drop 消偏；与教师一致 >90% 超人类 82%；7B 8×A100 3 分钟 5K 对；ICLR 2025；OA 560）→ serves **harness / zhulong / data / posttrain / SLM / designflow / pretrain**；语言（判据=拼音姓名族属 + 中国 HUST/BAAI 机构）：Lianghui Zhu / Xinggang Wang / Xinlong Wang 均中文（不因英文论文判英文）；未发信：xianlun 无中文版（`/abs/2310.17631`、`v1`–`v3` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+---
+## 1691. ORB-SLAM: a Versatile and Accurate Monocular SLAM System（单目视觉 SLAM 里程碑 · ORB 特征统一用于跟踪/建图/重定位/回环 · 三线程并行 · 27 序列评测 · IEEE T-RO 2015）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | ORB-SLAM: a Versatile and Accurate Monocular SLAM System |
+| 作者（前 3） | **Raúl Mur-Artal**∗ · **J. M. M. Montiel** · **Juan D. Tardós**（共 **3** 位；∗ 通讯作者；论文时 Instituto de Investigación en Ingeniería de Aragón (I3A), Universidad de Zaragoza, Spain〔PDF v2 首页〕；PDF 明文 `raulmur@unizar.es` / `josemari@unizar.es` / `tardos@unizar.es`〔2015 旧邮箱，仅记录；未发信〕；新增 **#5041 Raul Mur-Artal / #5042 J. M. M. Montiel / #5043 Juan D. Tardós**） |
+| 年份 | **2015**（arXiv:1502.00956v2，published **2015-02-03**T18:52:23Z / v2 updated **2015-09-18**T09:50:11Z，primary cs.RO；comment `17 pages. 13 figures. IEEE Transactions on Robotics, 2015.`；PDF v2 **18 页**） |
+| 会议 / 期刊 | **IEEE Transactions on Robotics**，vol. 31，no. 5，pp.1147–1163，2015-10，DOI `10.1109/TRO.2015.2463671`（OpenAlex `article` W1612997784 / Crossref `journal-article` `200`；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **9,211**（W1612997784；article；2015；查询日 **2027-01-01**） / Crossref **6,900**（DOI `10.1109/TRO.2015.2463671`；crossref 200；查询日 2027-01-01；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA/CR） |
+| arXiv / DOI | <https://arxiv.org/abs/1502.00956v2>（`200`，43,780 B；PDF v2 `200`，**4,202,706 B / 18 页 / 14,427 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.1109/TRO.2015.2463671>（Crossref `200`） |
+| 一句话贡献 | 据摘要/PDF（§I–§V、Fig. 1–2 已核）：提出 **ORB-SLAM**——基于特征的单目 SLAM 系统，实时运行于大小/室内外环境：**同一套 ORB 特征**（256-bit 描述子）用于 **tracking / mapping / relocalization / loop closing** 全部任务；三线程并行：**Tracking / Local Mapping / Loop Closing**（Fig. 1）；以 **covisibility graph** 组织关键帧，**spanning tree + essential graph** 做位姿图优化，**DBoW2** ORB 词袋做地点识别与回环；关键帧「宽进严出」的 survival-of-the-fittest 策略生成紧凑可跟踪地图，支持 lifelong operation；含自动初始化与宽基线回环/重定位；在 **27 个序列**（TUM RGB-D / KITTI 等流行数据集）上评测，作者称相对同期单目 SLAM SOTA 性能空前，且 **无需 GPU**、开源。局限：作者自报、本线未复现；2015 年工作（后续 ORB-SLAM2/3 扩展双目/RGB-D/多地图）；只测几何视觉 SLAM，未涉及语义/工程图纸。 |
+| 与我们工作的关系 | **vision（主 · 传统几何视觉基线）**：多视图几何 + 关键帧地图 + 回环检测作视觉几何基线；记录是否需要 GPU 与实时性（三线程并行）。<br>**harness（辅 · 多序列统一评测协议）**：27 序列 + 公开数据集（TUM RGB-D / KITTI 等）+ 开源代码可复现；评测卡记录序列数、轨迹误差指标与实时性。<br>**zhulong（辅 · 系统成本口径）**：实时性/无 GPU/三线程并行成本口径可借鉴。<br>**data（辅 · 公开多序列评测集）**：27 序列跨场景评测协议，记录数据集与序列划分。<br>**designflow（辅 · 方法借鉴）**：多视图几何/回环与图优化可借鉴到版图/显微图像拼接，但原文未涉 EDA ⇒ 仅方法借鉴，不作证据。<br>**pretrain / posttrain / SLM**：无直接建议（显式写「无」；非 LLM 训练/后训练/小模型工作）。 |
+| 首次收录 | **2027-01-01**（r709） |
+| 核验状态 | 条目级查重 0（`1502.00956` / `ORB-SLAM` 在 PAPERS.md、ARCHIVE 均 0 命中；3 位作者均新）；arXiv API `200` + atom（published 2015-02-03T18:52:23Z / v2 updated 2015-09-18T09:50:11Z / cs.RO / 3 作者 / comment IEEE T-RO 2015）；abs `200`（43,780 B）；OpenAlex `200`（9,211 / W1612997784 / article / 2015 / IEEE T-RO / 31(5):1147–1163）；Crossref DOI `200`（6,900）；Semantic Scholar `429`；PDF v2 `200`（4,202,706 B / 18 页 / 14,427 词；`%PDF-` + `pdftotext` 核 27 sequences / ORB / 256 bits / 3 threads / Tracking / Local Mapping / Loop Closing / covisibility graph / DBoW2 / Fig. 1–2）；xianlun `/abs/1502.00956`、`v1`–`v3` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：ORB-SLAM（单目 SLAM 里程碑；统一 ORB 特征 + 三线程 + covisibility graph + DBoW2 回环；27 序列；IEEE T-RO 2015；OA 9,211 / CR 6,900）→ serves **vision / harness / zhulong / data / designflow**；语言（判据=姓名族属+机构）：Raúl Mur-Artal / J. M. M. Montiel / Juan D. Tardós 西班牙文（西班牙姓名族属 + Universidad de Zaragoza；按令母语称谓问候一句 + 英文正文）；未发信：xianlun 无中文版（`/abs/1502.00956`、`v1`–`v3` 404 已核）+ 2015 旧邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+
+---
+
+---
