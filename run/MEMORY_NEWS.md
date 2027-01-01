@@ -16,6 +16,7 @@ PHASE:        常态采集（第 11 批 P0 已完成 · 第 13 批头条涨粉�
 - 阻塞: ① 共享工作树正常 ② 番茄建书待人工裁断 ③ 长期：图核验用 `read` ④ CDP 9222 正常（登录态保持）⑤ push 正常（R641 `397c68e` 后 ahead 0） ⑥ `xianlun_papers/LEDGER.md` 已见（最新 12-21 `2612.28436v1`） ⑦ IT之家 首图常带站标 logo+域名 ⇒ 发布前裁去站标/域名 ⑧ 后台列表「审核中」与公开页可访问可并存（R515/R516/R636/R639/R640/R641）⇒ 下轮刷新复核，不重复发布 ⑨ 评论提交后 reload RECHECK 可能延迟；本轮第 2 条计数 10→11 且 AFTER 见本号文本（RECHECK mine=[] 折叠）⇒ 按计数+1 判落库 ⑩ 跨窗/同窗续跑发微头条、发评论前先查作者页/候选页防重复 ⑪ 引流评论查重须同时读文章页内本号评论 ⑫ 部分帖禁评 toast「拉黑此用户，您不能进行此操作」⇒ 换帖不重试 ⑬ 先论引流写法改版：旧两条（MemGPT/DGPO）标「旧写法（已限流）」不重发不删 ⑭ 图文封面最小 452×352 ⑮ 台标/电视台角标属他人水印 ⇒ 发布前裁去 ⑯ `/json/new?<url>` 实测返回 about:blank ⇒ 改 `/json/new?about:blank` + CDP `Page.navigate`（R640 实证） ⑰ R642 发布页 AI 助手提示「1 处错别字：推出→退出」属误报（“宣布推出”正确）未采纳、未影响发布 ⑱ R642 发布首读审核中、公开页四硬已过，下轮复核
 - ERROR_COUNT:  0
 - 📌 提交：`397c68e`（R641，8 files）；`git push origin main` **成功**（`3f74a11..397c68e`，ahead 0）
+- 📌 提交：`65cdd1e`（R642，8 files）；`git push origin main` **成功**（`5cf11c9..65cdd1e`，ahead 0）
 - 📌 提交：`478811a`（R640，7 files）；`git push origin main` **成功**（`11bbab4..478811a`，ahead 0）
 - 📌 提交：`92aa816`（R639，9 files）；`git push origin main` **成功**（`de8f055..92aa816`，ahead 0）
 - 📌 提交：`135e3d4`（R637，8 files）；`git push origin main` **成功**（`283a2c5..135e3d4`，ahead 0）
