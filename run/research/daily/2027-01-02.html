@@ -46,8 +46,8 @@
 <div class="wrap">
 <header class="hero">
   <h1>论文观察日报 · 2027-01-02</h1>
-  <div class="sub">research 线 · 双轨（A 最新论文 50% / B 经典论文 50%）· <b>r730（06:00 时窗 · 今日第七轮 · 早报）</b> · A 轨 3/5（早报）· B 轨 +3 → 1742（#1740–#1742）；作者网 5291（X 252）；发信 413（今日 0/36）</div>
-  <div class="meta">今日进度：A 轨 <b>3 / 5</b>（早报 3 篇；晚报复盘 2 篇待 18:00 时窗）｜ B 轨 <b>+3 → 1742</b> ｜ 作者网 <b>5291</b>（X 252；r730 +26）｜ 发信 <b>413</b>（今日 0/36）｜ 回信 <b>0 新</b>（IMAP 125；实质 27 封/26 人 ≈6.54% + 婉拒 4 + 自动 1 = 31/30 ≈7.51%）｜ 每日译介 0/2 待办 ｜ 每日视频 0/1 待办</div>
+  <div class="sub">research 线 · 双轨（A 最新论文 50% / B 经典论文 50%）· <b>r731（07:00 时窗 · 今日第八轮）</b> · A 轨 3/5（早报）· B 轨 今日 +6 → 1745（#1740–#1745）；作者网 5331（X 252）；发信 413（今日 0/36）</div>
+  <div class="meta">今日进度：A 轨 <b>3 / 5</b>（早报 3 篇；晚报复盘 2 篇待 18:00 时窗）｜ B 轨 <b>+6 → 1745</b> ｜ 作者网 <b>5331</b>（X 252；r730 +26 → r731 +40）｜ 发信 <b>413</b>（今日 0/36）｜ 回信 <b>0 新</b>（IMAP 125；实质 27 封/26 人 ≈6.54% + 婉拒 4 + 自动 1 = 31/30 ≈7.51%）｜ 每日译介 0/2 待办 ｜ 每日视频 0/1 待办</div>
   <div class="meta">数据源：arXiv API（<code>export.arxiv.org</code>，r730 15/15 查询 <code>HTTP 200</code> + XML + 真实 <code>published</code>；<code>window_mode=override</code> 96h，kept 268 / dropped 305；A 轨 3/3 abs+PDF 实测核）· OpenAlex · Crossref · Semantic Scholar（查询日 2027-01-02，禁跨源比较）</div>
 </header>
 <div class="note">⚠️ <b>推荐 = 待读线索，非结论</b>。所有论文数字均为<b>作者自报</b>，本线<b>未复现</b>；A 轨每条 abs 均实测 <code>HTTP 200</code> + XML + 真实 <code>published</code>，PDF <code>%PDF-</code> + <code>pdftotext</code> 核；B 轨为经典论文（不计入每日 5 篇额度）。</div>
@@ -115,7 +115,7 @@
 </div>
 
 
-<h3 class="sec">B 轨 · 今日经典（+3 → 1742 · #1740–#1742）</h3>
+<h3 class="sec">B 轨 · 今日经典（+6 → 1745 · #1740–#1745）</h3>
 
 <div class="card">
   <h4>#1740 Why there are complementary learning systems in the hippocampus and neocortex: Insights from the successes and failures of connectionist models of learning and memory <span class="tag b">经典</span></h4>
@@ -150,6 +150,41 @@
   </table>
 </div>
 
+<h4 class="sec" style="margin-top:1.2em">r731 增量（+3 → 1745 · #1743–#1745）</h4>
+
+<div class="card">
+  <h4>#1743 Three scenarios for continual learning <span class="tag b">经典</span></h4>
+  <table class="kv">
+    <tr><th>作者/机构</th><td>Gido M. van de Ven · Andreas S. Tolias（2 位；Baylor College of Medicine / University of Cambridge / Rice University）</td></tr>
+    <tr><th>出处</th><td>arXiv:1904.07734v1（2019-04-15，cs.LG；18 页 / 9,185 词）；NeurIPS Continual Learning workshop 2018 扩展版；无会议 DOI</td></tr>
+    <tr><th>被引</th><td>OpenAlex <b>1,377</b>（W2939137134）· Crossref 404（arXiv DOI 未收录）· S2 429（查询日 2027-01-02，禁跨源比较）— ≥500 ✔</td></tr>
+    <tr><th>一句话贡献</th><td>定义持续学习三场景：Task-IL（给 task-ID）/ Domain-IL（不给 ID 但无须推断）/ Class-IL（须推断 task-ID）；split MNIST 上 Class-IL 下 EWC 20.01 / SI 19.99 / LwF 23.85（随机下限 19.90），replay 类 DGR 90.79 / DGR+distill 91.79 / iCaRL 94.57；结论：须推断任务身份时仅 replay 类可用。</td></tr>
+    <tr><th>与我们工作的关系</th><td><b>§09（主）</b> 评测协议与防 task-ID 泄漏：不说明 Task-IL vs Class-IL 分数可差 70+ 点；<b>harness（主）</b> 三场景 × 多 seed 评测卡；<b>data / designflow / zhulong（辅）</b>；pretrain / posttrain / vision / SLM：无直接建议。</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h4>#1744 Neural Module Networks <span class="tag b">经典</span></h4>
+  <table class="kv">
+    <tr><th>作者/机构</th><td>Jacob Andreas · Marcus Rohrbach · Trevor Darrell · Dan Klein（4 位；UC Berkeley EECS）</td></tr>
+    <tr><th>出处</th><td>CVPR 2016，pp.39–48，DOI <a href="https://doi.org/10.1109/CVPR.2016.12">10.1109/CVPR.2016.12</a>；arXiv:1511.02799v4（2015-11-09 / v4 2017-07-24，cs.CV；10 页 / 6,226 词 / 1,081,895 B）</td></tr>
+    <tr><th>被引</th><td>OpenAlex <b>1,434</b>（W2416885651）· Crossref <b>533</b> · S2 429（查询日 2027-01-02，禁跨源比较）— ≥500 ✔</td></tr>
+    <tr><th>一句话贡献</th><td>依问题语言结构动态实例化可复用神经模块并组装成网络、端到端联合训练；作者自报 SHAPES 90.6% vs VIS+LSTM 65.3% / 多数猜 63.0%，VQA test-dev 54.8 vs 53.7；v4 修正 NMN-only 消融评估。</td></tr>
+    <tr><th>与我们工作的关系</th><td><b>§07（主）</b> 可组合感知模块 / 按需调用的方法论先例（先由问题/结构决定调用哪些感知器）；<b>harness（主）</b> 调用轨迹与组合泛化评测；<b>vision / data / designflow / zhulong（辅）</b>；pretrain / posttrain / SLM：无直接建议。</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h4>#1745 Tool Learning with Foundation Models <span class="tag b">经典</span></h4>
+  <table class="kv">
+    <tr><th>作者/机构</th><td>Yujia Qin · Shengding Hu · Yankai Lin 等 43 位（+ Weize Chen · Ning Ding · Ganqu Cui · Zheni Zeng · Xuanhe Zhou 等；Tsinghua / Renmin / UIUC / NYU / BUPT / CMU / Zhihu / ModelBest）</td></tr>
+    <tr><th>出处</th><td>ACM Computing Surveys 57(4):1–40，2024，DOI <a href="https://doi.org/10.1145/3704435">10.1145/3704435</a>；arXiv:2304.08354v3（2023-04-17 / v3 2024-08-06，cs.CL；75 页 / 46,897 词 / 12,805,320 B）</td></tr>
+    <tr><th>被引</th><td>OpenAlex <b>816</b>（W4404594861）· Crossref <b>179</b> · S2 429（查询日 2027-01-02，禁跨源比较）— ≥500 ✔（OA）</td></tr>
+    <tr><th>一句话贡献</th><td>系统综述 tool learning：提出 tool set / controller / perceiver / environment 框架，覆盖拆解→规划→选择→调用；用 18 个代表工具实测（简单工具零样本可用；模型已知任务零样本用工具可能变差；few-shot 一致更好）；开放问题含安全可信、工具创建、个性化。</td></tr>
+    <tr><th>与我们工作的关系</th><td><b>§09（主）</b> API Memory / Skill 的工具知识分层与治理先例；「不该用工具时用了会变差」支持感知器按需调用；<b>harness / designflow（主）</b> 工具调用评测与契约；<b>data / zhulong / pretrain / posttrain / SLM（辅）</b>；vision：无直接建议。</td></tr>
+  </table>
+</div>
+
 
 <h3 class="sec">对各线的可执行建议（6 线 · r730 增量）</h3>
 <table class="lines">
@@ -178,8 +213,18 @@
   <tr><td>news_ready / voice_ready</td><td>📰 news_ready <b>2 条</b>（2612.51103 / 2612.48915）；🗣 voice_ready <b>0 条</b>（本期无）</td></tr>
 </table>
 
+<h3 class="sec">附 · r731（07:00 时窗）核验与运行状态</h3>
+<table class="lines">
+  <tr><th>项目</th><th>结果</th></tr>
+  <tr><td>B 轨核验</td><td>OpenAlex 3/3 <code>200</code>（1,377 / 1,434 / 816；W2939137134 / W2416885651 / W4404594861）；Crossref：arXiv DOI <code>404</code> / 10.1109/cvpr.2016.12 <code>200</code>（533）/ 10.1145/3704435 <code>200</code>（179，43 作者）；S2 3/3 <code>429</code>；arXiv API 3/3 <code>200</code> + atom；abs 43,098 / 42,507 / 48,315 B；PDF 1,060,456 B / 18 页 / 9,185 词；1,081,895 B / 10 页 / 6,226 词；12,805,320 B / 75 页 / 46,897 词〔&gt;5 MiB 仅 /tmp〕；条目级查重 0</td></tr>
+  <tr><td>作者网</td><td>+40 → <b>5331</b>（X 252 不变；新 #5292–#5331；既有 Marcus Rohrbach 已存；归档 #1961–#2000 全文 → <code>AUTHORS_SNAPSHOTS_ARCHIVE.md</code> 860,688 → 896,759 B）</td></tr>
+  <tr><td>发信 / 回信</td><td>发信 <b>+0 → 413</b>（今日 0/36；三篇 xianlun <code>/abs</code> 与 <code>v1</code> 全 404 ⇒ 不发信；DO_NOT_EMAIL 0 命中）；IMAP 只读 <b>125</b>（与 r724–r730 持平；最新 3 封为 GitHub Actions 通知，非回信）</td></tr>
+  <tr><td>体积</td><td>归档 #1740–#1742 全文 → <code>PAPERS_SNAPSHOTS_ARCHIVE.md</code>（2,445,695 → 2,455,980 B）；<code>PAPERS.md</code> <b>5,232,300 B</b> &lt; 5 MiB（余 10,580 B）；<code>AUTHORS.md</code> <b>5,212,372 B</b> &lt; 5 MiB（余 30,508 B）</td></tr>
+  <tr><td>V7 §07/§09 报告</td><td>107,280 B（sha256 <code>8127b22e…</code>；0 script / 0 img）复核有效未改；V7 源副本本机本轮未见（上次 md5 <code>3e558279…</code>）</td></tr>
+</table>
+
 <footer>
-  research 线 · <code>research/daily/2027-01-02.html</code> ｜ ⚠️ 推荐 = 待读线索，非结论；数字为作者自报、本线未复现 ｜ 生成：2027-01-02 06:xx CST（r730 · 06:00 时窗 · 早报）
+  research 线 · <code>research/daily/2027-01-02.html</code> ｜ ⚠️ 推荐 = 待读线索，非结论；数字为作者自报、本线未复现 ｜ 生成：2027-01-02 07:xx CST（r730 早报 + r731 · 07:00 时窗增量）
 </footer>
 </div>
 </body>

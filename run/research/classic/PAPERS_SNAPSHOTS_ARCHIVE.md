@@ -6685,3 +6685,59 @@
 
 ---
 
+## r731 体积滚动全文归档（2027-01-02）
+
+## 1740. Why there are complementary learning systems in the hippocampus and neocortex: Insights from the successes and failures of connectionist models of learning and memory（互补学习系统 CLS 理论：慢速新皮层交错学习 + 快速海马情景记忆 · 解释顺序学习为何灾难性干扰以及 replay 为何有效 · Psychological Review 1995）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Why there are complementary learning systems in the hippocampus and neocortex: Insights from the successes and failures of connectionist models of learning and memory |
+| 作者（前 3） | **James L. McClelland** · **Bruce L. McNaughton** · **Randall C. O'Reilly**（共 3 位；论文时 Carnegie Mellon University 等〔OpenAlex authorships；Bruce L. McNaughton / Randall C. O'Reilly 机构未列全〕；无明文邮箱） |
+| 年份 | **1995**（Psychological Review 102(3):419–457；DOI 10.1037/0033-295X.102.3.419；无 arXiv 预印本〔年代早于 arXiv〕） |
+| 会议 / 期刊 | **Psychological Review**（vol. **102**, issue **3**, pp. **419–457**；American Psychological Association；OpenAlex `article` W2047057213；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **7,051**（W2047057213；article；1995；查询日 **2027-01-02**）/ Crossref **4,299**（DOI `10.1037/0033-295x.102.3.419`；查询日 2027-01-02）/ Semantic Scholar **5,857**（DOI 查询 `200`；查询日 2027-01-02；禁跨源比较）— ≥500 ✔ |
+| arXiv / DOI | 无 arXiv ｜ DOI <https://doi.org/10.1037/0033-295x.102.3.419>（Crossref `200`；PDF 未取得〔付费墙，仅元数据核〕） |
+| 一句话贡献 | 提出**互补学习系统（Complementary Learning Systems, CLS）**理论：新皮层通过**交错/重放**做慢速学习以提取跨样例结构（generalization），海马通过稀疏、模式分离表征做快速**情景记忆**；用连接主义模型的成功与失败论证「单靠慢速权重学习做顺序学习会灾难性干扰」，以及「快速情景记忆 + 慢速交错学习」为何必须互补——replay / interleaved training 类持续学习的理论源头。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 理论源头）**：为 V7「任务内适应 / 跨任务积累 / 参数内化」提供分工框架（快 episodic 记忆/检索 vs 慢 parametric 权重）；解释 replay/interleaved 数据配比为何有效（A 轨 2612.51103 / 2612.51130 均直接引用 CLS）。**harness（辅）**：交错/重放与保留-学习权衡评测；**data（辅）**：replay/交错数据配比；**pretrain / designflow / zhulong（辅）**；vision / posttrain / SLM：无直接建议（显式「无」）。 |
+| 首次收录 | **2027-01-02**（r730） |
+| 核验状态 | 条目级查重 0（`10.1037/0033-295x.102.3.419` / `Complementary Learning Systems` 在 PAPERS.md、ARCHIVE 均 0 顶层条目）；OpenAlex `200`（W2047057213）；Crossref `200`（4,299）；Semantic Scholar DOI `200`（5,857）；无 arXiv（1995 年）；PDF 未取得（付费墙）。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：CLS（快/慢学习系统互补；replay/interleaved 理论依据；OA 7,051 / CR 4,299 / S2 5,857）→ serves **§09 / harness / data / designflow / pretrain / zhulong**；未发信：无中文版 + 1995 旧论文，不猜邮箱。 |
+
+---
+## 1741. Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem（灾难性干扰命名论文：分布式连接网络顺序学习新事实会覆盖旧知识 · Psychology of Learning and Motivation 1989）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem |
+| 作者（前 3） | **Michael E. McCloskey** · **Neal J. Cohen**（共 2 位；论文时机构 OpenAlex authorships 仅列 `School of Arts and Sciences`〔未指明校名，不补猜〕；无明文邮箱） |
+| 年份 | **1989**（Psychology of Learning and Motivation vol.24, pp.109–165；DOI 10.1016/S0079-7421(08)60536-8；无 arXiv） |
+| 会议 / 期刊 | **The Psychology of Learning and Motivation**（Vol. **24**, pp. **109–165**；Academic Press；OpenAlex `book-chapter` W1682403713；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **6,817**（W1682403713；book-chapter；1989；查询日 **2027-01-02**）/ Crossref **2,691**（DOI `10.1016/s0079-7421(08)60536-8`；查询日 2027-01-02）/ Semantic Scholar **5,802**（DOI 查询 `200`；查询日 2027-01-02；禁跨源比较）— ≥500 ✔ |
+| arXiv / DOI | 无 arXiv ｜ DOI <https://doi.org/10.1016/s0079-7421(08)60536-8>（Crossref `200`；PDF 未取得〔付费墙，仅元数据核〕） |
+| 一句话贡献 | 提出并命名**灾难性干扰（catastrophic interference）**：分布式连接主义网络在**顺序学习**新任务/新事实时会覆盖旧知识（文以乘法表等新/旧事实学习为例，旧知识表现急剧下降）；给出最初的机制解释，为持续学习问题定名与定义失败模式。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 问题命名与负向起点）**：V7「错误经验传播 / 参数内化不能直接用在线轨迹」的根问题——无 replay / 无约束的顺序更新会覆盖旧能力；**harness（辅）**：保留率 / 遗忘率指标；**data（辅）**：replay/交错数据；**pretrain / designflow / zhulong（辅）**；vision / posttrain / SLM：无直接建议（显式「无」）。 |
+| 首次收录 | **2027-01-02**（r730） |
+| 核验状态 | 条目级查重 0（`10.1016/s0079-7421(08)60536-8` / `Catastrophic Interference` 在 PAPERS.md、ARCHIVE 均 0 顶层条目）；OpenAlex `200`（W1682403713）；Crossref `200`（2,691）；Semantic Scholar DOI `200`（5,802）；无 arXiv；PDF 未取得（付费墙）。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：灾难性干扰（CL 问题定义；OA 6,817 / CR 2,691 / S2 5,802）→ serves **§09 / harness / data / designflow / pretrain / zhulong**；未发信：无中文版 + 1989 旧论文，不猜邮箱。 |
+
+---
+## 1742. LayoutLMv2: Multi-modal Pre-training for Visually-Rich Document Understanding（LayoutLMv2 · 两流多模态 Transformer 联合建模文本+布局+图像 · 空间感知自注意力 + 3 项预训练任务 · FUNSD 0.7895→0.8420 / DocVQA 0.7295→0.8672 · ACL 2021）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | LayoutLMv2: Multi-modal Pre-training for Visually-rich Document Understanding |
+| 作者（前 3） | **Yang Xu**（共同一作） · **Yiheng Xu**（共同一作） · **Tengchao Lv**（共同一作；共 **12** 位：+ Lei Cui · Furu Wei · Guoxin Wang · Yijuan Lu · Dinei Florencio · Cha Zhang · Wanxiang Che · Min Zhang · Lidong Zhou；论文时 Harbin Institute of Technology / Microsoft Research Asia / Microsoft Azure AI / Soochow University〔PDF 第 1 页〕；明文邮箱 `{yxu,car}@ir.hit.edu.cn`、`{v-yixu,v-telv,lecu,fuwei,lidongz}@microsoft.com`、`{guow,yijlu,dinei,chazhang}@microsoft.com`、`minzhang@suda.edu.cn`（仅记录，不用于发信）） |
+| 年份 | **2020**（arXiv:2012.14740v4，published **2020-12-29**T13:01:52Z / v4 updated **2022-01-10**T04:08:10Z，primary cs.CL；comment 无；PDF v4 **13 页**） |
+| 会议 / 期刊 | **ACL 2021**（Proceedings of the 59th Annual Meeting of the ACL，Long Papers pp. **2579–2591**，DOI **10.18653/v1/2021.acl-long.201**；OpenAlex `conference-paper` W3176851559；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **1,043**（W3176851559；conference-paper；2021；查询日 **2027-01-02**）/ Crossref **404**（DOI `10.18653/v1/2021.acl-long.201`；查询日 2027-01-02）/ Semantic Scholar **831**（DOI 查询 `200`；查询日 2027-01-02；禁跨源比较）— ≥500 ✔ |
+| arXiv / DOI | <https://arxiv.org/abs/2012.14740v4>（`200`，37,036 B；PDF v4 `200`，**982,675 B / 13 页 / 7,731 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.18653/v1/2021.acl-long.201> ｜ 代码 <https://aka.ms/layoutlmv2> |
+| 一句话贡献 | 据摘要/PDF（§1–§4、Table 1–5 已核）：提出 **LayoutLMv2**——**两流多模态 Transformer** 端到端联合建模**文本、布局与图像**；加入**空间感知 self-attention**，并新增 **text-image alignment** 与 **text-image matching** 预训练任务（连同 masked visual-language modeling）；作者自报全面超 LayoutLM：**FUNSD 0.7895→0.8420、CORD 0.9493→0.9601、SROIE 0.9524→0.9781、Kleister-NDA 0.8340→0.8520、RVL-CDIP 0.9443→0.9564、DocVQA 0.7295→0.8672**。 |
+| 与我们工作的关系 | **§07 领域多模态感知（主 · 结构化版面+文本+图像联合感知先例）**：给「结构化优先 / 视觉补位」一个直接对照——把**布局/坐标**当一等输入（不是只喂像素），与 A 轨 2612.49797「结构化先验（空间群）> 原始模态」互补；**vision（主）** 多模态预训练基线；**data（辅）** 文档/版面图文对；**harness（辅）** FUNSD/CORD/SROIE/DocVQA 评测卡；**designflow（辅）** 图/表/版面 → 结构化字段；**pretrain（辅）** 多任务预训练目标；**zhulong（辅）** 分辨率/序列成本口径；posttrain / SLM：无直接建议（显式「无」）。 |
+| 首次收录 | **2027-01-02**（r730） |
+| 核验状态 | 条目级查重 0（`2012.14740` / `LayoutLMv2: Multi-modal Pre-training for Visually-rich Document Understanding` 在 PAPERS.md、ARCHIVE 均 0 顶层条目；注：`LayoutLMv3` 于 #356 已收，属不同论文）；arXiv API `200` + atom（published 2020-12-29T13:01:52Z / v4 updated 2022-01-10T04:08:10Z / cs.CL / 12 作者 / comment 无）；abs `200`（37,036 B）；PDF v4 `200`（982,675 B / 13 页 / 7,731 词）；OpenAlex `200`（1,043；W3176851559）；Crossref `200`（404）；S2 DOI `200`（831）。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：LayoutLMv2（文本+布局+图像联合两流 Transformer；FUNSD 0.8420 / CORD 0.9601 / SROIE 0.9781 / DocVQA 0.8672；ACL 2021；OA 1,043）→ serves **§07 / vision / data / harness / designflow / pretrain / zhulong**；未发信：xianlun 无中文版（`/abs` 与 `v1`–`v5` 全 404）。 |
+
+---

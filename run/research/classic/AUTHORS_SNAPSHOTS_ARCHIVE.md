@@ -4361,3 +4361,527 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 价值点：**小模型架构 / 模型压缩 / 端侧部署** → serves **SLM / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+## r731 体积滚动归档（2027-01-02）· 早期作者条目全文（40 条，#1961–#2000）
+
+### 1961. Khalid Ashraf（待跟踪（只建档）· SqueezeNet）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Khalid Ashraf（`语言=英文(判据=南亚/穆斯林姓名族属难判 + 美国 UC Berkeley 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 DeepScale & UC Berkeley〔PDF v4 首页〕；现况未核 |
+| 代表论文 | SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size（**#1150** 四作；ICLR 2017，arXiv:1602.07360v4） |
+| 邮箱 | PDF 首页明文 2016 旧邮箱 `kashraf@eecs.berkeley.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**小模型/高效推理** → serves **SLM / vision**；未发信：无 xianlun 中文版； |
+
+### 1962. Ishaan Gulrajani（待跟踪（只建档）· Improved Training of Wasserstein GANs）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ishaan Gulrajani（`语言=英文(判据=印度姓名族属 + 加拿大 Mila 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Montreal Institute for Learning Algorithms (Mila)〔PDF 首页〕；现况未核 |
+| 代表论文 | Improved Training of Wasserstein GANs（**#1151** 一作；NeurIPS 30 (2017)，arXiv:1704.00028v3） |
+| 邮箱 | PDF 首页明文 2017 旧邮箱 `igul222@gmail.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**生成模型训练稳定 / 梯度惩罚** → serves **vision / pretrain / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1963. Faruk Ahmed（待跟踪（只建档）· Improved Training of Wasserstein GANs）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Faruk Ahmed（`语言=英文(判据=孟加拉/南亚姓名族属 + 加拿大 Mila 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Montreal Institute for Learning Algorithms (Mila)〔PDF 首页〕；现况未核 |
+| 代表论文 | Improved Training of Wasserstein GANs（**#1151** 二作；NeurIPS 30 (2017)，arXiv:1704.00028v3） |
+| 邮箱 | PDF 首页明文 2017 旧邮箱 `faruk.ahmed@umontreal.ca`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**生成模型 / 训练稳定** → serves **vision / pretrain / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1964. Martin Arjovsky（待跟踪（只建档）· Improved Training of Wasserstein GANs）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Martin Arjovsky（`语言=英文(判据=西语姓名族属 + 美国 NYU Courant 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Courant Institute of Mathematical Sciences, New York University〔PDF 首页〕；现况未核 |
+| 代表论文 | Improved Training of Wasserstein GANs（**#1151** 三作；NeurIPS 30 (2017)，arXiv:1704.00028v3） |
+| 邮箱 | PDF 首页明文 2017 旧邮箱 `ma4371@nyu.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**最优传输 / WGAN 理论** → serves **vision / pretrain / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1965. Vincent Dumoulin（待跟踪（只建档）· Improved Training of Wasserstein GANs）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Vincent Dumoulin（`语言=法文称谓问候+英文正文(判据=法语姓名族属 + 加拿大 Université de Montréal/Mila 法语区机构；未发信)`） |
+| 机构 | 论文时 Montreal Institute for Learning Algorithms (Mila) / Université de Montréal〔PDF 首页〕；现况未核 |
+| 代表论文 | Improved Training of Wasserstein GANs（**#1151** 四作；NeurIPS 30 (2017)，arXiv:1704.00028v3）· **FiLM: Visual Reasoning with a General Conditioning Layer**（**#1287** 四作；AAAI 2018，arXiv:1709.07871v2） |
+| 邮箱 | PDF 首页明文 2017 旧邮箱 `vincent.dumoulin@umontreal.ca`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**生成模型 / 表征学习** → serves **vision / pretrain**；未发信：无 xianlun 中文版； |
+
+### 1966. Romal Thoppilan（待跟踪（只建档）· LaMDA）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Romal Thoppilan（`语言=英文(判据=印度姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google〔PDF 首页〕；现况未核 |
+| 代表论文 | LaMDA: Language Models for Dialog Applications（**#1152** 一作；arXiv:2201.08239v3，2022） |
+| 邮箱 | PDF 首页未见邮箱明文 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**对话大模型 / 预训练+微调** → serves **pretrain / posttrain / harness / data**；未发信：无 xianlun 中文版； |
+
+### 1967. Daniel De Freitas（待跟踪（只建档）· LaMDA）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Daniel De Freitas（`语言=英文(判据=葡语姓名族属 + 美国 Google 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Google〔PDF 首页〕；现况未核 |
+| 代表论文 | LaMDA: Language Models for Dialog Applications（**#1152** 二作；arXiv:2201.08239v3，2022） |
+| 邮箱 | PDF 首页未见邮箱明文 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**对话大模型 / 预训练+微调** → serves **pretrain / posttrain / harness / data**；未发信：无 xianlun 中文版； |
+
+### 1968. Jamie Hall（待跟踪（只建档）· LaMDA）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jamie Hall（`语言=英文(判据=英语姓名族属 + 美国 Google 机构；未发信)`） |
+| 机构 | 论文时 Google〔PDF 首页〕；现况未核 |
+| 代表论文 | LaMDA: Language Models for Dialog Applications（**#1152** 三作；arXiv:2201.08239v3，2022） |
+| 邮箱 | PDF 首页未见邮箱明文 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**对话大模型 / 预训练+微调** → serves **pretrain / posttrain / harness / data**；未发信：无 xianlun 中文版； |
+
+### 1969. Apoorv Kulshreshtha（待跟踪（只建档）· LaMDA）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Apoorv Kulshreshtha（`语言=英文(判据=印度姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google〔PDF 首页〕；现况未核 |
+| 代表论文 | LaMDA: Language Models for Dialog Applications（**#1152** 五作；arXiv:2201.08239v3，2022） |
+| 邮箱 | PDF 首页未见邮箱明文 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**对话大模型 / 预训练+微调** → serves **pretrain / posttrain / harness / data**；未发信：无 xianlun 中文版； |
+
+### 1970. Heng-Tze Cheng（待跟踪（只建档）· LaMDA）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Heng-Tze Cheng（`语言=中文(判据=华人姓名族属〔Wade-Giles/Taiwan 拼写〕 + 美国 Google 机构；姓名族属优先；未发信)`） |
+| 机构 | 论文时 Google〔PDF 首页〕；现况未核 |
+| 代表论文 | LaMDA: Language Models for Dialog Applications（**#1152** 六作；arXiv:2201.08239v3，2022）· **Wide & Deep Learning for Recommender Systems**（**#1186** 一作/通讯；DLRS 2016，arXiv:1606.07792v1） |
+| 邮箱 | PDF 首页未见邮箱明文 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**对话大模型 / 预训练+微调** → serves **pretrain / posttrain / harness / data**；未发信：无 xianlun 中文版； |
+
+### 1971. Hao Li（待跟踪（只建档）· Pruning Filters for Efficient ConvNets）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Hao Li（`语言=中文(判据=拼音姓名族属 + 美国 University of Maryland 机构；姓名族属优先；未发信)`） |
+| 机构 | 论文时 University of Maryland〔PDF 首页〕；现况未核 |
+| 代表论文 | Pruning Filters for Efficient ConvNets（**#1153** 一作；ICLR 2017，arXiv:1608.08710v3） |
+| 邮箱 | PDF 首页明文 2016 旧邮箱 `haoli@cs.umd.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**结构化剪枝 / 高效 CNN** → serves **SLM / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1972. Asim Kadav（待跟踪（只建档）· Pruning Filters for Efficient ConvNets）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Asim Kadav（`语言=英文(判据=南亚姓名族属 + 美国 NEC Labs America 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 NEC Labs America〔PDF 首页〕；现况未核 |
+| 代表论文 | Pruning Filters for Efficient ConvNets（**#1153** 二作；ICLR 2017，arXiv:1608.08710v3） |
+| 邮箱 | PDF 首页明文 2016 旧邮箱 `asim@nec-labs.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**结构化剪枝 / 高效 CNN** → serves **SLM / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1973. Igor Durdanovic（待跟踪（只建档）· Pruning Filters for Efficient ConvNets）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Igor Durdanovic（`语言=英文(判据=东欧/塞尔维亚姓名族属 + 美国 NEC Labs America 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 NEC Labs America〔PDF 首页〕；现况未核 |
+| 代表论文 | Pruning Filters for Efficient ConvNets（**#1153** 三作；ICLR 2017，arXiv:1608.08710v3） |
+| 邮箱 | PDF 首页明文 2016 旧邮箱 `igord@nec-labs.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**结构化剪枝 / 高效 CNN** → serves **SLM / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1974. Hanan Samet（待跟踪（只建档）· Pruning Filters for Efficient ConvNets）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Hanan Samet（`语言=英文(判据=希伯来/以色列姓名族属 + 美国 University of Maryland 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 University of Maryland〔PDF 首页〕；现况未核 |
+| 代表论文 | Pruning Filters for Efficient ConvNets（**#1153** 四作；ICLR 2017，arXiv:1608.08710v3） |
+| 邮箱 | PDF 首页明文 2016 旧邮箱 `hjs@cs.umd.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**结构化剪枝 / 高效 CNN** → serves **SLM / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1975. Hans Peter Graf（待跟踪（只建档）· Pruning Filters for Efficient ConvNets）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Hans Peter Graf（`语言=英文(判据=德语姓名族属 + 美国 NEC Labs America 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 NEC Labs America〔PDF 首页〕；现况未核 |
+| 代表论文 | Pruning Filters for Efficient ConvNets（**#1153** 五作；ICLR 2017，arXiv:1608.08710v3） |
+| 邮箱 | PDF 首页明文 2016 旧邮箱 `hpg@nec-labs.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**结构化剪枝 / 高效 CNN** → serves **SLM / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1976. Guillaume Wenzek（待跟踪（只建档）· CCNet）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Guillaume Wenzek（`语言=英文(判据=法语姓名族属 + 美国 Facebook AI 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Facebook AI〔PDF 首页〕；现况未核 |
+| 代表论文 | CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data（**#1154** 一作；LREC 2020，arXiv:1911.00359v2） · Unsupervised Cross-lingual Representation Learning at Scale（**#1194** 五作；ACL 2020，arXiv:1911.02116v2） |
+| 邮箱 | PDF 首页明文 2019 旧邮箱 `guw@fb.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**网页语料清洗 / 多语言数据** → serves **data / pretrain / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1977. Marie-Anne Lachaux（待跟踪（只建档）· CCNet）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Marie-Anne Lachaux（`语言=英文(判据=法语姓名族属 + 美国 Facebook AI 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Facebook AI〔PDF 首页〕；现况未核 |
+| 代表论文 | CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data（**#1154** 二作；LREC 2020，arXiv:1911.00359v2） |
+| 邮箱 | PDF 首页明文 2019 旧邮箱 `malachaux@fb.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**网页语料清洗 / 多语言数据** → serves **data / pretrain / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1978. Alexis Conneau（待跟踪（只建档）· CCNet）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Alexis Conneau（`语言=英文(判据=法语姓名族属 + 美国 Facebook AI 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Facebook AI〔PDF 首页〕；现况未核 |
+| 代表论文 | CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data（**#1154** 三作；LREC 2020，arXiv:1911.00359v2） · Unsupervised Cross-lingual Representation Learning at Scale（**#1194** 一作；ACL 2020，arXiv:1911.02116v2） |
+| 邮箱 | PDF 首页明文 2019 旧邮箱 `aconneau@fb.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**跨语言预训练 / 网页语料** → serves **data / pretrain / harness / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1979. Vishrav Chaudhary（待跟踪（只建档）· CCNet）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Vishrav Chaudhary（`语言=英文(判据=印度姓名族属 + 美国 Facebook AI 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Facebook AI〔PDF 首页〕；现况未核 |
+| 代表论文 | CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data（**#1154** 四作；LREC 2020，arXiv:1911.00359v2） · Unsupervised Cross-lingual Representation Learning at Scale（**#1194** 四作；ACL 2020，arXiv:1911.02116v2） | · Language Is Not All You Need: Aligning Perception with Language Models（**#1307** 十五作；NeurIPS 2023，arXiv:2302.14045v2） |
+| 邮箱 | PDF 首页明文 2019 旧邮箱 `vishrav@fb.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**多语言语料 / 数据清洗** → serves **data / pretrain / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1980. Francisco Guzmán（待跟踪（只建档）· CCNet）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Francisco Guzmán（`语言=英文(判据=西语姓名族属 + 美国 Facebook AI 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Facebook AI〔PDF 首页〕；现况未核 |
+| 代表论文 | CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data（**#1154** 五作；LREC 2020，arXiv:1911.00359v2） · Unsupervised Cross-lingual Representation Learning at Scale（**#1194** 六作；ACL 2020，arXiv:1911.02116v2） |
+| 邮箱 | PDF 首页明文 2019 旧邮箱 `fguzman@fb.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**多语言语料 / 数据清洗** → serves **data / pretrain / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1981. Matthew D. Zeiler（待跟踪（只建档）· Visualizing and Understanding Convolutional Networks）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Matthew D. Zeiler（`语言=英文(判据=英文姓名族属 + 美国 New York University 机构；未发信)`） |
+| 机构 | 论文时 Courant Institute of Mathematical Sciences, New York University〔PDF 首页〕；现况未核 |
+| 代表论文 | Visualizing and Understanding Convolutional Networks（**#1155** 一作；ECCV 2014，arXiv:1311.2901v3） |
+| 邮箱 | PDF 首页明文 2013 旧邮箱 `zeiler@cs.nyu.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**卷积特征可视化 / 模型诊断 / 迁移表征** → serves **vision / pretrain / zhulong / harness / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1982. François Chollet（待跟踪（只建档）· Xception）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | François Chollet（`语言=英文(判据=法语姓名族属 + 美国 Google 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Google, Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Xception: Deep Learning with Depthwise Separable Convolutions（**#1156** 唯一作者；CVPR 2017，arXiv:1610.02357v3） | · **On the Measure of Intelligence（#1242，唯一作者；arXiv:1911.01547v2；2019；Google, Inc.）**
+| 邮箱 | PDF 首页明文 2017 旧邮箱 `fchollet@google.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜；未核到可核验主页外链） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**深度可分离卷积 / 参数高效骨干 / 线性残差** → serves **vision / SLM / zhulong / harness / pretrain / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1983. Aleksander Madry（待跟踪（只建档）· Towards Deep Learning Models Resistant to Adversarial Attacks）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Aleksander Madry（`语言=英文(判据=波兰语姓名族属 + 美国 MIT 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Massachusetts Institute of Technology〔PDF 首页〕；现况未核 |
+| 代表论文 | Towards Deep Learning Models Resistant to Adversarial Attacks（**#1157** 一作；ICLR 2018，arXiv:1706.06083v4） |
+| 邮箱 | PDF 首页明文 2017 旧邮箱 `madry@mit.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**对抗训练 / PGD / 鲁棒优化** → serves **posttrain / harness / zhulong / vision / pretrain / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1984. Aleksandar Makelov（待跟踪（只建档）· Towards Deep Learning Models Resistant to Adversarial Attacks）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Aleksandar Makelov（`语言=英文(判据=巴尔干姓名族属 + 美国 MIT 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Massachusetts Institute of Technology〔PDF 首页〕；现况未核 |
+| 代表论文 | Towards Deep Learning Models Resistant to Adversarial Attacks（**#1157** 二作；ICLR 2018，arXiv:1706.06083v4） |
+| 邮箱 | PDF 首页明文 2017 旧邮箱 `amakelov@mit.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**对抗训练 / 鲁棒优化** → serves **posttrain / harness / zhulong / vision**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1985. Dimitris Tsipras（待跟踪（只建档）· Towards Deep Learning Models Resistant to Adversarial Attacks）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Dimitris Tsipras（`语言=英文(判据=希腊姓名族属 + 美国 MIT 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Massachusetts Institute of Technology〔PDF 首页〕；现况未核 |
+| 代表论文 | Towards Deep Learning Models Resistant to Adversarial Attacks（**#1157** 四作；ICLR 2018，arXiv:1706.06083v4） |
+| 邮箱 | PDF 首页明文 2017 旧邮箱 `tsipras@mit.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**对抗鲁棒性 / 评测协议** → serves **posttrain / harness / zhulong / vision**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1986. Adrian Vladu（待跟踪（只建档）· Towards Deep Learning Models Resistant to Adversarial Attacks）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Adrian Vladu（`语言=英文(判据=罗马尼亚姓名族属 + 美国 MIT 机构；判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Massachusetts Institute of Technology〔PDF 首页〕；现况未核 |
+| 代表论文 | Towards Deep Learning Models Resistant to Adversarial Attacks（**#1157** 五作；ICLR 2018，arXiv:1706.06083v4） |
+| 邮箱 | PDF 首页明文 2017 旧邮箱 `avladu@mit.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**对抗训练 / 鲁棒优化** → serves **posttrain / harness / zhulong / vision**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1987. Zalán Borsos（待跟踪（只建档）· AudioLM: A Language Modeling Approach to Audio Generation（**#1158** 一作；MusicLM **#1159** 三作；arXiv:2209.03143v2 / arXiv:2301.11325v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zalán Borsos（`语言=英文(判据=匈牙利姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | AudioLM: A Language Modeling Approach to Audio Generation（**#1158** 一作；MusicLM **#1159** 三作；arXiv:2209.03143v2 / arXiv:2301.11325v1） |
+| 邮箱 | PDF 未见作者邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：音频 tokenization / 分层语言模型生成 → serves **pretrain / vision / data / harness / zhulong / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1988. Raphaël Marinier（待跟踪（只建档）· AudioLM: A Language Modeling Approach to Audio Generation（**#1158** 二作；arXiv:2209.03143v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Raphaël Marinier（`语言=法语称谓问候+英文正文(判据=法语姓名族属；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | AudioLM: A Language Modeling Approach to Audio Generation（**#1158** 二作；arXiv:2209.03143v2） |
+| 邮箱 | PDF 未见作者邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：音频生成 / 分层 token 建模 → serves **pretrain / vision / data / harness / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1989. Damien Vincent（待跟踪（只建档）· AudioLM: A Language Modeling Approach to Audio Generation（**#1158** 三作；arXiv:2209.03143v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Damien Vincent（`语言=法语称谓问候+英文正文(判据=法语姓名族属；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | AudioLM: A Language Modeling Approach to Audio Generation（**#1158** 三作；arXiv:2209.03143v2） |
+| 邮箱 | PDF 未见作者邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：音频生成 / 分层 token 建模 → serves **pretrain / vision / data / harness / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1990. Eugene Kharitonov（待跟踪（只建档）· AudioLM: A Language Modeling Approach to Audio Generation（**#1158** 四作；arXiv:2209.03143v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Eugene Kharitonov（`语言=俄语称谓问候+英文正文(判据=俄语姓名族属；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | AudioLM: A Language Modeling Approach to Audio Generation（**#1158** 四作；arXiv:2209.03143v2） |
+| 邮箱 | PDF 未见作者邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：音频表示学习 / 语音与生成建模 → serves **pretrain / vision / data / harness / zhulong / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1991. Olivier Pietquin（待跟踪（只建档）· AudioLM: A Language Modeling Approach to Audio Generation（**#1158** 五作；arXiv:2209.03143v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Olivier Pietquin（`语言=法语称谓问候+英文正文(判据=法语姓名族属；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | AudioLM: A Language Modeling Approach to Audio Generation（**#1158** 五作；arXiv:2209.03143v2） |
+| 邮箱 | PDF 未见作者邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：音频生成 / 交互式语音 → serves **pretrain / vision / data / harness / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1992. Andrea Agostinelli（待跟踪（只建档）· MusicLM: Generating Music From Text（**#1159** 共同一作；arXiv:2301.11325v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Andrea Agostinelli（`语言=意大利语称谓问候+英文正文(判据=意大利语姓名族属；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | MusicLM: Generating Music From Text（**#1159** 共同一作；arXiv:2301.11325v1） |
+| 邮箱 | PDF 未见作者邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：文本到音乐 / 条件生成 → serves **vision / pretrain / data / harness / zhulong / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1993. Timo I. Denk（待跟踪（只建档）· MusicLM: Generating Music From Text（**#1159** 共同一作；arXiv:2301.11325v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Timo I. Denk（`语言=德语称谓问候+英文正文(判据=德语姓名族属；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | MusicLM: Generating Music From Text（**#1159** 共同一作；arXiv:2301.11325v1） |
+| 邮箱 | PDF 未见作者邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：文本到音乐 / 条件生成 → serves **vision / pretrain / data / harness / zhulong / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1994. Jesse Engel（待跟踪（只建档）· MusicLM: Generating Music From Text（**#1159** 四作；arXiv:2301.11325v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jesse Engel（`语言=英文(判据=英语姓名族属 + 美国 Google 机构；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | MusicLM: Generating Music From Text（**#1159** 四作；arXiv:2301.11325v1） |
+| 邮箱 | PDF 未见作者邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：音乐生成 / 音频表示 → serves **vision / pretrain / data / harness / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1995. Mauro Verzetti（待跟踪（只建档）· MusicLM: Generating Music From Text（**#1159** 五作；arXiv:2301.11325v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Mauro Verzetti（`语言=意大利语称谓问候+英文正文(判据=意大利语姓名族属；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | MusicLM: Generating Music From Text（**#1159** 五作；arXiv:2301.11325v1） |
+| 邮箱 | PDF 未见作者邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：音乐生成 / 音频建模 → serves **vision / pretrain / data / harness / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1996. Alexander Wei（待跟踪（只建档）· Jailbroken: How Does LLM Safety Training Fail?（**#1160** 一作；NeurIPS 2023，arXiv:2307.02483v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Alexander Wei（`语言=英文(判据=英文名 Alexander + 姓氏 Wei 华人族属，判据冲突 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 University of California, Berkeley〔PDF 首页〕；现况未核 |
+| 代表论文 | Jailbroken: How Does LLM Safety Training Fail?（**#1160** 一作；NeurIPS 2023，arXiv:2307.02483v1） |
+| 邮箱 | PDF 首页明文 2023 旧邮箱 `awei@berkeley.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：安全训练失效模式 / 越狱评测 → serves **posttrain / harness / zhulong / pretrain / data / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1997. Nika Haghtalab（待跟踪（只建档）· Jailbroken: How Does LLM Safety Training Fail?（**#1160** 二作；NeurIPS 2023，arXiv:2307.02483v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Nika Haghtalab（`语言=英文(判据=伊朗姓名族属 + 美国 UC Berkeley 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 University of California, Berkeley〔PDF 首页〕；现况未核 |
+| 代表论文 | Jailbroken: How Does LLM Safety Training Fail?（**#1160** 二作；NeurIPS 2023，arXiv:2307.02483v1） |
+| 邮箱 | PDF 首页明文 2023 旧邮箱 `nika@berkeley.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：学习理论 / 安全评测与失效分析 → serves **posttrain / harness / zhulong / pretrain / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1998. Anmol Gulati（待跟踪（只建档）· Conformer: Convolution-augmented Transformer for Speech Recognition（**#1161** 一作；Interspeech 2020，arXiv:2005.08100v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Anmol Gulati（`语言=英文(判据=印度姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Conformer: Convolution-augmented Transformer for Speech Recognition（**#1161** 一作；Interspeech 2020，arXiv:2005.08100v1） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `anmolgulati@google.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：卷积+自注意力混合语音编码器 / ASR 评测 → serves **pretrain / vision / harness / zhulong / data / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 1999. James Qin（待跟踪（只建档）· Conformer: Convolution-augmented Transformer for Speech Recognition（**#1161** 二作；Interspeech 2020，arXiv:2005.08100v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | James Qin（`语言=中文(判据=拼音姓名族属 + 美国 Google 机构；🚫 未因论文英文/邮箱域名判英文；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Conformer: Convolution-augmented Transformer for Speech Recognition（**#1161** 二作；Interspeech 2020，arXiv:2005.08100v1） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `jamesqin@google.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：混合序列编码器 / 语音预训练与评测 → serves **pretrain / vision / harness / zhulong / data / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2000. Chung-Cheng Chiu（待跟踪（只建档）· Conformer: Convolution-augmented Transformer for Speech Recognition（**#1161** 三作；Interspeech 2020，arXiv:2005.08100v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Chung-Cheng Chiu（`语言=中文(判据=华人/拼音姓名族属 + 美国 Google 机构；🚫 未因论文英文/邮箱域名判英文；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Conformer: Convolution-augmented Transformer for Speech Recognition（**#1161** 三作；Interspeech 2020，arXiv:2005.08100v1） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `chungchengc@google.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：端到端 ASR / 流式解码与序列建模 → serves **pretrain / vision / harness / zhulong / data / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+---
