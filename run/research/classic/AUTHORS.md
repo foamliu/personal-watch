@@ -176,7 +176,7 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
-> **当前计数（2027-01-02 00:xx · r724 · 00:00 时窗）**：作者 **5190** 人（编号最大 **5190**，本轮 **+10**）：`#1722 Visual Programming` → 新 0（既有 **Tanmay Gupta #3996 / Aniruddha Kembhavi #4006** 增补 #1722 代表作）；`#1723 ViperGPT` → 新 **#5181 Sachit Menon / #5182 Carl Vondrick**（2；论文时 Columbia University〔PDF v1 首页〕；只建档；既有 **Dídac Surís #5130** 增补 #1723 代表作）；`#1724 CODA-Prompt` → 新 **#5183 James Seale Smith / #5184 Leonid Karlinsky / #5185 Vyshnavi Gutta / #5186 Paola Cascante-Bonilla / #5187 Donghyun Kim / #5188 Assaf Arbelle / #5189 Rogerio Feris / #5190 Zsolt Kira**（8；论文时 Georgia Institute of Technology / MIT-IBM Watson AI Lab / Rice University / IBM Research〔PDF v2 首页〕；只建档；既有 **Rameswar Panda #5022** 增补 #1724 代表作）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
+> **当前计数（2027-01-02 01:xx · r725 · 01:00 时窗）**：作者 **5200** 人（编号最大 **5200**，本轮 **+10**）：`#1725 FigureQA` → 新 **#5191 Vincent Michalski / #5192 Adam Atkinson / #5193 Ákos Kádár**（3；论文时 Université de Montréal, MILA / Microsoft Research Montréal / Tilburg University〔PDF v2 首页〕；只建档；既有 **Samira Ebrahimi Kahou #1952 / Adam Trischler #1442 / Yoshua Bengio #110** 增补 #1725 代表作）；`#1726 SelfCheckGPT` → 新 **#5194 Potsawee Manakul / #5195 Adian Liusie / #5196 Mark J. F. Gales**（3；论文时 University of Cambridge〔PDF v3 首页〕；只建档）；`#1727 K-Adapter` → 新 **#5197 Ruize Wang / #5198 Zhongyu Wei / #5199 Jianshu Ji / #5200 Guihong Cao**（4；论文时 Fudan University / Microsoft〔PDF v5 首页〕；只建档；既有 **Duyu Tang #1891 / Nan Duan #1893 / Xuanjing Huang #3174 / Daxin Jiang #1902 / Ming Zhou #1903** 增补 #1727 代表作）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
 > 📦 r712 计数快照 + 早期作者条目全文（35 条，#1806–#1840）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r717 体积滚动归档」；原文不改。
 > 📦 r711 计数快照 + 早期作者条目全文（35 条，#1771–#1805）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r712 体积滚动归档」；原文不改。
 > 📦 r710 计数快照 + 早期作者条目全文（35 条，#1736–#1770）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r711 体积滚动归档」；原文不改。
@@ -22458,524 +22458,7 @@
 | 备注 | **机器学习 / 文本挖掘 / 信息检索 / NAS** → serves **pretrain / zhulong / designflow / harness / data / vision / posttrain**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
 
 
-### 1841. Nicolas Heess（待跟踪（只建档）· DPG #1128 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Nicolas Heess（`语言=德文称谓问候+英文正文(判据=德文姓名族属 + 英国 Google DeepMind；未发信)`） |
-| 机构 | 论文时 DeepMind Technologies, London, UK〔PDF 首页〕；现况未核 |
-| 代表论文 | Deterministic Policy Gradient Algorithms（**#1128** 三作；ICML 2014 / PMLR 32(1):387–395） |
-| 邮箱 | PDF 首页仅分组明文 `*@deepmind.com`（2014 旧邮箱，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**深度 RL / 连续控制 / 确定性策略优化** → serves **posttrain / zhulong / pretrain / vision / harness / data / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1842. Thomas Degris（待跟踪（只建档）· DPG #1128 四作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Thomas Degris（`语言=法文称谓问候+英文正文(判据=法文姓名族属 + 英国 DeepMind / 法国 INRIA 背景；未发信)`） |
-| 机构 | 论文时 DeepMind Technologies, London, UK〔PDF 首页；OpenAlex 另记 Flowers team / ENSTA ParisTech 已标〕；现况未核 |
-| 代表论文 | Deterministic Policy Gradient Algorithms（**#1128** 四作；ICML 2014 / PMLR 32(1):387–395） |
-| 邮箱 | PDF 首页未见个人明文邮箱（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**off-policy actor-critic / 策略梯度 / 强化学习** → serves **posttrain / zhulong / pretrain / harness / data / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1843. Martin Riedmiller（待跟踪（只建档）· DPG #1128 六作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Martin Riedmiller（`语言=德文称谓问候+英文正文(判据=德文姓名族属 + 英国 DeepMind；未发信)`） |
-| 机构 | 论文时 DeepMind Technologies, London, UK〔PDF 首页〕；现况未核 |
-| 代表论文 | Deterministic Policy Gradient Algorithms（**#1128** 六作；ICML 2014 / PMLR 32(1):387–395） · **AlphaDev（#1292 二十八作；Nature 618(7964):257–263，2023）** |
-| 邮箱 | PDF 首页未见个人明文邮箱（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**RL / 连续控制 / actor-critic** → serves **posttrain / zhulong / pretrain / harness / data / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1844. Edouard Grave（待跟踪（只建档）· Bag of Tricks #1129 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Edouard Grave（`语言=法文称谓问候+英文正文(判据=法文姓名族属 + 美国 Facebook AI Research；未发信)`） |
-| 机构 | 论文时 Facebook AI Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Bag of Tricks for Efficient Text Classification（**#1129** 二作；EACL 2017 pp.427–431，DOI `10.18653/v1/E17-2068`，arXiv:1607.01759v1） · Unsupervised Cross-lingual Representation Learning at Scale（**#1194** 七作；ACL 2020，arXiv:1911.02116v2） · Unsupervised Dense Information Retrieval with Contrastive Learning（Contriever；**#1283** 七作；TMLR 08/2022，arXiv:2112.09118v4） · **Atlas: Few-shot Learning with Retrieval Augmented Language Models**（**#1294** 末位；arXiv:2208.03299v3，2022，Meta AI） |
-| 邮箱 | PDF 首页明文 2017 旧邮箱 `egrave@fb.com`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**文本分类 / fastText / 词表示与大规模训练** → serves **data / pretrain / harness / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1845. Anirban Dasgupta（待跟踪（只建档）· Feature Hashing #1130 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Anirban Dasgupta（`语言=英文(判据=印度姓名族属 + 美国 Yahoo! Research；英文兜底；未发信)`） |
-| 机构 | 论文时 Yahoo! Research, Santa Clara, CA〔PDF 首页〕；现况未核 |
-| 代表论文 | Feature Hashing for Large Scale Multitask Learning（**#1130** 二作；ICML 2009 pp.1113–1120，DOI `10.1145/1553374.1553516`，arXiv:0902.2206v5） |
-| 邮箱 | PDF 首页明文 2009 旧邮箱 `anirban@yahoo-inc.com`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**特征哈希 / 集中不等式 / 多任务学习** → serves **data / pretrain / harness / zhulong / posttrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1846. Josh Attenberg（待跟踪（只建档）· Feature Hashing #1130 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Josh Attenberg（`语言=英文(判据=英语姓名族属 + 美国 Yahoo! Research；未发信)`） |
-| 机构 | 论文时 Yahoo! Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Feature Hashing for Large Scale Multitask Learning（**#1130** 三作；ICML 2009 pp.1113–1120，DOI `10.1145/1553374.1553516`，arXiv:0902.2206v5） |
-| 邮箱 | PDF 首页明文 2009 旧邮箱 `josh@cis.poly.edu`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**特征哈希 / 大规模学习 / 多任务** → serves **data / pretrain / harness / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1847. John Langford（待跟踪（只建档）· Feature Hashing #1130 四作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | John Langford（`语言=英文(判据=英语姓名族属 + 美国 Yahoo! Research；未发信)`） |
-| 机构 | 论文时 Yahoo! Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Feature Hashing for Large Scale Multitask Learning（**#1130** 四作；ICML 2009 pp.1113–1120，DOI `10.1145/1553374.1553516`，arXiv:0902.2206v5） |
-| 邮箱 | PDF 首页明文 2009 旧邮箱 `jl@hunch.net`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**在线学习 / 特征哈希 / 多任务与 Vowpal Wabbit** → serves **data / pretrain / harness / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1848. Sadhika Malladi（待跟踪（只建档）· MeZO #1131 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Sadhika Malladi（`语言=英文(判据=印度姓名族属 + 美国 Princeton 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Princeton University〔PDF 首页〕；现况未核 |
-| 代表论文 | Fine-Tuning Language Models with Just Forward Passes（MeZO）（**#1131** 一作；NeurIPS 36:53038–53075，2023，arXiv:2305.17333v3） |
-| 邮箱 | PDF 首页明文 2024 旧邮箱 `smalladi@princeton.edu`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**零阶/内存高效微调、LLM 优化** → serves **posttrain / pretrain / zhulong / harness / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1849. Tianyu Gao（待跟踪（只建档）· MeZO #1131 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Tianyu Gao（`语言=中文(判据=拼音姓名族属 + 美国 Princeton 机构；未发信)`） |
-| 机构 | 论文时 Princeton University〔PDF 首页〕；现况未核 |
-| 代表论文 | Fine-Tuning Language Models with Just Forward Passes（MeZO）（**#1131** 二作；NeurIPS 36:53038–53075，2023，arXiv:2305.17333v3） · **Making Pre-trained Language Models Better Few-shot Learners（LM-BFF）**（**#1632** 一作；ACL 2021，arXiv:2012.15723v2） |
-| 邮箱 | PDF 首页明文 2024 旧邮箱 `tianyug@princeton.edu`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**内存高效微调、零阶优化、LLM 训练** → serves **posttrain / pretrain / zhulong / harness / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1850. Eshaan Nichani（待跟踪（只建档）· MeZO #1131 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Eshaan Nichani（`语言=英文(判据=印度姓名族属 + 美国 Princeton 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Princeton University〔PDF 首页〕；现况未核 |
-| 代表论文 | Fine-Tuning Language Models with Just Forward Passes（MeZO）（**#1131** 三作；NeurIPS 36:53038–53075，2023，arXiv:2305.17333v3） |
-| 邮箱 | PDF 首页明文 2024 旧邮箱 `eshnich@princeton.edu`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**零阶优化理论、内存高效微调** → serves **posttrain / pretrain / zhulong / harness / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1851. Alex Damian（待跟踪（只建档）· MeZO #1131 四作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Alex Damian（`语言=英文(判据=英语姓名族属 + 美国 Princeton 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Princeton University〔PDF 首页〕；现况未核 |
-| 代表论文 | Fine-Tuning Language Models with Just Forward Passes（MeZO）（**#1131** 四作；NeurIPS 36:53038–53075，2023，arXiv:2305.17333v3） |
-| 邮箱 | PDF 首页明文 2024 旧邮箱 `ad27@princeton.edu`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**优化理论、零阶微调** → serves **posttrain / pretrain / zhulong / harness / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1852. Jason D. Lee（待跟踪（只建档）· MeZO #1131 五作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Jason D. Lee（`语言=한국어(判据=韩文姓氏 Lee + 美国 Princeton 机构；未发信)`） |
-| 机构 | 论文时 Princeton University〔PDF 首页〕；现况未核 |
-| 代表论文 | Fine-Tuning Language Models with Just Forward Passes（MeZO）（**#1131** 五作；NeurIPS 36:53038–53075，2023，arXiv:2305.17333v3） |
-| 邮箱 | PDF 首页明文 2024 旧邮箱 `jasonlee@princeton.edu`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**统计学习理论、非凸优化、零阶微调** → serves **posttrain / pretrain / zhulong / harness / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1853. Sanjeev Arora（待跟踪（只建档）· MeZO #1131 末位）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Sanjeev Arora（`语言=英文(判据=印度姓名族属 + 美国 Princeton 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Princeton University〔PDF 首页〕；现况未核 |
-| 代表论文 | Fine-Tuning Language Models with Just Forward Passes（MeZO）（**#1131** 末位；NeurIPS 36:53038–53075，2023，arXiv:2305.17333v3） |
-| 邮箱 | PDF 首页明文 2024 旧邮箱 `arora@princeton.edu`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**理论机器学习、优化、零阶微调理论** → serves **posttrain / pretrain / zhulong / harness / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1854. Marco Cuturi（待跟踪（只建档）· Sinkhorn Distances #1132 独作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Marco Cuturi（`语言=意大利文称谓问候+英文正文(判据=意大利姓名族属 + 日本京都大学机构；未发信)`） |
-| 机构 | 论文时 Graduate School of Informatics, Kyoto University〔PDF 末页〕；现况未核 |
-| 代表论文 | Sinkhorn Distances: Lightspeed Computation of Optimal Transportation Distances（**#1132** 独作；NeurIPS 26:2292–2300，2013，arXiv:1306.0895v1） |
-| 邮箱 | PDF 末页明文 2013 旧邮箱 `mcuturi@i.kyoto-u.ac.jp`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**最优传输 / 熵正则 / Sinkhorn-Knopp / 分布对齐** → serves **vision / pretrain / data / harness / zhulong / posttrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1855. Mahmoud Assran（待跟踪（只建档）· I-JEPA #1133 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Mahmoud Assran（`语言=英文(判据=阿拉伯姓名族属 + 加拿大/美国 Meta FAIR / McGill 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Meta AI (FAIR) / McGill University / Mila〔PDF 首页〕；现况未核 |
-| 代表论文 | Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture（I-JEPA）（**#1133** 一作；CVPR 2023 pp.15619–15629，arXiv:2301.08243v3） |
-| 邮箱 | PDF 首页明文 2023 旧邮箱 `massran@meta.com`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**表征空间自监督 / JEPA / 视觉预训练** → serves **vision / pretrain / data / harness / zhulong / posttrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1856. Quentin Duval（待跟踪（只建档）· I-JEPA #1133 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Quentin Duval（`语言=法文称谓问候+英文正文(判据=法语姓名族属 + 加拿大/美国 Meta FAIR / Mila 机构；未发信)`） |
-| 机构 | 论文时 Meta AI (FAIR) / Mila〔PDF 首页〕；现况未核 |
-| 代表论文 | Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture（I-JEPA）（**#1133** 二作；CVPR 2023 pp.15619–15629，arXiv:2301.08243v3） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**自监督视觉表征学习 / 预训练** → serves **vision / pretrain / data / harness / zhulong / posttrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1857. Michael Rabbat（待跟踪（只建档）· I-JEPA #1133 六作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Michael Rabbat（`语言=英文(判据=英语姓名族属 + 加拿大 McGill / Mila 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 McGill University / Mila〔PDF 首页〕；现况未核 |
-| 代表论文 | Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture（I-JEPA）（**#1133** 六作；CVPR 2023 pp.15619–15629，arXiv:2301.08243v3） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**分布式优化 / 自监督学习 / 预训练** → serves **vision / pretrain / data / harness / zhulong / posttrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1858. Nicolas Ballas（待跟踪（只建档）· I-JEPA #1133 末位）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Nicolas Ballas（`语言=英文(判据=判据不足 + 加拿大/美国 Meta FAIR 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Meta AI (FAIR)〔PDF 首页〕；现况未核 |
-| 代表论文 | Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture（I-JEPA）（**#1133** 末位；CVPR 2023 pp.15619–15629，arXiv:2301.08243v3）· FitNets: Hints for Thin Deep Nets（**#1148** 二作；ICLR 2015，arXiv:1412.6550v4） |
-| 邮箱 | PDF 首页未见邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**表征空间自监督 / JEPA / 视觉预训练** → serves **vision / pretrain / data / harness / zhulong / posttrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1859. Tom Kwiatkowski（待跟踪（只建档）· Natural Questions #1134 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Tom Kwiatkowski（`语言=英文(判据=英文姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 一作；TACL 7:453–466，2019，DOI `10.1162/tacl_a_00276`） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**开放域 QA 基准 / 5-way 多标注评测** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1860. Jennimaria Palomaki（待跟踪（只建档）· Natural Questions #1134 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Jennimaria Palomaki（`语言=英文(判据=姓名族属不明确 + 美国 Google 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 二作；TACL 7:453–466，2019） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**开放域 QA 基准 / 标注质量** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1861. Olivia Redfield（待跟踪（只建档）· Natural Questions #1134 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Olivia Redfield（`语言=英文(判据=英文姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 三作；TACL 7:453–466，2019） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**开放域 QA 基准 / 数据标注** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1862. Michael Collins（待跟踪（只建档）· Natural Questions #1134 四作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Michael Collins（`语言=英文(判据=英文姓名族属 + 美国 Google / Columbia 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research（PDF 脚注同时署名 Columbia University，work done at Google）〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 四作；TACL 7:453–466，2019） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**QA 基准 / 统计 NLP 与标注设计** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1863. Ankur Parikh（待跟踪（只建档）· Natural Questions #1134 五作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Ankur Parikh（`语言=英文(判据=印度姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 五作；TACL 7:453–466，2019） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**开放域 QA / 模型基线评测** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1864. Chris Alberti（待跟踪（只建档）· Natural Questions #1134 六作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Chris Alberti（`语言=英文(判据=英文/欧陆姓氏 + 美国 Google 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 六作；TACL 7:453–466，2019） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**开放域 QA / 复现模型基线** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1865. Danielle Epstein（待跟踪（只建档）· Natural Questions #1134 七作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Danielle Epstein（`语言=英文(判据=英文姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 七作；TACL 7:453–466，2019） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**开放域 QA / 数据标注与质量** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1866. Illia Polosukhin（待跟踪（只建档）· Natural Questions #1134 八作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Illia Polosukhin（`语言=英文(判据=乌克兰/斯拉夫姓名族属 + 美国 Google 机构；判据不明确 ⇒ 英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 八作；TACL 7:453–466，2019） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**QA 数据 / Transformer 工程** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1867. Kenton Lee（待跟踪（只建档）· Natural Questions #1134 十作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Kenton Lee（`语言=英文(判据=英文姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 十作；TACL 7:453–466，2019）· Pix2Struct: Screenshot Parsing as Pretraining for Visual Language Understanding（**#1341** 共同一作；ICML 2023 pp.18893–18912，arXiv:2210.03347v2） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**开放域 QA / 端到端模型** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1868. Kristina Toutanova（待跟踪（只建档）· Natural Questions #1134 十一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Kristina Toutanova（`语言=英文(判据=斯拉夫姓名族属 + 美国 Google 机构；判据不明确 ⇒ 英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 十一作；TACL 7:453–466，2019）· Pix2Struct: Screenshot Parsing as Pretraining for Visual Language Understanding（**#1341** 共作；ICML 2023 pp.18893–18912，arXiv:2210.03347v2） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**QA 基准 / 句法与语义表示** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1869. Llion Jones（待跟踪（只建档）· Natural Questions #1134 十二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Llion Jones（`语言=英文(判据=威尔士/英语姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 十二作；TACL 7:453–466，2019） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**开放域 QA 基准 / 模型实现** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1870. Matthew Kelcey（待跟踪（只建档）· Natural Questions #1134 十三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Matthew Kelcey（`语言=英文(判据=英文姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 十三作；TACL 7:453–466，2019） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**QA 数据管线 / 基准评测** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1871. Andrew M. Dai（待跟踪（只建档）· Natural Questions #1134 十五作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Andrew M. Dai（`语言=中文(判据=华人拼音姓氏 Dai + 美国 Google 机构；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 十五作；TACL 7:453–466，2019） · Generating Sentences from a Continuous Space（**#1592** 第4作；CoNLL 2016，arXiv:1511.06349v4） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**开放域 QA 基准 / 数据与模型** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1872. Jakob Uszkoreit（待跟踪（只建档）· Natural Questions #1134 十六作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Jakob Uszkoreit（`语言=德文称谓问候+英文正文(判据=德文姓名族属 + 美国 Google 机构；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 十六作；TACL 7:453–466，2019） · **Self-Attention with Relative Position Representations（#1284 二作；NAACL 2018，arXiv:1803.02155v2；论文时 Google Brain）** · **Universal Transformers（#1363，四作；ICLR 2019，arXiv:1807.03819v3）** |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**QA 基准 / Transformer 相关** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1873. Slav Petrov（待跟踪（只建档）· Natural Questions #1134 末位）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Slav Petrov（`语言=英文(判据=斯拉夫姓名族属 + 美国 Google 机构；判据不明确 ⇒ 英文兜底；未发信)`） |
-| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Natural Questions: A Benchmark for Question Answering Research（**#1134** 末位；TACL 7:453–466，2019） |
-| 邮箱 | PDF 首页仅项目邮箱 `natural-questions@google.com`（不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**开放域 QA / 句法语义与评测** → serves **harness / data / posttrain / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1874. Tao Yu（待跟踪（只建档）· Spider #1135 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Tao Yu（`语言=中文(判据=拼音姓名族属 + 美国 Yale 机构；未发信)`） |
-| 机构 | 论文时 Department of Computer Science, Yale University〔PDF 首页〕；现况未核 |
-| 代表论文 | Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task（**#1135** 一作；EMNLP 2018 / arXiv:1809.08887v5） · **DS-1000: A Natural and Reliable Benchmark for Data Science Code Generation（**#1624** 十作/通讯；ICML 2023，arXiv:2211.11501v1）** |
-| 邮箱 | PDF 首页明文 2018 旧邮箱 `tao.yu@yale.edu`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**跨域 Text-to-SQL / 语义解析 / 可执行结构化查询** → serves **harness / data / designflow / posttrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-### 1875. Rui Zhang（待跟踪（只建档）· Spider #1135 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Rui Zhang（`语言=中文(判据=拼音姓名族属 + 美国 Yale 机构；未发信)`） |
-| 机构 | 论文时 Department of Computer Science, Yale University〔PDF 首页〕；现况未核 |
-| 代表论文 | Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task（**#1135** 二作；EMNLP 2018 / arXiv:1809.08887v5） |
-| 邮箱 | PDF 首页明文 2018 旧邮箱 `r.zhang@yale.edu`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**跨域 Text-to-SQL / 语义解析** → serves **harness / data / designflow / posttrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1876. Kai Yang（待跟踪（只建档）· Spider #1135 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Kai Yang（`语言=中文(判据=拼音姓名族属 + 美国 Yale 机构；未发信)`） |
-| 机构 | 论文时 Department of Computer Science, Yale University〔PDF 首页〕；现况未核 |
-| 代表论文 | Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task（**#1135** 三作；EMNLP 2018 / arXiv:1809.08887v5） |
-| 邮箱 | PDF 首页明文 2018 旧邮箱 `k.yang@yale.edu`（仅记录，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**跨域 Text-to-SQL / 语义解析** → serves **harness / data / designflow / posttrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1877. Dongxu Wang（待跟踪（只建档）· Spider #1135 五作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Dongxu Wang（`语言=中文(判据=拼音姓名族属 + 美国 Yale 机构；未发信)`） |
-| 机构 | 论文时 Department of Computer Science, Yale University〔PDF 首页〕；现况未核 |
-| 代表论文 | Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task（**#1135** 五作；EMNLP 2018 / arXiv:1809.08887v5） |
-| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**跨域 Text-to-SQL / 数据标注** → serves **harness / data / designflow / posttrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1878. Zifan Li（待跟踪（只建档）· Spider #1135 六作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Zifan Li（`语言=中文(判据=拼音姓名族属 + 美国 Yale 机构；未发信)`） |
-| 机构 | 论文时 Department of Computer Science, Yale University〔PDF 首页〕；现况未核 |
-| 代表论文 | Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task（**#1135** 六作；EMNLP 2018 / arXiv:1809.08887v5） |
-| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**Text-to-SQL 数据标注 / 评测** → serves **harness / data / designflow / posttrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1879. James Ma（待跟踪（只建档）· Spider #1135 七作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | James Ma（`语言=中文(判据=华人姓氏 Ma + 美国 Yale 机构；未发信)`） |
-| 机构 | 论文时 Department of Computer Science, Yale University〔PDF 首页〕；现况未核 |
-| 代表论文 | Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task（**#1135** 七作；EMNLP 2018 / arXiv:1809.08887v5） |
-| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**Text-to-SQL 数据标注 / 基准** → serves **harness / data / designflow / posttrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
-
-### 1880. Irene Li（待跟踪（只建档）· Spider #1135 八作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Irene Li（`语言=中文(判据=拼音姓名族属 + 美国 Yale 机构；未发信)`） |
-| 机构 | 论文时 Department of Computer Science, Yale University〔PDF 首页〕；现况未核 |
-| 代表论文 | Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task（**#1135** 八作；EMNLP 2018 / arXiv:1809.08887v5） |
-| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**Text-to-SQL 数据标注 / 语义解析** → serves **harness / data / designflow / posttrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+> 📦 r724 计数快照 + 早期作者条目全文（40 条，#1841–#1880）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r725 体积滚动归档」；原文不改。
 
 ### 1881. Qingning Yao（待跟踪（只建档）· Spider #1135 九作）
 
@@ -67736,5 +67219,155 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5191. Vincent Michalski（待跟踪（只建档）· FigureQA #1725 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Vincent Michalski（`语言=英文兜底(判据=波兰语姓名族属（规则无专条）+ 加拿大 Université de Montréal / MILA 机构；未发信`） |
+| 机构 | 论文时 Université de Montréal, MILA（PDF v2 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **FigureQA: An Annotated Figure Dataset for Visual Reasoning**（**#1725** 共同一作；ICLR 2018 Workshop，arXiv:1710.07300v2） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5192. Adam Atkinson（待跟踪（只建档）· FigureQA #1725 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Adam Atkinson（`语言=英文(判据=英语姓名族属 + 加拿大 Microsoft Research Montréal 机构；未发信`） |
+| 机构 | 论文时 Microsoft Research Montréal（PDF v2 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **FigureQA: An Annotated Figure Dataset for Visual Reasoning**（**#1725** 三作；ICLR 2018 Workshop，arXiv:1710.07300v2） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5193. Ákos Kádár（待跟踪（只建档）· FigureQA #1725 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ákos Kádár（`语言=英文兜底(判据=匈牙利语姓名族属（规则无专条）+ 荷兰 Tilburg University 机构；未发信`） |
+| 机构 | 论文时 Tilburg University（PDF v2 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **FigureQA: An Annotated Figure Dataset for Visual Reasoning**（**#1725** 四作；ICLR 2018 Workshop，arXiv:1710.07300v2） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5194. Potsawee Manakul（待跟踪（只建档）· SelfCheckGPT #1726 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Potsawee Manakul（`语言=英文兜底(判据=泰语姓名族属（规则无专条）+ 英国 University of Cambridge 机构；未发信`） |
+| 机构 | 论文时 ALTA Institute, Department of Engineering, University of Cambridge（PDF v3 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models**（**#1726** 一作；EMNLP 2023，arXiv:2303.08896v3） |
+| 邮箱 | PDF 明文邮箱 `pm574@cam.ac.uk`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5195. Adian Liusie（待跟踪（只建档）· SelfCheckGPT #1726 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Adian Liusie（`语言=英文兜底(判据=英语姓名族属 + 英国 University of Cambridge 机构；未发信`） |
+| 机构 | 论文时 ALTA Institute, Department of Engineering, University of Cambridge（PDF v3 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models**（**#1726** 二作；EMNLP 2023，arXiv:2303.08896v3） |
+| 邮箱 | PDF 明文邮箱 `al826@cam.ac.uk`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5196. Mark J. F. Gales（待跟踪（只建档）· SelfCheckGPT #1726 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Mark J. F. Gales（`语言=英文(判据=英语姓名族属 + 英国 University of Cambridge 机构；未发信`） |
+| 机构 | 论文时 ALTA Institute, Department of Engineering, University of Cambridge（PDF v3 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models**（**#1726** 末位；EMNLP 2023，arXiv:2303.08896v3） |
+| 邮箱 | PDF 明文邮箱 `mjfg@eng.cam.ac.uk`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5197. Ruize Wang（待跟踪（只建档）· K-Adapter #1727 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ruize Wang（`语言=中文(判据=华人姓名族属 + 复旦大学机构；未发信)`） |
+| 机构 | 论文时 Fudan University（兼 Microsoft 实习；PDF v5 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **K-Adapter: Infusing Knowledge into Pre-Trained Models with Adapters**（**#1727** 一作；Findings of ACL 2021，arXiv:2002.01808v5） |
+| 邮箱 | PDF 明文邮箱 `rzwang18@fudan.edu.cn`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档；语言=中文（判据=华人姓名族属 + 复旦大学机构）。 |
+
+---
+
+### 5198. Zhongyu Wei（待跟踪（只建档）· K-Adapter #1727 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zhongyu Wei（`语言=中文(判据=华人姓名族属 + 复旦大学机构；未发信)`） |
+| 机构 | 论文时 Fudan University（PDF v5 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **K-Adapter: Infusing Knowledge into Pre-Trained Models with Adapters**（**#1727** 四作；Findings of ACL 2021，arXiv:2002.01808v5） |
+| 邮箱 | PDF 明文邮箱 `zywei@fudan.edu.cn`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档；语言=中文（判据=华人姓名族属 + 复旦大学机构）。 |
+
+---
+
+### 5199. Jianshu Ji（待跟踪（只建档）· K-Adapter #1727 六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jianshu Ji（`语言=中文(判据=华人姓名族属 + Microsoft 机构；未发信)`） |
+| 机构 | 论文时 Microsoft, Redmond WA, USA（PDF v5 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **K-Adapter: Infusing Knowledge into Pre-Trained Models with Adapters**（**#1727** 六作；Findings of ACL 2021，arXiv:2002.01808v5） |
+| 邮箱 | PDF 明文邮箱 `jianshuj@microsoft.com`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档；语言=中文（判据=华人姓名族属 + Microsoft 机构）。 |
+
+---
+
+### 5200. Guihong Cao（待跟踪（只建档）· K-Adapter #1727 七作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Guihong Cao（`语言=中文(判据=华人姓名族属 + Microsoft 机构；未发信)`） |
+| 机构 | 论文时 Microsoft, Redmond WA, USA（PDF v5 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **K-Adapter: Infusing Knowledge into Pre-Trained Models with Adapters**（**#1727** 七作；Findings of ACL 2021，arXiv:2002.01808v5） |
+| 邮箱 | PDF 明文邮箱 `gucao@microsoft.com`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档；语言=中文（判据=华人姓名族属 + Microsoft 机构）。 |
 
 ---
