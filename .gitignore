@@ -1,27 +1,73 @@
-# Screenshots must NOT be committed (user rule 2026-10-24).
-# news-line screenshots/evidence images are large (~65MB / 255 files) and keep growing.
-# Keep them locally only; describe evidence in text (path + timestamp + key numbers).
-# To force-add a specific image: git add -f <path>
+# ============================================================================
+# personal-watch 仓库 .gitignore（2027-01-01 迁移 · 用户令：只留核心内容）
+#   ✔ 留：任务书 WATCH_*_TASK.md · 记忆 MEMORY_*.md · loop 脚本 *.sh ·
+#         skills/ · 日报 · 台账 · drafts · replies · SPEC · 索引 ……
+#   ✘ 不留：图片 / 音视频 / 中间产物 / 原始抓取 JSON / __pycache__
+#   原则：可再生的、体量大的、非人读的 一律不入库
+# ============================================================================
 
-# Toutiao publish/verify screenshots
-run/news/toutiao/**/*.png
-run/news/toutiao/**/*.jpg
-run/news/toutiao/**/*.jpeg
-run/news/toutiao/shots/
+# ── 图片（screenshots / 视频帧）──
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+*.bmp
 
-# Fanqie evidence screenshots
-run/news/fanqie/evidence/
-run/news/fanqie/**/*.png
-run/news/fanqie/**/*.jpg
+# ── 音视频 ──
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.flac
+*.m4a
 
-# Any other news images
+# ── 大文件 / 归档 / 模型 ──
+*.zip
+*.tar
+*.gz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.pdf
+*.docx
+*.pptx
+*.xlsx
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+*.gguf
+
+# ── node / python 构建产物 ──
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── 中间产物：research 原始抓取（47MB）+ 视频工程中间物（3.5GB）──
+run/research/raw/
+run/research/video/projects/*/out/
+run/research/video/projects/*/web/node_modules/
+run/research/video/out/*.mp4
+
+# ── 中间产物：news 的截图 / 证据 ──
 run/news/**/shots/
 run/news/**/evidence/
+run/news/fanqie/evidence/
 
-# Catch-all: all bitmaps under personal-watch/run
-run/**/*.png
-run/**/*.jpg
-run/**/*.jpeg
-run/**/*.webp
-# node_modules: 未入库（迁移 2027-01-01；原 baize 仓库曾误入库 2484 个）
-node_modules/
+# ── 编辑器 / 临时 ──
+*.swp
+*.swo
+*.orig
+*.rej
+*.tmp
+.nfs*
+Thumbs.db
+desktop.ini
