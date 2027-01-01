@@ -176,7 +176,7 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
-> **当前计数（2027-01-01 23:xx · r723 · 23:00 时窗）**：作者 **5180** 人（编号最大 **5180**，本轮 **+7**）：`#1719 Task-Free Continual Learning` → 新 **#5174 Klaas Kelchtermans**（1，共同一作；论文时 KU Leuven〔PDF v3 首页〕；只建档）；`#1720 Lifelong Learning with Dynamically Expandable Networks` → 新 **#5175 Jaehong Yoon / #5176 Eunho Yang / #5177 Jeongtae Lee**（3；论文时 KAIST / UNIST / AITrics〔PDF v11 首页〕；只建档）；`#1721 An Empirical Study of Example Forgetting during Deep Neural Network Learning` → 新 **#5178 Mariya Toneva / #5179 Alessandro Sordoni / #5180 Remi Tachet des Combes**（3；论文时 CMU / Microsoft Research Montreal / MILA〔PDF v3 首页〕；只建档）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
+> **当前计数（2027-01-02 00:xx · r724 · 00:00 时窗）**：作者 **5190** 人（编号最大 **5190**，本轮 **+10**）：`#1722 Visual Programming` → 新 0（既有 **Tanmay Gupta #3996 / Aniruddha Kembhavi #4006** 增补 #1722 代表作）；`#1723 ViperGPT` → 新 **#5181 Sachit Menon / #5182 Carl Vondrick**（2；论文时 Columbia University〔PDF v1 首页〕；只建档；既有 **Dídac Surís #5130** 增补 #1723 代表作）；`#1724 CODA-Prompt` → 新 **#5183 James Seale Smith / #5184 Leonid Karlinsky / #5185 Vyshnavi Gutta / #5186 Paola Cascante-Bonilla / #5187 Donghyun Kim / #5188 Assaf Arbelle / #5189 Rogerio Feris / #5190 Zsolt Kira**（8；论文时 Georgia Institute of Technology / MIT-IBM Watson AI Lab / Rice University / IBM Research〔PDF v2 首页〕；只建档；既有 **Rameswar Panda #5022** 增补 #1724 代表作）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
 > 📦 r712 计数快照 + 早期作者条目全文（35 条，#1806–#1840）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r717 体积滚动归档」；原文不改。
 > 📦 r711 计数快照 + 早期作者条目全文（35 条，#1771–#1805）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r712 体积滚动归档」；原文不改。
 > 📦 r710 计数快照 + 早期作者条目全文（35 条，#1736–#1770）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r711 体积滚动归档」；原文不改。
@@ -50754,7 +50754,7 @@
 |:--|:--|
 | 姓名 | Tanmay Gupta（`语言=英文兜底(判据=姓名族属未明/非中日韩 + Allen Institute for AI (Ai2) / University of Washington 机构；未发信)`） |
 | 机构 | 论文时 Allen Institute for AI (Ai2) / University of Washington〔PDF v2 首页〕；现况未核 |
-| 代表论文 | Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models（**#1513** 第 35 作者；arXiv:2409.17146v2） |
+| 代表论文 | Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models（**#1513** 第 35 作者；arXiv:2409.17146v2） · **Visual Programming: Compositional visual reasoning without training**（**#1722** 一作；CVPR 2023，arXiv:2211.11559v1） |
 | 邮箱 | PDF v2 未列个人明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -50904,7 +50904,7 @@
 |:--|:--|
 | 姓名 | Aniruddha Kembhavi（`语言=英文兜底(判据=姓名族属未明/非中日韩 + Allen Institute for AI (Ai2) / University of Washington 机构；未发信)`） |
 | 机构 | 论文时 Allen Institute for AI (Ai2) / University of Washington〔PDF v2 首页〕；现况未核 |
-| 代表论文 | Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models（**#1513** 第 50 作者；arXiv:2409.17146v2） |
+| 代表论文 | Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models（**#1513** 第 50 作者；arXiv:2409.17146v2） · **Visual Programming: Compositional visual reasoning without training**（**#1722** 末位；CVPR 2023，arXiv:2211.11559v1） |
 | 邮箱 | PDF v2 未列个人明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -65255,7 +65255,7 @@
 |:--|:--|
 | 姓名 | Rameswar Panda（`语言=英文(判据=印度姓名族属 + MIT-IBM Watson AI Lab；英文兜底；未发信)`） |
 | 机构 | MIT-IBM Watson AI Lab（PDF v6 首页）；现况未核 |
-| 代表论文 | **Gated Linear Attention Transformers with Hardware-Efficient Training**（**#1683** 四作；ICML 2024，arXiv:2312.06635v6） |
+| 代表论文 | **Gated Linear Attention Transformers with Hardware-Efficient Training**（**#1683** 四作；ICML 2024，arXiv:2312.06635v6） · **CODA-Prompt: COntinual Decomposed Attention-based Prompting for Rehearsal-Free Continual Learning**（**#1724** 七作；CVPR 2023，arXiv:2211.13218v2） |
 | 邮箱 | 未找到个人明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -66827,7 +66827,7 @@
 |:--|:--|
 | 姓名 | Dídac Surís（`语言=加泰/西语(判据=姓名族属 + 西班牙 UPC 机构；英文兜底；未发信)`） |
 | 机构 | 论文时 **Telefónica Research** · **Universitat Politècnica de Catalunya**〔PDF v3 首页〕 |
-| 代表论文 | **Overcoming catastrophic forgetting with hard attention to the task**（**#1707** 二作；ICML 2018 / PMLR 80，arXiv:1801.01423v3） |
+| 代表论文 | **Overcoming catastrophic forgetting with hard attention to the task**（**#1707** 二作；ICML 2018 / PMLR 80，arXiv:1801.01423v3） · **ViperGPT: Visual Inference via Python Execution for Reasoning**（**#1723** 共同一作；ICCV 2023，arXiv:2303.08128v1） |
 | 邮箱 | PDF 未列个人邮箱（仅通讯邮箱在首页；仅记录） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -67586,5 +67586,155 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 新收 B 论文作者；价值点同 #1721；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5181. Sachit Menon（待跟踪（只建档）· ViperGPT #1723 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Sachit Menon（`语言=英文兜底(判据=印度姓名族属 + 美国 Columbia University 机构；未发信`） |
+| 机构 | 论文时 Columbia University（PDF v1 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **ViperGPT: Visual Inference via Python Execution for Reasoning**（**#1723** 共同一作；ICCV 2023，arXiv:2303.08128v1） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5182. Carl Vondrick（待跟踪（只建档）· ViperGPT #1723 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Carl Vondrick（`语言=英文(判据=英文姓名族属 + 美国 Columbia University 机构；未发信`） |
+| 机构 | 论文时 Columbia University（PDF v1 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **ViperGPT: Visual Inference via Python Execution for Reasoning**（**#1723** 末位；ICCV 2023，arXiv:2303.08128v1） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5183. James Seale Smith（待跟踪（只建档）· CODA-Prompt #1724 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | James Seale Smith（`语言=英文(判据=英文姓名族属 + 美国 Georgia Institute of Technology 机构；未发信`） |
+| 机构 | 论文时 Georgia Institute of Technology / MIT-IBM Watson AI Lab（PDF v2 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **CODA-Prompt: COntinual Decomposed Attention-based Prompting for Rehearsal-Free Continual Learning**（**#1724** 一作；CVPR 2023，arXiv:2211.13218v2） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5184. Leonid Karlinsky（待跟踪（只建档）· CODA-Prompt #1724 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Leonid Karlinsky（`语言=俄语称谓问候+英文正文(判据=俄语姓名族属 + 美国/以色列 IBM Research 机构；未发信`） |
+| 机构 | 论文时 MIT-IBM Watson AI Lab / IBM Research（PDF v2 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **CODA-Prompt: COntinual Decomposed Attention-based Prompting for Rehearsal-Free Continual Learning**（**#1724** 二作；CVPR 2023，arXiv:2211.13218v2） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5185. Vyshnavi Gutta（待跟踪（只建档）· CODA-Prompt #1724 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Vyshnavi Gutta（`语言=英文兜底(判据=印度姓名族属 + 美国 Georgia Institute of Technology 机构；未发信`） |
+| 机构 | 论文时 Georgia Institute of Technology（PDF v2 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **CODA-Prompt: COntinual Decomposed Attention-based Prompting for Rehearsal-Free Continual Learning**（**#1724** 三作；CVPR 2023，arXiv:2211.13218v2） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5186. Paola Cascante-Bonilla（待跟踪（只建档）· CODA-Prompt #1724 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Paola Cascante-Bonilla（`语言=西班牙语称谓问候+英文正文(判据=西班牙语姓名族属 + 美国 Rice University / MIT-IBM 机构；未发信`） |
+| 机构 | 论文时 MIT-IBM Watson AI Lab / Rice University（PDF v2 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **CODA-Prompt: COntinual Decomposed Attention-based Prompting for Rehearsal-Free Continual Learning**（**#1724** 四作；CVPR 2023，arXiv:2211.13218v2） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5187. Donghyun Kim（待跟踪（只建档）· CODA-Prompt #1724 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Donghyun Kim（`语言=한국어(判据=韩语姓名族属 + 美国 MIT-IBM Watson AI Lab 机构；未发信`） |
+| 机构 | 论文时 MIT-IBM Watson AI Lab / IBM Research（PDF v2 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **CODA-Prompt: COntinual Decomposed Attention-based Prompting for Rehearsal-Free Continual Learning**（**#1724** 五作；CVPR 2023，arXiv:2211.13218v2） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5188. Assaf Arbelle（待跟踪（只建档）· CODA-Prompt #1724 六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Assaf Arbelle（`语言=英文兜底(判据=希伯来语姓名族属（规则无专条）+ IBM Research 机构；未发信`） |
+| 机构 | 论文时 IBM Research（PDF v2 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **CODA-Prompt: COntinual Decomposed Attention-based Prompting for Rehearsal-Free Continual Learning**（**#1724** 六作；CVPR 2023，arXiv:2211.13218v2） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5189. Rogerio Feris（待跟踪（只建档）· CODA-Prompt #1724 八作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Rogerio Feris（`语言=英文兜底(判据=葡萄牙语姓名族属（规则无专条）+ 美国 IBM Research 机构；未发信`） |
+| 机构 | 论文时 MIT-IBM Watson AI Lab / IBM Research（PDF v2 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **CODA-Prompt: COntinual Decomposed Attention-based Prompting for Rehearsal-Free Continual Learning**（**#1724** 八作；CVPR 2023，arXiv:2211.13218v2） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5190. Zsolt Kira（待跟踪（只建档）· CODA-Prompt #1724 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zsolt Kira（`语言=英文兜底(判据=匈牙利语姓名族属（规则无专条）+ 美国 Georgia Institute of Technology 机构；未发信`） |
+| 机构 | 论文时 Georgia Institute of Technology（PDF v2 首页）〔PDF 首页〕；现况未核 |
+| 代表论文 | **CODA-Prompt: COntinual Decomposed Attention-based Prompting for Rehearsal-Free Continual Learning**（**#1724** 末位；CVPR 2023，arXiv:2211.13218v2） |
+| 邮箱 | PDF 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同对应论文；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
 
 ---

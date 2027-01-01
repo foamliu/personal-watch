@@ -2778,3 +2778,8 @@
 **r723 体积滚动归档（2027-01-01）**：移出 r722 计数快照原文（原文不改）：
 
 > **当前计数（2027-01-01 22:xx · r722 · 22:00 时窗）**：作者 **5173** 人（编号最大 **5173**，本轮 **+11**）：`#1716 Continual learning with hypernetworks` → 新 **#5163 Johannes von Oswald / #5164 Christian Henning / #5165 Benjamin F. Grewe / #5166 João Sacramento**（4；论文时 Institute of Neuroinformatics, University of Zurich and ETH Zurich〔PDF v4 首页〕；只建档）；`#1717 Variational Continual Learning` → 新 **#5167 Cuong V. Nguyen / #5168 Yingzhen Li / #5169 Thang D. Bui / #5170 Richard E. Turner**（4；论文时 University of Cambridge〔PDF v3 首页〕；只建档）；`#1718 Gradient Projection Memory for Continual Learning` → 新 **#5171 Gobinda Saha / #5172 Isha Garg / #5173 Kaushik Roy**（3；论文时 Purdue University〔PDF v1 首页〕；只建档）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v4` 全 404；DO_NOT_EMAIL 0 命中）。
+
+
+**r724 体积滚动归档（2027-01-02）**：移出 r723 计数快照原文（原文不改）：
+
+> **当前计数（2027-01-01 23:xx · r723 · 23:00 时窗）**：作者 **5180** 人（编号最大 **5180**，本轮 **+7**）：`#1719 Task-Free Continual Learning` → 新 **#5174 Klaas Kelchtermans**（1，共同一作；论文时 KU Leuven〔PDF v3 首页〕；只建档）；`#1720 Lifelong Learning with Dynamically Expandable Networks` → 新 **#5175 Jaehong Yoon / #5176 Eunho Yang / #5177 Jeongtae Lee**（3；论文时 KAIST / UNIST / AITrics〔PDF v11 首页〕；只建档）；`#1721 An Empirical Study of Example Forgetting during Deep Neural Network Learning` → 新 **#5178 Mariya Toneva / #5179 Alessandro Sordoni / #5180 Remi Tachet des Combes**（3；论文时 CMU / Microsoft Research Montreal / MILA〔PDF v3 首页〕；只建档）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。

@@ -6267,3 +6267,63 @@
 | 备注 | 价值点：GPM（正交梯度投影；CGS/RGS；每任务激活 SVD 存基；不存旧数据；BWT≈0；PMNIST 93.91%、CIFAR-100 72.48%、miniImageNet 60.41%；ICLR 2021 Oral；OA 617）→ serves **§09 / harness / data / posttrain / vision / zhulong**；语言（判据=姓名族属 + 机构）：Gobinda Saha / Isha Garg / Kaushik Roy 印度姓名族属（按规则无专条，默认英文）+ 美国 Purdue 机构；未发信：xianlun 无中文版（`/abs/2103.09762`、`v1`–`v4` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
 
 ---
+
+
+**r724 体积滚动全文归档（2027-01-02）**：移出 #1719–#1721 全文（原文不改）：
+
+## 1719. Task-Free Continual Learning（Task-Free CL · 取消任务边界/任务身份 · 把 MAS 改造成在线流式：何时更新重要性 / 用哪些数据 / 如何累积 · 硬样本 buffer · 肥皂剧人脸识别与机器人避障 · 在线准确率追平 i.i.d.、离线联合仅高 8% · CVPR 2019）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Task-Free Continual Learning |
+| 作者（前 3） | **Rahaf Aljundi**（共同一作）· **Klaas Kelchtermans**（共同一作）· **Tinne Tuytelaars**（共 **3** 位；论文时 **KU Leuven, ESAT-PSI, Belgium**〔PDF v3 首页〕；PDF 记邮箱格式 `firstname.lastname@esat.kuleuven.be`〔未逐人列出；仅记录；未发信〕；既有 **Rahaf Aljundi #3909 / Tinne Tuytelaars #3914** 增补 #1719 代表作；新增 **#5174 Klaas Kelchtermans**） |
+| 年份 | **2018**（arXiv:1812.03596v3，published **2018-12-10**T02:07:57Z / v3 updated **2019-08-19**T10:42:15Z，primary cs.CV；comment `Accepted as a conference paper in CVPR 2019. Rahaf Aljundi and Klaas Kelchtermans have contributed equally to this work`；PDF v3 **14 页**） |
+| 会议 / 期刊 | **CVPR 2019**（IEEE/CVF Conference on Computer Vision and Pattern Recognition；OpenAlex `conference-paper` W2904063889；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **611**（W2904063889；conference-paper；2019；查询日 **2027-01-01**） / Crossref arXiv DOI `404`（查询日 2027-01-01；题名查询 `200` 但最近匹配为无关论文，不采用；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/1812.03596v3>（`200`，42,264 B；PDF v3 `200`，**5,641,099 B / 14 页 / 9,240 词**〔>5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.1812.03596>（OpenAlex DOI；Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§1–§6、Fig. 1–6、Table 1 已核）：指出主流持续学习依赖「任务边界 + 任务身份已知」的**任务式顺序设定**，而真实应用是**数据流式、分布渐变、无独立任务**；提出 **Task-Free Continual Learning** 协议并基于 **Memory Aware Synapses（MAS）** 改成在线版本，回答三问：① 何时更新重要性权重；② 用哪些数据更新（**硬样本 buffer**）；③ 如何跨更新累积重要性（累积平均 vs 衰减平均）。两个应用实验（作者自报）：① **弱监督人脸识别**（The Big Bang Theory / Mad Men 剧集逐集流式）：BBT 6 集后准确率追平 i.i.d. 在线联合训练，**离线联合（多次遍历）仅高 8%**；Mad Men 上相对在线基线最多 **+100%**；② **机器人避障**（模拟走廊序列）：无动作归一化时持续学习比在线基线高 **15–20 个准确率点**，加动作归一化后除最后一条走廊外全面优于基线；总准确率 **80% vs 70%**（在线基线）。消融：硬样本 buffer 与累积平均均有增益。局限：作者自报、本线未复现；视觉/机器人小实验、非 LLM/EDA；仍依赖超参/启发式（buffer 与重要性更新时机）。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 无任务边界 / 何时巩固经验）**：直接对应 V7 §09「什么值得学 / 如何验证」的协议前提——真实 agent 工作流没有干净的任务边界，必须定义「何时结算/巩固经验」的触发规则（本文用重要性更新时机 + 硬样本 buffer 作先例）。<br>**harness（主 · 评测协议元数据）**：把「任务边界是否存在 / 是否需要 task oracle」做成评测卡必填字段（CL1/2/3 或 task-free），避免把有边界结果与无边界结果混比。<br>**data（主 · 记忆选择）**：硬样本 buffer 与「用哪些数据更新」的策略可作经验库采样/巩固数据选择的先例。<br>**posttrain（辅 · 顺序适配）**：无边界流式适配可作顺序 SFT 的更难设定对照；原文非 LLM。<br>**zhulong（辅 · 成本口径）**：在线更新重要性 + buffer 的算力/存储需计入成本表。<br>**vision（辅 · 流式视频人脸识别）**：剧集流式人脸识别协议可作视觉小实验。<br>**pretrain / SLM / designflow**：无直接建议（原文无对应实验，显式写「无」）。 |
+| 首次收录 | **2027-01-01**（r723） |
+| 核验状态 | 条目级查重 0（`1812.03596` / `Task-Free Continual Learning` 在 PAPERS.md、ARCHIVE 均 0 命中；⚠️ 注意 `1812.04571` 是另一篇脑肿瘤分割论文，未采用）；arXiv API `200` + atom（published 2018-12-10T02:07:57Z / v3 updated 2019-08-19T10:42:15Z / cs.CV / 3 作者 / comment CVPR 2019）；abs `200`（42,264 B）；OpenAlex `200`（611 / W2904063889 / conference-paper / 2019）；Crossref arXiv DOI `404`；Crossref 题名 `200`（最近匹配无关，不采用）；Semantic Scholar `429`；PDF v3 `200`（5,641,099 B / 14 页 / 9,240 词；`%PDF-` + `pdftotext` 核 task-free / online / hard buffer / MAS / 8% / 15 to 20% / 80% / 70%）；xianlun `/abs/1812.03596`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：Task-Free CL（去除任务边界与任务身份；MAS 在线化三问：何时更新/用哪些数据/如何累积；硬样本 buffer；BBT 追平 i.i.d.、离线联合仅高 8%；Mad Men 相对基线最高 +100%；走廊 15–20 点、总准确率 80 vs 70；CVPR 2019；OA 611）→ serves **§09 / harness / data / posttrain / zhulong / vision**；语言（判据=姓名族属 + 机构）：Rahaf Aljundi 阿拉伯姓名族属（英文兜底）+ 比利时 KU Leuven，Klaas Kelchtermans 荷兰语姓名族属 + 比利时 KU Leuven（荷兰文称谓问候+英文正文），Tinne Tuytelaars 荷兰语姓名族属（沿用 #3914）；未发信：xianlun 无中文版（`/abs/1812.03596`、`v1`–`v5` 404 已核）+ PDF 仅记集体邮箱格式 ⇒ 只建档。 |
+
+---
+
+## 1720. Lifelong Learning with Dynamically Expandable Networks（DEN · 按需扩容：选择性重训 + 动态加神经元 + 分裂/复制 + 时间戳防语义漂移 · MNIST-Variation 0.8131 超越 batch 上界 0.8047 · 仅用 STL 容量 18.0%/60.3%/11.9% · ICLR 2018）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Lifelong Learning with Dynamically Expandable Networks |
+| 作者（前 3） | **Jaehong Yoon** · **Eunho Yang** · **Jeongtae Lee**（共 **4** 位：+ **Sung Ju Hwang**；论文时 **KAIST**〔Daejeon, South Korea〕/ **UNIST**〔Ulsan, South Korea〕/ **AITrics**〔Seoul, South Korea〕〔PDF v11 首页〕；PDF 明文邮箱 `{jaehong.yoon,eunhoy,sjhwang82}@kaist.ac.kr` / `jtlee@unist.ac.kr`〔仅记录；未发信〕；既有 **Sung Ju Hwang #2229** 增补 #1720 代表作；新增 **#5175 Jaehong Yoon / #5176 Eunho Yang / #5177 Jeongtae Lee**） |
+| 年份 | **2017**（arXiv:1708.01547v11，published **2017-08-04**T15:14:31Z / v11 updated **2018-06-11**T09:03:44Z，primary cs.LG；comment `11 pages, 6 figures`；PDF v11 **11 页**） |
+| 会议 / 期刊 | **ICLR 2018**（International Conference on Learning Representations；PDF 页眉 `Published as a conference paper at ICLR 2018`；OpenAlex `preprint` W2744654301；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **1,587**（W2744654301；preprint；2017；查询日 **2027-01-01**） / Crossref arXiv DOI `404`（查询日 2027-01-01；题名查询 `200` 但最近匹配为无关论文，不采用；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/1708.01547v11>（`200`，43,534 B；PDF v11 `200`，**573,601 B / 11 页 / 6,878 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.1708.01547>（OpenAlex DOI；Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§1–§5、Fig. 3–6、Table 已核）：提出 **Dynamically Expandable Network（DEN）**——按任务序列**动态决定网络容量**：① **选择性重训**（只重训与新任务相关的神经元）；② **动态扩容**（只增加必要数量的新单元）；③ **分裂/复制单元 + 时间戳**（新单元只在加入时刻之后的推理中启用）以防止语义漂移/灾难性遗忘。实验（作者自报，5 次随机划分均值）：① **MNIST-Variation**：DEN **0.8131** vs DNN-STL 0.7963 / DNN-MTL 0.8047 / DNN-EWC 0.7480 / DNN-Progressive 0.7817（**超过 batch 上界**）；② **CIFAR-100**：DEN **0.9225** vs CNN-STL 0.9345 / CNN-MTL 0.8890 / CNN-EWC 0.8134 / CNN-Progressive 0.8819；③ **AWA（T=50）**：DEN **0.8913** vs DNN-STL 0.9064 / DNN-MTL 0.7222 / DNN-EWC 0.5604 / DNN-Progressive 0.6465；④ 容量效率：仅用 STL **18.0% / 60.3% / 11.9%** 的参数分别达到 STL 同等性能（MNIST-Variation / CIFAR-100 / AWA）；⑤ **DEN-Finetune**（全任务可用后微调）在所有数据集超过 batch 模型 **0.05%p–4.8%p**，说明 DEN 也可作网络容量估计器。局限：作者自报、本线未复现；小规模图像/属性分类，非 LLM/EDA；动态扩容依赖任务序列与阈值超参。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 动态容量 / 参数内化边界）**：给「经验不必都存成外置记忆，可把必要知识内化为**按需增长的参数/模块**」一个直接先例，同时量化容量代价（11.9%–60.3% 参数即可）；对 V7 §09「三时间尺度（任务内/跨任务/参数内化）」提供「跨任务扩容 + 参数内化」的历史基线。<br>**harness（主 · 任务序列评测）**：任务序列 + 平均每任务性能 + 容量预算曲线（容量相对 MTL）+ batch 上界对照，可直接作 §09 长期能力曲线模板。<br>**data（主 · 存数据 vs 扩容量）**：容量扫描与「选择性重训哪些神经元」可对照经验库「存样本 vs 存参数/模块」的存储效率。<br>**zhulong（主/辅 · 成本口径）**：参数量 %、训练时间/AU-ROC 曲线须计入成本表，不能只报精度。<br>**posttrain（辅 · 顺序适配）**：动态容量/时间戳可作顺序 SFT 防遗忘的架构级对照；原文非 LLM。<br>**vision（辅 · 持续图像分类）**：MNIST-Variation / CIFAR-100 / AWA 协议可复用。<br>**pretrain / SLM / designflow**：无直接建议（原文无对应实验，显式写「无」）。 |
+| 首次收录 | **2027-01-01**（r723） |
+| 核验状态 | 条目级查重 0（`1708.01547` / `Lifelong Learning with Dynamically Expandable Networks` 在 PAPERS.md、ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2017-08-04T15:14:31Z / v11 updated 2018-06-11T09:03:44Z / cs.LG / 4 作者 / comment 11 pages）；abs `200`（43,534 B）；OpenAlex `200`（1,587 / W2744654301 / preprint / 2017）；Crossref arXiv DOI `404`；Crossref 题名 `200`（最近匹配无关，不采用）；Semantic Scholar `429`；PDF v11 `200`（573,601 B / 11 页 / 6,878 词；`%PDF-` + `pdftotext` 核 Dynamically Expandable Network / selective retraining / timestamped / 0.8131 / 0.8047 / 0.8913 / 0.9225 / 18.0% / 60.3% / 11.9%）；xianlun `/abs/1708.01547`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：DEN（动态可扩展网络；选择性重训 + 动态扩容 + 分裂/复制 + 时间戳防漂移；MNIST-Variation 0.8131 超越 batch 0.8047；AWA 0.8913 vs EWC 0.5604；仅用 STL 容量 18.0%/60.3%/11.9%；DEN-Finetune 超 batch 0.05–4.8%p；ICLR 2018；OA 1,587）→ serves **§09 / harness / data / zhulong / posttrain / vision**；语言（判据=姓名族属 + 机构）：Jaehong Yoon / Eunho Yang / Jeongtae Lee / Sung Ju Hwang 韩文姓名族属 + 韩国 KAIST/UNIST 机构（한국어；Sung Ju Hwang 沿用 #2229）；未发信：xianlun 无中文版（`/abs/1708.01547`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+## 1721. An Empirical Study of Example Forgetting during Deep Neural Network Learning（忘记事件 · 训练中「对→错」计数 · 不可忘样本 91.7%/75.3%/31.3%（MNIST/permutedMNIST/CIFAR-10）· 按忘记次数删 30% CIFAR-10 不掉点、35% 掉 <0.2% · 可跨架构迁移 · 20% 噪声标签全非不可忘 · ICLR 2019）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | An Empirical Study of Example Forgetting during Deep Neural Network Learning |
+| 作者（前 3） | **Mariya Toneva**（共同一作）· **Alessandro Sordoni**（共同一作）· **Remi Tachet des Combes**（共同一作）（共 **6** 位：+ **Adam Trischler** · **Yoshua Bengio** · **Geoffrey J. Gordon**；论文时 **Carnegie Mellon University** / **Microsoft Research Montreal** / **MILA, Université de Montréal**〔PDF v3 首页〕；PDF 明文邮箱 `mariya@cmu.edu` / `alsordon@microsoft.com`〔仅记录；未发信〕；既有 **Yoshua Bengio #110 / Adam Trischler #1442 / Geoffrey J. Gordon #2399** 增补 #1721 代表作；新增 **#5178 Mariya Toneva / #5179 Alessandro Sordoni / #5180 Remi Tachet des Combes**） |
+| 年份 | **2018**（arXiv:1812.05159v3，published **2018-12-12**T21:24:15Z / v3 updated **2019-11-15**T17:08:30Z，primary cs.LG；comment `ICLR 2019`；PDF v3 **19 页**） |
+| 会议 / 期刊 | **ICLR 2019**（International Conference on Learning Representations；PDF 页眉 `Published as a conference paper at ICLR 2019`；OpenAlex `preprint` W2903996579；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **1,112**（W2903996579；preprint；2018；查询日 **2027-01-01**） / Crossref arXiv DOI `404`（查询日 2027-01-01；题名查询 `200` 但最近匹配为无关论文，不采用；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/1812.05159v3>（`200`，43,068 B；PDF v3 `200`，**1,731,989 B / 19 页 / 8,767 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.1812.05159>（OpenAlex DOI；Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§3–§6、Fig. 1–7、Appendix 已核）：研究**单任务训练中**的样本级遗忘——定义「**忘记事件**」（某训练样本在训练过程中从正确分类变为错误分类一次记一次），并发现：① 存在大量**不可忘样本（unforgettable）**（在 5 个随机种子下均从未被忘记）：MNIST 55,012（**91.7%**）、permutedMNIST 45,181（**75.3%**）、CIFAR-10 15,628（**31.3%**）；② 忘记统计稳定：种子间平均 Pearson **89.2%**，两组 5 种子累积计数相关 **97.6%**；③ 按忘记事件数从低到高删除样本：CIFAR-10 删 **30%** 维持可比泛化、删 **35%** 仅降 **<0.2%**；permutedMNIST 可删 **50%**、MNIST 可删 **80%**；④ 忘记排序可**跨架构迁移**（ResNet18 排序用于 WideResNet，删 30% 仍近最优）；⑤ 20% 标签噪声下最常被忘的正是噪声样本、噪声样本无一为不可忘；⑥ 最被忘记的少数样本甚至可能伤害性能。局限：作者自报、本线未复现；MNIST/CIFAR-10 小规模、非 LLM/EDA；需完整训练轨迹来统计 forgetting events。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 什么值得学 / 错误经验过滤）**：给「样本级价值分层」一个可直接计算的代理指标——**忘记事件**；不可忘样本可安全省略、频繁被忘记的样本更接近支持向量、噪声样本高度集中 ⇒ 直接支撑 V7 §09「候选经验 → 核对 → 找反例 → 才进知识库」与**错误经验率**的过滤思路。<br>**data（主 · 数据筛选/配比）**：删 30% CIFAR-10 / 50% permutedMNIST / 80% MNIST 仍保性能，给数据压缩与课程筛选的可复用协议；同时提醒「最被忘记的样本可能有害」。<br>**harness（主 · 评测指标与稳定性）**：忘记事件 + 多种子稳定性（Pearson 89.2% / 97.6%）+ 跨架构迁移检验，可作 §09 长期评测的辅助指标与重复实验设计。<br>**zhulong（辅 · 训练日志成本）**：统计忘记事件需逐 epoch 记录每样本对错，须计入评测/训练成本表。<br>**vision（主 · 图像分类整理）**：MNIST/permutedMNIST/CIFAR-10 与 ResNet/WideResNet 协议可复用。<br>**posttrain（辅 · SFT 数据清洗）**：可迁移到指令微调数据的噪声识别/过滤；原文非 LLM。<br>**pretrain / SLM / designflow**：无直接建议（原文无对应实验，显式写「无」）。 |
+| 首次收录 | **2027-01-01**（r723） |
+| 核验状态 | 条目级查重 0（`1812.05159` / `An Empirical Study of Example Forgetting` 在 PAPERS.md、ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2018-12-12T21:24:15Z / v3 updated 2019-11-15T17:08:30Z / cs.LG / 6 作者 / comment ICLR 2019）；abs `200`（43,068 B）；OpenAlex `200`（1,112 / W2903996579 / preprint / 2018）；Crossref arXiv DOI `404`；Crossref 题名 `200`（最近匹配无关，不采用）；Semantic Scholar `429`；PDF v3 `200`（1,731,989 B / 19 页 / 8,767 词；`%PDF-` + `pdftotext` 核 forgetting event / unforgettable / 91.7% / 75.3% / 31.3% / 89.2% / 97.6% / 30% / 35% / 50% / 80%）；xianlun `/abs/1812.05159`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：Example Forgetting（训练中忘记事件计数；不可忘占比 91.7%/75.3%/31.3%；删 30% CIFAR-10 不掉点、35% 掉 <0.2%、MNIST 可删 80%；种子稳定性 89.2%/97.6%；跨架构迁移；噪声标签全非不可忘；ICLR 2019；OA 1,112）→ serves **§09 / data / harness / vision / zhulong / posttrain**；语言（判据=姓名族属 + 机构）：Mariya Toneva（无中日韩信号 + 美国 CMU，英文兜底），Alessandro Sordoni 意大利语姓名族属 + 加拿大 MSR Montreal（意大利语称谓+英文正文），Remi Tachet des Combes 法文姓名族属 + 加拿大 MSR Montreal（法文称谓+英文正文），Adam Trischler 英文（沿用 #1442），Yoshua Bengio（沿用 #110），Geoffrey J. Gordon 英文（沿用 #2399）；未发信：xianlun 无中文版（`/abs/1812.05159`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
