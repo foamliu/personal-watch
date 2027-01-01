@@ -6152,7 +6152,7 @@
 |:--|:--|
 | 姓名 | Qiang Xu（拼音姓名；中文汉字写法未从一手页面取到 ⇒ 不写汉字） |
 | 机构 | **The Chinese University of Hong Kong**（CSE；个人主页自述 Associate Professor） |
-| 代表论文 | **The Dawn of AI-Native EDA**（B 轨 **#473**，作者按字母序 + 论文 contact 列名）· **LLM4EDA**（B 轨 **#472**，co-author）· **DeepRTL（#1678，末位作者；ICLR 2025 Spotlight）** |
+| 代表论文 | **The Dawn of AI-Native EDA**（B 轨 **#473**，作者按字母序 + 论文 contact 列名）· **LLM4EDA**（B 轨 **#472**，co-author）· **DeepRTL（#1678，末位作者；ICLR 2025 Spotlight）** | · **Are Transformers Effective for Time Series Forecasting?（#1701，末位作者；AAAI 2023，arXiv:2205.13504v3；论文时 CUHK）**
 | 邮箱 | **A 级** `qxu@cse.cuhk.edu.hk`（本人主页 <https://www.cse.cuhk.edu.hk/~qxu/> 实测 `HTTP 200` / 9,571 B，页内反爬写法 `qxu AT cse.cuhk.edu.hk` 还原） |
 | 主页 | <https://www.cse.cuhk.edu.hk/~qxu/>（`200` / 9,571 B） |
 | X 账号 | **未找到 X**（该页无本人 x/twitter 外链；不猜） |
@@ -7207,7 +7207,7 @@
 |:--|:--|
 | 姓名 | Mohamed Elhoseiny（`语言=英文(判据=姓名族属无中文/日韩信号 + 沙特 KAUST 机构；英文兜底)`） |
 | 机构 | **King Abdullah University of Science and Technology (KAUST)**（Visual Computing Center；MiniGPT-4 `2304.10592` 末位作者；2023） |
-| 代表论文 | MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models（arXiv `2304.10592`，B 轨 **#554**，末位/通讯；共 5 位，一作 Deyao Zhu） |
+| 代表论文 | MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models（arXiv `2304.10592`，B 轨 **#554**，末位/通讯；共 5 位，一作 Deyao Zhu） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 三作；ECCV 2018，arXiv:1711.09601v4；论文时 Facebook AI Research）
 | 邮箱 | **A 级** `mohamed.elhoseiny@kaust.edu.sa`（arXiv `2304.10592v2` 首页明文；2026-12-02 03:0x 复核 PDF `200` / 3,698,200 B / `%PDF-` / `pdftotext` 可解析） |
 | 主页 | **未核到本人可访问主页**（不猜域名） |
 | X 账号 | **未找到 X**（不猜 handle） |
@@ -35417,7 +35417,7 @@
 |:--|:--|
 | 姓名 | Michael W. Mahoney（`语言=英文(判据=英文姓名族属 + 美国 UC Berkeley / ICSI / LBNL 机构)；未发信`） |
 | 机构 | 论文时 University of California, Berkeley / International Computer Science Institute / Lawrence Berkeley National Laboratory〔PDF 首页；OpenAlex〕；现况未核 |
-| 代表论文 | An LLM Compiler for Parallel Function Calling（**#1322** 五作；ICML 2024，arXiv:2312.04511v3） | · **KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization**（**#1546** 四作；NeurIPS 2024，arXiv:2401.18079v6）
+| 代表论文 | An LLM Compiler for Parallel Function Calling（**#1322** 五作；ICML 2024，arXiv:2312.04511v3） | · **KVQuant: Towards 10 Million Context Length LLM Inference with KV Cache Quantization**（**#1546** 四作；NeurIPS 2024，arXiv:2401.18079v6） · **Chronos: Learning the Language of Time Series**（**#1703** 十四作；TMLR 10/2024，arXiv:2403.07815v3；论文时 Amazon / UC Berkeley）
 | 邮箱 | PDF 首页无明文本人邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -39044,7 +39044,7 @@
 |:--|:--|
 | 姓名 | Marcus Rohrbach（`语言=英文(判据=德文姓名族属 + 美国 UC Berkeley/ICSI 机构；机构非德语国家 ⇒ 英文兜底)；未发信`） |
 | 机构 | 论文时 UC Berkeley EECS / International Computer Science Institute〔PDF 首页〕；现况未核 |
-| 代表论文 | Long-term Recurrent Convolutional Networks for Visual Recognition and Description（**#1377** 三作；CVPR 2015 / TPAMI 2017，arXiv:1411.4389v4） |
+| 代表论文 | Long-term Recurrent Convolutional Networks for Visual Recognition and Description（**#1377** 三作；CVPR 2015 / TPAMI 2017，arXiv:1411.4389v4） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 四作；ECCV 2018，arXiv:1711.09601v4；论文时 Facebook AI Research）
 | 邮箱 | PDF 未列邮箱（仅记录无明文地址）；未找到 A 级现行明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -45194,7 +45194,7 @@
 |:--|:--|
 | 姓名 | Lei Zhang（`语言=中文(判据=拼音姓名族属 + 中国 IDEA 机构；未发信)`；⚠️ 常见同名，本条仅对应 DINO #1437 四作，与 #3539〔Oscar / Microsoft〕同名不同机构未合并） |
 | 机构 | 论文时 International Digital Economy Academy (IDEA)〔PDF 首页〕；现况未核 |
-| 代表论文 | DINO: DETR with Improved DeNoising Anchor Boxes for End-to-End Object Detection（**#1437** 四作 / 通讯〔‡〕；ICLR 2023，arXiv:2203.03605v4） · Grounded Language-Image Pre-training（**#1535** 九作；CVPR 2022，arXiv:2112.03857v2；论文时 International Digital Economy Academy） |
+| 代表论文 | DINO: DETR with Improved DeNoising Anchor Boxes for End-to-End Object Detection（**#1437** 四作 / 通讯〔‡〕；ICLR 2023，arXiv:2203.03605v4） · Grounded Language-Image Pre-training（**#1535** 九作；CVPR 2022，arXiv:2112.03857v2；论文时 International Digital Economy Academy） | · **Are Transformers Effective for Time Series Forecasting?**（**#1701** 三作；AAAI 2023，arXiv:2205.13504v3；论文时 International Digital Economy Academy）
 | 邮箱 | PDF 首页明文 `leizhang@idea.edu.cn`（2022 旧邮箱，仅记录不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -49959,7 +49959,7 @@
 |:--|:--|
 | 姓名 | Rahaf Aljundi（`语言=英文(判据=阿拉伯姓名族属 + 比利时 KU Leuven 机构；英文兜底；未发信)`） |
 | 机构 | 论文时 KU Leuven〔PDF v3 首页〕；现况未核 |
-| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 一作；NeurIPS 2019，arXiv:1908.04742v3） |
+| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 一作；NeurIPS 2019，arXiv:1908.04742v3） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 一作；ECCV 2018，arXiv:1711.09601v4）
 | 邮箱 | PDF 首页明文 `rahaf.aljundi@gmail.com`（2019 旧邮箱，未核现行、不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -50024,7 +50024,7 @@
 |:--|:--|
 | 姓名 | Tinne Tuytelaars（`语言=荷兰文称谓问候+英文正文(判据=荷兰语姓名族属 + 比利时 KU Leuven 机构)`） |
 | 机构 | 论文时 KU Leuven〔PDF v3 首页〕；现况未核 |
-| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 末位；NeurIPS 2019，arXiv:1908.04742v3） |
+| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 末位；NeurIPS 2019，arXiv:1908.04742v3） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 末位；ECCV 2018，arXiv:1711.09601v4）
 | 邮箱 | PDF 首页明文 `tinne.tuytelaars@esat.kuleuven.be`（2019 旧邮箱，未核现行、不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -66669,7 +66669,7 @@
 |:--|:--|
 | 姓名 | Hao Wang（`语言=中文(判据=拼音姓名族属 + 美国 Rutgers University 机构；未发信)`；⚠️ 与既有 #188 Hao Wang〔北京科技大学〕/ #3024 Hao Wang〔腾讯 AI Lab〕等同名不同人，未合并） |
 | 机构 | 论文时 **Rutgers University, USA**（通讯作者）〔PDF v3 首页〕 |
-| 代表论文 | Continual Learning of Large Language Models: A Comprehensive Survey（**#1695** 末作/通讯；ACM Computing Surveys 58(5):1–42，2025，DOI `10.1145/3735633`，arXiv:2404.16789v3） |
+| 代表论文 | Continual Learning of Large Language Models: A Comprehensive Survey（**#1695** 末作/通讯；ACM Computing Surveys 58(5):1–42，2025，DOI `10.1145/3735633`，arXiv:2404.16789v3） | · **Chronos: Learning the Language of Time Series**（**#1703** 十三作；TMLR 10/2024，arXiv:2403.07815v3；论文时 AWS AI Labs / Rutgers University）
 | 邮箱 | PDF 明文 `hw488@cs.rutgers.edu`（仅记录；未发信） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -66863,3 +66863,288 @@
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 新收 B 论文作者；价值点同 #1700；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
 
+
+---
+
+### 5103. Ailing Zeng（待跟踪（只建档）· Are Transformers Effective for Time Series Forecasting? #1701 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ailing Zeng（`语言=中文(判据=拼音姓名族属 + 中国 CUHK 机构；未发信)`） |
+| 机构 | 论文时 **The Chinese University of Hong Kong**〔PDF v3 首页〕 |
+| 代表论文 | Are Transformers Effective for Time Series Forecasting?（**#1701** 共同一作；AAAI 2023，arXiv:2205.13504v3） |
+| 邮箱 | PDF 明文 `alzeng@cse.cuhk.edu.hk`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1701（时序线性基线 DLinear/LTSF-Linear）；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5104. Muxi Chen（待跟踪（只建档）· Are Transformers Effective for Time Series Forecasting? #1701 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Muxi Chen（`语言=中文(判据=拼音姓名族属 + 中国 CUHK 机构；未发信)`） |
+| 机构 | 论文时 **The Chinese University of Hong Kong**〔PDF v3 首页〕 |
+| 代表论文 | Are Transformers Effective for Time Series Forecasting?（**#1701** 共同一作；AAAI 2023，arXiv:2205.13504v3） |
+| 邮箱 | PDF 明文 `mxchen21@cse.cuhk.edu.hk`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1701；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5105. Francesca Babiloni（待跟踪（只建档）· Memory Aware Synapses #1702 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Francesca Babiloni（`语言=意大利语称谓+英文正文(判据=意大利语姓名族属 + 比利时 KU Leuven 机构；未发信)`） |
+| 机构 | 论文时 **KU Leuven, ESAT-PSI, iMEC, Belgium**〔PDF v4 首页〕 |
+| 代表论文 | Memory Aware Synapses: Learning what (not) to forget（**#1702** 二作；ECCV 2018，arXiv:1711.09601v4） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1702（无监督在线参数重要性/持续学习）；未发信：xianlun 无中文版 + 无 A 级明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5106. Abdul Fatir Ansari（待跟踪（只建档）· Chronos #1703 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Abdul Fatir Ansari（`语言=英文(判据=南亚姓名族属 + 美国 AWS AI Labs 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **AWS AI Labs**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 共同一作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 明文 `ansarnd@amazon.com`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703（时序基础模型 Chronos）；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5107. Lorenzo Stella（待跟踪（只建档）· Chronos #1703 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Lorenzo Stella（`语言=意大利语称谓+英文正文(判据=意大利语姓名族属 + 美国 AWS AI Labs 机构；未发信)`） |
+| 机构 | 论文时 **AWS AI Labs**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 共同一作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 明文 `stellalo@amazon.com`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5108. Caner Turkmen（待跟踪（只建档）· Chronos #1703 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Caner Turkmen（`语言=英文(判据=土耳其姓名族属 + 美国 AWS AI Labs 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **AWS AI Labs**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 三作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5109. Xiyuan Zhang（待跟踪（只建档）· Chronos #1703 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Xiyuan Zhang（`语言=中文(判据=拼音姓名族属 + 美国 UC San Diego 机构；未发信)`） |
+| 机构 | 论文时 **UC San Diego**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 四作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5110. Pedro Mercado（待跟踪（只建档）· Chronos #1703 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Pedro Mercado（`语言=英文(判据=西语族属姓名 + 美国 AWS AI Labs 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **AWS AI Labs**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 五作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5111. Huibin Shen（待跟踪（只建档）· Chronos #1703 六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Huibin Shen（`语言=中文(判据=拼音姓名族属 + 美国 AWS AI Labs 机构；未发信)`） |
+| 机构 | 论文时 **AWS AI Labs**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 六作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5112. Oleksandr Shchur（待跟踪（只建档）· Chronos #1703 七作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Oleksandr Shchur（`语言=英文(判据=斯拉夫姓名族属 + 美国 AWS AI Labs 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **AWS AI Labs**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 七作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5113. Syama Sundar Rangapuram（待跟踪（只建档）· Chronos #1703 八作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Syama Sundar Rangapuram（`语言=英文(判据=印度姓名族属 + 美国 AWS AI Labs 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **AWS AI Labs**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 八作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5114. Sebastian Pineda Arango（待跟踪（只建档）· Chronos #1703 九作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Sebastian Pineda Arango（`语言=西班牙语称谓+英文正文(判据=西语姓名族属 + 德国 University of Freiburg 机构；未发信)`） |
+| 机构 | 论文时 **University of Freiburg**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 九作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5115. Shubham Kapoor（待跟踪（只建档）· Chronos #1703 十作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shubham Kapoor（`语言=英文(判据=印度姓名族属 + 美国 AWS AI Labs 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **AWS AI Labs**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 十作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5116. Jasper Zschiegner（待跟踪（只建档）· Chronos #1703 十一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jasper Zschiegner（`语言=德语称谓问候+英文正文(判据=德文姓名族属 + 美国 AWS AI Labs 机构；未发信)`） |
+| 机构 | 论文时 **AWS AI Labs**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 十一作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5117. Danielle C. Maddix（待跟踪（只建档）· Chronos #1703 十二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Danielle C. Maddix（`语言=英文(判据=英文姓名族属 + 美国 AWS AI Labs 机构；未发信)`） |
+| 机构 | 论文时 **AWS AI Labs**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 十二作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5118. Kari Torkkola（待跟踪（只建档）· Chronos #1703 十五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Kari Torkkola（`语言=英文(判据=芬兰姓名族属 + 美国 Amazon 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Amazon Supply Chain Optimization Technologies**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 十五作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5119. Andrew Gordon Wilson（待跟踪（只建档）· Chronos #1703 十六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Andrew Gordon Wilson（`语言=英文(判据=英文姓名族属 + 美国 NYU / Amazon 机构；未发信)`） |
+| 机构 | 论文时 **Amazon Supply Chain Optimization Technologies / New York University**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 十六作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5120. Michael Bohlke-Schneider（待跟踪（只建档）· Chronos #1703 十七作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Michael Bohlke-Schneider（`语言=德语称谓问候+英文正文(判据=德文姓名族属 + 美国 AWS AI Labs 机构；未发信)`） |
+| 机构 | 论文时 **AWS AI Labs**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 十七作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5121. Yuyang Wang（待跟踪（只建档）· Chronos #1703 末作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yuyang Wang（`语言=中文(判据=拼音姓名族属 + 美国 AWS AI Labs 机构；未发信)`） |
+| 机构 | 论文时 **AWS AI Labs**〔PDF v3 首页〕 |
+| 代表论文 | Chronos: Learning the Language of Time Series（**#1703** 末作；TMLR 10/2024，arXiv:2403.07815v3） |
+| 邮箱 | PDF 未见个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1703；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |

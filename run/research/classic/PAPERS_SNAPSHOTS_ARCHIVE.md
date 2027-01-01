@@ -5764,3 +5764,73 @@
 
 ---
 
+
+# r715 体积滚动全文归档（2027-01-01）
+
+## 1695. Continual Learning of Large Language Models: A Comprehensive Survey（LLM 持续学习综述 · 纵向连续性 CPT/DAP/CFT × 横向连续性 · 五类 CL 技术 / 四类评估协议 OP·F·BWT·FWT · 41 篇 DAP + 35 篇 CFT 统计 · ACM Computing Surveys 2025）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Continual Learning of Large Language Models: A Comprehensive Survey |
+| 作者（前 3） | **Haizhou Shi**¹∗ · **Zihao Xu**¹ · **Hengyi Wang**¹（共 **9** 位：+ **Weiyi Qin**¹ · **Wenyuan Wang**¹† · **Yibin Wang**¹† · **Zifeng Wang**² · **Sayna Ebrahimi**² · **Hao Wang**¹∗；论文时 ¹ Rutgers University, USA · ² Google Cloud AI Research, USA〔PDF v3 首页〕；∗ 通讯作者 `haizhou.shi@rutgers.edu` / `hw488@cs.rutgers.edu`〔仅记录；未发信〕，† 访问学生；新增 **#5083 Haizhou Shi / #5084 Zihao Xu / #5085 Hengyi Wang / #5086 Weiyi Qin / #5087 Wenyuan Wang / #5088 Yibin Wang / #5089 Hao Wang**；既有 **Zifeng Wang #3819 / Sayna Ebrahimi #4206** 增补 #1695 代表作） |
+| 年份 | **2024**（arXiv:2404.16789v3，published **2024-04-25**T17:38:57Z / v3 updated **2024-11-25**T05:27:13Z，primary cs.LG；comment `44 pages, 2 figures, 4 tables; Work in progress`；PDF v3 **44 页**） |
+| 会议 / 期刊 | **ACM Computing Surveys**，vol. 58，no. 5，pp. 1–42，2025（Crossref published **2025-11-20**；DOI `10.1145/3735633`；OpenAlex `article` W4410371768；查询日 **2027-01-01**；arXiv comment 仍写 Work in progress，已按官网/OpenAlex 更正） |
+| 被引数 | OpenAlex **535**（W4410371768；article；2025；查询日 **2027-01-01**） / Crossref **97**（DOI `10.1145/3735633`；crossref `200`；查询日 2027-01-01） / Semantic Scholar **443**（arXiv:2404.16789；`200`；查询日 2027-01-01）— ≥500 ✔（OpenAlex；三源差异大，禁跨源比较） |
+| arXiv / DOI | <https://arxiv.org/abs/2404.16789v3>（`200`，44,669 B；PDF v3 `200`，**2,135,603 B / 44 页 / 30,177 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.1145/3735633>（Crossref `200`） |
+| 一句话贡献 | 据摘要/PDF（§1–§5、Table 1–4 已核）：系统综述 **LLM 的持续学习（CL）**，提出两条连续性轴——**纵向连续性（vertical CL）**：LLM 训练按 **Continual Pre-Training（CPT）→ Domain-Adaptive Pre-training（DAP）→ Continual Fine-Tuning（CFT）** 三阶段自上而下（§3–§4）；**横向连续性（horizontal CL）**：跨时间与任务的持续适配。技术分类沿用五类（replay / regularization / architecture / optimization / representation）；评估协议列四类（Overall Performance、Forgetting、BWT、FWT）；盘点公开基准/数据源（Table 4）；统计 **41 篇 DAP 研究**（Table 2）与 **35 篇 CFT 研究**（Table 3，五子类：general CFT / Continual Instruction Tuning / Continual Model Refinement / Continual Model Alignment / Continual Multimodal LLMs）；指出 CPT/DAP 与实用评估基准仍欠研究；整理论文清单于 GitHub（Wang-ML-Lab/llm-continuallearning-survey）。局限：综述无新实验/无 EDA 实验；arXiv 版自述 work in progress、页面与期刊版字段以 Crossref/OpenAlex 为准；作者自报。 |
+| 与我们工作的关系 | **§09 持续学习（主）**：把「任务内适应 / 跨任务积累 / 参数内化」落成可检验的 **CPT / DAP / CFT** 阶段与「纵向 vs 横向遗忘」；给 V7 §09 的治理与长期评测提供术语与评测协议（OP/F/BWT/FWT）。<br>**harness（主 · 持续学习评测协议）**：登记四类指标定义、基准/数据源清单（Table 4）与任务序列划分；要求预注册 held-out 与遗忘度量。<br>**posttrain（主 · CFT 五子类）**：CIT/CMR/CMA/CMLLMs 的路线图可直接对照我们的在线轨迹与经验库；提醒「在线轨迹进参数」必须测旧能力遗忘。<br>**data（主 · 数据与分布迁移）**：CPT 三类分布迁移（temporal / content-level / language-level）与 DAP 41 篇的横向对照，用于数据配比与时间窗设计。<br>**pretrain（辅 · 持续预训练）**：CPT/DAP 的数据次序、重放/正则与容量策略；与静态预训练的区别见 §4.1–§4.2。<br>**vision（辅 · CMLLMs）**：§4.3.6 汇总持续多模态 LLM（含 CLIP 等）的遗忘问题，可迁移到 EDA 多模态感知资产治理。<br>**zhulong（辅 · 消融与成本）**：对「无经验 / 轨迹检索 / 验证后知识 / 参数更新」逐级对照给出指标与成本口径建议；注明论文未给 EDA 成本。<br>**SLM（辅 · 小模型持续适配）**：小型 LLM 的 CFT/DAP 适配需重测遗忘；原文未单列 SLM。<br>**designflow（方法借鉴）**：阶段化持续学习与遗忘度量可借鉴到设计流 agent；原文未测 EDA ⇒ 仅方法借鉴。 |
+| 首次收录 | **2027-01-01**（r711） |
+| 核验状态 | 条目级查重 0（`2404.16789` / `Continual Learning of Large Language Models` 在 PAPERS.md 与 ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2024-04-25T17:38:57Z / v3 updated 2024-11-25T05:27:13Z / cs.LG / 9 作者 / comment 44 pages, 2 figures, 4 tables）；abs `200`（44,669 B）；OpenAlex `200`（535 / W4410371768 / article / 2025 / ACM Computing Surveys / 58(5):1–42）；Crossref DOI `200`（97 / 2025-11-20 / 58(5):1–42）；Crossref arXiv DOI `404`；Semantic Scholar `200`（443）；PDF v3 `200`（2,135,603 B / 44 页 / 30,177 词；`%PDF-` + `pdftotext` 核 vertical/horizontal / CPT / DAP / CFT / 5 类技术 / OP·F·BWT·FWT / 41 DAP / 35 CFT / Table 1–4）；xianlun `/abs/2404.16789`、`v1`–`v3` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：LLM 持续学习综述（ACM CSUR 2025；纵向 CPT→DAP→CFT × 横向跨时间/域名；五类技术；OP/F/BWT/FWT 四协议；41 篇 DAP + 35 篇 CFT 统计；44 页 2 图 4 表；OA 535 / S2 443）→ serves **§09 / harness / posttrain / data / pretrain / vision / zhulong / SLM / designflow**；语言（判据=拼音姓名族属 + 机构，华人学者在美仍中文）：Haizhou Shi / Zihao Xu / Hengyi Wang / Weiyi Qin / Wenyuan Wang / Yibin Wang / Hao Wang / Zifeng Wang 中文，Sayna Ebrahimi 英文兜底；未发信：xianlun 无中文版（`/abs/2404.16789`、`v1`–`v3` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+---
+
+## 1696. A Comprehensive Survey of Continual Learning: Theory, Method and Application（持续学习综述 · 稳定-可塑性权衡 + 任务内/间泛化 + 资源效率三目标 · 8 类场景 / 5 类方法 / AA·AIA·FM·BWT·IM·FWT 指标 · IEEE TPAMI 2024）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | A Comprehensive Survey of Continual Learning: Theory, Method and Application |
+| 作者（前 3） | **Liyuan Wang**¹ · **Xingxing Zhang**¹ · **Hang Su**¹（共 **4** 位：+ **Jun Zhu**¹；论文时 ¹ Dept. of Comp. Sci. & Tech., Institute for AI, BNRist Center, THBI Lab, Tsinghua-Bosch Joint Center for ML, Tsinghua University, Beijing, China〔PDF v3 首页〕；PDF 明文 `wly19@tsinghua.org.cn` / `xxzhang1993@gmail.com` / `{suhangss, dcszj}@tsinghua.edu.cn`〔仅记录；未发信〕；新增 **#5090 Liyuan Wang / #5091 Xingxing Zhang**；既有 **Hang Su #3545 / Jun Zhu #3118** 增补 #1696 代表作；通讯 Jun Zhu） |
+| 年份 | **2024**（arXiv:2302.00487v3，published **2023-01-31**T11:34:56Z / v3 updated **2024-02-06**T09:12:09Z，primary cs.LG；PDF v3 **33 页**） |
+| 会议 / 期刊 | **IEEE Transactions on Pattern Analysis and Machine Intelligence（TPAMI）**，vol. 46，no. 8，pp. 5362–5383，2024-08（DOI `10.1109/TPAMI.2024.3367329`；OpenAlex `article` W4392173735；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **2,838**（W4392173735；article；2024；查询日 **2027-01-01**） / Crossref **1,222**（DOI `10.1109/TPAMI.2024.3367329`；crossref `200`；查询日 2027-01-01） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA/CR） |
+| arXiv / DOI | <https://arxiv.org/abs/2302.00487v3>（`200`，44,116 B；PDF v3 `200`，**4,930,538 B / 33 页 / 33,349 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.1109/TPAMI.2024.3367329>（Crossref `200`） |
+| 一句话贡献 | 据摘要/PDF（§1–§7、Table 1、Fig. 1–3 已核）：持续学习综述，把总体目标归纳为**稳定-可塑性权衡（stability-plasticity trade-off）+ 任务内/任务间泛化（intra/inter-task generalizability）+ 资源效率**；梳理 **8 类典型场景**（IIL / DIL / TIL / CIL / TFCL / OCL / BBCL / CPT，Table 1）；给出统一指标定义：**AA、AIA**（总体性能）、**FM、BWT**（记忆稳定性）、**IM、FWT**（学习可塑性）（§2.3）；综述理论（贝叶斯/Laplace、平坦极小、泛化界等，§3）；提出/总结 **5 类方法**：regularization-based、replay-based、optimization-based、representation-based、architecture-based（Fig. 3）；并讨论应用场景复杂度与任务特异性（§5–§6）及与神经科学联系（§7）。作者称是「首个系统总结持续学习最新进展的综述」。局限：综述无新实验/无 EDA 实验；33 页 arXiv 版与 TPAMI 版排版不同；作者自报。 |
+| 与我们工作的关系 | **§09 持续学习（主）**：为 V7 §09 的「三问 / 三时间尺度 / 治理评测」提供最完整的指标与场景定义（AA/AIA/FM/BWT/IM/FWT；8 场景），尤其 **CPT 场景** 与「稳定-可塑性」目标可直接用于预注册长期评测。<br>**harness（主 · 评测指标口径）**：把 OP/F/BWT/FWT 之外补充 IM、AIA、FM 的定义与多 head/单 head 评估区别；用于 L2/L3 长期评测协议。<br>**posttrain（主 · 方法族谱）**：5 类方法（正则/回放/优化/表示/架构）可对照我们的在线学习与经验库设计（是否要回放、正则或参数隔离）。<br>**pretrain（辅 · 持续预训练）**：CPT 场景与预训练数据序列化；与静态预训练假设对照。<br>**data（辅 · 场景与任务序列）**：8 场景与数据分布假设，用于构造 held-out 任务序列与数据划分。<br>**zhulong（辅 · 消融设计）**：把「措施是否缓解遗忘」写成稳定-可塑性两轴消融，而非只报新任务准确率。<br>**vision（辅 · 持续视觉分类）**：综述以视觉分类为主的老牌设置，可作方法谱系与指标参照；非 EDA。<br>**SLM（辅 · 小模型适配）**：prompt/架构类持续方法对小模型的成本口径可借鉴；原文未单列 SLM。<br>**designflow（方法借鉴）**：任务序列/遗忘指标可迁移到设计流 agent；原文未测 EDA ⇒ 仅方法借鉴。 |
+| 首次收录 | **2027-01-01**（r711） |
+| 核验状态 | 条目级查重 0（`2302.00487` / `A Comprehensive Survey of Continual Learning` 在 PAPERS.md 与 ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2023-01-31T11:34:56Z / v3 updated 2024-02-06T09:12:09Z / cs.LG / 4 作者）；abs `200`（44,116 B）；OpenAlex `200`（2,838 / W4392173735 / article / 2024 / IEEE TPAMI / 46(8):5362–5383）；Crossref DOI `200`（1,222 / TPAMI 46(8):5362–5383 / 2024-08）；Crossref arXiv DOI `404`；Semantic Scholar `429`；PDF v3 `200`（4,930,538 B / 33 页 / 33,349 词；`%PDF-` + `pdftotext` 核 IIL·DIL·TIL·CIL·TFCL·OCL·BBCL·CPT / AA·AIA·FM·BWT·IM·FWT / regularization·replay·optimization·representation·architecture / Table 1 / Fig. 1–3）；xianlun `/abs/2302.00487`、`v1`–`v3` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：持续学习综述（TPAMI 2024；稳定-可塑性 + 任务内/间泛化 + 资源效率；8 场景；5 类方法；6 类指标 AA/AIA/FM/BWT/IM/FWT；33 页；OA 2,838 / CR 1,222）→ serves **§09 / harness / posttrain / pretrain / data / zhulong / vision / SLM / designflow**；语言（判据=拼音姓名族属 + 中国 Tsinghua 机构）：Liyuan Wang / Xingxing Zhang / Hang Su / Jun Zhu 均中文；未发信：xianlun 无中文版（`/abs/2302.00487`、`v1`–`v3` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+---
+
+## 1697. FUNSD: A Dataset for Form Understanding in Noisy Scanned Documents（噪声扫描表单理解数据集 · 199 张真实表单 / 31,485 词 / 9,743 语义实体 / 4 类标签 + 关系链接 · OCR/检测/标注/链接基线 · ICDARW 2019）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | FUNSD: A Dataset for Form Understanding in Noisy Scanned Documents |
+| 作者（前 3） | **Guillaume Jaume**¹ · **Hazım Kemal Ekenel**² · **Jean-Philippe Thiran**¹（共 **3** 位；论文时 ¹ Swiss Federal Institute of Technology (EPFL), Signal Processing Laboratory 5, Lausanne, Switzerland · ² Istanbul Technical University, Department of Computer Engineering, Istanbul, Turkey〔PDF v2 首页〕；PDF 明文 `guillaume.jaume@epfl.ch` / `ekenel@itu.edu.tr` / `jean-philippe.thiran@epfl.ch`〔仅记录；未发信〕；新增 **#5092 Guillaume Jaume / #5093 Hazım Kemal Ekenel / #5094 Jean-Philippe Thiran**） |
+| 年份 | **2019**（arXiv:1905.13538v2，published **2019-05-27**T10:40:40Z / v2 updated **2019-10-29**T15:46:39Z，primary cs.IR；comment `ICDAR'19 OST workshop`；PDF v2 **6 页**） |
+| 会议 / 期刊 | **2019 International Conference on Document Analysis and Recognition Workshops（ICDARW）**，pp. 1–6，2019-09（DOI `10.1109/ICDARW.2019.10029`；OpenAlex `conference-paper` W2947697927；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **813**（W2947697927；conference-paper；2019；查询日 **2027-01-01**） / Crossref **322**（DOI `10.1109/ICDARW.2019.10029`；crossref `200`；查询日 2027-01-01） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OpenAlex） |
+| arXiv / DOI | <https://arxiv.org/abs/1905.13538v2>（`200`，42,081 B；PDF v2 `200`，**245,478 B / 6 页 / 3,607 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.1109/ICDARW.2019.10029>（Crossref `200`） |
+| 一句话贡献 | 据摘要/PDF（§II–§III、Table I–VI 已核）：提出 **FUNSD**——噪声扫描文档的**表单理解（Form Understanding）**数据集：从 RVL-CDIP 的 25,000 张 form 类别人工筛出 3,200 张可读表单、随机抽 **199 张**全量标注；每张以 JSON 表示「语义实体」列表（id、label ∈ {question, answer, header, other}、bbox、words、有向 links），任务拆为 word grouping / semantic entity labeling / entity linking。数据划分（Table I）：**训练 149 表单 / 22,512 词 / 7,411 实体 / 4,236 关系；测试 50 / 8,973 / 2,332 / 1,076**（合计 **199 / 31,485 词 / 9,743 实体 / 5,312 关系**）；实体类别分布（Table II）：训练 header 441 / question 3,266 / answer 2,802 / other 902，测试 122 / 1,077 / 821 / 312。基线（作者自报）：词级检测 IoU=0.5 的 F1：Tesseract 0.54 / EAST 0.64 / Google Vision 0.69 / **Faster R-CNN 0.76**（Table III）；OCR Levenshtein 相似度：Google Vision 76.4（检测+OCR）/ 94.4（仅 OCR）、Tesseract 3.4 / 7.3（Table IV）；word grouping ARI：0.20 / 0.41（Table V）；MLP（BERT 语义 + 空间 + 元特征，733 维）实体标注 F1 **0.57**；实体链接 F1 **0.04**（precision 2.1 / recall 99.2；Table VI）。局限：仅 199 张、多为机打（少数手写签名/日期）、表单领域覆盖有限，作者称不能保证通用；未涉 EDA。 |
+| 与我们工作的关系 | **vision（主 · 噪声文档/图纸结构化感知）**：给「原理图/数据手册/规格表」类扫描件的版面布局、OCR、实体抽取与关系链接一个公开任务定义与评测协议（199 表单 · 4 类标签 + 关系）；可迁移到工程图纸/数据手册的页级结构化，但原文未测 EDA ⇒ 仅方法借鉴。<br>**data（主 · 标注 schema 与划分）**：JSON schema（实体 + 词框 + 有向 link）、train/test 划分（149/50）与类别分布可直接照抄成我们的感知标注格式；注意仅 199 张的规模限制。<br>**harness（主 · 分层指标）**：把感知拆成检测（IoU=0.5 F1）/ OCR（Levenshtein 相似度）/ 分组（ARI）/ 标注与链接（P/R/F1）四层，避免只看单一 VQA 准确率。<br>**designflow（主 · 结构化校验）**：表单→实体→关系的结构化抽取流程可借鉴到设计流日志/规格表校验；原文未测 EDA ⇒ 仅方法借鉴。<br>**SLM（辅 · 轻量基线）**：733 维 BERT+MLP 小基线（实体标注 F1 0.57）可作端侧/低算力参照；未测 SLM 推理成本。<br>**zhulong（辅 · 小数据集与基线口径）**：199 表单小集 + 四层基线的成本/方差口径；未给 GPU 成本。<br>**pretrain（辅 · 文档预训练下游）**：可作为文档理解预训练/微调的下游评测集；原文未做预训练。<br>**posttrain（辅 · 文档微调）**：可作指令/后训练模型的文档理解 held-out；原文未测 LLM。 |
+| 首次收录 | **2027-01-01**（r711） |
+| 核验状态 | 条目级查重 0（`1905.13538` / `FUNSD` 在 PAPERS.md 与 ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2019-05-27T10:40:40Z / v2 updated 2019-10-29T15:46:39Z / cs.IR / 3 作者 / comment ICDAR'19 OST workshop）；abs `200`（42,081 B）；OpenAlex `200`（813 / W2947697927 / conference-paper / 2019 / ICDARW / pp.1–6）；Crossref DOI `200`（322 / ICDARW / pp.1–6 / 2019-09）；Crossref arXiv DOI `404`；Semantic Scholar `429`；PDF v2 `200`（245,478 B / 6 页 / 3,607 词；`%PDF-` + `pdftotext` 核 199 / 3,200 / 25,000 / 22,512 / 8,973 / 7,411 / 2,332 / 4,236 / 1,076 / 0.76 / 0.69 / 76.4 / 94.4 / 0.20 / 0.41 / 0.57 / 0.04 / Table I–VI）；xianlun `/abs/1905.13538`、`v1`–`v3` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：FUNSD（199 真实噪声表单；31,485 词 / 9,743 实体 / 5,312 关系；question/answer/header/other 四类 + 有向链接；检测/OCR/分组/标注/链接四层基线；ICDARW 2019；OA 813 / CR 322）→ serves **vision / data / harness / designflow / zhulong / SLM / pretrain / posttrain**；语言（判据=姓名族属+机构）：Guillaume Jaume / Jean-Philippe Thiran 法文（法/瑞姓名族属 + EPFL），Hazım Kemal Ekenel 英文兜底（土耳其姓名族属 + ITU）；未发信：xianlun 无中文版（`/abs/1905.13538`、`v1`–`v3` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+
+---
+
+---
+
+**本轮快照（r715 · 2027-01-01 15:00 时窗）**：累计 **1703** 条（r715 +3：#1701 Are Transformers Effective for Time Series Forecasting? / #1702 Memory Aware Synapses / #1703 Chronos；A 轨今日 5/5 已满（r699）⇒ 0 新收，papers 587；条目级查重 0；查询日 2027-01-01，禁跨源比较；本轮归档 #1695–#1697 全文留指针 → 本文件「r715 体积滚动全文归档」）。
