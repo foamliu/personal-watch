@@ -176,7 +176,8 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
-> **当前计数（2027-01-01 07:xx · r707 · 07:00 时窗）**：作者 **5028** 人（编号最大 **5028**，本轮 **+8**）：`#1683 Gated Linear Attention Transformers with Hardware-Efficient Training` → 新 **#5021 Bailin Wang / #5022 Rameswar Panda**（2；既有 #3930 Songlin Yang / #1820 Yikang Shen / #1935 Yoon Kim 增补 #1683 代表作）；`#1684 LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory` → 新 **#5023 Di Wu / #5024 Hongwei Wang / #5025 Yuwei Zhang**（3；既有 #2415 Wenhao Yu / #4174 Kai-Wei Chang / #3276 Dong Yu 增补 #1684 代表作）；`#1685 EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees` → 新 **#5026 Yuhui Li / #5027 Fangyun Wei / #5028 Chao Zhang**（3；既有 #294 Hongyang Zhang 增补 #1685 代表作）；均只建档，X 未找到（不猜）；X 已核验 **252** 不变。
+> **当前计数（2027-01-01 08:xx · r708 · 08:00 时窗）**：作者 **5032** 人（编号最大 **5032**，本轮 **+4**）：`#1686 FEVER` → 新 **#5029 Andreas Vlachos / #5030 Christos Christodoulopoulos / #5031 Arpit Mittal**（3；既有 #63 增补）；`#1687 PIQA` → 0 新（既有 #1441/#510/#2937/#1907/#2939 增补）；`#1688 OpenBookQA` → 新 **#5032 Todor Mihaylov**（1；既有 #511/#3328/#3334 增补）；均只建档，X 未找到（不猜）；X 已核验 **252** 不变。
+> 📦 r707 计数快照 + 早期作者条目全文（3 条）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r708 体积滚动归档」；原文不改。
 
 
 > 📦 早期各轮计数快照（5 条）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r704 体积滚动归档（2027-01-01）」；原文不改。
@@ -1006,7 +1007,7 @@
 |:--|:--|
 | 姓名 | James Thorne |
 | 机构 | **Theia Insights（CTO，X bio 自述）**；论文发表时为 **KAIST AI** |
-| 代表论文 | ORPO（`2403.07691`，**三作 / 通讯**） |
+| 代表论文 | ORPO（`2403.07691`，**三作 / 通讯**） · **FEVER: a large-scale dataset for Fact Extraction and VERification**（**#1686** 一作；NAACL-HLT 2018，arXiv:1803.05355v3） |
 | 邮箱 | **thorne@kaist.ac.kr**（来源：论文 HTML 作者块逐字 `{jiwoo_hong, noah.lee, thorne}@kaist.ac.kr`，ar5iv 实测 `HTTP 200` / 59,114 B）；⚠️ **本人当前主页不可用**（`j6mes.com` 实测 `000`；`james-thorne.github.io` 返回 GitHub Pages「Site not found」）⇒ 只能用论文通讯地址，**若退信记「通道失效」不重发** |
 | 主页 | **未找到**（上述两个候选均不可用；🚫 不写猜测链接） |
 | X 账号 | **@j6mes**（核验：`x_fetch.py` 实测 `200`，`og:description` = `CTO at Theia Insights. PhD from @cambridge_cl. Co-organiser of fever workshop`） |
@@ -7085,7 +7086,7 @@
 |:--|:--|
 | 姓名 | Rowan Zellers（`语言=英文(判据=英文姓名族属 + 美国机构)`） |
 | 机构 | **University of Washington**（Paul G. Allen School；HellaSwag `1905.07830` 一作；ACL 2019） |
-| 代表论文 | HellaSwag: Can a Machine Really Finish Your Sentence?（arXiv `1905.07830`，B 轨 **#545**，**一作**；共 5 位，末位 Yejin Choi） |
+| 代表论文 | HellaSwag: Can a Machine Really Finish Your Sentence?（arXiv `1905.07830`，B 轨 **#545**，**一作**；共 5 位，末位 Yejin Choi） · **PIQA: Reasoning about Physical Commonsense in Natural Language**（**#1687** 二作；AAAI 2020，arXiv:1911.11641v1） |
 | 邮箱 | **未找到 A 级明文**（本人主页 `rowanzellers.com` `200` 但页内无明文邮箱 ⇒ 不猜地址、暂不发信） |
 | 主页 | <https://rowanzellers.com/>（`200`，41,521 B） |
 | X 账号 | **`@rown`**（双源：本人主页内链 `twitter.com/rown` + 页内 handle 文本 `@rown` + `x.com/rown` 只读 `200`，`<title>`=`Rowan Zellers (@rown) / X` 已核） |
@@ -7098,7 +7099,7 @@
 |:--|:--|
 | 姓名 | Peter Clark（`语言=英文(判据=英文姓名族属 + 美国机构)`） |
 | 机构 | **Allen Institute for AI（AI2）**（ARC `1803.05457` 一作；2018） |
-| 代表论文 | Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge（arXiv `1803.05457`，B 轨 **#546**，**一作**；共 7 位，末位 Oyvind Tafjord）<br>Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question Answering（**#1530** 第 8 位/共 9 位；NeurIPS 2022，arXiv:2209.09513v2） |
+| 代表论文 | Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge（arXiv `1803.05457`，B 轨 **#546**，**一作**；共 7 位，末位 Oyvind Tafjord）<br>Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question Answering（**#1530** 第 8 位/共 9 位；NeurIPS 2022，arXiv:2209.09513v2） · **Can a Suit of Armor Conduct Electricity? A New Dataset for Open Book Question Answering**（**#1688** 二作；EMNLP 2018，arXiv:1809.02789v1） |
 | 邮箱 | **A 级** `peterc@allenai.org`（AI2 官方个人页 <https://allenai.org/team/peterc> `200` 明文；且 arXiv PDF 首页 `{peterc,...}@allenai.org` 佐证，2026-12-01 21:0x 复核） |
 | 主页 | <https://allenai.org/team/peterc>（`200`，17,611 B） |
 | X 账号 | **未找到 X**（官方页无本人 X 外链，不猜 handle） |
@@ -19191,7 +19192,7 @@
 |:--|:--|
 | 姓名 | Yonatan Bisk（`语言=英文(判据=英文姓名族属 + 美国机构 CMU；已发信 #408)`） |
 | 机构 | 论文时/现：Carnegie Mellon University，LTI / RI / ECE（个人主页 `https://talkingtorobots.com/yonatanbisk.html` 200 / 21,167 B，Leonardo Associate Professor） |
-| 代表论文 | ALFWorld: Aligning Text and Embodied Environments for Interactive Learning（**#995**，ICLR 2021，四作〔加粗〕） |
+| 代表论文 | ALFWorld: Aligning Text and Embodied Environments for Interactive Learning（**#995**，ICLR 2021，四作〔加粗〕） · **PIQA: Reasoning about Physical Commonsense in Natural Language**（**#1687** 一作；AAAI 2020，arXiv:1911.11641v1） |
 | 邮箱 | **`ybisk@cs.cmu.edu`**（个人主页页内明文 `ybisk ... cs.cmu.edu (email FAQ)` ⇒ **A 级**） |
 | 主页 | `https://talkingtorobots.com/yonatanbisk.html`（由 `yonatanbisk.com` 跳转，`HTTP 200`） |
 | X 账号 | 主页外链 `bsky.app/profile/ybisk.me`，自述 `@ybisk most places`；X 未逐页核验 ⇒ 不计已核验（不猜） |
@@ -22452,48 +22453,6 @@
 | 备注 | **机器学习 / 文本挖掘 / 信息检索 / NAS** → serves **pretrain / zhulong / designflow / harness / data / vision / posttrain**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
 
 
-### 1686. Lisha Li（待跟踪（只建档）· Hyperband #1084 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Lisha Li（`语言=中文(判据=拼音姓名族属 + 论文时 CMU；未发信)`） |
-| 机构 | 论文时 **Carnegie Mellon University**〔PDF 首页〕 |
-| 代表论文 | Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization（**#1084** 一作；JMLR 18(185):1–52，2018，arXiv:1603.06560v4） |
-| 邮箱 | PDF 首页明文 `lishal@cs.cmu.edu`〔2018 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **超参优化 / bandit / 早停与资源分配** → serves **zhulong / harness / pretrain / data / posttrain / vision / designflow**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1687. Kevin Jamieson（待跟踪（只建档）· Hyperband #1084 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Kevin Jamieson（`语言=英文(判据=英语姓名族属 + 美国 University of Washington；未发信)`） |
-| 机构 | 论文时 **University of Washington**〔PDF 首页〕 |
-| 代表论文 | Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization（**#1084** 二作；JMLR 18(185):1–52，2018，arXiv:1603.06560v4） |
-| 邮箱 | PDF 首页明文 `jamieson@cs.washington.edu`〔2018 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **bandit / 主动学习 / 超参优化** → serves **zhulong / harness / pretrain / data / posttrain / vision / designflow**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1688. Giulia DeSalvo（待跟踪（只建档）· Hyperband #1084 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Giulia DeSalvo（`语言=英文(判据=意大利姓名族属 + 美国 Google Research；英文兜底；未发信)`） |
-| 机构 | 论文时 **Google Research, New York**〔PDF 首页〕 |
-| 代表论文 | Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization（**#1084** 三作；JMLR 18(185):1–52，2018，arXiv:1603.06560v4） |
-| 邮箱 | PDF 首页明文 `giuliad@google.com`〔2018 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **在线学习 / bandit / 理论分析** → serves **zhulong / harness / pretrain / data / posttrain / vision / designflow**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
 ### 1689. Afshin Rostamizadeh（待跟踪（只建档）· Hyperband #1084 四作）
 
 | 字段 | 内容 |
@@ -25352,7 +25311,7 @@
 |:--|:--|
 | 姓名 | Jianfeng Gao（`语言=中文(判据=拼音姓名族属 + 论文时 Microsoft Research 机构；未发信)`） |
 | 机构 | 论文时 Microsoft Research〔PDF 首页〕；现况未核 |
-| 代表论文 | Unified Language Model Pre-training for Natural Language Understanding and Generation（**#1138** 七作；NeurIPS 2019，arXiv:1905.03197v3） · **MS MARCO: A Human Generated MAchine Reading COmprehension Dataset**（**#1376** 五作（共 15 位）；NIPS 2016〔CoCo@NIPS〕，arXiv:1611.09268v3；论文时 Microsoft AI & Research） · Oscar: Object-Semantics Aligned Pre-training for Vision-Language Tasks（**#1435** 十二作/末位；ECCV 2020 LNCS pp.121–137，DOI `10.1007/978-3-030-58577-8_8`，arXiv:2004.06165v5） · VinVL: Revisiting Visual Representations in Vision-Language Models（**#1487** 八作/末位；CVPR 2021 pp.5575–5584，arXiv:2101.00529v2） · Grounded Language-Image Pre-training（**#1535** 十二作/末位；CVPR 2022，arXiv:2112.03857v2） |
+| 代表论文 | Unified Language Model Pre-training for Natural Language Understanding and Generation（**#1138** 七作；NeurIPS 2019，arXiv:1905.03197v3） · **MS MARCO: A Human Generated MAchine Reading COmprehension Dataset**（**#1376** 五作（共 15 位）；NIPS 2016〔CoCo@NIPS〕，arXiv:1611.09268v3；论文时 Microsoft AI & Research） · Oscar: Object-Semantics Aligned Pre-training for Vision-Language Tasks（**#1435** 十二作/末位；ECCV 2020 LNCS pp.121–137，DOI `10.1007/978-3-030-58577-8_8`，arXiv:2004.06165v5） · VinVL: Revisiting Visual Representations in Vision-Language Models（**#1487** 八作/末位；CVPR 2021 pp.5575–5584，arXiv:2101.00529v2） · Grounded Language-Image Pre-training（**#1535** 十二作/末位；CVPR 2022，arXiv:2112.03857v2） · **PIQA: Reasoning about Physical Commonsense in Natural Language**（**#1687** 四作；AAAI 2020，arXiv:1911.11641v1） |
 | 邮箱 | PDF 首页明文 2019 旧邮箱 `jfgao@microsoft.com`（仅记录，不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -38879,7 +38838,7 @@
 |:--|:--|
 | 姓名 | Ronan Le Bras（`语言=法文称谓问候+英文正文(判据=法文姓名族属 + 美国 AI2 机构)；未发信`） |
 | 机构 | 论文时 Allen Institute for Artificial Intelligence〔PDF 首页〕；现况未核 |
-| 代表论文 | WinoGrande: An Adversarial Winograd Schema Challenge at Scale（**#1339** **二作**（共 4 位）；AAAI 2020 pp.8732–8740，arXiv:1907.10641v2） |
+| 代表论文 | WinoGrande: An Adversarial Winograd Schema Challenge at Scale（**#1339** **二作**（共 4 位）；AAAI 2020 pp.8732–8740，arXiv:1907.10641v2） · **PIQA: Reasoning about Physical Commonsense in Natural Language**（**#1687** 三作；AAAI 2020，arXiv:1911.11641v1） |
 | 邮箱 | PDF 首页明文 `ronanlb@allenai.org`（旧邮箱，仅记录，不用于联系）；未找到 A 级现行明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -38905,7 +38864,7 @@
 |:--|:--|
 | 姓名 | Yejin Choi（`语言=韩文(判据=韩文姓名族属 + 美国 UW/AI2 机构)；未发信`） |
 | 机构 | 论文时 Allen Institute for Artificial Intelligence / University of Washington〔PDF 首页〕；现况未核 |
-| 代表论文 | WinoGrande: An Adversarial Winograd Schema Challenge at Scale（**#1339** **末位**（共 4 位）；AAAI 2020 pp.8732–8740，arXiv:1907.10641v2）· RewardBench（**#1407** 第 10 作者；arXiv:2403.13787v2 / Findings of NAACL 2025） · Oscar: Object-Semantics Aligned Pre-training for Vision-Language Tasks（**#1435** 十一作；ECCV 2020 LNCS pp.121–137，DOI `10.1007/978-3-030-58577-8_8`，arXiv:2004.06165v5） · VinVL: Revisiting Visual Representations in Vision-Language Models（**#1487** 七作；CVPR 2021 pp.5575–5584，arXiv:2101.00529v2） · **RealToxicityPrompts（#1555 第 4 作者；Findings of EMNLP 2020 pp.3356–3369，arXiv:2009.11462v1）** |
+| 代表论文 | WinoGrande: An Adversarial Winograd Schema Challenge at Scale（**#1339** **末位**（共 4 位）；AAAI 2020 pp.8732–8740，arXiv:1907.10641v2）· RewardBench（**#1407** 第 10 作者；arXiv:2403.13787v2 / Findings of NAACL 2025） · Oscar: Object-Semantics Aligned Pre-training for Vision-Language Tasks（**#1435** 十一作；ECCV 2020 LNCS pp.121–137，DOI `10.1007/978-3-030-58577-8_8`，arXiv:2004.06165v5） · VinVL: Revisiting Visual Representations in Vision-Language Models（**#1487** 七作；CVPR 2021 pp.5575–5584，arXiv:2101.00529v2） · **RealToxicityPrompts（#1555 第 4 作者；Findings of EMNLP 2020 pp.3356–3369，arXiv:2009.11462v1）** · **PIQA: Reasoning about Physical Commonsense in Natural Language**（**#1687** 末作；AAAI 2020，arXiv:1911.11641v1） |
 | 邮箱 | PDF 首页明文 `yejinc@allenai.org`（旧邮箱，仅记录，不用于联系）；未找到 A 级现行明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -43963,7 +43922,7 @@
 |:--|:--|
 | 姓名 | Tushar Khot（`语言=英文(判据=非中文姓名族属 + Stony Brook / Allen Institute for AI / Saarland University 机构；未发信)`） |
 | 机构 | 论文时 Allen Institute for AI〔PDF 首页〕；现况未核 |
-| 代表论文 | AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents（**#1415** 第二作（共 9 位）；ACL 2024 pp.16022–16076，DOI `10.18653/v1/2024.acl-long.850`，arXiv:2407.18901v1） · **Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions（IRCoT；#1616 三作；ACL 2023 / arXiv:2212.10509v2）** · **MuSiQue（#1619，第 3 作；TACL 2022，arXiv:2108.00573v3）** |
+| 代表论文 | AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents（**#1415** 第二作（共 9 位）；ACL 2024 pp.16022–16076，DOI `10.18653/v1/2024.acl-long.850`，arXiv:2407.18901v1） · **Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions（IRCoT；#1616 三作；ACL 2023 / arXiv:2212.10509v2）** · **MuSiQue（#1619，第 3 作；TACL 2022，arXiv:2108.00573v3）** · **OpenBookQA: Can a Suit of Armor Conduct Electricity?**（**#1688** 三作；EMNLP 2018，arXiv:1809.02789v1） |
 | 邮箱 | PDF 首页未列个人明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -44041,7 +44000,7 @@
 |:--|:--|
 | 姓名 | Ashish Sabharwal（`语言=英文(判据=非中文姓名族属 + Stony Brook / Allen Institute for AI / Saarland University 机构；未发信)`） |
 | 机构 | 论文时 Allen Institute for AI〔PDF 首页〕；现况未核 |
-| 代表论文 | AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents（**#1415** 第八作（共 9 位）；ACL 2024 pp.16022–16076，DOI `10.18653/v1/2024.acl-long.850`，arXiv:2407.18901v1） · **Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions（IRCoT；#1616 四作；ACL 2023 / arXiv:2212.10509v2）** · **MuSiQue（#1619，第 4 作；TACL 2022，arXiv:2108.00573v3）** |
+| 代表论文 | AppWorld: A Controllable World of Apps and People for Benchmarking Interactive Coding Agents（**#1415** 第八作（共 9 位）；ACL 2024 pp.16022–16076，DOI `10.18653/v1/2024.acl-long.850`，arXiv:2407.18901v1） · **Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions（IRCoT；#1616 四作；ACL 2023 / arXiv:2212.10509v2）** · **MuSiQue（#1619，第 4 作；TACL 2022，arXiv:2108.00573v3）** · **OpenBookQA: Can a Suit of Armor Conduct Electricity?**（**#1688** 末作；EMNLP 2018，arXiv:1809.02789v1） |
 | 邮箱 | PDF 首页未列个人明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -67382,5 +67341,68 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 新收 B 论文作者；价值点同 #1685；未发信：xianlun 无中文版（`/abs/2406.16858` 等 404 已核）+ 无个人明文邮箱 ⇒ 只建档；⚠️ 仅按 #1685 建档，不与任何同名合并（未检到既有同名）。 |
+
+---
+
+
+---
+
+### 5029. Andreas Vlachos（待跟踪（只建档）· FEVER: a large-scale dataset for Fact Extraction and VERification #1686 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Andreas Vlachos（`语言=英文(判据=希腊/希伯来姓名族属，英文兜底；未发信)`） |
+| 机构 | Department of Computer Science, University of Sheffield（PDF v3 首页） |
+| 代表论文 | **FEVER: a large-scale dataset for Fact Extraction and VERification**（**#1686** 二作；NAACL-HLT 2018，arXiv:1803.05355v3） |
+| 邮箱 | PDF 明文 `a.vlachos@sheffield.ac.uk`（仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1686；未发信：xianlun 无中文版（`/abs/1803.05355` 等 404 已核）⇒ 只建档。 |
+
+---
+
+### 5030. Christos Christodoulopoulos（待跟踪（只建档）· FEVER #1686 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Christos Christodoulopoulos（`语言=英文(判据=希腊姓名族属，英文兜底；未发信)`） |
+| 机构 | Amazon Research Cambridge（PDF v3 首页） |
+| 代表论文 | **FEVER: a large-scale dataset for Fact Extraction and VERification**（**#1686** 三作；NAACL-HLT 2018，arXiv:1803.05355v3） |
+| 邮箱 | PDF 明文 `chrchrs@amazon.co.uk`（仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1686；未发信：xianlun 无中文版（`/abs/1803.05355` 等 404 已核）⇒ 只建档。 |
+
+---
+
+### 5031. Arpit Mittal（待跟踪（只建档）· FEVER #1686 末作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Arpit Mittal（`语言=英文(判据=印度姓名族属，英文兜底；未发信)`） |
+| 机构 | Amazon Research Cambridge（PDF v3 首页） |
+| 代表论文 | **FEVER: a large-scale dataset for Fact Extraction and VERification**（**#1686** 末作；NAACL-HLT 2018，arXiv:1803.05355v3） |
+| 邮箱 | PDF 明文 `mitarpit@amazon.co.uk`（仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1686；未发信：xianlun 无中文版（`/abs/1803.05355` 等 404 已核）⇒ 只建档。 |
+
+---
+
+### 5032. Todor Mihaylov（待跟踪（只建档）· Can a Suit of Armor Conduct Electricity? A New Dataset for Open Book Question Answering #1688 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Todor Mihaylov（`语言=英文(判据=保加利亚姓名族属，英文兜底；未发信)`） |
+| 机构 | Research Training Group AIPHES & Heidelberg University（PDF v1 首页） |
+| 代表论文 | **Can a Suit of Armor Conduct Electricity? A New Dataset for Open Book Question Answering**（**#1688** 一作；EMNLP 2018，arXiv:1809.02789v1） |
+| 邮箱 | PDF 明文 `mihaylov@cl.uni-heidelberg.de`（仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1688；未发信：xianlun 无中文版（`/abs/1809.02789` 等 404 已核）⇒ 只建档。 |
 
 ---

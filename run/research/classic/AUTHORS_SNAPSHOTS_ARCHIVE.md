@@ -486,3 +486,58 @@
 
 > **当前计数（2027-01-01 05:xx · r705 · 05:00 时窗）**：作者 **5008** 人（编号最大 **5008**，本轮 **+6**）：`#1677 RTLFixer: Automatically Fixing RTL Syntax Errors with Large Language Models` → 新 **#5003 Yun-Da Tsai**（1；既有 #12/#153/#331 Mingjie Liu、#11/#332 Haoxing Ren 增补 #1677 代表作）；`#1678 DeepRTL: Bridging Verilog Understanding and Generation with a Unified Representation Model` → 新 **#5004 Yi Liu（CUHK，⚠️ 与 #3678/#4231 同名不同人，未合并）/ #5005 Changran Xu / #5006 Yunhao Zhou / #5007 Zeju Li**（4；既有 #438 Qiang Xu 增补 #1678 代表作）；`#1679 MegaBlocks: Efficient Sparse Training with Mixture-of-Experts` → 新 **#5008 Trevor Gale**（1；既有 #281 Deepak Narayanan / #1268 Cliff Young / #346 Matei Zaharia 增补 #1679 代表作）；均只建档，X 未找到（不猜）；X 已核验 **252** 不变。
 > **当前计数（2027-01-01 06:xx · r706 · 06:00 时窗）**：作者 **5020** 人（编号最大 **5020**，本轮 **+12**）：`#1680 Matryoshka Representation Learning` → 新 **#5009 Aditya Kusupati / #5010 Gantavya Bhatt / #5011 Aniket Rege / #5012 Matthew Wallingford / #5013 Aditya Sinha / #5014 Vivek Ramanujan / #5015 William Howard-Snyder / #5016 Kaifeng Chen / #5017 Sham Kakade / #5018 Prateek Jain**（10；既有 #205 Ali Farhadi 增补 #1680 代表作）；`#1681 Subword Regularization: Improving Neural Network Translation Models with Multiple Subword Candidates` → 0 新（既有 #359 Taku Kudo 增补 #1681 代表作）；`#1682 CommonsenseQA: A Question Answering Challenge Targeting Commonsense Knowledge` → 新 **#5019 Alon Talmor / #5020 Nicholas Lourie**（2；既有 #2439 Jonathan Herzig / #2459 Jonathan Berant 增补 #1682 代表作）；均只建档，X 未找到（不猜）；X 已核验 **252** 不变。
+
+---
+
+## r708 体积滚动归档（2027-01-01）· 早期计数快照 + 早期作者条目全文
+
+> （保留原文，不改）
+
+> **当前计数（2027-01-01 07:xx · r707 · 07:00 时窗）**：作者 **5028** 人（编号最大 **5028**，本轮 **+8**）：`#1683 Gated Linear Attention Transformers with Hardware-Efficient Training` → 新 **#5021 Bailin Wang / #5022 Rameswar Panda**（2；既有 #3930 Songlin Yang / #1820 Yikang Shen / #1935 Yoon Kim 增补 #1683 代表作）；`#1684 LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory` → 新 **#5023 Di Wu / #5024 Hongwei Wang / #5025 Yuwei Zhang**（3；既有 #2415 Wenhao Yu / #4174 Kai-Wei Chang / #3276 Dong Yu 增补 #1684 代表作）；`#1685 EAGLE-2: Faster Inference of Language Models with Dynamic Draft Trees` → 新 **#5026 Yuhui Li / #5027 Fangyun Wei / #5028 Chao Zhang**（3；既有 #294 Hongyang Zhang 增补 #1685 代表作）；均只建档，X 未找到（不猜）；X 已核验 **252** 不变。
+
+---
+
+### 1686. Lisha Li（待跟踪（只建档）· Hyperband #1084 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Lisha Li（`语言=中文(判据=拼音姓名族属 + 论文时 CMU；未发信)`） |
+| 机构 | 论文时 **Carnegie Mellon University**〔PDF 首页〕 |
+| 代表论文 | Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization（**#1084** 一作；JMLR 18(185):1–52，2018，arXiv:1603.06560v4） |
+| 邮箱 | PDF 首页明文 `lishal@cs.cmu.edu`〔2018 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **超参优化 / bandit / 早停与资源分配** → serves **zhulong / harness / pretrain / data / posttrain / vision / designflow**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+---
+
+### 1687. Kevin Jamieson（待跟踪（只建档）· Hyperband #1084 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Kevin Jamieson（`语言=英文(判据=英语姓名族属 + 美国 University of Washington；未发信)`） |
+| 机构 | 论文时 **University of Washington**〔PDF 首页〕 |
+| 代表论文 | Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization（**#1084** 二作；JMLR 18(185):1–52，2018，arXiv:1603.06560v4） |
+| 邮箱 | PDF 首页明文 `jamieson@cs.washington.edu`〔2018 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **bandit / 主动学习 / 超参优化** → serves **zhulong / harness / pretrain / data / posttrain / vision / designflow**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+---
+
+### 1688. Giulia DeSalvo（待跟踪（只建档）· Hyperband #1084 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Giulia DeSalvo（`语言=英文(判据=意大利姓名族属 + 美国 Google Research；英文兜底；未发信)`） |
+| 机构 | 论文时 **Google Research, New York**〔PDF 首页〕 |
+| 代表论文 | Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization（**#1084** 三作；JMLR 18(185):1–52，2018，arXiv:1603.06560v4） |
+| 邮箱 | PDF 首页明文 `giuliad@google.com`〔2018 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **在线学习 / bandit / 理论分析** → serves **zhulong / harness / pretrain / data / posttrain / vision / designflow**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+---
