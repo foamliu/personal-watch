@@ -176,7 +176,7 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
-> **当前计数（2027-01-01 20:xx · r720 · 20:00 时窗）**：作者 **5148** 人（编号最大 **5148**，本轮 **+3**）：`#1710 An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks` → 新 **#5146 Da Xiao**（1；论文时北京邮电大学（据 PDF 明文邮箱域 `bupt.edu.cn` 推断）；只建档）；`#1711 Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights` → 新 **#5147 Dillon Davis**（1；论文时 University of Illinois at Urbana-Champaign〔PDF v2 首页〕；只建档）；`#1712 Gradient based sample selection for online continual learning` → 新 **#5148 Baptiste Goujaud**（1；论文时 Mila〔PDF v5 首页〕；只建档）；既有 **Ian Goodfellow #98 / Yoshua Bengio #110 / Aaron C. Courville #420 / Mehdi Mirza #2069 / Rahaf Aljundi #3909 / Min Lin #3915 / Arun Mallya #5098 / Svetlana Lazebnik #5099** 增补 #1710–#1712 代表作；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
+> **当前计数（2027-01-01 21:xx · r721 · 21:00 时窗）**：作者 **5162** 人（编号最大 **5162**，本轮 **+14**）：`#1713 Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference` → 新 **#5149 Matthew Riemer / #5150 Ignacio Cases / #5151 Robert Ajemian / #5152 Miao Liu（IBM；⚠️ 与既有 #3465 Miao Liu〔Georgia Tech / Ego4D〕同名不同机构、不合并）/ #5153 Irina Rish / #5154 Yuhai Tu**（6；论文时 IBM Research / Stanford University / MIT-IBM Watson AI Lab / MIT〔PDF v3 首页〕；只建档；既有 **Gerald Tesauro #54** 增补 #1713 代表作）；`#1714 LAMOL: LAnguage MOdeling for Lifelong Language Learning` → 新 **#5155 Fan-Keng Sun / #5156 Cheng-Hao Ho / #5157 Hung-Yi Lee**（3；论文时 MIT / National Taiwan University〔PDF v2 首页〕；只建档）；`#1715 Dark Experience for General Continual Learning: a Strong, Simple Baseline` → 新 **#5158 Pietro Buzzega / #5159 Matteo Boschini / #5160 Angelo Porrello / #5161 Davide Abati / #5162 Simone Calderara**（5；论文时 AImageLab - University of Modena and Reggio Emilia〔PDF v2 首页〕；只建档）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
 > 📦 r712 计数快照 + 早期作者条目全文（35 条，#1806–#1840）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r717 体积滚动归档」；原文不改。
 > 📦 r711 计数快照 + 早期作者条目全文（35 条，#1771–#1805）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r712 体积滚动归档」；原文不改。
 > 📦 r710 计数快照 + 早期作者条目全文（35 条，#1736–#1770）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r711 体积滚动归档」；原文不改。
@@ -893,7 +893,7 @@
 |:--|:--|
 | 姓名 | Gerald Tesauro |
 | 机构 | IBM（论文发表时为 IBM Thomas J. Watson Research Center；**当前职位未核验**） |
-| 代表论文 | Temporal Difference Learning and TD-Gammon（CACM 1995，**独著**）· TD-Gammon, a Self-Teaching Backgammon Program（Neural Computation 1994） |
+| 代表论文 | Temporal Difference Learning and TD-Gammon（CACM 1995，**独著**）· TD-Gammon, a Self-Teaching Backgammon Program（Neural Computation 1994）· **Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference**（**#1713** 末位；ICLR 2019，arXiv:1810.11910v3） |
 | 邮箱 | **未找到**（旧主页 `research.ibm.com/people/t/tesauro/` 实测 **`308`** → 重定向到通用 `research.ibm.com/people`，页面无 `mailto:`） |
 | 主页 | 未核验（同上，已重定向到通用页） |
 | X 账号 | **未找到 X**（无可核个人页读到 handle ⇒ 按令不猜、不登记） |
@@ -67104,5 +67104,217 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 新收 B 论文作者；价值点同 #1712（replay buffer 约束约简 / 梯度空间多样性 / GSS-Greedy）；未发信：xianlun 无中文版（`/abs/1903.08671` 等 404 已核）+ PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+---
+
+### 5149. Matthew Riemer（待跟踪（只建档）· MER #1713 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Matthew Riemer（`语言=英文兜底(判据=英文姓名族属 + 美国 IBM Research 机构；未发信)`） |
+| 机构 | 论文时 IBM Research, Yorktown Heights, NY〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference**（**#1713** 一作；ICLR 2019，arXiv:1810.11910v3） |
+| 邮箱 | PDF v3 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1713（MER / 经验回放 + 元学习 / 梯度对齐 / RA·LA·BTI）；未发信：xianlun 无中文版（`/abs/1810.11910` 等 404 已核）+ PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5150. Ignacio Cases（待跟踪（只建档）· MER #1713 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ignacio Cases（`语言=西班牙语称谓问候+英文正文(判据=西班牙语姓名族属 + 美国 Stanford University 机构；未发信)`） |
+| 机构 | 论文时 Stanford NLP Group, Stanford University〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference**（**#1713** 二作；ICLR 2019，arXiv:1810.11910v3） |
+| 邮箱 | PDF v3 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1713（MER / 经验回放 + 元学习）；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5151. Robert Ajemian（待跟踪（只建档）· MER #1713 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Robert Ajemian（`语言=英文兜底(判据=英文姓名族属 + 美国 MIT 机构；未发信)`） |
+| 机构 | 论文时 Department of Brain and Cognitive Sciences, MIT〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference**（**#1713** 三作；ICLR 2019，arXiv:1810.11910v3） |
+| 邮箱 | PDF v3 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1713；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5152. Miao Liu（待跟踪（只建档）· MER #1713 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Miao Liu（`语言=中文(判据=拼音姓名族属 + 美国 IBM Research 机构；未发信)`） |
+| 机构 | 论文时 IBM Research / MIT-IBM Watson AI Lab〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference**（**#1713** 四作；ICLR 2019，arXiv:1810.11910v3） |
+| 邮箱 | PDF v3 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；⚠️ 与既有 **#3465 Miao Liu（Georgia Tech / Ego4D）** 同名不同机构、不合并；价值点同 #1713；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5153. Irina Rish（待跟踪（只建档）· MER #1713 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Irina Rish（`语言=俄语称谓问候+英文正文(判据=俄文姓名族属 + 美国 IBM Research 机构；未发信)`） |
+| 机构 | 论文时 IBM Research / MIT-IBM Watson AI Lab〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference**（**#1713** 五作；ICLR 2019，arXiv:1810.11910v3） |
+| 邮箱 | PDF v3 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1713；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5154. Yuhai Tu（待跟踪（只建档）· MER #1713 六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yuhai Tu（`语言=中文(判据=拼音姓名族属 + 美国 IBM Research 机构；未发信)`） |
+| 机构 | 论文时 IBM Research, Yorktown Heights〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference**（**#1713** 六作；ICLR 2019，arXiv:1810.11910v3） |
+| 邮箱 | PDF v3 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1713；未发信：xianlun 无中文版 + PDF 未列个人邮箱 ⇒ 只建档。 |
+
+---
+
+### 5155. Fan-Keng Sun（待跟踪（只建档）· LAMOL #1714 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Fan-Keng Sun（`语言=中文(判据=拼音姓名族属 + 美国 MIT 机构；未发信)`） |
+| 机构 | 论文时 MIT, Cambridge, MA〔PDF v2 首页〕；现况未核 |
+| 代表论文 | **LAMOL: LAnguage MOdeling for Lifelong Language Learning**（**#1714** 一作；ICLR 2020，arXiv:1909.03329v2） |
+| 邮箱 | PDF 明文 `fankeng@mit.edu`（2019 旧邮箱，仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1714（LAMOL / GPT-2 终身语言学习 / 生成式伪样本回放）；未发信：xianlun 无中文版（`/abs/1909.03329` 等 404 已核）+ PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5156. Cheng-Hao Ho（待跟踪（只建档）· LAMOL #1714 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Cheng-Hao Ho（`语言=中文(判据=拼音姓名族属 + 台湾 National Taiwan University 机构；未发信)`） |
+| 机构 | 论文时 National Taiwan University, Taipei〔PDF v2 首页〕；现况未核 |
+| 代表论文 | **LAMOL: LAnguage MOdeling for Lifelong Language Learning**（**#1714** 二作；ICLR 2020，arXiv:1909.03329v2） |
+| 邮箱 | PDF 明文 `jojotenya@gmail.com`（2019 旧邮箱，仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1714；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5157. Hung-Yi Lee（待跟踪（只建档）· LAMOL #1714 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Hung-Yi Lee（`语言=中文(判据=拼音姓名族属 + 台湾 National Taiwan University 机构；未发信)`） |
+| 机构 | 论文时 National Taiwan University, Taipei〔PDF v2 首页〕；现况未核 |
+| 代表论文 | **LAMOL: LAnguage MOdeling for Lifelong Language Learning**（**#1714** 末位；ICLR 2020，arXiv:1909.03329v2） |
+| 邮箱 | PDF 明文 `hungyilee@ntu.edu.tw`（2019 旧邮箱，仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1714；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5158. Pietro Buzzega（待跟踪（只建档）· DER++ #1715 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Pietro Buzzega（`语言=意大利语称谓问候+英文正文(判据=意大利姓名族属 + 意大利 University of Modena and Reggio Emilia 机构；未发信)`） |
+| 机构 | 论文时 AImageLab - University of Modena and Reggio Emilia, Modena, Italy〔PDF v2 首页〕；现况未核 |
+| 代表论文 | **Dark Experience for General Continual Learning: a Strong, Simple Baseline**（**#1715** 一作；NeurIPS 2020，arXiv:2004.07211v2） |
+| 邮箱 | PDF v2 未列个人明文邮箱（仅机构格式 `name.surname@unimore.it`；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1715（DER/DER++ / logits 软目标回放 / MNIST-360）；未发信：xianlun 无中文版（`/abs/2004.07211` 等 404 已核）+ 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5159. Matteo Boschini（待跟踪（只建档）· DER++ #1715 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Matteo Boschini（`语言=意大利语称谓问候+英文正文(判据=意大利姓名族属 + 意大利 University of Modena and Reggio Emilia 机构；未发信)`） |
+| 机构 | 论文时 AImageLab - University of Modena and Reggio Emilia〔PDF v2 首页〕；现况未核 |
+| 代表论文 | **Dark Experience for General Continual Learning: a Strong, Simple Baseline**（**#1715** 二作；NeurIPS 2020，arXiv:2004.07211v2） |
+| 邮箱 | PDF v2 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1715；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5160. Angelo Porrello（待跟踪（只建档）· DER++ #1715 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Angelo Porrello（`语言=意大利语称谓问候+英文正文(判据=意大利姓名族属 + 意大利 University of Modena and Reggio Emilia 机构；未发信)`） |
+| 机构 | 论文时 AImageLab - University of Modena and Reggio Emilia〔PDF v2 首页〕；现况未核 |
+| 代表论文 | **Dark Experience for General Continual Learning: a Strong, Simple Baseline**（**#1715** 三作；NeurIPS 2020，arXiv:2004.07211v2） |
+| 邮箱 | PDF v2 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1715；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5161. Davide Abati（待跟踪（只建档）· DER++ #1715 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Davide Abati（`语言=意大利语称谓问候+英文正文(判据=意大利姓名族属 + 意大利 University of Modena and Reggio Emilia 机构；未发信)`） |
+| 机构 | 论文时 AImageLab - University of Modena and Reggio Emilia〔PDF v2 首页〕；现况未核 |
+| 代表论文 | **Dark Experience for General Continual Learning: a Strong, Simple Baseline**（**#1715** 四作；NeurIPS 2020，arXiv:2004.07211v2） |
+| 邮箱 | PDF v2 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1715；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5162. Simone Calderara（待跟踪（只建档）· DER++ #1715 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Simone Calderara（`语言=意大利语称谓问候+英文正文(判据=意大利姓名族属 + 意大利 University of Modena and Reggio Emilia 机构；未发信)`） |
+| 机构 | 论文时 AImageLab - University of Modena and Reggio Emilia〔PDF v2 首页〕；现况未核 |
+| 代表论文 | **Dark Experience for General Continual Learning: a Strong, Simple Baseline**（**#1715** 末位；NeurIPS 2020，arXiv:2004.07211v2） |
+| 邮箱 | PDF v2 未列个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1715；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
 
 ---
