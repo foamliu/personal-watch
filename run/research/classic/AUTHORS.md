@@ -176,6 +176,7 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
+> **当前计数（2027-01-02 04:xx · r728 · 04:00 时窗）**：作者 **5246** 人（编号最大 **5246**，本轮 **+17**）：`#1734 Mem0` → 新 **#5230 Prateek Chhikara / #5231 Dev Khant / #5232 Saket Aryan / #5233 Taranjeet Singh / #5234 Deshraj Yadav**（5；论文时 Mem0〔PDF v1 首页仅列 research@mem0.ai〕；只建档）；`#1735 DeepSeek-VL` → 新 **#5235 Bo Zhang / #5236 Zhuoshu Li / #5237 Hao Yang**（3；论文时 DeepSeek-AI〔PDF v2 首页〕；只建档；既有 **#2836 Haoyu Lu / #2832 Wen Liu / #2855 Bingxuan Wang / #2809 Kai Dong / #2831 Bo Liu / #2852 Jingxiang Sun / #2845 Tongzheng Ren / #2853 Yaofeng Sun / #2807 Chengqi Deng / #2865 Hanwei Xu / #2862 Zhenda Xie / #2847 Chong Ruan** 增补 #1735 代表作）；`#1736 Ferret` → 新 **#5238 Haoxuan You / #5239 Haotian Zhang / #5240 Zhe Gan / #5241 Xianzhi Du / #5242 Bowen Zhang / #5243 Zirui Wang / #5244 Liangliang Cao / #5245 Shih-Fu Chang / #5246 Yinfei Yang**（9；论文时 Columbia University / Apple AI/ML〔PDF v1 首页〕；只建档；⚠️ Haotian Zhang #5239 / Zhe Gan #5240 与既有同名 #4192 / #3456 机构不同，未合并）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
 > **当前计数（2027-01-02 03:xx · r727 · 03:00 时窗）**：作者 **5229** 人（编号最大 **5229**，本轮 **+15**）：`#1731 SEAL` → 新 **#5215 Adam Zweiger / #5216 Jyothish Pari / #5217 Han Guo / #5218 Ekin Akyürek**（4；论文时 MIT CSAIL / Improbable AI Lab〔PDF v2 首页〕；只建档；既有 **Yoon Kim #1935 / Pulkit Agrawal #2375** 增补 #1731 代表作）；`#1732 A-Mem` → 新 **#5219 Wujiang Xu / #5220 Zujie Liang / #5221 Kai Mei / #5222 Hang Gao / #5223 Juntao Tan / #5224 Yongfeng Zhang**（6；论文时 Rutgers University / Independent Researcher / AIOS Foundation〔PDF v11 首页〕；只建档）；`#1733 DePlot` → 新 **#5225 Syrine Krichene / #5226 Chenxi Pang / #5227 Kenton Lee / #5228 Nigel Collier / #5229 Yasemin Altun**（5；论文时 Google DeepMind / University of Cambridge〔PDF v2 首页〕；只建档；既有 **Fangyu Liu #549 / Julian Martin Eisenschlos #2443 / Francesco Piccinno #2442 / Mandar Joshi #2553 / Wenhu Chen #184** 增补 #1733 代表作）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
 > **当前计数（2027-01-02 02:xx · r726 · 02:00 时窗）**：作者 **5214** 人（编号最大 **5214**，本轮 **+14**）：`#1728 InfographicVQA` → 新 **#5201 Viraj Bagal / #5202 Rubèn Pérez Tito / #5203 Dimosthenis Karatzas / #5204 Ernest Valveny**（4；论文时 IISER Pune / CVC, Universitat Autònoma de Barcelona〔PDF v2 首页〕；只建档；既有 **Minesh Mathew #518 / C. V. Jawahar #3524** 增补 #1728 代表作）；`#1729 LEMA` → 新 **#5205 Shengnan An / #5206 Zexiong Ma / #5207 Zeqi Lin / #5208 Nanning Zheng**（4；论文时 Xi'an Jiaotong University / Peking University / Microsoft〔PDF v4 首页〕；只建档；既有 **Jian-Guang Lou #4516 / Weizhu Chen #2324** 增补 #1729 代表作）；`#1730 RE-WARM` → 新 **#5209 Kshitij Gupta / #5210 Benjamin Thérien / #5211 Adam Ibrahim / #5212 Mats L. Richter / #5213 Quentin Anthony / #5214 Timothée Lesort**（6；论文时 Université de Montréal / Mila / EleutherAI〔PDF v2 首页〕；只建档；既有 **Eugene Belilovsky #3911 / Irina Rish #5153** 增补 #1730 代表作）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
 > 📦 r712 计数快照 + 早期作者条目全文（35 条，#1806–#1840）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r717 体积滚动归档」；原文不改。
@@ -34124,7 +34125,7 @@
 |:--|:--|
 | 姓名 | Chengqi Deng（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队)；未发信`） |
 | 机构 | 论文时 DeepSeek-AI〔arXiv 署名机构；PDF 首页无个人单位〕；现况未核 |
-| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 6 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-Coder-V2（#1654 第 35 位（共 40 个署名 = 1 机构 + 39 人）；arXiv:2406.11931v1，2024）** |
+| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 6 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-Coder-V2（#1654 第 35 位（共 40 个署名 = 1 机构 + 39 人）；arXiv:2406.11931v1，2024）** · **DeepSeek-VL（#1735 第 12 位共作（共 15 位）；arXiv:2403.05525v2，2024）** |
 | 邮箱 | PDF 首页无明文邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -34150,7 +34151,7 @@
 |:--|:--|
 | 姓名 | Kai Dong（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队)；未发信`） |
 | 机构 | 论文时 DeepSeek-AI〔arXiv 署名机构；PDF 首页无个人单位〕；现况未核 |
-| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 8 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-Coder-V2（#1654 第 17 位（共 40 个署名 = 1 机构 + 39 人）；arXiv:2406.11931v1，2024）** |
+| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 8 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-Coder-V2（#1654 第 17 位（共 40 个署名 = 1 机构 + 39 人）；arXiv:2406.11931v1，2024）** · **DeepSeek-VL（#1735 第 5 位共作（共 15 位）；arXiv:2403.05525v2，2024）** |
 | 邮箱 | PDF 首页无明文邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -34436,7 +34437,7 @@
 |:--|:--|
 | 姓名 | Bo Liu（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队)；未发信`） |
 | 机构 | 论文时 DeepSeek-AI〔arXiv 署名机构；PDF 首页无个人单位〕；现况未核 |
-| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 31 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） |
+| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 31 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-VL（#1735 第 6 位共作（共 15 位）；arXiv:2403.05525v2，2024）** |
 | 邮箱 | PDF 首页无明文邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -34449,7 +34450,7 @@
 |:--|:--|
 | 姓名 | Wen Liu（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队)；未发信`） |
 | 机构 | 论文时 DeepSeek-AI〔arXiv 署名机构；PDF 首页无个人单位〕；现况未核 |
-| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 32 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） |
+| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 32 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-VL（#1735 第 2 位共作（共 15 位）；arXiv:2403.05525v2，2024）** |
 | 邮箱 | PDF 首页无明文邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -34501,7 +34502,7 @@
 |:--|:--|
 | 姓名 | Haoyu Lu（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队)；未发信`） |
 | 机构 | 论文时 DeepSeek-AI〔arXiv 署名机构；PDF 首页无个人单位〕；现况未核 |
-| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 36 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） |
+| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 36 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-VL（#1735 第 1 位共作（共 15 位）；arXiv:2403.05525v2，2024）** |
 | 邮箱 | PDF 首页无明文邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -34618,7 +34619,7 @@
 |:--|:--|
 | 姓名 | Tongzheng Ren（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队)；未发信`） |
 | 机构 | 论文时 DeepSeek-AI〔arXiv 署名机构；PDF 首页无个人单位〕；现况未核 |
-| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 45 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） |
+| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 45 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-VL（#1735 第 8 位共作（共 15 位）；arXiv:2403.05525v2，2024）** |
 | 邮箱 | PDF 首页无明文邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -34644,7 +34645,7 @@
 |:--|:--|
 | 姓名 | Chong Ruan（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队)；未发信`） |
 | 机构 | 论文时 DeepSeek-AI〔arXiv 署名机构；PDF 首页无个人单位〕；现况未核 |
-| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 47 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-Coder-V2（#1654 第 38 位（共 40 个署名 = 1 机构 + 39 人）；arXiv:2406.11931v1，2024）** |
+| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 47 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-Coder-V2（#1654 第 38 位（共 40 个署名 = 1 机构 + 39 人）；arXiv:2406.11931v1，2024）** · **DeepSeek-VL（#1735 第 15 位共作（共 15 位）；arXiv:2403.05525v2，2024）** |
 | 邮箱 | PDF 首页无明文邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -34709,7 +34710,7 @@
 |:--|:--|
 | 姓名 | Jingxiang Sun（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队)；未发信`） |
 | 机构 | 论文时 DeepSeek-AI〔arXiv 署名机构；PDF 首页无个人单位〕；现况未核 |
-| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 52 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） |
+| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 52 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-VL（#1735 第 7 位共作（共 15 位）；arXiv:2403.05525v2，2024）** |
 | 邮箱 | PDF 首页无明文邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -34722,7 +34723,7 @@
 |:--|:--|
 | 姓名 | Yaofeng Sun（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队)；未发信`） |
 | 机构 | 论文时 DeepSeek-AI〔arXiv 署名机构；PDF 首页无个人单位〕；现况未核 |
-| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 53 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） |
+| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 53 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-VL（#1735 第 11 位共作（共 15 位）；arXiv:2403.05525v2，2024）** |
 | 邮箱 | PDF 首页无明文邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -34748,7 +34749,7 @@
 |:--|:--|
 | 姓名 | Bingxuan Wang（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队)；未发信`） |
 | 机构 | 论文时 DeepSeek-AI〔arXiv 署名机构；PDF 首页无个人单位〕；现况未核 |
-| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 55 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-Coder-V2（#1654 第 23 位（共 40 个署名 = 1 机构 + 39 人）；arXiv:2406.11931v1，2024）** |
+| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 55 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-Coder-V2（#1654 第 23 位（共 40 个署名 = 1 机构 + 39 人）；arXiv:2406.11931v1，2024）** · **DeepSeek-VL（#1735 第 4 位共作（共 15 位）；arXiv:2403.05525v2，2024）** |
 | 邮箱 | PDF 首页无明文邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -34839,7 +34840,7 @@
 |:--|:--|
 | 姓名 | Zhenda Xie（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队)；未发信`） |
 | 机构 | 论文时 DeepSeek-AI〔arXiv 署名机构；PDF 首页无个人单位〕；现况未核 |
-| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 63 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-Coder-V2（#1654 第 21 位（共 40 个署名 = 1 机构 + 39 人）；arXiv:2406.11931v1，2024）** |
+| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 63 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-Coder-V2（#1654 第 21 位（共 40 个署名 = 1 机构 + 39 人）；arXiv:2406.11931v1，2024）** · **DeepSeek-VL（#1735 第 14 位共作（共 15 位）；arXiv:2403.05525v2，2024）** |
 | 邮箱 | PDF 首页无明文邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -34878,7 +34879,7 @@
 |:--|:--|
 | 姓名 | Hanwei Xu（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队)；未发信`） |
 | 机构 | 论文时 DeepSeek-AI〔arXiv 署名机构；PDF 首页无个人单位〕；现况未核 |
-| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 66 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-Coder-V2（#1654 第 15 位（共 40 个署名 = 1 机构 + 39 人）；arXiv:2406.11931v1，2024）** |
+| 代表论文 | DeepSeek LLM: Scaling Open-Source Language Models with Longtermism（**#1328** 第 66 位共作（共 86 位）；arXiv 预印本 2024，arXiv:2401.02954v1） · **DeepSeek-Coder-V2（#1654 第 15 位（共 40 个署名 = 1 机构 + 39 人）；arXiv:2406.11931v1，2024）** · **DeepSeek-VL（#1735 第 13 位共作（共 15 位）；arXiv:2403.05525v2，2024）** |
 | 邮箱 | PDF 首页无明文邮箱；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -67233,5 +67234,244 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 新收 B 论文作者；价值点同 #1733；未发信：xianlun 无中文版 + 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5230. Prateek Chhikara（待跟踪（只建档）· Mem0 #1734 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Prateek Chhikara（`语言=英文兜底(判据=印度姓名族属 + 美国 Mem0 机构；未发信)`） |
+| 机构 | 论文时 Mem0〔PDF v1 首页仅列 research@mem0.ai；无机构行〕；现况未核 |
+| 代表论文 | Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory（**#1734** 一作；arXiv 预印本 2025，arXiv:2504.19413v1） |
+| 邮箱 | PDF 首页明文 `research@mem0.ai`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1734；未发信：xianlun 无中文版 + 无 A 级个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5231. Dev Khant（待跟踪（只建档）· Mem0 #1734 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Dev Khant（`语言=英文兜底(判据=印度姓名族属 + 美国 Mem0 机构；未发信)`） |
+| 机构 | 论文时 Mem0〔PDF v1 首页仅列 research@mem0.ai；无机构行〕；现况未核 |
+| 代表论文 | Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory（**#1734** 二作；arXiv 预印本 2025，arXiv:2504.19413v1） |
+| 邮箱 | PDF 首页明文 `research@mem0.ai`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1734；未发信：xianlun 无中文版 + 无 A 级个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5232. Saket Aryan（待跟踪（只建档）· Mem0 #1734 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Saket Aryan（`语言=英文兜底(判据=印度姓名族属 + 美国 Mem0 机构；未发信)`） |
+| 机构 | 论文时 Mem0〔PDF v1 首页仅列 research@mem0.ai；无机构行〕；现况未核 |
+| 代表论文 | Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory（**#1734** 三作；arXiv 预印本 2025，arXiv:2504.19413v1） |
+| 邮箱 | PDF 首页明文 `research@mem0.ai`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1734；未发信：xianlun 无中文版 + 无 A 级个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5233. Taranjeet Singh（待跟踪（只建档）· Mem0 #1734 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Taranjeet Singh（`语言=英文兜底(判据=印度姓名族属 + 美国 Mem0 机构；未发信)`） |
+| 机构 | 论文时 Mem0〔PDF v1 首页仅列 research@mem0.ai；无机构行〕；现况未核 |
+| 代表论文 | Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory（**#1734** 四作；arXiv 预印本 2025，arXiv:2504.19413v1） |
+| 邮箱 | PDF 首页明文 `research@mem0.ai`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1734；未发信：xianlun 无中文版 + 无 A 级个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5234. Deshraj Yadav（待跟踪（只建档）· Mem0 #1734 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Deshraj Yadav（`语言=英文兜底(判据=印度姓名族属 + 美国 Mem0 机构；未发信)`） |
+| 机构 | 论文时 Mem0〔PDF v1 首页仅列 research@mem0.ai；无机构行〕；现况未核 |
+| 代表论文 | Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory（**#1734** 末位；arXiv 预印本 2025，arXiv:2504.19413v1） |
+| 邮箱 | PDF 首页明文 `research@mem0.ai`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1734；未发信：xianlun 无中文版 + 无 A 级个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5235. Bo Zhang（待跟踪（只建档）· DeepSeek-VL #1735 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Bo Zhang（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队；未发信)`） |
+| 机构 | 论文时 DeepSeek-AI〔PDF v2 首页〕；现况未核 |
+| 代表论文 | DeepSeek-VL: Towards Real-World Vision-Language Understanding（**#1735** 三作/共同一作；arXiv 预印本 2024，arXiv:2403.05525v2） |
+| 邮箱 | PDF 首页明文 `bo@deepseek.com`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1735；未发信：xianlun 无中文版 + 仅机构/公开联系邮箱 ⇒ 只建档。 |
+
+---
+### 5236. Zhuoshu Li（待跟踪（只建档）· DeepSeek-VL #1735 九作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zhuoshu Li（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队；未发信)`） |
+| 机构 | 论文时 DeepSeek-AI〔PDF v2 首页〕；现况未核 |
+| 代表论文 | DeepSeek-VL: Towards Real-World Vision-Language Understanding（**#1735** 九作；arXiv 预印本 2024，arXiv:2403.05525v2） |
+| 邮箱 | PDF 首页无个人明文邮箱（仅记录 `{neal,liuwen,bo}@deepseek.com` 前 3 位） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1735；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5237. Hao Yang（待跟踪（只建档）· DeepSeek-VL #1735 十作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Hao Yang（`语言=中文(判据=中文姓名族属 + DeepSeek-AI 中国团队；未发信)`） |
+| 机构 | 论文时 DeepSeek-AI〔PDF v2 首页〕；现况未核 |
+| 代表论文 | DeepSeek-VL: Towards Real-World Vision-Language Understanding（**#1735** 十作；arXiv 预印本 2024，arXiv:2403.05525v2） |
+| 邮箱 | PDF 首页无个人明文邮箱（仅记录 `{neal,liuwen,bo}@deepseek.com` 前 3 位） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1735；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5238. Haoxuan You（待跟踪（只建档）· Ferret #1736 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Haoxuan You（`语言=中文(判据=中文姓名族属 + 美国 Columbia University 机构；未发信)`） |
+| 机构 | 论文时 Columbia University〔PDF v1 首页〕；现况未核 |
+| 代表论文 | Ferret: Refer and Ground Anything Anywhere at Any Granularity（**#1736** 一作/共同一作；ICLR 2024，arXiv:2310.07704v1） |
+| 邮箱 | PDF 首页明文 `haoxuan.you@cs.columbia.edu`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1736；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5239. Haotian Zhang（待跟踪（只建档）· Ferret #1736 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Haotian Zhang（`语言=中文(判据=中文姓名族属 + 美国 Apple AI/ML 机构；未发信)`） |
+| 机构 | 论文时 Apple AI/ML〔PDF v1 首页〕；现况未核 |
+| 代表论文 | Ferret: Refer and Ground Anything Anywhere at Any Granularity（**#1736** 二作/共同一作；ICLR 2024，arXiv:2310.07704v1） |
+| 邮箱 | PDF 首页明文 `haotian zhang2@apple.com`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1736；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 ⚠️ 与既有 Haotian Zhang #4192〔University of Washington / GLIP〕同名、机构不同，未合并。 |
+
+---
+### 5240. Zhe Gan（待跟踪（只建档）· Ferret #1736 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zhe Gan（`语言=中文(判据=中文姓名族属 + 美国 Apple AI/ML 机构；未发信)`） |
+| 机构 | 论文时 Apple AI/ML〔PDF v1 首页〕；现况未核 |
+| 代表论文 | Ferret: Refer and Ground Anything Anywhere at Any Granularity（**#1736** 三作；ICLR 2024，arXiv:2310.07704v1） |
+| 邮箱 | PDF 首页明文 `zhe.gan@apple.com`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1736；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 ⚠️ 与既有 Zhe Gan #3456〔Microsoft / UNITER〕同名、机构不同，未合并。 |
+
+---
+### 5241. Xianzhi Du（待跟踪（只建档）· Ferret #1736 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Xianzhi Du（`语言=中文(判据=中文姓名族属 + 美国 Apple AI/ML 机构；未发信)`） |
+| 机构 | 论文时 Apple AI/ML〔PDF v1 首页〕；现况未核 |
+| 代表论文 | Ferret: Refer and Ground Anything Anywhere at Any Granularity（**#1736** 四作；ICLR 2024，arXiv:2310.07704v1） |
+| 邮箱 | PDF 首页无个人明文邮箱（仅记录 `{haotian zhang2,zhe.gan,yinfeiy}@apple.com`） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1736；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5242. Bowen Zhang（待跟踪（只建档）· Ferret #1736 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Bowen Zhang（`语言=中文(判据=中文姓名族属 + 美国 Apple AI/ML 机构；未发信)`） |
+| 机构 | 论文时 Apple AI/ML〔PDF v1 首页〕；现况未核 |
+| 代表论文 | Ferret: Refer and Ground Anything Anywhere at Any Granularity（**#1736** 五作；ICLR 2024，arXiv:2310.07704v1） |
+| 邮箱 | PDF 首页无个人明文邮箱（仅记录 `{haotian zhang2,zhe.gan,yinfeiy}@apple.com`） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1736；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5243. Zirui Wang（待跟踪（只建档）· Ferret #1736 六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zirui Wang（`语言=中文(判据=中文姓名族属 + 美国 Apple AI/ML 机构；未发信)`） |
+| 机构 | 论文时 Apple AI/ML〔PDF v1 首页〕；现况未核 |
+| 代表论文 | Ferret: Refer and Ground Anything Anywhere at Any Granularity（**#1736** 六作；ICLR 2024，arXiv:2310.07704v1） |
+| 邮箱 | PDF 首页无个人明文邮箱（仅记录 `{haotian zhang2,zhe.gan,yinfeiy}@apple.com`） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1736；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5244. Liangliang Cao（待跟踪（只建档）· Ferret #1736 七作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Liangliang Cao（`语言=中文(判据=中文姓名族属 + 美国 Apple AI/ML 机构；未发信)`） |
+| 机构 | 论文时 Apple AI/ML〔PDF v1 首页〕；现况未核 |
+| 代表论文 | Ferret: Refer and Ground Anything Anywhere at Any Granularity（**#1736** 七作；ICLR 2024，arXiv:2310.07704v1） |
+| 邮箱 | PDF 首页无个人明文邮箱（仅记录 `{haotian zhang2,zhe.gan,yinfeiy}@apple.com`） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1736；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5245. Shih-Fu Chang（待跟踪（只建档）· Ferret #1736 八作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shih-Fu Chang（`语言=中文(判据=中文姓名族属 + 美国 Columbia University 机构；未发信)`） |
+| 机构 | 论文时 Columbia University〔PDF v1 首页〕；现况未核 |
+| 代表论文 | Ferret: Refer and Ground Anything Anywhere at Any Granularity（**#1736** 八作；ICLR 2024，arXiv:2310.07704v1） |
+| 邮箱 | PDF 首页无个人明文邮箱（仅记录 `haoxuan.you@cs.columbia.edu`） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1736；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5246. Yinfei Yang（待跟踪（只建档）· Ferret #1736 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yinfei Yang（`语言=中文(判据=中文姓名族属 + 美国 Apple AI/ML 机构；未发信)`） |
+| 机构 | 论文时 Apple AI/ML〔PDF v1 首页〕；现况未核 |
+| 代表论文 | Ferret: Refer and Ground Anything Anywhere at Any Granularity（**#1736** 末位；ICLR 2024，arXiv:2310.07704v1） |
+| 邮箱 | PDF 首页明文 `yinfeiy@apple.com`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1736；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
 
 ---
