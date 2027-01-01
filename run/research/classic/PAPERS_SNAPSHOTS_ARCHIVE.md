@@ -5695,3 +5695,72 @@
 ---
 
 ---
+
+
+---
+
+# r712 体积滚动全文归档（2027-01-01）
+
+## 1692. Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（InternVL 2.5 · 开源 MLLM 系列 1B–78B · 首个开源 MLLM MMMU >70%（70.1，CoT +3.7）· 视觉编码器/LLM/数据/测试时扩展系统分析 · arXiv 2024）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling |
+| 作者（前 3） | **Zhe Chen**（共同一作；既有 #183） · **Weiyun Wang**（共同一作；新 #5044） · **Yue Cao**（共同一作；同名 #2916〔MSRA〕未核同人、不合并）〔共 **42** 位；论文时 ¹ Shanghai AI Laboratory · ² SenseTime Research · ³ Tsinghua University · ⁴ Nanjing University · ⁵ Fudan University · ⁶ The Chinese University of Hong Kong · ⁷ Shanghai Jiao Tong University〔PDF v5 首页〕；PDF 明文通讯邮箱 `daijifeng@tsinghua.edu.cn` / `wangwenhai@pjlab.org.cn`〔仅记录；未发信〕；新作者 **#5044–#5067**；既有 **Zhe Chen #183 / Jifeng Dai #181 / Wenhai Wang #182 / Conghui He #3351** 增补 #1692 代表作） |
+| 年份 | **2024**（arXiv:2412.05271v5，published **2024-12-06**T18:57:08Z / v5 updated **2025-09-26**T12:52:41Z，primary cs.CV；comment `Technical Report`；PDF v5 **46 页**） |
+| 会议 / 期刊 | 预印本 Technical Report（arXiv；OpenAlex `preprint` W4405172832；查询日 **2027-01-01**；无会议/期刊 DOI） |
+| 被引数 | OpenAlex **2,334**（W4405172832；preprint；2024；查询日 **2027-01-01**） / Crossref DOI `10.48550/arXiv.2412.05271` `404`（查询日 2027-01-01） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/2412.05271v5>（`200`，48,549 B；PDF v5 `200`，**2,654,578 B / 46 页 / 29,142 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.2412.05271>（OpenAlex DOI；Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§1–§3、Table 1–7、Fig. 1–6 已核）：提出 **InternVL 2.5**——沿用 ViT-MLP-LLM 范式（InternViT-6B 或 300M + MLP + LLM）的开放 MLLM 系列，覆盖 **1B / 2B / 4B / 8B / 26B / 38B / 78B**（Table 2：如 8B=InternViT-300M + internlm2_5-7b-chat；78B=InternViT-6B + Qwen2.5-72B）；核心是对 **视觉编码器 / 语言模型 / 数据量 / 测试时配置** 的 scaling 系统分析：① 大视觉编码器可显著降低对训练数据依赖——InternVL2.5-78B（6B 视觉编码器）用 **1/10 训练 token** 达到优于 Qwen2-VL-72B（600M 视觉编码器）的效果（§1、Table 3）；② **数据质量/过滤**（去除重复/异常样本）显著提升 CoT 推理（MMMU、OlympiadBench）；③ **测试时扩展**：InternVL2.5-78B 加 CoT 在 MMMU val 达 **70.1%**，比 direct response **+3.7 点**，为首个开源 MLLM 突破 70%（另可叠加 majority voting 进一步提升；摘要/§1/§2）；④ 覆盖多学科推理、文档/图表理解、多图/视频、幻觉检测、视觉 grounding、多语与纯语言等大量基准（Table 6–7）；代码/权重开源（GitHub OpenGVLab/InternVL、HuggingFace）。局限：作者自报、本线未复现；Technical Report、未同行评审；通用 MLLM 未测 EDA/电路图/工程图纸（域外）；对齐/安全与中文细节需另核；训练算力大。 |
+| 与我们工作的关系 | **vision（主 · 开源 MLLM 架构与视觉编码器 Scaling）**：登记 InternViT-300M vs 6B 视觉编码器、动态高分辨率、ViT-MLP-LLM 架构与 1B–78B 规模组合；作为通用 MLLM 基线对照（勿直接外推到工程图纸；需另测 EDA 域）。<br>**pretrain（主 · 视觉编码器预训练）**：InternViT-6B 对比学习预训练 + 与 LLM 联合训练（next-token loss，先 MLP warmup 再 joint，Fig. 4）；视觉编码器放大可省训练 token（1/10 口径）。<br>**data（主 · 多模态数据混合与过滤）**：预训练/微调数据混合表（Table 4–5）、数据质量/去重过滤对 CoT 的影响；记录数据量、来源与许可。<br>**posttrain（主 · SFT 与测试时推理）**：CoT + majority voting 测试时扩展（MMMU 70.1 / +3.7）；微调阶段训练配置（Table 3）。<br>**SLM（辅 · 小 MLLM）**：1B/2B/4B/8B 开源小 MLLM 的规模/成本基线；端侧需另测延迟/内存。<br>**harness（辅 · 多模态评测协议）**：覆盖的多学科/文档/图表/多图/视频/grounding/幻觉等基准清单，可作为多模态评测卡模板（注意数据泄漏与域外）。<br>**zhulong（辅 · 成本与测试时扩展口径）**：对比「更大视觉编码器省训练 token」与「测试时 CoT/投票加推理成本」两条轴；登记 token/算力口径。<br>**designflow（辅 · 方法借鉴）**：文档/图表理解与 CoT 测试时扩展可借鉴到原理图/版图/日志多模态问答；原文未测 EDA ⇒ 仅方法借鉴。 |
+| 首次收录 | **2027-01-01**（r710） |
+| 核验状态 | 条目级查重 0（`2412.05271` / `Expanding Performance Boundaries` 在 PAPERS.md、ARCHIVE 均 0 命中；既有 InternVL = #199 `2312.14238`）；arXiv API `200` + atom（published 2024-12-06T18:57:08Z / v5 updated 2025-09-26T12:52:41Z / cs.CV / 42 作者 / comment Technical Report）；abs `200`（48,549 B）；OpenAlex `200`（2,334 / W4405172832 / preprint / 2024）；Crossref arXiv DOI `404`；Semantic Scholar `429`；PDF v5 `200`（2,654,578 B / 46 页 / 29,142 词；`%PDF-` + `pdftotext` 核 1B–78B / MMMU 70.1 / +3.7 / 1/10 / InternViT-6B / Table 1–7）；xianlun `/abs/2412.05271` `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：InternVL 2.5（1B–78B 开源 MLLM 系列；首个开源 MLLM MMMU >70%（70.1，CoT +3.7）；6B 视觉编码器 + 1/10 训练 token 优于 Qwen2-VL-72B；数据质量过滤提升 CoT；Technical Report；OA 2,334）→ serves **vision / pretrain / data / posttrain / SLM / harness / zhulong / designflow**；语言（判据=拼音姓名族属 + 中国机构）：新作者均中文；未发信：xianlun 无中文版（`/abs/2412.05271` 404 已核）+ 仅通讯作者明文邮箱 ⇒ 只建档。 |
+
+---
+
+
+
+## 1693. Parallelizing Linear Transformers with the Delta Rule over Sequence Length（DeltaNet 并行化 · Householder 乘积 compact WY 表示 + chunkwise 并行 · 1.3B/100B 优于 Mamba/GLA · 混合滑窗/全局注意力超 Transformer++ · NeurIPS 2024）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Parallelizing Linear Transformers with the Delta Rule over Sequence Length |
+| 作者（前 3） | **Songlin Yang**（既有 #3930） · **Bailin Wang**（既有 #5021） · **Yu Zhang**（新 **#5082**；Soochow University）〔共 **5** 位：+ **Yikang Shen**（既有 #1820） · **Yoon Kim**（既有 #1935）；论文时 MIT / Soochow University / MIT-IBM Watson AI Lab〔PDF v6 首页〕；PDF 明文 `yangsl66@mit.edu`〔仅记录；未发信〕；既有 Songlin Yang / Bailin Wang / Yikang Shen / Yoon Kim 增补 #1693 代表作；Yu Zhang 与 #2001 Yu Zhang（Google/Conformer）同名不同人、不合并） |
+| 年份 | **2024**（arXiv:2406.06484v6，published **2024-06-10**T17:24:42Z / v6 updated **2025-01-15**T10:41:40Z，primary cs.LG；comment `Final camera ready`；PDF v6 首页标注 NeurIPS 2024；PDF v6 **25 页**） |
+| 会议 / 期刊 | **NeurIPS 2024**（38th Conference on Neural Information Processing Systems；OpenAlex `conference-paper` W4415795816 / vol.37 pp.115491–115522；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **721**（W4415795816；conference-paper；2024；查询日 **2027-01-01**） / Crossref arXiv DOI `404`（查询日 2027-01-01；禁跨源比较） / Semantic Scholar **622**（arXiv:2406.06484；`200`；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA/S2） |
+| arXiv / DOI | <https://arxiv.org/abs/2406.06484v6>（`200`，43,103 B；PDF v6 `200`，**474,845 B / 25 页 / 14,123 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.2406.06484>（OpenAlex；Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§3–§5、Table 1–5、Fig. 1–4 已核）：针对 **DeltaNet**（用 delta rule 替代线性注意力加性更新的线性 transformer；关联回忆更强但原训练算法不沿序列长度并行）提出 **硬件高效 chunkwise 并行训练算法**：把 DeltaNet 重参数化为矩阵值 RNN（广义 Householder 变换乘积），借助 **Householder 乘积的 compact WY 表示** 避免逐步物化矩阵状态、降低 I/O，将 chunkwise 并行策略扩展到 DeltaNet（复杂度 O(LCd+Ld²)；C=L 全并行、C=1 递归；Triton 实现，并入 flash-linear-attention）。结果（作者自报）：① 可扩展到 **1.3B 参数 / 100B tokens** 标准语言建模，在 WikiText ppl 与零样本任务上优于线性时间基线 **Mamba / GLA**（Table 1；1.3B 零样本平均 DeltaNet 51.6 vs Mamba 50.0 / GLA 51.0 / Transformer++ 50.9）；② 合成与真实 **in-context retrieval / recall-intensive** 任务（MQAR、MAD、SWDE、SQuAD、FDA）上用于验证 delta rule 优势（MQAR 高难设置无卷积亦优）；但作者亦指出 1.3B 规模在 recall-intensive 上受 state size 扩展性限制、逊于 GLA（§4.2/§5.3）；③ 两类 **混合模型**（DeltaNet + 每隔一层滑窗注意力；或 + 两层全局注意力）**超过强 Transformer++ 基线**（1.3B 零样本平均 52.1 / 51.8）；④ 3B/1T tokens 扩展实验（Table 5）；⑤ 消融 L1 vs L2 归一化与 1+ELU/ReLU 激活（Table 4）。局限：作者自报、本线未复现；1.3B/3B 规模、英文语料为主；纯文本未测 EDA/代码；recall 任务 1.3B 未胜 GLA；训练吞吐依赖 kernel 实现。 |
+| 与我们工作的关系 | **pretrain（主 · 线性注意力/长上下文架构）**：预训练架构对比纳入 DeltaNet（delta rule + chunkwise 并行）、Mamba/GLA/Transformer++ 同设置对照；登记 1.3B/100B 与 3B/1T、chunk size C、state size 与 recall-intensive 评测。<br>**zhulong（主 · 吞吐/显存成本口径）**：并行训练算法复杂度 O(LCd+Ld²)、Householder compact WY 表示降 I/O、Triton kernel 加速（Fig. 1 随 L/head dim 增）；成本表分列 chunk size、state size、训练速度与下游 ppl/零样本。<br>**harness（辅 · in-context recall 评测）**：MQAR/MAD/SWDE/SQuAD/FDA 的 recall-intensive 协议可作长上下文探针；区分合成与真实任务、state size 控制。<br>**SLM（辅 · 小模型架构）**：340M/1.3B 结果可作端侧线性模型参照；端侧另测延迟/内存。<br>**data（辅 · 语料与评测）**：WikiText + 零样本常识 + SWDE/FDA/SQuAD；记录 token 数/数据顺序与英文语料偏差。<br>**posttrain（辅 · 架构微调）**：微调到 DeltaNet 需重跑 recall 与长上下文消融；记录是否保留卷积/归一化。<br>**vision（辅 · 方法可迁移）**：Householder/chunkwise 并行思想可迁移到长序列视觉/时序，但原文纯文本 ⇒ 仅方法借鉴。<br>**designflow（辅 · 方法借鉴）**：线性注意力可作长 RTL/日志序列候选架构；原文未测 EDA ⇒ 仅借鉴。 |
+| 首次收录 | **2027-01-01**（r710） |
+| 核验状态 | 条目级查重 0（`2406.06484` / `Parallelizing Linear Transformers with the Delta Rule` 在 PAPERS.md、ARCHIVE 均 0 命中；既有 Gated DeltaNet = #1509 `2412.06464`、GLA = #1683 `2312.06635`）；arXiv API `200` + atom（published 2024-06-10T17:24:42Z / v6 updated 2025-01-15T10:41:40Z / cs.LG / 5 作者 / comment Final camera ready）；abs `200`（43,103 B）；OpenAlex `200`（721 / W4415795816 / conference-paper / 2024 / NeurIPS / 37:115491–115522）；Crossref arXiv DOI `404`；Semantic Scholar `200`（622）；PDF v6 `200`（474,845 B / 25 页 / 14,123 词；`%PDF-` + `pdftotext` 核 1.3B / 100B / Householder / WY / chunkwise / Mamba / GLA / 51.6 / 52.1 / Table 1–5 / Fig. 1）；xianlun `/abs/2406.06484` `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：DeltaNet 并行化（delta rule + Householder compact WY + chunkwise 并行；1.3B/100B 零样本 51.6 优于 Mamba 50.0 / GLA 51.0 / Transformer++ 50.9；混合模型 52.1/51.8 超 Transformer++；NeurIPS 2024；OA 721 / S2 622）→ serves **pretrain / zhulong / harness / SLM / data / posttrain / vision / designflow**；语言（判据=拼音姓名族属 + 机构）：Songlin Yang / Bailin Wang / Yu Zhang / Yikang Shen 中文，Yoon Kim 한국어（韩文姓名族属 + MIT）；未发信：xianlun 无中文版（`/abs/2406.06484` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+
+
+## 1694. Orca 2: Teaching Small Language Models How to Reason（小模型推理训练信号 · 多策略推理 + meta-reasoning + 渐进学习 · Orca 2 数据 ~817K · 13B 零样本推理相对 LLaMA-2-Chat-13B +47.54% · arXiv 2023）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Orca 2: Teaching Small Language Models How to Reason |
+| 作者（前 3） | **Arindam Mitra** · **Luciano Del Corro** · **Shweti Mahajan**（共 **15** 位：+ **Andres Codas** · **Clarisse Simoes** · **Sahaj Agarwal** · **Xuxi Chen** · **Anastasia Razdaibiedina** · **Erik Jones** · **Kriti Aggarwal** · **Hamid Palangi** · **Guoqing Zheng** · **Corby Rosset** · **Hamed Khanpour** · **Ahmed Awadallah；论文时 Microsoft Research〔PDF v2 首页〕；PDF 无个人明文邮箱；新作者 **#5068–#5081**（14 位）） |
+| 年份 | **2023**（arXiv:2311.11045v2，published **2023-11-18**T11:44:52Z / v2 updated **2023-11-21**T19:43:31Z，primary cs.AI；comment `Added url to model weights fixed typo in Author name`；PDF v2 **53 页**） |
+| 会议 / 期刊 | 预印本（arXiv；OpenAlex `preprint` W4388890950；查询日 **2027-01-01**；无会议/期刊 DOI） |
+| 被引数 | OpenAlex **349**（W4388890950；preprint；2023；查询日 **2027-01-01**；<500，但属「开创小模型推理训练信号/多策略推理」范式 ⇒ 按范式的奠基性收录） / Crossref arXiv DOI `404`（查询日 2027-01-01） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较） |
+| arXiv / DOI | <https://arxiv.org/abs/2311.11045v2>（`200`，43,843 B；PDF v2 `200`，**1,127,197 B / 53 页 / 25,173 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.2311.11045>（OpenAlex；Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§3–§6、Table 1–3 已核）：提出 **Orca 2**（7B/13B，基于 LLaMA-2），挑战「小模型只需模仿大模型输出」：**教小模型多种推理策略**（step-by-step、recall-then-generate、recall-reason-generate、direct answer 等）并学习**为每类任务选择最合适策略**（meta-reasoning）；构造 **Orca 2 数据集 ~817K 训练实例**（FLAN-v2 零样本 ~602K 查询 + 55K few-shot + ~160K 数学 + 2K 合成医患对话 + 少量合成推理），按 **Progressive Learning** 顺序训练：LLaMA-2 → FLAN-v2 1 epoch → Orca 1 的 5M ChatGPT 数据 3 epochs → 1M Orca 1 GPT-4 数据 + 817K Orca 2 数据 4 epochs（§4；13B 各阶段约 17h / 40h / 23h）；评测 **15 个基准（约 100 任务、>36K prompts）零样本**、greedy decoding、含 cautious system message。作者自报：Orca-2-13B 在零样本推理基准上相对 **LLaMA-2-Chat-13B +47.54%**、相对 **WizardLM-13B +28.15%**（同基座）；Table 1：GSM8K 59.14（cautious 65.73）vs LLaMA-2-Chat-13B 25.09 / WizardLM-13B 48.60；MMLU 57.73（59.32）vs LLaMA-2-Chat-13B 49.14；ARC-Challenge 83.36（79.95）vs 61.18；7B 在全部推理任务上优于或持平 LLaMA-2-Chat-70B；13B 幻觉率相对 LLaMA-2-13B 降 76.92%、相对 WizardLM-13B 降 61.71%（作者自报）。局限：作者自报、本线未复现；预印本未同行评审；依赖 GPT-4 合成数据；基座 LLaMA-2；评测含部分 in-domain（DROP/ARC/RACE/HellaSwag/LAMBADA/GSM8K）；未测 EDA。 |
+| 与我们工作的关系 | **SLM（主 · 小模型推理能力）**：小模型（7B/13B）通过更好训练信号而非单纯模仿可接近/超过大 5–10× 模型；SLM 评测/训练卡登记策略多样性与 cautious system message 消融。<br>**posttrain（主 · 渐进学习与多策略 SFT）**：FLAN→ChatGPT→GPT-4+Orca2 三阶段 progressive learning；教模型「选策略」（meta-reasoning）而非只蒸馏答案；记录各阶段数据量/epoch/训练时长。<br>**data（主 · 合成数据构造与配比）**：FLAN-v2 ~602K + few-shot 55K + math ~160K + 2K 合成对话 + Orca 2 817K 的构造与混合；记录 teacher（ChatGPT/GPT-4）与许可。<br>**harness（主 · 零样本多基准评测）**：15 基准/~100 任务/>36K prompts、greedy、empty vs cautious system message、format-OK 解析率与 in-domain/out-of-domain 标注。<br>**zhulong（主 · 训练成本口径）**：13B 三阶段 ~17h/40h/23h（原文给出的硬件设置需登记）；成本表分阶段列 token/epoch/时长；对比「更大 teacher 蒸馏」vs「多策略训练信号」。<br>**pretrain（辅 · 基座影响）**：基于 LLaMA-2-7B/13B；比较须固定基座；说明训练信号与基座规模交互。<br>**vision**：无直接建议（显式写「无」；纯文本推理模型，未涉及视觉）。<br>**designflow（辅 · 方法借鉴）**：meta-reasoning/多策略选择可借鉴到设计流 agent 任务分派，但原文未测 EDA ⇒ 仅方法借鉴。 |
+| 首次收录 | **2027-01-01**（r710） |
+| 核验状态 | 条目级查重 0（`2311.11045` / `Orca 2: Teaching Small Language Models` 在 PAPERS.md、ARCHIVE 均 0 命中；既有 Orca = #86 `2306.02707`）；arXiv API `200` + atom（published 2023-11-18T11:44:52Z / v2 updated 2023-11-21T19:43:31Z / cs.AI / 15 作者 / comment）；abs `200`（43,843 B）；OpenAlex `200`（349 / W4388890950 / preprint / 2023）；Crossref arXiv DOI `404`；Semantic Scholar `429`；PDF v2 `200`（1,127,197 B / 53 页 / 25,173 词；`%PDF-` + `pdftotext` 核 817K / 47.54% / 28.15% / GSM8K 59.14 / 65.73 / MMLU 57.73 / ARC-C 83.36 / 15 benchmarks / Table 1–3）；xianlun `/abs/2311.11045` `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：Orca 2（7B/13B；多策略推理 + meta-reasoning + cautious system message；Orca 2 数据 ~817K + 渐进学习；13B 零样本推理相对 LLaMA-2-Chat-13B +47.54% / WizardLM-13B +28.15%；GSM8K 59.14/65.73；15 基准 ~100 任务 36K prompts；arXiv 2023；OA 349）→ serves **SLM / posttrain / data / harness / zhulong / pretrain / designflow**；语言（判据=姓名族属+机构）：Xuxi Chen / Guoqing Zheng 中文（拼音姓名族属 + Microsoft Research），Arindam Mitra / Shweti Mahajan / Sahaj Agarwal / Kriti Aggarwal 印度姓名族属（英文兜底），others 英文兜底；未发信：xianlun 无中文版（`/abs/2311.11045` 404 已核）+ PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+---
+
