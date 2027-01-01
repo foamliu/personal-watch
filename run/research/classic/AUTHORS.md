@@ -176,7 +176,7 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
-> **当前计数（2027-01-01 21:xx · r721 · 21:00 时窗）**：作者 **5162** 人（编号最大 **5162**，本轮 **+14**）：`#1713 Learning to Learn without Forgetting by Maximizing Transfer and Minimizing Interference` → 新 **#5149 Matthew Riemer / #5150 Ignacio Cases / #5151 Robert Ajemian / #5152 Miao Liu（IBM；⚠️ 与既有 #3465 Miao Liu〔Georgia Tech / Ego4D〕同名不同机构、不合并）/ #5153 Irina Rish / #5154 Yuhai Tu**（6；论文时 IBM Research / Stanford University / MIT-IBM Watson AI Lab / MIT〔PDF v3 首页〕；只建档；既有 **Gerald Tesauro #54** 增补 #1713 代表作）；`#1714 LAMOL: LAnguage MOdeling for Lifelong Language Learning` → 新 **#5155 Fan-Keng Sun / #5156 Cheng-Hao Ho / #5157 Hung-Yi Lee**（3；论文时 MIT / National Taiwan University〔PDF v2 首页〕；只建档）；`#1715 Dark Experience for General Continual Learning: a Strong, Simple Baseline` → 新 **#5158 Pietro Buzzega / #5159 Matteo Boschini / #5160 Angelo Porrello / #5161 Davide Abati / #5162 Simone Calderara**（5；论文时 AImageLab - University of Modena and Reggio Emilia〔PDF v2 首页〕；只建档）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
+> **当前计数（2027-01-01 22:xx · r722 · 22:00 时窗）**：作者 **5173** 人（编号最大 **5173**，本轮 **+11**）：`#1716 Continual learning with hypernetworks` → 新 **#5163 Johannes von Oswald / #5164 Christian Henning / #5165 Benjamin F. Grewe / #5166 João Sacramento**（4；论文时 Institute of Neuroinformatics, University of Zurich and ETH Zurich〔PDF v4 首页〕；只建档）；`#1717 Variational Continual Learning` → 新 **#5167 Cuong V. Nguyen / #5168 Yingzhen Li / #5169 Thang D. Bui / #5170 Richard E. Turner**（4；论文时 University of Cambridge〔PDF v3 首页〕；只建档）；`#1718 Gradient Projection Memory for Continual Learning` → 新 **#5171 Gobinda Saha / #5172 Isha Garg / #5173 Kaushik Roy**（3；论文时 Purdue University〔PDF v1 首页〕；只建档）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v4` 全 404；DO_NOT_EMAIL 0 命中）。
 > 📦 r712 计数快照 + 早期作者条目全文（35 条，#1806–#1840）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r717 体积滚动归档」；原文不改。
 > 📦 r711 计数快照 + 早期作者条目全文（35 条，#1771–#1805）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r712 体积滚动归档」；原文不改。
 > 📦 r710 计数快照 + 早期作者条目全文（35 条，#1736–#1770）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r711 体积滚动归档」；原文不改。
@@ -67318,3 +67318,169 @@
 | 备注 | 新收 B 论文作者；价值点同 #1715；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
 
 ---
+
+### 5163. Johannes von Oswald（待跟踪（只建档）· Continual learning with hypernetworks #1716 一作（共同））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Johannes von Oswald（`语言=德语称谓问候+英文正文(判据=德语姓名族属 + 瑞士苏黎世机构)；未发信`） |
+| 机构 | 论文时 Institute of Neuroinformatics, University of Zurich and ETH Zurich〔PDF v4 首页〕；现况未核 |
+| 代表论文 | **Continual learning with hypernetworks**（**#1716** 一作（共同）；arXiv:1906.00695v4） |
+| 邮箱 | PDF v4 明文 `{voswaldj,henningc,bgrewe,rjoao}@ethz.ch`（仅记录；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1716；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5164. Christian Henning（待跟踪（只建档）· Continual learning with hypernetworks #1716 一作（共同））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Christian Henning（`语言=德语称谓问候+英文正文(判据=德语姓名族属 + 瑞士苏黎世机构)；未发信`） |
+| 机构 | 论文时 Institute of Neuroinformatics, University of Zurich and ETH Zurich〔PDF v4 首页〕；现况未核 |
+| 代表论文 | **Continual learning with hypernetworks**（**#1716** 一作（共同）；arXiv:1906.00695v4） |
+| 邮箱 | PDF v4 明文 `{voswaldj,henningc,bgrewe,rjoao}@ethz.ch`（仅记录；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1716；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5165. Benjamin F. Grewe（待跟踪（只建档）· Continual learning with hypernetworks #1716 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Benjamin F. Grewe（`语言=德语称谓问候+英文正文(判据=德语姓名族属 + 瑞士苏黎世机构)；未发信`） |
+| 机构 | 论文时 Institute of Neuroinformatics, University of Zurich and ETH Zurich〔PDF v4 首页〕；现况未核 |
+| 代表论文 | **Continual learning with hypernetworks**（**#1716** 三作；arXiv:1906.00695v4） |
+| 邮箱 | PDF v4 明文 `{voswaldj,henningc,bgrewe,rjoao}@ethz.ch`（仅记录；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1716；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5166. João Sacramento（待跟踪（只建档）· Continual learning with hypernetworks #1716 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | João Sacramento（`语言=葡萄牙语称谓问候+英文正文(判据=葡萄牙语姓名族属 + 瑞士苏黎世机构)；未发信`） |
+| 机构 | 论文时 Institute of Neuroinformatics, University of Zurich and ETH Zurich〔PDF v4 首页〕；现况未核 |
+| 代表论文 | **Continual learning with hypernetworks**（**#1716** 末位；arXiv:1906.00695v4） |
+| 邮箱 | PDF v4 明文 `{voswaldj,henningc,bgrewe,rjoao}@ethz.ch`（仅记录；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1716；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5167. Cuong V. Nguyen（待跟踪（只建档）· Variational Continual Learning #1717 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Cuong V. Nguyen（`语言=英文(判据=越南姓名族属〔规则无专条，默认英文〕 + 英国剑桥机构)；未发信`） |
+| 机构 | 论文时 Department of Engineering, University of Cambridge〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **Variational Continual Learning**（**#1717** 一作；arXiv:1710.10628v3） |
+| 邮箱 | PDF v3 明文 `{vcn22,yl494,tdb40,ret26}@cam.ac.uk`（仅记录；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1717；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5168. Yingzhen Li（待跟踪（只建档）· Variational Continual Learning #1717 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yingzhen Li（`语言=中文(判据=拼音姓名族属 + 英国剑桥机构)；未发信`） |
+| 机构 | 论文时 Department of Engineering, University of Cambridge〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **Variational Continual Learning**（**#1717** 二作；arXiv:1710.10628v3） |
+| 邮箱 | PDF v3 明文 `{vcn22,yl494,tdb40,ret26}@cam.ac.uk`（仅记录；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1717；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5169. Thang D. Bui（待跟踪（只建档）· Variational Continual Learning #1717 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Thang D. Bui（`语言=英文(判据=越南姓名族属〔规则无专条，默认英文〕 + 英国剑桥机构)；未发信`） |
+| 机构 | 论文时 Department of Engineering, University of Cambridge〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **Variational Continual Learning**（**#1717** 三作；arXiv:1710.10628v3） |
+| 邮箱 | PDF v3 明文 `{vcn22,yl494,tdb40,ret26}@cam.ac.uk`（仅记录；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1717；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5170. Richard E. Turner（待跟踪（只建档）· Variational Continual Learning #1717 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Richard E. Turner（`语言=英文(判据=英文姓名族属 + 英国剑桥机构)；未发信`） |
+| 机构 | 论文时 Department of Engineering, University of Cambridge〔PDF v3 首页〕；现况未核 |
+| 代表论文 | **Variational Continual Learning**（**#1717** 末位；arXiv:1710.10628v3） |
+| 邮箱 | PDF v3 明文 `{vcn22,yl494,tdb40,ret26}@cam.ac.uk`（仅记录；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1717；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5171. Gobinda Saha（待跟踪（只建档）· Gradient Projection Memory for Continual Learning #1718 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Gobinda Saha（`语言=英文(判据=印度姓名族属〔规则无专条，默认英文〕 + 美国 Purdue 机构)；未发信`） |
+| 机构 | 论文时 School of Electrical and Computer Engineering, Purdue University〔PDF v1 首页〕；现况未核 |
+| 代表论文 | **Gradient Projection Memory for Continual Learning**（**#1718** 一作；arXiv:2103.09762v1） |
+| 邮箱 | PDF v1 明文 `gsaha@purdue.edu / gargi@purdue.edu / kaushik@purdue.edu`（仅记录；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1718；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5172. Isha Garg（待跟踪（只建档）· Gradient Projection Memory for Continual Learning #1718 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Isha Garg（`语言=英文(判据=印度姓名族属〔规则无专条，默认英文〕 + 美国 Purdue 机构)；未发信`） |
+| 机构 | 论文时 School of Electrical and Computer Engineering, Purdue University〔PDF v1 首页〕；现况未核 |
+| 代表论文 | **Gradient Projection Memory for Continual Learning**（**#1718** 二作；arXiv:2103.09762v1） |
+| 邮箱 | PDF v1 明文 `gsaha@purdue.edu / gargi@purdue.edu / kaushik@purdue.edu`（仅记录；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1718；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5173. Kaushik Roy（待跟踪（只建档）· Gradient Projection Memory for Continual Learning #1718 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Kaushik Roy（`语言=英文(判据=印度姓名族属〔规则无专条，默认英文〕 + 美国 Purdue 机构)；未发信`） |
+| 机构 | 论文时 School of Electrical and Computer Engineering, Purdue University〔PDF v1 首页〕；现况未核 |
+| 代表论文 | **Gradient Projection Memory for Continual Learning**（**#1718** 末位；arXiv:2103.09762v1） |
+| 邮箱 | PDF v1 明文 `gsaha@purdue.edu / gargi@purdue.edu / kaushik@purdue.edu`（仅记录；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1718；未发信：xianlun 无中文版 + PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
