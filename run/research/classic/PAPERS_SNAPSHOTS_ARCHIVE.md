@@ -5557,3 +5557,70 @@
 ---
 
 
+
+
+---
+
+# r710 体积滚动全文归档（2027-01-01）
+
+## 1686. FEVER: a large-scale dataset for Fact Extraction and VERification（事实抽取与验证基准 · 185,445 条声明 + 维基百科证据句 · Fleiss κ 0.6841 · 最佳流水线 31.87%（需正确证据）/ 50.91%（忽略证据）· NAACL 2018）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | FEVER: a large-scale dataset for Fact Extraction and VERification |
+| 作者（前 3） | **James Thorne**¹ · **Andreas Vlachos**¹ · **Christos Christodoulopoulos**²（共 **4** 位：+ **Arpit Mittal**²；论文时 ¹ Department of Computer Science, University of Sheffield · ² Amazon Research Cambridge〔PDF v3 首页〕；PDF 明文 `{j.thorne, a.vlachos}@sheffield.ac.uk` / `{chrchrs, mitarpit}@amazon.co.uk`〔仅记录；未发信〕；既有 **#63 James Thorne** 增补 #1686 代表作；新增 **#5029 Andreas Vlachos / #5030 Christos Christodoulopoulos / #5031 Arpit Mittal**） |
+| 年份 | **2018**（arXiv:1803.05355v3，published **2018-03-14**T15:30:37Z / v3 updated **2018-12-18**T10:58:20Z，primary cs.CL；comment `Updated version of NAACL2018 paper. Data is released on http://fever.ai`；PDF v3 **20 页**） |
+| 会议 / 期刊 | **NAACL-HLT 2018**（Proceedings of NAACL-HLT 2018, Volume 1 (Long Papers)，pp.809–819，DOI `10.18653/v1/n18-1074`；OpenAlex `conference-paper` W2789566302 / Crossref `proceedings-article` 200；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **3,549**（W2789566302；conference-paper；2018；查询日 **2027-01-01**） / Crossref **751**（DOI `10.18653/v1/n18-1074`；crossref 200；查询日 2027-01-01；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA/CR） |
+| arXiv / DOI | <https://arxiv.org/abs/1803.05355v3>（`200`，42,518 B；PDF v3 `200`，**1,208,342 B / 20 页 / 10,157 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.18653/v1/n18-1074>（Crossref `200`）｜ arXiv DOI `10.48550/arXiv.1803.05355`（Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§3–§5、Table 1–6、Fig. 1–3 已核）：提出 **FEVER（Fact Extraction and VERification）**——面向文本来源验证的大规模数据集：**185,445** 条人工声明（经维基百科句子抽取后由众包改写，含多种语义改变突变），在不知道原句的情况下人工核验为 **SUPPORTED / REFUTED / NOT ENOUGH INFO（NEI）** 三类；前两类同时标注支撑/反驳的**句子级证据**。标注一致性：分类 **Fleiss κ = 0.6841**；证据检索 **precision 95.42% / recall 72.36%**。数据统计：划分见 Table 1——Training（80,035 / 29,775 / 35,639）、Dev（各 3,333）、Test（各 3,333）、Reserved（各 6,666）；31.75% 的声明有多句合适证据、16.82% 需组合多句、12.15% 证据跨多个维基页面。基线流水线（DrQA 文档检索 → 句子选择 → 可分解注意力 RTE）：测试集 **31.87%** 准确率（要求正确证据）/ **50.91%**（忽略证据要求）；dev 上最佳完整流水线约 Table 4（无证据要求约 50%）；错误分析（随机 961 条错误）中 58.27% 检索未找到正确证据、28.51% 标签对但证据不符、13.84% RTE 分类错、21.85% 找到新证据；测试集证据 recall 45.89% / precision 10.79% / F1 17.47%。局限：作者自报、本线未复现；英文维基百科领域；众包标注仍有错误；是 2018 年基线口径，非当前 SOTA。 |
+| 与我们工作的关系 | **harness（主 · 事实核查/证据引用评测协议）**：评测卡登记三分类 + 句子级证据双判据（只标签对不算对）；报告随机基线（平衡类 ~33%）、精确率/召回/F1、错误归因（检索/证据/判类）；可复用到「答案必须给可核验证据」的 EDA/规范问答评测。<br>**data（主 · 声明与证据数据构造）**：从源文档抽取 → 人工改写（正/负/无信息）→ 独立核验 → 句子级证据标注；记录标注者一致率（Fleiss κ）、证据多句/跨页比例、划分按页面隔离防泄漏（每页只在一个 split）；可作为工程日志/设计规则事实核查数据卡模板。<br>**zhulong（主 · 验证口径与消融）**：预注册三分类 + 证据 F1 双指标；按文档检索 k / 句子选择 l 做消融（Table 2/3/4）；把「标签正确但证据错」单列，防止只看准确率误判。<br>**designflow（主 · 可验证溯源）**：声明—证据句—文档来源三层溯源与「多句/跨页组合证据」协议可借鉴于 RTL/规格/数据手册问答；造题须保证证据可定位、可核验。<br>**posttrain（辅 · 事实性后训练评测）**：后训练模型做事实核查时同报标签与证据 F1，并单列 NEI 假前提；记录是否给检索上下文。<br>**SLM（辅 · 检索+小模型流水线）**：小模型可作 RAG/句子选择/RTE 分模块流水线基线，报各模块误差与端到端误差，勿只报标签准确率。<br>**pretrain（辅 · 事实与知识探针）**：可用作预训练 checkpoint 的维基事实探针，但需防训练语料泄漏（页面/日期切分）。<br>**vision**：无直接建议（显式写「无」；纯文本声明验证数据集，未涉及视觉）。 |
+| 首次收录 | **2027-01-01**（r708） |
+| 核验状态 | 条目级查重 0（`1803.05355` / `FEVER:` 在 PAPERS.md、ARCHIVE 均 0 命中；作者 James Thorne #63 既有）；arXiv API `200` + atom（published 2018-03-14T15:30:37Z / v3 updated 2018-12-18T10:58:20Z / cs.CL / 4 作者 / comment 更新版 NAACL2018）；abs `200`（42,518 B）；OpenAlex `200`（3,549 / W2789566302 / conference-paper / 2018 / NAACL-HLT / pp.809–819 / DOI 10.18653/v1/n18-1074）；Crossref DOI `200`（751）、arXiv DOI `404`；Semantic Scholar `429`；PDF v3 `200`（1,208,342 B / 20 页 / 10,157 词；`%PDF-` + `pdftotext` 核 185,445 / 0.6841 / 31.87% / 50.91% / 31.75% / 16.82% / 12.15% / 80,035 / 29,775 / 35,639 / 3,333 / 6,666 / Table 1–6）；xianlun `/abs/1803.05355`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：FEVER（185,445 声明 + 句子级证据；Fleiss κ 0.6841；最佳基线 31.87%/50.91%；NAACL 2018；OA 3,549 / CR 751）→ serves **harness / data / zhulong / designflow / posttrain / SLM / pretrain**；语言（判据=姓名族属+机构）：James Thorne 英文（既有 #63）、Andreas Vlachos 希伯来/希腊姓名族属（英文兜底）、Christos Christodoulopoulos 希腊姓名族属（英文兜底）、Arpit Mittal 印度姓名族属（英文兜底）；未发信：xianlun 无中文版（`/abs/1803.05355`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+
+
+## 1687. PIQA: Reasoning about Physical Commonsense in Natural Language（物理常识推理基准 · >16,000 训练 2 选 1 · AFLite 去偏 · 人类 94.9% vs RoBERTa-Base 79.2% / BERT 67.1% · AAAI 2020）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | PIQA: Reasoning about Physical Commonsense in Natural Language |
+| 作者（前 3） | **Yonatan Bisk**¹²³⁴ · **Rowan Zellers**¹⁴ · **Ronan Le Bras**¹（共 **5** 位：+ **Jianfeng Gao**² · **Yejin Choi**¹⁴；论文时 ¹ Allen Institute for Artificial Intelligence · ² Microsoft Research AI · ³ Carnegie Mellon University · ⁴ Paul G. Allen School of Computer Science & Engineering, University of Washington〔PDF v1 首页〕；PDF 首页未列个人明文邮箱〔仅记录；未发信〕；既有 **#1441 Yonatan Bisk / #510 Rowan Zellers / #2937 Ronan Le Bras / #1907 Jianfeng Gao / #2939 Yejin Choi** 均增补 #1687 代表作；0 新作者） |
+| 年份 | **2020**（arXiv:1911.11641v1，published **2019-11-26**T15:31:46Z，primary cs.CL；comment `AAAI 2020`；PDF v1 **9 页**） |
+| 会议 / 期刊 | **AAAI 2020**（Proceedings of the AAAI Conference on Artificial Intelligence，vol. 34，no. 05，pp.7432–7439，DOI `10.1609/aaai.v34i05.6239`；OpenAlex `conference-paper` W2989588035 / Crossref `journal-article` 200；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **3,840**（W2989588035；conference-paper；2020；查询日 **2027-01-01**） / Crossref **470**（DOI `10.1609/aaai.v34i05.6239`；crossref 200；查询日 2027-01-01；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/1911.11641v1>（`200`，42,489 B；PDF v1 `200`，**1,065,406 B / 9 页 / 6,385 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.1609/aaai.v34i05.6239>（Crossref `200`）｜ arXiv DOI `10.48550/arXiv.1911.11641`（Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§2–§4、Table 1、Fig. 1–6 已核）：提出 **PIQA（Physical Interaction: Question Answering）**——物理常识二选一基准：给定一个物理目标（goal，平均 7.8 词）与两个候选解法（正确/错误，均约 21.3 词），模型须选出更合理的一个；数据源自 instructables.com 的六类生活场景（costume、outside、craft、home、food、workshop），人工撰写「valid solution + 看似合理但物理前提错误的 trick」，并用 **AFLite** 对抗过滤去除可被表面线索/模型偏置猜出的样本。规模：**>16,000** 训练 QA 对 + 约 **2K** 验证 + 约 **3K** 测试；>**3.7M** 词元；训练集 6,881 名词 / 2,493 动词 / 2,263 形容词 / 604 副词；正/负解词表重叠 ≥85%；约 60% 样本两解仅差 1–2 个词编辑。结果（Table 1，验证/测试）：Random 50.0/50.0；Majority 50.5/50.4；OpenAI GPT-1 124M 70.9/69.2；Google BERT 340M 67.1/66.8；FAIR RoBERTa-Large 355M **79.2/77.1**；**人类 94.9%**（多数投票，≥90% 资格筛选）⇒ 约 20 个绝对点差距。局限：作者自报、本线未复现；二选一有 50% 随机基线；英文日常物理场景；数据经 AFLite 处理但仍有偏置风险。 |
+| 与我们工作的关系 | **harness（主 · 常识/对抗基准评测协议）**：评测卡登记二选一随机基线 50%、人类上限 94.9%、AFLite 去偏与 ≥90% 标注者资格；同时报验证/测试双列与模型参数量；对 EDA/工程常识题可照此做「表面线索对抗过滤」。<br>**data（主 · 对抗过滤造题）**：正解 + 技巧性错解 + 人工验证 + AFLite 过滤；记录词表重叠、编辑距离分布、来源类别；可用于工艺/器件/版图常识题去偏。<br>**zhulong（主 · 基准与难度口径）**：预注册随机/多数类/人类下上限；按编辑距离与概念类型分层报准确率；避免把表面词匹配当推理能力。<br>**SLM（辅 · 小模型常识评测）**：按参数量分档报（GPT 124M / BERT 340M / RoBERTa 355M），并记录微调稳定性（原文称 BERT 微调常不稳）；端侧测试需另测延迟/内存。<br>**posttrain（辅 · 指令模型常识）**：后训练模型评估时报验证/测试双列、随机基线、是否给出 CoT，并单列对抗过滤前后差异。<br>**pretrain（辅 · 预训练探针）**：可用作预训练 checkpoint 的物理常识探针；注意 AFLite 可降低表面偏置但不能保证无污染。<br>**designflow（辅 · 工程常识题借鉴）**：物理约束/工具使用常识与 EDA 工具链常识同型，可借鉴「valid solution + 看似合理但错误的 trick」造题；原文未测 EDA ⇒ 仅方法借鉴。<br>**vision**：无直接建议（显式写「无」；纯文本问答基准，未涉及视觉）。 |
+| 首次收录 | **2027-01-01**（r708） |
+| 核验状态 | 条目级查重 0（`1911.11641` / `PIQA: Reasoning` 在 PAPERS.md、ARCHIVE 均 0 命中；5 位作者均既有）；arXiv API `200` + atom（published 2019-11-26T15:31:46Z / cs.CL / 5 作者 / comment AAAI 2020）；abs `200`（42,489 B）；OpenAlex `200`（3,840 / W2989588035 / conference-paper / 2020 / AAAI / pp.7432–7439 / DOI 10.1609/aaai.v34i05.6239）；Crossref DOI `200`（470）、arXiv DOI `404`；Semantic Scholar `429`；PDF v1 `200`（1,065,406 B / 9 页 / 6,385 词；`%PDF-` + `pdftotext` 核 16,000 / 3.7M / 50.0 / 70.9 / 67.1 / 79.2 / 94.9 / 6,881 / 2,493 / 2,263 / 604 / Table 1 / AFLite）；xianlun `/abs/1911.11641`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：PIQA（物理常识 2 选 1；>16,000 训练 / ~2K dev / ~3K test；AFLite 去偏；人类 94.9% vs RoBERTa 79.2%；AAAI 2020；OA 3,840 / CR 470）→ serves **harness / data / zhulong / SLM / posttrain / pretrain / designflow**；语言（判据=姓名族属+机构）：Yonatan Bisk 希伯来姓名族属（英文兜底；既有 #1441）、Rowan Zellers 英文（既有 #510）、Ronan Le Bras 法文称谓问候+英文正文（既有 #2937）、Jianfeng Gao 中文（既有 #1907）、Yejin Choi 韩文（既有 #2939）；未发信：xianlun 无中文版（`/abs/1911.11641`、`v1`–`v5` 404 已核）+ PDF 无明文邮箱 ⇒ 只建档。 |
+
+---
+
+
+
+## 1688. Can a Suit of Armor Conduct Electricity? A New Dataset for Open Book Question Answering（开放书本科学问答 · 5,957 题 + 1,326 核心科学事实 · 4 选 1 · 人类 ~92% vs 随机 25% / f+k 76.9% · EMNLP 2018）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Can a Suit of Armor Conduct Electricity? A New Dataset for Open Book Question Answering |
+| 作者（前 3） | **Todor Mihaylov**² · **Peter Clark**¹ · **Tushar Khot**¹（共 **4** 位：+ **Ashish Sabharwal**¹；论文时 ¹ Allen Institute for Artificial Intelligence · ² Research Training Group AIPHES & Heidelberg University〔PDF v1 首页〕；PDF 明文 `{peterc,tushark,ashishs}@allenai.org` / `mihaylov@cl.uni-heidelberg.de`〔仅记录；未发信〕；既有 **#511 Peter Clark / #3328 Tushar Khot / #3334 Ashish Sabharwal** 增补 #1688 代表作；新增 **#5032 Todor Mihaylov**） |
+| 年份 | **2018**（arXiv:1809.02789v1，published **2018-09-08**T11:47:16Z，primary cs.CL；comment `Published as conference long paper at EMNLP 2018`；PDF v1 **14 页**） |
+| 会议 / 期刊 | **EMNLP 2018**（Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing，pp.2381–2391，DOI `10.18653/v1/d18-1260`；OpenAlex `conference-paper` W2890894339 / Crossref `proceedings-article` 200；查询日 **2027-01-01**） |
+| 被引数 | OpenAlex **3,437**（W2890894339；conference-paper；2018；查询日 **2027-01-01**） / Crossref **392**（DOI `10.18653/v1/d18-1260`；crossref 200；查询日 2027-01-01；禁跨源比较） / Semantic Scholar `429`（限速未取得；查询日 2027-01-01；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/1809.02789v1>（`200`，42,436 B；PDF v1 `200`，**481,873 B / 14 页 / 9,548 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.18653/v1/d18-1260>（Crossref `200`）｜ arXiv DOI `10.48550/arXiv.1809.02789`（Crossref `404`） |
+| 一句话贡献 | 据摘要/PDF（§2–§4、Table 1–4、Fig. 1–2 已核）：提出 **OpenBookQA**——开放书本式科学多选题：给出一本「书」**F = 1,326 条小学科学事实**与约 **6,000 道**四选一题 **Q = 5,957 题**（8,140 收集后 2,183 被过滤；划分 **4,957 / 500 / 500**），答题需组合 F 中一条核心事实与**课外常识**（Figure 1 例：金属导热 + 钢勺由金属制成 → 钢勺传热最快）。统计：平均题干 11.46 词、科学事实 9.38 词、词表 12,839；分析题中 21% 实际不需要原始科学事实，平均每题需 1.16 条额外常识；常识类型分布含 IS A / DEFINITION / PROPERTY 等（Table 2）；每道 train/dev 题还提供核心事实 f 与约 6,000 条额外常识 k 作为中间监督。基线（Table 4，Dev/Test）：Random 25.0/25.0；TableILP 20.0/23.4；仅 F 的神经模型 63.0±2.3 / 55.8±2.3；F+K 80.2±1.1 / **76.9±0.7**；人类 **89.3* / 91.7***（摘要称近 92%）；另有 plausible answer detector 不看题干约 49.6%。局限：作者自报、本线未复现；英文小学科学事实、众包与人工过滤；4 选 1 随机基线 25%；不能代表专业领域。 |
+| 与我们工作的关系 | **harness（主 · 多跳推理/开放书本评测）**：评测卡登记题量（5,957）、核心事实数（1,326）、4 选 1 随机 25%、人类 ~92% 上限、是否提供 F/K、报 Dev/Test 双列；对需要「给定手册/规则 + 外部常识」的 EDA 问答可照此设 oracle 与无知识对照。<br>**data（主 · 核心事实+常识多跳造题）**：从 1,326 条核心事实出发众包生成 → 自动过滤难例 → 人工过滤可答性；记录额外常识数（平均 1.16）、常识类别比例与题目/事实长度；可作为工艺手册/设计规则多跳题数据卡模板。<br>**zhulong（主 · 知识消融口径）**：预注册四臂（无知识 / 仅 F / F+K / oracle 证据），报每臂准确率与差距（原文：F 约 +5%，F+K 到 ~76%）；把检索失败与推理失败分开归因。<br>**designflow（主 · 手册+规则多跳题）**：可把「科学事实」替换为工艺/设计规则事实、把「常识」替换为器件/版图常识，按本协议构造 L1–L5 多跳题；原文未测 EDA，仅协议借鉴。<br>**posttrain（辅 · 知识问答后训练）**：后训练模型评估时区分「仅靠参数知识」与「给 F/K 上下文」，并记录是否使用检索；避免把开卷提升当模型自身知识。<br>**SLM（辅 · 小模型开放书本 QA）**：小模型报 with/without F+K 双列与随机下界、人类上限，记录提示格式与是否给 CoT。<br>**pretrain（辅 · 科学常识探针）**：可用于预训练 checkpoint 的科学常识探针，但需防训练语料泄漏（题面/事实可能已在公开网页）。<br>**vision**：无直接建议（显式写「无」；纯文本开放书本 QA，未涉及视觉）。 |
+| 首次收录 | **2027-01-01**（r708） |
+| 核验状态 | 条目级查重 0（`1809.02789` / `OpenBookQA` 在 PAPERS.md、ARCHIVE 均 0 命中〔旧快照正文仅提及不构成条目〕；既有 Peter Clark #511 / Tushar Khot #3328 / Ashish Sabharwal #3334）；arXiv API `200` + atom（published 2018-09-08T11:47:16Z / cs.CL / 4 作者 / comment EMNLP 2018 long）；abs `200`（42,436 B）；OpenAlex `200`（3,437 / W2890894339 / conference-paper / 2018 / EMNLP / pp.2381–2391 / DOI 10.18653/v1/d18-1260）；Crossref DOI `200`（392）、arXiv DOI `404`；Semantic Scholar `429`；PDF v1 `200`（481,873 B / 14 页 / 9,548 词；`%PDF-` + `pdftotext` 核 5,957 / 1,326 / 8,140 / 2,183 / 4,957 / 500 / 500 / 12,839 / 1.16 / 25.0 / 76.9 / 91.7 / Table 1–4）；xianlun `/abs/1809.02789`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：OpenBookQA（5,957 题 + 1,326 核心科学事实 + 约 6,000 常识 k；4 选 1；人类 ~92% vs F 63.0%/55.8%、F+K 80.2%/76.9%；EMNLP 2018；OA 3,437 / CR 392）→ serves **harness / data / zhulong / designflow / posttrain / SLM / pretrain**；语言（判据=姓名族属+机构）：Todor Mihaylov 保加利亚姓名族属（英文兜底）、Peter Clark 英文（既有 #511）、Tushar Khot 印度姓名族属（英文兜底；既有 #3328）、Ashish Sabharwal 印度姓名族属（英文兜底；既有 #3334）；未发信：xianlun 无中文版（`/abs/1809.02789`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+

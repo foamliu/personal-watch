@@ -720,3 +720,540 @@
 | 备注 | **MCTS / 进化计算 / 游戏 AI** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
 
 
+
+
+---
+
+# r710 体积滚动归档（2027-01-01）
+
+### 1701. Stephen Tavener（待跟踪（只建档）· MCTS 综述 #1087 七作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Stephen Tavener（`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
+| 机构 | 论文时 **Department of Computing, Imperial College London**〔PDF 首页〕 |
+| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 七作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
+| 邮箱 | PDF 首页明文 `sct110@doc.ic.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **MCTS / 游戏 AI / 搜索** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+
+
+### 1702. Diego Pérez-Liébana（待跟踪（只建档）· MCTS 综述 #1087 八作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Diego Pérez-Liébana（PDF/Crossref 记 Diego Perez；`语言=英文(判据=西班牙姓名族属 + 英国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **School of Computer Science and Electronic Engineering, University of Essex**〔PDF 首页〕 |
+| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 八作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
+| 邮箱 | PDF 首页明文 `dperez@essex.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **MCTS / 游戏 AI / 强化学习** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+
+
+### 1703. Spyridon Samothrakis（待跟踪（只建档）· MCTS 综述 #1087 九作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Spyridon Samothrakis（`语言=英文(判据=希腊姓名族属 + 英国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **School of Computer Science and Electronic Engineering, University of Essex**〔PDF 首页〕 |
+| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 九作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
+| 邮箱 | PDF 首页明文 `ssamot@essex.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **MCTS / 强化学习 / 游戏 AI** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+
+
+### 1704. Simon Colton（待跟踪（只建档）· MCTS 综述 #1087 十作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Simon Colton（`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
+| 机构 | 论文时 **Department of Computing, Imperial College London**〔PDF 首页〕 |
+| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 十作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
+| 邮箱 | PDF 首页明文 `sgc@doc.ic.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **计算创造力 / 游戏 AI / MCTS** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+
+
+### 1705. Eric Breck（待跟踪（只建档）· ML Test Score #1088 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Eric Breck（OpenAlex 记 Eric J. Breck；`语言=英文(判据=英语姓名族属 + 美国机构 Google；未发信)`） |
+| 机构 | 论文时 **Google, Inc.**〔PDF 首页〕 |
+| 代表论文 | The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction（**#1088** 一作；IEEE BigData 2017 pp.1123–1132，DOI `10.1109/BigData.2017.8258038`） |
+| 邮箱 | PDF 首页明文 `ebreck@google.com`〔2017 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **ML 测试 / 生产就绪 / 技术债** → serves **harness / data / designflow / zhulong / pretrain / posttrain / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+
+
+### 1706. Shanqing Cai（待跟踪（只建档）· ML Test Score #1088 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shanqing Cai（`语言=中文(判据=拼音姓名族属 + 美国机构 Google；未发信)`） |
+| 机构 | 论文时 **Google, Inc.**〔PDF 首页〕 |
+| 代表论文 | The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction（**#1088** 二作；IEEE BigData 2017 pp.1123–1132，DOI `10.1109/BigData.2017.8258038`） |
+| 邮箱 | PDF 首页明文 `cais@google.com`〔2017 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **ML 测试 / 数据与模型监控 / 生产就绪** → serves **harness / data / designflow / zhulong / pretrain / posttrain / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+
+
+### 1707. Eric Nielsen（待跟踪（只建档）· ML Test Score #1088 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Eric Nielsen（`语言=英文(判据=英语姓名族属 + 美国机构 Google；未发信)`） |
+| 机构 | 论文时 **Google, Inc.**〔PDF 首页〕 |
+| 代表论文 | The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction（**#1088** 三作；IEEE BigData 2017 pp.1123–1132，DOI `10.1109/BigData.2017.8258038`） |
+| 邮箱 | PDF 首页明文 `nielsene@google.com`〔2017 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **ML 测试 / 生产就绪 / 技术债** → serves **harness / data / designflow / zhulong / pretrain / posttrain / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+
+
+### 1708. Michael Salib（待跟踪（只建档）· ML Test Score #1088 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Michael Salib（`语言=英文(判据=姓名族属不明确 + 美国机构 Google；英文兜底；未发信)`） |
+| 机构 | 论文时 **Google, Inc.**〔PDF 首页〕 |
+| 代表论文 | The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction（**#1088** 四作；IEEE BigData 2017 pp.1123–1132，DOI `10.1109/BigData.2017.8258038`） |
+| 邮箱 | PDF 首页明文 `msalib@google.com`〔2017 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **ML 测试 / 生产系统可靠性 / 技术债** → serves **harness / data / designflow / zhulong / pretrain / posttrain / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+
+
+### 1709. Joshua B. Tenenbaum（待跟踪（只建档）· Isomap #1089 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Joshua B. Tenenbaum（`语言=英文(判据=英语姓名族属 + 美国机构；未发信)`） |
+| 机构 | 论文时 **Department of Psychology, Stanford University**〔OpenAlex/Crossref raw affiliation〕 |
+| 代表论文 | A Global Geometric Framework for Nonlinear Dimensionality Reduction（**#1089** 一作；Science 290(5500):2319–2323，2000-12-22，DOI `10.1126/science.290.5500.2319`）；另 #538 共同作者 |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未取） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **非线性降维 / 流形学习（Isomap）** → serves **vision / data / pretrain / zhulong / harness / designflow / posttrain**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1710. Vin de Silva（待跟踪（只建档）· Isomap #1089 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Vin de Silva（`语言=英文(判据=姓名族属不明确 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Department of Mathematics, Stanford University**〔OpenAlex/Crossref raw affiliation〕 |
+| 代表论文 | A Global Geometric Framework for Nonlinear Dimensionality Reduction（**#1089** 二作；Science 290(5500):2319–2323，2000-12-22，DOI `10.1126/science.290.5500.2319`） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未取） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **非线性降维 / 流形学习（Isomap）** → serves **vision / data / pretrain / zhulong / harness / designflow / posttrain**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1711. John C. Langford（待跟踪（只建档）· Isomap #1089 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | John C. Langford（`语言=英文(判据=英语姓名族属 + 美国机构；未发信)`） |
+| 机构 | 论文时 **Department of Computer Science, Carnegie Mellon University**〔OpenAlex/Crossref raw affiliation〕 |
+| 代表论文 | A Global Geometric Framework for Nonlinear Dimensionality Reduction（**#1089** 三作；Science 290(5500):2319–2323，2000-12-22，DOI `10.1126/science.290.5500.2319`）· Approximately Optimal Approximate Reinforcement Learning（**#1121** 二作；ICML 2002 pp.267–274，2002；无 arXiv/DOI） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未取） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **非线性降维 / 流形学习（Isomap）** → serves **vision / data / pretrain / zhulong / harness / designflow / posttrain**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1712. James C. Kennedy（待跟踪（只建档）· PSO #1091 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | James C. Kennedy（`语言=英文(判据=英语姓名族属 + 美国机构；未发信)`） |
+| 机构 | 论文时 **Washington, D.C.**〔OpenAlex raw affiliation〕 |
+| 代表论文 | Particle Swarm Optimization（**#1091** 一作；Proceedings of ICNN'95，vol.4:1942–1948，1995，DOI `10.1109/ICNN.1995.488968`） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未取） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **粒子群优化 / 群体智能与连续优化** → serves **designflow / zhulong / harness / pretrain / posttrain / vision / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1713. Russell C. Eberhart（待跟踪（只建档）· PSO #1091 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Russell C. Eberhart（`语言=英文(判据=英语姓名族属 + 美国机构；未发信)`） |
+| 机构 | 论文时 **Purdue School of Engineering and Technology, Indianapolis**〔OpenAlex raw affiliation〕 |
+| 代表论文 | Particle Swarm Optimization（**#1091** 二作；Proceedings of ICNN'95，vol.4:1942–1948，1995，DOI `10.1109/ICNN.1995.488968`） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未取） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **粒子群优化 / 群体智能与连续优化** → serves **designflow / zhulong / harness / pretrain / posttrain / vision / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1714. Matthew A. Turk（待跟踪（只建档）· Eigenfaces #1092 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Matthew A. Turk（`语言=英文(判据=英语姓名族属 + 美国机构；未发信)`） |
+| 机构 | 论文时 Vision and Modeling Group, The Media Laboratory, MIT（MIT Media Lab / MIT）〔OpenAlex〕；现 UC Santa Barbara（个人页 `https://www.cs.ucsb.edu/~mturk/` `200`） |
+| 代表论文 | Eigenfaces for Recognition（**#1092** 一作；Journal of Cognitive Neuroscience 3(1):71–86，1991，DOI `10.1162/jocn.1991.3.1.71`） |
+| 邮箱 | `mturk@ucsb.edu`（**A 级**：UC Santa Barbara 个人页 `https://www.cs.ucsb.edu/~mturk/` `200` / 11,346 B 页内明文） |
+| 主页 | <https://www.cs.ucsb.edu/~mturk/>（GET `200`） |
+| X 账号 | 主页外链 `x.com/Matthew_Turk`（X 页经代理 `200` 但仅通用壳、无 `og:title`/`og:description` ⇒ 未双源核验，待核；不计入已核验） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**Eigenfaces / PCA 人脸表征与识别** → serves **vision / data / zhulong / pretrain**；未发信：无 xianlun 中文版。 |
+
+
+
+### 1715. Alex Pentland（待跟踪（只建档）· Eigenfaces #1092 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Alex Pentland（`语言=英文(判据=英语姓名族属 + 美国机构；未发信)`） |
+| 机构 | 论文时 Vision and Modeling Group, The Media Laboratory, MIT（MIT Media Lab / MIT）〔OpenAlex〕；现 MIT Media Lab（个人页 `https://web.media.mit.edu/~pentland/` `200`） |
+| 代表论文 | Eigenfaces for Recognition（**#1092** 二作；Journal of Cognitive Neuroscience 3(1):71–86，1991，DOI `10.1162/jocn.1991.3.1.71`） |
+| 邮箱 | `sandy@media.mit.edu`（**A 级**：MIT Media Lab 个人页 `https://web.media.mit.edu/~pentland/` `200` / 93,806 B 页内明文） |
+| 主页 | <https://web.media.mit.edu/~pentland/>（GET `200`） |
+| X 账号 | 未找到 X（主页仅外链 `x.com/medialab` / `x.com/share`，非个人 handle ⇒ 不采用、不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**Eigenfaces / PCA 人脸表征与识别** → serves **vision / data / zhulong / pretrain**；未发信：无 xianlun 中文版。 |
+
+
+
+### 1716. Min Lin（待跟踪（只建档）· Network In Network #1094 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Min Lin（`语言=中文(判据=拼音姓名族属 + 新加坡 NUS 机构；未发信)`） |
+| 机构 | 论文时 National University of Singapore（Graduate School for Integrative Sciences and Engineering / Department of Electronic & Computer Engineering）〔PDF 首页〕 |
+| 代表论文 | Network In Network（**#1094** 一作；arXiv:1312.4400v3，2013-12-16） |
+| 邮箱 | 未核现行（PDF 2013 旧邮箱 `linmin@nus.edu.sg`，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**mlpconv / 1×1 局部 MLP / 全局平均池化** → serves **vision / pretrain / zhulong / designflow**；未发信：无 xianlun 中文版。 |
+
+
+
+### 1717. Qiang Chen（待跟踪（只建档）· Network In Network #1094 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Qiang Chen（`语言=中文(判据=拼音姓名族属 + 新加坡 NUS 机构；未发信)`） |
+| 机构 | 论文时 Department of Electronic & Computer Engineering, National University of Singapore〔PDF 首页〕 |
+| 代表论文 | Network In Network（**#1094** 二作；arXiv:1312.4400v3，2013-12-16） |
+| 邮箱 | 未核现行（PDF 2013 旧邮箱 `chenqiang@nus.edu.sg`，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**mlpconv / 1×1 局部 MLP / 全局平均池化** → serves **vision / pretrain / zhulong / designflow**；未发信：无 xianlun 中文版。 |
+
+
+
+### 1718. Shuicheng Yan（待跟踪（只建档）· Network In Network #1094 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shuicheng Yan（`语言=中文(判据=拼音姓名族属 + 新加坡 NUS 机构；未发信)`） |
+| 机构 | 论文时 Department of Electronic & Computer Engineering, National University of Singapore〔PDF 首页〕；现况未核 |
+| 代表论文 | Network In Network（**#1094** 三作；arXiv:1312.4400v3，2013-12-16） · **MetaFormer Is Actually What You Need for Vision（#1334 末位/通讯；CVPR 2022，arXiv:2111.11418v3）** |
+| 邮箱 | 未核现行（PDF 2013 旧邮箱 `eleyans@nus.edu.sg`，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**mlpconv / 1×1 局部 MLP / 全局平均池化** → serves **vision / pretrain / zhulong / designflow**；未发信：无 xianlun 中文版。 |
+
+
+
+### 1719. Teuvo Kohonen（待跟踪（只建档）· SOM #1095 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Teuvo Kohonen（`语言=芬兰语称谓问候+英文正文(判据=芬兰姓名族属 + 芬兰机构；北欧系口径；未发信)`） |
+| 机构 | 论文时 Department of Technical Physics, Helsinki University of Technology, Espoo, Finland〔OpenAlex raw affiliation〕；现况未核 |
+| 代表论文 | Self-organized formation of topologically correct feature maps（**#1095** 一作；Biological Cybernetics 43(1):59–69，1982，DOI `10.1007/BF00337288`） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；1982 论文、PDF 未取） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**SOM 自组织特征映射 / 拓扑正确特征图 / 无监督聚类降维** → serves **pretrain / vision / data / zhulong**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1720. Jake Snell（待跟踪（只建档）· Prototypical Networks #1096 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jake Snell（`语言=英文(判据=英语姓名族属 + 多伦多大学机构；未发信)`） |
+| 机构 | 论文时 University of Toronto（initial work while at Twitter）〔PDF 首页〕；现况未核 |
+| 代表论文 | Prototypical Networks for Few-shot Learning（**#1096** 一作；NeurIPS 2017，arXiv:1703.05175v2，2017-03-15，DOI `10.48550/arXiv.1703.05175`） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未列明文邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**prototypical networks / 原型网络 / episodic few-shot 度量学习** → serves **vision / harness / posttrain / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1721. Kevin Swersky（待跟踪（只建档）· Prototypical Networks #1096 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Kevin Swersky（`语言=英文(判据=英语姓名族属 + 美国 Twitter 机构；未发信)`） |
+| 机构 | 论文时 Twitter〔PDF 首页〕；现况未核 |
+| 代表论文 | Prototypical Networks for Few-shot Learning（**#1096** 二作；NeurIPS 2017，arXiv:1703.05175v2，2017-03-15，DOI `10.48550/arXiv.1703.05175`） · **Big Self-Supervised Models are Strong Semi-Supervised Learners（SimCLRv2）**（**#1635** 三作；NeurIPS 2020，arXiv:2006.10029v2） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未列明文邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**prototypical networks / 原型网络 / episodic few-shot 度量学习** → serves **vision / harness / posttrain / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1722. Richard S. Zemel（待跟踪（只建档）· Prototypical Networks #1096 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Richard S. Zemel（`语言=英文(判据=英语姓名族属 + 加拿大多伦多大学/Vector Institute 机构；未发信)`） |
+| 机构 | 论文时 University of Toronto, Vector Institute〔PDF 首页〕；现况未核 |
+| 代表论文 | Prototypical Networks for Few-shot Learning（**#1096** 三作；NeurIPS 2017，arXiv:1703.05175v2，2017-03-15，DOI `10.48550/arXiv.1703.05175`） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未列明文邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**prototypical networks / 原型网络 / episodic few-shot 度量学习** → serves **vision / harness / posttrain / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1723. Danilo Jimenez Rezende（待跟踪（只建档）· Normalizing Flows #1097 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Danilo Jimenez Rezende（`语言=英文(判据=姓名族属不明确〔西/葡语系〕+ 英国 Google DeepMind 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google DeepMind, London〔PDF 首页〕；现况未核 |
+| 代表论文 | Variational Inference with Normalizing Flows（**#1097** 一作；ICML 2015 / PMLR 37:1530–1538，arXiv:1505.05770v6，2015-05-21，DOI `10.48550/arXiv.1505.05770`） · **Neural scene representation and rendering（#1599 第2作；Science 360(6394):1204–1210，2018，DOI 10.1126/science.aar6170）** |
+| 邮箱 | 未核现行（PDF 首页 2015 旧邮箱 `danilo@google.com`，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**normalizing flows / 可逆变换变分后验 / ELBO 紧度** → serves **pretrain / vision / zhulong / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1724. Shakir Mohamed（待跟踪（只建档）· Normalizing Flows #1097 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shakir Mohamed（`语言=英文(判据=姓名族属不明确 + 英国 Google DeepMind 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google DeepMind, London〔PDF 首页〕；现况未核 |
+| 代表论文 | Variational Inference with Normalizing Flows（**#1097** 二作；ICML 2015 / PMLR 37:1530–1538，arXiv:1505.05770v6，2015-05-21，DOI `10.48550/arXiv.1505.05770`） · **GraphCast（#1264，作者；arXiv:2212.12794v2 / Science 2023；论文时 Google DeepMind）** |
+| 邮箱 | 未核现行（PDF 首页 2015 旧邮箱 `shakir@google.com`，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**normalizing flows / 可逆变换变分后验 / ELBO 紧度** → serves **pretrain / vision / zhulong / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1725. Jack W. Rae（待跟踪（只建档）· Compressive Transformers for Long-Range Sequence Modelling）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jack W. Rae（`语言=英文(判据=英式姓名族属 + 英国 DeepMind/UCL 机构；未发信)`） |
+| 机构 | 论文时 DeepMind, London / University College London〔PDF 首页脚注〕；现况未核 |
+| 代表论文 | Compressive Transformers for Long-Range Sequence Modelling（**#1098** 一作；ICLR 2020，arXiv:1911.05507v1，2019-11-13） |
+| 邮箱 | PDF 首页明文 `jwrae@google.com`（2019 通讯；未核现行、不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**compressive memory / 长程 Transformer / 记忆压缩** → serves **pretrain / zhulong / harness / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1726. Anna Potapenko（待跟踪（只建档）· Compressive Transformers for Long-Range Sequence Modelling）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Anna Potapenko（`语言=英文(判据=斯拉夫语系姓名族属 + 英国 DeepMind/UCL 机构；未同时命中对应国家 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 DeepMind, London / University College London〔PDF 首页脚注〕；现况未核 |
+| 代表论文 | Compressive Transformers for Long-Range Sequence Modelling（**#1098** 二作；ICLR 2020，arXiv:1911.05507v1，2019-11-13） |
+| 邮箱 | PDF 首页明文 `apotapenko@google.com`（2019 通讯；未核现行、不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**compressive memory / 长程 Transformer / 记忆压缩** → serves **pretrain / zhulong / harness / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1727. Siddhant M. Jayakumar（待跟踪（只建档）· Compressive Transformers for Long-Range Sequence Modelling）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Siddhant M. Jayakumar（`语言=英文(判据=南亚姓名族属 + 英国 DeepMind/UCL 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 DeepMind, London / University College London〔PDF 首页脚注〕；现况未核 |
+| 代表论文 | Compressive Transformers for Long-Range Sequence Modelling（**#1098** 三作；ICLR 2020，arXiv:1911.05507v1，2019-11-13） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 首页无个人明文） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**compressive memory / 长程 Transformer / 记忆压缩** → serves **pretrain / zhulong / harness / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1728. Chloe Hillier（待跟踪（只建档）· Compressive Transformers for Long-Range Sequence Modelling）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Chloe Hillier（`语言=英文(判据=英语姓名族属 + 英国 DeepMind 机构；未发信)`） |
+| 机构 | 论文时 DeepMind, London〔PDF 首页〕；现况未核 |
+| 代表论文 | Compressive Transformers for Long-Range Sequence Modelling（**#1098** 四作〔PDF 首页；arXiv/OpenAlex 元数据未列、照实标〕；ICLR 2020，arXiv:1911.05507v1，2019-11-13） · **Neural scene representation and rendering（#1599 第18作；Science 360(6394):1204–1210，2018，DOI 10.1126/science.aar6170）** |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**compressive memory / 长程 Transformer** → serves **pretrain / zhulong**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1729. Timothy P. Lillicrap（待跟踪（只建档）· Compressive Transformers for Long-Range Sequence Modelling）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Timothy P. Lillicrap（`语言=英文(判据=英语姓名族属 + 英国 DeepMind/UCL 机构；未发信)`） |
+| 机构 | 论文时 DeepMind, London / University College London〔PDF 首页脚注〕；现况未核 |
+| 代表论文 | Compressive Transformers for Long-Range Sequence Modelling（**#1098** 五作；ICLR 2020，arXiv:1911.05507v1）· Experience Replay for Continual Learning（**#1503** 四作；NeurIPS 2019，arXiv:1811.11682v2） · **A simple neural network module for relational reasoning（#1594 七作；NeurIPS 2017，arXiv:1706.01427v1）** |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**compressive memory / 长程 Transformer / RL 记忆** → serves **pretrain / zhulong / harness**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1730. Elad Ben-Zaken（待跟踪（只建档）· BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Elad Ben-Zaken（`语言=英文(判据=希伯来姓名族属 + 以色列 Bar-Ilan University 机构；未列母语模板 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Computer Science Department, Bar-Ilan University〔PDF 首页〕；现况未核 |
+| 代表论文 | BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models（**#1099** 一作；ACL 2022 Short pp.1–9，arXiv:2106.10199v5，DOI `10.18653/v1/2022.acl-short.1`） |
+| 邮箱 | PDF 首页明文 `benzakenelad@gmail.com`（2021/2022；未核现行、不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**BitFit / bias-only PEFT / 稀疏微调** → serves **posttrain / harness / data / zhulong**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1731. Shauli Ravfogel（待跟踪（只建档）· BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shauli Ravfogel（`语言=英文(判据=希伯来姓名族属 + 以色列 Bar-Ilan / 美国 AI2 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Bar-Ilan University / Allen Institute for Artificial Intelligence〔PDF 首页〕；现况未核 |
+| 代表论文 | BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models（**#1099** 二作；ACL 2022 Short pp.1–9，arXiv:2106.10199v5，DOI `10.18653/v1/2022.acl-short.1`） |
+| 邮箱 | PDF 首页明文 `shauli.ravfogel@gmail.com`（2021/2022；未核现行、不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**BitFit / bias-only PEFT / 稀疏微调** → serves **posttrain / harness / data / zhulong**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1732. Yoav Goldberg（待跟踪（只建档）· BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yoav Goldberg（`语言=英文(判据=希伯来姓名族属 + 以色列 Bar-Ilan / 美国 AI2 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Bar-Ilan University / Allen Institute for Artificial Intelligence〔PDF 首页〕；现况未核 |
+| 代表论文 | BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models（**#1099** 三作；ACL 2022 Short pp.1–9，arXiv:2106.10199v5，DOI `10.18653/v1/2022.acl-short.1`） |
+| 邮箱 | PDF 首页明文 `yoav.goldberg@gmail.com`（2021/2022；未核现行、不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**BitFit / bias-only PEFT / 稀疏微调 / NLP** → serves **posttrain / harness / data / zhulong**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1733. Jie Ren（待跟踪（只建档）· ZeRO-Offload: Democratizing Billion-Scale Model Training）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jie Ren（`语言=中文(判据=拼音姓名族属 + 美国 UC Merced 机构；未发信)`） |
+| 机构 | 论文时 University of California, Merced〔PDF 首页〕；现况未核 |
+| 代表论文 | ZeRO-Offload: Democratizing Billion-Scale Model Training（**#1100** 一作；USENIX ATC 2021〔S2〕，arXiv:2101.06840v1，2021-01-18） |
+| 邮箱 | PDF 首页明文 `jren6@ucmerced.edu`（2021；未核现行、不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**ZeRO-Offload / CPU offload / 十亿级训练** → serves **pretrain / zhulong / harness / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1734. Samyam Rajbhandari（待跟踪（只建档）· ZeRO-Offload: Democratizing Billion-Scale Model Training）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Samyam Rajbhandari（`语言=英文(判据=南亚姓名族属 + Microsoft 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Microsoft〔PDF 首页〕；现况未核 |
+| 代表论文 | ZeRO-Offload: Democratizing Billion-Scale Model Training（**#1100** 二作；USENIX ATC 2021〔S2〕，arXiv:2101.06840v1，2021-01-18）<br>ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning（**#1281** 一作；SC 2021，DOI `10.1145/3458817.3476205`，arXiv:2104.07857v1） · **DeepSpeed Inference（#1525，二作；SC 2022，arXiv:2207.00032v1）** · **DeepSpeed-MoE（#1617，第 1 作；ICML 2022，arXiv:2201.05596v2）** |
+| 邮箱 | PDF 首页明文 `samyamr@microsoft.com`（2021；未核现行、不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**ZeRO-Offload / CPU offload / 十亿级训练** → serves **pretrain / zhulong / harness / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+
+
+
+### 1735. Reza Yazdani Aminabadi（待跟踪（只建档）· ZeRO-Offload: Democratizing Billion-Scale Model Training）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Reza Yazdani Aminabadi（`语言=英文(判据=伊朗/波斯姓名族属 + Microsoft 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Microsoft〔PDF 首页〕；现况未核 |
+| 代表论文 | ZeRO-Offload: Democratizing Billion-Scale Model Training（**#1100** 三作；USENIX ATC 2021〔S2〕，arXiv:2101.06840v1，2021-01-18）<br>ZeroQuant: Efficient and Affordable Post-Training Quantization for Large-Scale Transformers（**#1212** 二作；NeurIPS 2022，arXiv:2206.01861v1） · **DeepSpeed Inference: Enabling Efficient Inference of Transformer Models at Unprecedented Scale（#1525，一作；SC 2022，arXiv:2207.00032v1）** · **DeepSpeed-MoE（#1617，第 5 作；ICML 2022，arXiv:2201.05596v2）** |
+| 邮箱 | PDF 首页明文 `yazdani.reza@microsoft.com`（2021；未核现行、不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**ZeRO-Offload / CPU offload / 十亿级训练** → serves **pretrain / zhulong / harness / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
+

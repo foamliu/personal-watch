@@ -176,7 +176,8 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
-> **当前计数（2027-01-01 09:xx · r709 · 09:00 时窗）**：作者 **5043** 人（编号最大 **5043**，本轮 **+11**）：`#1689 Prometheus` → 新 **#5033 Seungone Kim / #5034 Jamin Shin / #5035 Yejin Cho / #5036 Joel Jang / #5037 Shayne Longpre / #5038 Hwaran Lee / #5039 Seongjin Shin / #5040 Sungdong Kim**（8；论文时 KAIST AI / NAVER AI Lab / NAVER Cloud / University of Washington / MIT〔PDF v2 首页〕；只建档；既有 **Sangdoo Yun / James Thorne #63 / Minjoon Seo** 增补 #1689 代表作）；`#1690 JudgeLM` → 0 新（**Lianghui Zhu / Xinggang Wang / Xinlong Wang** 均既有，增补 #1690 代表作）；`#1691 ORB-SLAM` → 新 **#5041 Raul Mur-Artal / #5042 J. M. M. Montiel / #5043 Juan D. Tardós**（3；论文时 Universidad de Zaragoza (I3A)〔PDF v2 首页〕；只建档；2015 旧邮箱仅记录）；X 已核验 **252**（不变）；新作者均只建档，X 未找到（不猜）。
+> **当前计数（2027-01-01 10:xx · r710 · 10:00 时窗）**：作者 **5082** 人（编号最大 **5082**，本轮 **+39**）：`#1692 InternVL 2.5` → 新 **#5044–#5067**（24；论文时 Shanghai AI Lab / SenseTime / Tsinghua / Nanjing / Fudan / CUHK / SJTU〔PDF v5 首页〕；只建档；既有 **Zhe Chen #183 / Jifeng Dai #181 / Wenhai Wang #182 / Conghui He #3351** 增补 #1692 代表作；同名 Yue Cao 既有 #2916〔MSRA〕未核同人、不合并）；`#1693 DeltaNet 并行化` → 新 **#5082 Yu Zhang（Soochow University）**（1；与 #2001 Yu Zhang〔Google/Conformer〕同名不同人、不合并；既有 **Songlin Yang #3930 / Bailin Wang #5021 / Yikang Shen #1820 / Yoon Kim #1935** 增补 #1693 代表作）；`#1694 Orca 2` → 新 **#5068–#5081**（14；论文时 Microsoft Research〔PDF v2 首页〕；只建档；既有 Kriti Aggarwal 增补 #1694 代表作）；X 已核验 **252**（不变）；新作者均只建档，X 未找到（不猜）。
+> 📦 r709 计数快照 + 早期作者条目全文（35 条，#1701–#1735）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r710 体积滚动归档」；原文不改。
 > 📦 r708 计数快照 + 早期作者条目全文（12 条，#1689–#1700）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r709 体积滚动归档」；原文不改。
 > 📦 r707 计数快照 + 早期作者条目全文（3 条）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r708 体积滚动归档」；原文不改。
 
@@ -2852,8 +2853,8 @@
 | 字段 | 内容 |
 |:--|:--|
 | 姓名 | Jifeng Dai（代季峰；华人姓名族属 ⇒ 中文信） |
-| 机构 | **清华大学电子工程系 副教授**（本人主页自述 `Associate Professor, Department of Electronic Engineering, Tsinghua University`；InternVL 末位作者，论文时为 Shanghai AI Lab） |
-| 代表论文 | **InternVL**（arXiv `2312.14238`，B 轨 #199；末位作者）· **Deformable Convolutional Networks**（**#1187** 共同一作；ICCV 2017，arXiv:1703.06211v3）· **R-FCN: Object Detection via Region-based Fully Convolutional Networks**（**#1275** 一作；arXiv:1605.06409v3 / NIPS 2016；论文时 Microsoft Research Asia）· Deformable DETR / 检测与视觉基础模型线 · **BEVFormer**（**#1500** 末位/通讯；ECCV 2022）· **Planning-oriented Autonomous Driving（UniAD）**（**#1502** 十四作；CVPR 2023） |
+| 机构 | **清华大学电子工程系 副教授**（本人主页自述 `Associate Professor, Department of Electronic Engineering, Tsinghua University`；InternVL · **Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling**（**#1692** 通讯作者；InternVL 2.5；arXiv:2412.05271v5） 末位作者，论文时为 Shanghai AI Lab） |
+| 代表论文 | **InternVL**（arXiv `2312.14238`，B 轨 #199；末位作者）· **Deformable Convolutional Networks**（**#1187** 共同一作；ICCV 2017，arXiv:1703.06211v3）· **R-FCN: Object Detection via Region-based Fully Convolutional Networks**（**#1275** 一作；arXiv:1605.06409v3 / NIPS 2016；论文时 Microsoft Research Asia）· Deformable DETR / 检测与视觉基础模型线 · **BEVFormer**（**#1500** 末位/通讯；ECCV 2022）· **Planning-oriented Autonomous Driving（UniAD）**（**#1502** 十四作；CVPR 2023） · **Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling**（**#1692** 通讯作者；InternVL 2.5；arXiv:2412.05271v5） |
 | 邮箱 | **`daijifeng@tsinghua.edu.cn`**（双源：本人主页 `jifengdai.org` 的 `mailto:` **明文**，`HTTP 200` / 44,389 B；同页正文亦写 `tsinghua.edu.cn` 邮箱；**且 PDF 首页通讯作者块给出同一地址**，`pdftotext` 逐字核） |
 | 主页 | <https://jifengdai.org/>（`200` / 44,389 B） |
 | X 账号 | **未找到 X**（主页无 twitter / x.com 链接 ⇒ 按令不猜） |
@@ -2866,7 +2867,7 @@
 |:--|:--|
 | 姓名 | Wenhai Wang（王文海；华人姓名族属 ⇒ 中文信） |
 | 机构 | **香港中文大学 MMLab 博士后** + 与 **Shanghai AI Laboratory** 合作（本人主页自述；博士毕业于南京大学，导师 Tong Lu） |
-| 代表论文 | **InternVL**（arXiv `2312.14238`，B 轨 #199；三作）· 视觉-语言与 OCR 基础模型线 · **Pyramid Vision Transformer: A Versatile Backbone for Dense Prediction without Convolutions（PVT）**（**#1279** 一作；arXiv:2102.12122v2 / ICCV 2021；论文时 Nanjing University） · **BEVFormer**（**#1500** 二作；ECCV 2022）· **Planning-oriented Autonomous Driving（UniAD）**（**#1502** 十作；CVPR 2023） |
+| 代表论文 | **InternVL**（arXiv `2312.14238`，B 轨 #199；三作）· 视觉-语言与 OCR 基础模型线 · **Pyramid Vision Transformer: A Versatile Backbone for Dense Prediction without Convolutions（PVT）**（**#1279** 一作；arXiv:2102.12122v2 / ICCV 2021；论文时 Nanjing University） · **BEVFormer**（**#1500** 二作；ECCV 2022）· **Planning-oriented Autonomous Driving（UniAD）**（**#1502** 十作；CVPR 2023） · **Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling**（**#1692** 通讯作者；InternVL 2.5；arXiv:2412.05271v5） |
 | 邮箱 | **`whwang@ie.cuhk.edu.hk`**（本人主页 `whai362.github.io` `HTTP 200` / 48,946 B 以 `whwang[at]ie.cuhk.edu.hk` 反爬写法给出；按页面规则还原，**属拼装而非 `mailto:` 明文** ⇒ 发送前须再核） |
 | 主页 | <https://whai362.github.io/>（`200`） |
 | X 账号 | **未找到 X**（页内仅 GitHub `github.com/whai362`，无 twitter / x.com 链接 ⇒ 不猜 handle） |
@@ -2879,7 +2880,7 @@
 |:--|:--|
 | 姓名 | Zhe Chen（陈喆；华人姓名族属 ⇒ 中文信） |
 | 机构 | **南京大学 计算机学院**（博士在读，导师 Tong Lu；InternVL 一作，论文时与 Shanghai AI Lab 合作） |
-| 代表论文 | **InternVL**（arXiv `2312.14238`，B 轨 #199；**一作**） |
+| 代表论文 | **InternVL**（arXiv `2312.14238`，B 轨 #199；**一作**） · **Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling**（**#1692** 共同一作；InternVL 2.5；arXiv:2412.05271v5） |
 | 邮箱 | **`chenzhe98@smail.nju.edu.cn`**（本人主页 `czczup.github.io` `HTTP 200` / 69,953 B 页内明文；⚠️ 同页另有 `wztxy89[at]163.com` —— 系他人的写死地址，**不采用**） |
 | 主页 | <https://czczup.github.io/>（`200`） |
 | X 账号 | **未找到 X**（页内无 twitter / x.com 链接 ⇒ 不猜） |
@@ -22454,469 +22455,6 @@
 | 备注 | **机器学习 / 文本挖掘 / 信息检索 / NAS** → serves **pretrain / zhulong / designflow / harness / data / vision / posttrain**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
 
 
-### 1701. Stephen Tavener（待跟踪（只建档）· MCTS 综述 #1087 七作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Stephen Tavener（`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
-| 机构 | 论文时 **Department of Computing, Imperial College London**〔PDF 首页〕 |
-| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 七作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
-| 邮箱 | PDF 首页明文 `sct110@doc.ic.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **MCTS / 游戏 AI / 搜索** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1702. Diego Pérez-Liébana（待跟踪（只建档）· MCTS 综述 #1087 八作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Diego Pérez-Liébana（PDF/Crossref 记 Diego Perez；`语言=英文(判据=西班牙姓名族属 + 英国机构；英文兜底；未发信)`） |
-| 机构 | 论文时 **School of Computer Science and Electronic Engineering, University of Essex**〔PDF 首页〕 |
-| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 八作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
-| 邮箱 | PDF 首页明文 `dperez@essex.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **MCTS / 游戏 AI / 强化学习** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1703. Spyridon Samothrakis（待跟踪（只建档）· MCTS 综述 #1087 九作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Spyridon Samothrakis（`语言=英文(判据=希腊姓名族属 + 英国机构；英文兜底；未发信)`） |
-| 机构 | 论文时 **School of Computer Science and Electronic Engineering, University of Essex**〔PDF 首页〕 |
-| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 九作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
-| 邮箱 | PDF 首页明文 `ssamot@essex.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **MCTS / 强化学习 / 游戏 AI** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1704. Simon Colton（待跟踪（只建档）· MCTS 综述 #1087 十作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Simon Colton（`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
-| 机构 | 论文时 **Department of Computing, Imperial College London**〔PDF 首页〕 |
-| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 十作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
-| 邮箱 | PDF 首页明文 `sgc@doc.ic.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **计算创造力 / 游戏 AI / MCTS** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1705. Eric Breck（待跟踪（只建档）· ML Test Score #1088 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Eric Breck（OpenAlex 记 Eric J. Breck；`语言=英文(判据=英语姓名族属 + 美国机构 Google；未发信)`） |
-| 机构 | 论文时 **Google, Inc.**〔PDF 首页〕 |
-| 代表论文 | The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction（**#1088** 一作；IEEE BigData 2017 pp.1123–1132，DOI `10.1109/BigData.2017.8258038`） |
-| 邮箱 | PDF 首页明文 `ebreck@google.com`〔2017 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **ML 测试 / 生产就绪 / 技术债** → serves **harness / data / designflow / zhulong / pretrain / posttrain / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1706. Shanqing Cai（待跟踪（只建档）· ML Test Score #1088 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Shanqing Cai（`语言=中文(判据=拼音姓名族属 + 美国机构 Google；未发信)`） |
-| 机构 | 论文时 **Google, Inc.**〔PDF 首页〕 |
-| 代表论文 | The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction（**#1088** 二作；IEEE BigData 2017 pp.1123–1132，DOI `10.1109/BigData.2017.8258038`） |
-| 邮箱 | PDF 首页明文 `cais@google.com`〔2017 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **ML 测试 / 数据与模型监控 / 生产就绪** → serves **harness / data / designflow / zhulong / pretrain / posttrain / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1707. Eric Nielsen（待跟踪（只建档）· ML Test Score #1088 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Eric Nielsen（`语言=英文(判据=英语姓名族属 + 美国机构 Google；未发信)`） |
-| 机构 | 论文时 **Google, Inc.**〔PDF 首页〕 |
-| 代表论文 | The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction（**#1088** 三作；IEEE BigData 2017 pp.1123–1132，DOI `10.1109/BigData.2017.8258038`） |
-| 邮箱 | PDF 首页明文 `nielsene@google.com`〔2017 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **ML 测试 / 生产就绪 / 技术债** → serves **harness / data / designflow / zhulong / pretrain / posttrain / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1708. Michael Salib（待跟踪（只建档）· ML Test Score #1088 四作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Michael Salib（`语言=英文(判据=姓名族属不明确 + 美国机构 Google；英文兜底；未发信)`） |
-| 机构 | 论文时 **Google, Inc.**〔PDF 首页〕 |
-| 代表论文 | The ML Test Score: A Rubric for ML Production Readiness and Technical Debt Reduction（**#1088** 四作；IEEE BigData 2017 pp.1123–1132，DOI `10.1109/BigData.2017.8258038`） |
-| 邮箱 | PDF 首页明文 `msalib@google.com`〔2017 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **ML 测试 / 生产系统可靠性 / 技术债** → serves **harness / data / designflow / zhulong / pretrain / posttrain / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1709. Joshua B. Tenenbaum（待跟踪（只建档）· Isomap #1089 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Joshua B. Tenenbaum（`语言=英文(判据=英语姓名族属 + 美国机构；未发信)`） |
-| 机构 | 论文时 **Department of Psychology, Stanford University**〔OpenAlex/Crossref raw affiliation〕 |
-| 代表论文 | A Global Geometric Framework for Nonlinear Dimensionality Reduction（**#1089** 一作；Science 290(5500):2319–2323，2000-12-22，DOI `10.1126/science.290.5500.2319`）；另 #538 共同作者 |
-| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未取） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **非线性降维 / 流形学习（Isomap）** → serves **vision / data / pretrain / zhulong / harness / designflow / posttrain**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1710. Vin de Silva（待跟踪（只建档）· Isomap #1089 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Vin de Silva（`语言=英文(判据=姓名族属不明确 + 美国机构；英文兜底；未发信)`） |
-| 机构 | 论文时 **Department of Mathematics, Stanford University**〔OpenAlex/Crossref raw affiliation〕 |
-| 代表论文 | A Global Geometric Framework for Nonlinear Dimensionality Reduction（**#1089** 二作；Science 290(5500):2319–2323，2000-12-22，DOI `10.1126/science.290.5500.2319`） |
-| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未取） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **非线性降维 / 流形学习（Isomap）** → serves **vision / data / pretrain / zhulong / harness / designflow / posttrain**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1711. John C. Langford（待跟踪（只建档）· Isomap #1089 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | John C. Langford（`语言=英文(判据=英语姓名族属 + 美国机构；未发信)`） |
-| 机构 | 论文时 **Department of Computer Science, Carnegie Mellon University**〔OpenAlex/Crossref raw affiliation〕 |
-| 代表论文 | A Global Geometric Framework for Nonlinear Dimensionality Reduction（**#1089** 三作；Science 290(5500):2319–2323，2000-12-22，DOI `10.1126/science.290.5500.2319`）· Approximately Optimal Approximate Reinforcement Learning（**#1121** 二作；ICML 2002 pp.267–274，2002；无 arXiv/DOI） |
-| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未取） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **非线性降维 / 流形学习（Isomap）** → serves **vision / data / pretrain / zhulong / harness / designflow / posttrain**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1712. James C. Kennedy（待跟踪（只建档）· PSO #1091 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | James C. Kennedy（`语言=英文(判据=英语姓名族属 + 美国机构；未发信)`） |
-| 机构 | 论文时 **Washington, D.C.**〔OpenAlex raw affiliation〕 |
-| 代表论文 | Particle Swarm Optimization（**#1091** 一作；Proceedings of ICNN'95，vol.4:1942–1948，1995，DOI `10.1109/ICNN.1995.488968`） |
-| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未取） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **粒子群优化 / 群体智能与连续优化** → serves **designflow / zhulong / harness / pretrain / posttrain / vision / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1713. Russell C. Eberhart（待跟踪（只建档）· PSO #1091 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Russell C. Eberhart（`语言=英文(判据=英语姓名族属 + 美国机构；未发信)`） |
-| 机构 | 论文时 **Purdue School of Engineering and Technology, Indianapolis**〔OpenAlex raw affiliation〕 |
-| 代表论文 | Particle Swarm Optimization（**#1091** 二作；Proceedings of ICNN'95，vol.4:1942–1948，1995，DOI `10.1109/ICNN.1995.488968`） |
-| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未取） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **粒子群优化 / 群体智能与连续优化** → serves **designflow / zhulong / harness / pretrain / posttrain / vision / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1714. Matthew A. Turk（待跟踪（只建档）· Eigenfaces #1092 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Matthew A. Turk（`语言=英文(判据=英语姓名族属 + 美国机构；未发信)`） |
-| 机构 | 论文时 Vision and Modeling Group, The Media Laboratory, MIT（MIT Media Lab / MIT）〔OpenAlex〕；现 UC Santa Barbara（个人页 `https://www.cs.ucsb.edu/~mturk/` `200`） |
-| 代表论文 | Eigenfaces for Recognition（**#1092** 一作；Journal of Cognitive Neuroscience 3(1):71–86，1991，DOI `10.1162/jocn.1991.3.1.71`） |
-| 邮箱 | `mturk@ucsb.edu`（**A 级**：UC Santa Barbara 个人页 `https://www.cs.ucsb.edu/~mturk/` `200` / 11,346 B 页内明文） |
-| 主页 | <https://www.cs.ucsb.edu/~mturk/>（GET `200`） |
-| X 账号 | 主页外链 `x.com/Matthew_Turk`（X 页经代理 `200` 但仅通用壳、无 `og:title`/`og:description` ⇒ 未双源核验，待核；不计入已核验） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**Eigenfaces / PCA 人脸表征与识别** → serves **vision / data / zhulong / pretrain**；未发信：无 xianlun 中文版。 |
-
-### 1715. Alex Pentland（待跟踪（只建档）· Eigenfaces #1092 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Alex Pentland（`语言=英文(判据=英语姓名族属 + 美国机构；未发信)`） |
-| 机构 | 论文时 Vision and Modeling Group, The Media Laboratory, MIT（MIT Media Lab / MIT）〔OpenAlex〕；现 MIT Media Lab（个人页 `https://web.media.mit.edu/~pentland/` `200`） |
-| 代表论文 | Eigenfaces for Recognition（**#1092** 二作；Journal of Cognitive Neuroscience 3(1):71–86，1991，DOI `10.1162/jocn.1991.3.1.71`） |
-| 邮箱 | `sandy@media.mit.edu`（**A 级**：MIT Media Lab 个人页 `https://web.media.mit.edu/~pentland/` `200` / 93,806 B 页内明文） |
-| 主页 | <https://web.media.mit.edu/~pentland/>（GET `200`） |
-| X 账号 | 未找到 X（主页仅外链 `x.com/medialab` / `x.com/share`，非个人 handle ⇒ 不采用、不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**Eigenfaces / PCA 人脸表征与识别** → serves **vision / data / zhulong / pretrain**；未发信：无 xianlun 中文版。 |
-
-### 1716. Min Lin（待跟踪（只建档）· Network In Network #1094 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Min Lin（`语言=中文(判据=拼音姓名族属 + 新加坡 NUS 机构；未发信)`） |
-| 机构 | 论文时 National University of Singapore（Graduate School for Integrative Sciences and Engineering / Department of Electronic & Computer Engineering）〔PDF 首页〕 |
-| 代表论文 | Network In Network（**#1094** 一作；arXiv:1312.4400v3，2013-12-16） |
-| 邮箱 | 未核现行（PDF 2013 旧邮箱 `linmin@nus.edu.sg`，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**mlpconv / 1×1 局部 MLP / 全局平均池化** → serves **vision / pretrain / zhulong / designflow**；未发信：无 xianlun 中文版。 |
-
-### 1717. Qiang Chen（待跟踪（只建档）· Network In Network #1094 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Qiang Chen（`语言=中文(判据=拼音姓名族属 + 新加坡 NUS 机构；未发信)`） |
-| 机构 | 论文时 Department of Electronic & Computer Engineering, National University of Singapore〔PDF 首页〕 |
-| 代表论文 | Network In Network（**#1094** 二作；arXiv:1312.4400v3，2013-12-16） |
-| 邮箱 | 未核现行（PDF 2013 旧邮箱 `chenqiang@nus.edu.sg`，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**mlpconv / 1×1 局部 MLP / 全局平均池化** → serves **vision / pretrain / zhulong / designflow**；未发信：无 xianlun 中文版。 |
-
-### 1718. Shuicheng Yan（待跟踪（只建档）· Network In Network #1094 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Shuicheng Yan（`语言=中文(判据=拼音姓名族属 + 新加坡 NUS 机构；未发信)`） |
-| 机构 | 论文时 Department of Electronic & Computer Engineering, National University of Singapore〔PDF 首页〕；现况未核 |
-| 代表论文 | Network In Network（**#1094** 三作；arXiv:1312.4400v3，2013-12-16） · **MetaFormer Is Actually What You Need for Vision（#1334 末位/通讯；CVPR 2022，arXiv:2111.11418v3）** |
-| 邮箱 | 未核现行（PDF 2013 旧邮箱 `eleyans@nus.edu.sg`，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**mlpconv / 1×1 局部 MLP / 全局平均池化** → serves **vision / pretrain / zhulong / designflow**；未发信：无 xianlun 中文版。 |
-
-### 1719. Teuvo Kohonen（待跟踪（只建档）· SOM #1095 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Teuvo Kohonen（`语言=芬兰语称谓问候+英文正文(判据=芬兰姓名族属 + 芬兰机构；北欧系口径；未发信)`） |
-| 机构 | 论文时 Department of Technical Physics, Helsinki University of Technology, Espoo, Finland〔OpenAlex raw affiliation〕；现况未核 |
-| 代表论文 | Self-organized formation of topologically correct feature maps（**#1095** 一作；Biological Cybernetics 43(1):59–69，1982，DOI `10.1007/BF00337288`） |
-| 邮箱 | 未找到 A 级明文现行邮箱（不猜；1982 论文、PDF 未取） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**SOM 自组织特征映射 / 拓扑正确特征图 / 无监督聚类降维** → serves **pretrain / vision / data / zhulong**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1720. Jake Snell（待跟踪（只建档）· Prototypical Networks #1096 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Jake Snell（`语言=英文(判据=英语姓名族属 + 多伦多大学机构；未发信)`） |
-| 机构 | 论文时 University of Toronto（initial work while at Twitter）〔PDF 首页〕；现况未核 |
-| 代表论文 | Prototypical Networks for Few-shot Learning（**#1096** 一作；NeurIPS 2017，arXiv:1703.05175v2，2017-03-15，DOI `10.48550/arXiv.1703.05175`） |
-| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未列明文邮箱） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**prototypical networks / 原型网络 / episodic few-shot 度量学习** → serves **vision / harness / posttrain / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1721. Kevin Swersky（待跟踪（只建档）· Prototypical Networks #1096 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Kevin Swersky（`语言=英文(判据=英语姓名族属 + 美国 Twitter 机构；未发信)`） |
-| 机构 | 论文时 Twitter〔PDF 首页〕；现况未核 |
-| 代表论文 | Prototypical Networks for Few-shot Learning（**#1096** 二作；NeurIPS 2017，arXiv:1703.05175v2，2017-03-15，DOI `10.48550/arXiv.1703.05175`） · **Big Self-Supervised Models are Strong Semi-Supervised Learners（SimCLRv2）**（**#1635** 三作；NeurIPS 2020，arXiv:2006.10029v2） |
-| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未列明文邮箱） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**prototypical networks / 原型网络 / episodic few-shot 度量学习** → serves **vision / harness / posttrain / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1722. Richard S. Zemel（待跟踪（只建档）· Prototypical Networks #1096 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Richard S. Zemel（`语言=英文(判据=英语姓名族属 + 加拿大多伦多大学/Vector Institute 机构；未发信)`） |
-| 机构 | 论文时 University of Toronto, Vector Institute〔PDF 首页〕；现况未核 |
-| 代表论文 | Prototypical Networks for Few-shot Learning（**#1096** 三作；NeurIPS 2017，arXiv:1703.05175v2，2017-03-15，DOI `10.48550/arXiv.1703.05175`） |
-| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未列明文邮箱） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**prototypical networks / 原型网络 / episodic few-shot 度量学习** → serves **vision / harness / posttrain / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1723. Danilo Jimenez Rezende（待跟踪（只建档）· Normalizing Flows #1097 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Danilo Jimenez Rezende（`语言=英文(判据=姓名族属不明确〔西/葡语系〕+ 英国 Google DeepMind 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google DeepMind, London〔PDF 首页〕；现况未核 |
-| 代表论文 | Variational Inference with Normalizing Flows（**#1097** 一作；ICML 2015 / PMLR 37:1530–1538，arXiv:1505.05770v6，2015-05-21，DOI `10.48550/arXiv.1505.05770`） · **Neural scene representation and rendering（#1599 第2作；Science 360(6394):1204–1210，2018，DOI 10.1126/science.aar6170）** |
-| 邮箱 | 未核现行（PDF 首页 2015 旧邮箱 `danilo@google.com`，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**normalizing flows / 可逆变换变分后验 / ELBO 紧度** → serves **pretrain / vision / zhulong / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1724. Shakir Mohamed（待跟踪（只建档）· Normalizing Flows #1097 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Shakir Mohamed（`语言=英文(判据=姓名族属不明确 + 英国 Google DeepMind 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Google DeepMind, London〔PDF 首页〕；现况未核 |
-| 代表论文 | Variational Inference with Normalizing Flows（**#1097** 二作；ICML 2015 / PMLR 37:1530–1538，arXiv:1505.05770v6，2015-05-21，DOI `10.48550/arXiv.1505.05770`） · **GraphCast（#1264，作者；arXiv:2212.12794v2 / Science 2023；论文时 Google DeepMind）** |
-| 邮箱 | 未核现行（PDF 首页 2015 旧邮箱 `shakir@google.com`，不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**normalizing flows / 可逆变换变分后验 / ELBO 紧度** → serves **pretrain / vision / zhulong / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1725. Jack W. Rae（待跟踪（只建档）· Compressive Transformers for Long-Range Sequence Modelling）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Jack W. Rae（`语言=英文(判据=英式姓名族属 + 英国 DeepMind/UCL 机构；未发信)`） |
-| 机构 | 论文时 DeepMind, London / University College London〔PDF 首页脚注〕；现况未核 |
-| 代表论文 | Compressive Transformers for Long-Range Sequence Modelling（**#1098** 一作；ICLR 2020，arXiv:1911.05507v1，2019-11-13） |
-| 邮箱 | PDF 首页明文 `jwrae@google.com`（2019 通讯；未核现行、不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**compressive memory / 长程 Transformer / 记忆压缩** → serves **pretrain / zhulong / harness / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1726. Anna Potapenko（待跟踪（只建档）· Compressive Transformers for Long-Range Sequence Modelling）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Anna Potapenko（`语言=英文(判据=斯拉夫语系姓名族属 + 英国 DeepMind/UCL 机构；未同时命中对应国家 ⇒ 英文兜底；未发信)`） |
-| 机构 | 论文时 DeepMind, London / University College London〔PDF 首页脚注〕；现况未核 |
-| 代表论文 | Compressive Transformers for Long-Range Sequence Modelling（**#1098** 二作；ICLR 2020，arXiv:1911.05507v1，2019-11-13） |
-| 邮箱 | PDF 首页明文 `apotapenko@google.com`（2019 通讯；未核现行、不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**compressive memory / 长程 Transformer / 记忆压缩** → serves **pretrain / zhulong / harness / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1727. Siddhant M. Jayakumar（待跟踪（只建档）· Compressive Transformers for Long-Range Sequence Modelling）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Siddhant M. Jayakumar（`语言=英文(判据=南亚姓名族属 + 英国 DeepMind/UCL 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 DeepMind, London / University College London〔PDF 首页脚注〕；现况未核 |
-| 代表论文 | Compressive Transformers for Long-Range Sequence Modelling（**#1098** 三作；ICLR 2020，arXiv:1911.05507v1，2019-11-13） |
-| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 首页无个人明文） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**compressive memory / 长程 Transformer / 记忆压缩** → serves **pretrain / zhulong / harness / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1728. Chloe Hillier（待跟踪（只建档）· Compressive Transformers for Long-Range Sequence Modelling）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Chloe Hillier（`语言=英文(判据=英语姓名族属 + 英国 DeepMind 机构；未发信)`） |
-| 机构 | 论文时 DeepMind, London〔PDF 首页〕；现况未核 |
-| 代表论文 | Compressive Transformers for Long-Range Sequence Modelling（**#1098** 四作〔PDF 首页；arXiv/OpenAlex 元数据未列、照实标〕；ICLR 2020，arXiv:1911.05507v1，2019-11-13） · **Neural scene representation and rendering（#1599 第18作；Science 360(6394):1204–1210，2018，DOI 10.1126/science.aar6170）** |
-| 邮箱 | 未找到 A 级明文现行邮箱（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**compressive memory / 长程 Transformer** → serves **pretrain / zhulong**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1729. Timothy P. Lillicrap（待跟踪（只建档）· Compressive Transformers for Long-Range Sequence Modelling）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Timothy P. Lillicrap（`语言=英文(判据=英语姓名族属 + 英国 DeepMind/UCL 机构；未发信)`） |
-| 机构 | 论文时 DeepMind, London / University College London〔PDF 首页脚注〕；现况未核 |
-| 代表论文 | Compressive Transformers for Long-Range Sequence Modelling（**#1098** 五作；ICLR 2020，arXiv:1911.05507v1）· Experience Replay for Continual Learning（**#1503** 四作；NeurIPS 2019，arXiv:1811.11682v2） · **A simple neural network module for relational reasoning（#1594 七作；NeurIPS 2017，arXiv:1706.01427v1）** |
-| 邮箱 | 未找到 A 级明文现行邮箱（不猜） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**compressive memory / 长程 Transformer / RL 记忆** → serves **pretrain / zhulong / harness**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1730. Elad Ben-Zaken（待跟踪（只建档）· BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Elad Ben-Zaken（`语言=英文(判据=希伯来姓名族属 + 以色列 Bar-Ilan University 机构；未列母语模板 ⇒ 英文兜底；未发信)`） |
-| 机构 | 论文时 Computer Science Department, Bar-Ilan University〔PDF 首页〕；现况未核 |
-| 代表论文 | BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models（**#1099** 一作；ACL 2022 Short pp.1–9，arXiv:2106.10199v5，DOI `10.18653/v1/2022.acl-short.1`） |
-| 邮箱 | PDF 首页明文 `benzakenelad@gmail.com`（2021/2022；未核现行、不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**BitFit / bias-only PEFT / 稀疏微调** → serves **posttrain / harness / data / zhulong**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1731. Shauli Ravfogel（待跟踪（只建档）· BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Shauli Ravfogel（`语言=英文(判据=希伯来姓名族属 + 以色列 Bar-Ilan / 美国 AI2 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Bar-Ilan University / Allen Institute for Artificial Intelligence〔PDF 首页〕；现况未核 |
-| 代表论文 | BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models（**#1099** 二作；ACL 2022 Short pp.1–9，arXiv:2106.10199v5，DOI `10.18653/v1/2022.acl-short.1`） |
-| 邮箱 | PDF 首页明文 `shauli.ravfogel@gmail.com`（2021/2022；未核现行、不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**BitFit / bias-only PEFT / 稀疏微调** → serves **posttrain / harness / data / zhulong**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1732. Yoav Goldberg（待跟踪（只建档）· BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Yoav Goldberg（`语言=英文(判据=希伯来姓名族属 + 以色列 Bar-Ilan / 美国 AI2 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Bar-Ilan University / Allen Institute for Artificial Intelligence〔PDF 首页〕；现况未核 |
-| 代表论文 | BitFit: Simple Parameter-efficient Fine-tuning for Transformer-based Masked Language-models（**#1099** 三作；ACL 2022 Short pp.1–9，arXiv:2106.10199v5，DOI `10.18653/v1/2022.acl-short.1`） |
-| 邮箱 | PDF 首页明文 `yoav.goldberg@gmail.com`（2021/2022；未核现行、不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**BitFit / bias-only PEFT / 稀疏微调 / NLP** → serves **posttrain / harness / data / zhulong**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1733. Jie Ren（待跟踪（只建档）· ZeRO-Offload: Democratizing Billion-Scale Model Training）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Jie Ren（`语言=中文(判据=拼音姓名族属 + 美国 UC Merced 机构；未发信)`） |
-| 机构 | 论文时 University of California, Merced〔PDF 首页〕；现况未核 |
-| 代表论文 | ZeRO-Offload: Democratizing Billion-Scale Model Training（**#1100** 一作；USENIX ATC 2021〔S2〕，arXiv:2101.06840v1，2021-01-18） |
-| 邮箱 | PDF 首页明文 `jren6@ucmerced.edu`（2021；未核现行、不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**ZeRO-Offload / CPU offload / 十亿级训练** → serves **pretrain / zhulong / harness / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1734. Samyam Rajbhandari（待跟踪（只建档）· ZeRO-Offload: Democratizing Billion-Scale Model Training）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Samyam Rajbhandari（`语言=英文(判据=南亚姓名族属 + Microsoft 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Microsoft〔PDF 首页〕；现况未核 |
-| 代表论文 | ZeRO-Offload: Democratizing Billion-Scale Model Training（**#1100** 二作；USENIX ATC 2021〔S2〕，arXiv:2101.06840v1，2021-01-18）<br>ZeRO-Infinity: Breaking the GPU Memory Wall for Extreme Scale Deep Learning（**#1281** 一作；SC 2021，DOI `10.1145/3458817.3476205`，arXiv:2104.07857v1） · **DeepSpeed Inference（#1525，二作；SC 2022，arXiv:2207.00032v1）** · **DeepSpeed-MoE（#1617，第 1 作；ICML 2022，arXiv:2201.05596v2）** |
-| 邮箱 | PDF 首页明文 `samyamr@microsoft.com`（2021；未核现行、不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**ZeRO-Offload / CPU offload / 十亿级训练** → serves **pretrain / zhulong / harness / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
-### 1735. Reza Yazdani Aminabadi（待跟踪（只建档）· ZeRO-Offload: Democratizing Billion-Scale Model Training）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Reza Yazdani Aminabadi（`语言=英文(判据=伊朗/波斯姓名族属 + Microsoft 机构；英文兜底；未发信)`） |
-| 机构 | 论文时 Microsoft〔PDF 首页〕；现况未核 |
-| 代表论文 | ZeRO-Offload: Democratizing Billion-Scale Model Training（**#1100** 三作；USENIX ATC 2021〔S2〕，arXiv:2101.06840v1，2021-01-18）<br>ZeroQuant: Efficient and Affordable Post-Training Quantization for Large-Scale Transformers（**#1212** 二作；NeurIPS 2022，arXiv:2206.01861v1） · **DeepSpeed Inference: Enabling Efficient Inference of Transformer Models at Unprecedented Scale（#1525，一作；SC 2022，arXiv:2207.00032v1）** · **DeepSpeed-MoE（#1617，第 5 作；ICML 2022，arXiv:2201.05596v2）** |
-| 邮箱 | PDF 首页明文 `yazdani.reza@microsoft.com`（2021；未核现行、不用于联系） |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | 价值点：**ZeRO-Offload / CPU offload / 十亿级训练** → serves **pretrain / zhulong / harness / data**；未发信：无 A 级明文现行邮箱 + 无 xianlun 中文版。 |
-
 ### 1736. Olatunji Ruwase（待跟踪（只建档）· ZeRO-Offload: Democratizing Billion-Scale Model Training）
 
 | 字段 | 内容 |
@@ -24008,13 +23546,13 @@
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 价值点：**高效 Transformer / 长上下文基准 / 可解释性** → serves **pretrain / harness / zhulong / vision / data / designflow / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
 
-### 1820. Yikang Shen（待跟踪（只建档）· Long Range Arena #1124 四作）
+### 1820. Yikang Shen（待跟踪（只建档）· Long Range Arena #1124 四作 · **Parallelizing Linear Transformers with the Delta Rule over Sequence Length**（**#1693** 四作；NeurIPS 2024，arXiv:2406.06484v6））
 
 | 字段 | 内容 |
 |:--|:--|
 | 姓名 | Yikang Shen（`语言=中文(判据=拼音姓名族属 + Google Research / Université de Montréal 机构；未发信)`） |
 | 机构 | 论文时 Google Research / Université de Montréal〔#1124 PDF 首页 / OpenAlex〕；#1683 论文时 MIT-IBM Watson AI Lab〔PDF v6 首页；同名同一人疑似未核〕；现况未核 |
-| 代表论文 | Long Range Arena: A Benchmark for Efficient Transformers（**#1124** 四作；ICLR 2021，arXiv:2011.04006v1）· **Gated Linear Attention Transformers with Hardware-Efficient Training（#1683 三作；ICML 2024，arXiv:2312.06635v6）** |
+| 代表论文 | Long Range Arena: A Benchmark for Efficient Transformers（**#1124** 四作；ICLR 2021，arXiv:2011.04006v1）· **Gated Linear Attention Transformers with Hardware-Efficient Training（#1683 三作；ICML 2024，arXiv:2312.06635v6）** · **Parallelizing Linear Transformers with the Delta Rule over Sequence Length**（**#1693** 四作；NeurIPS 2024，arXiv:2406.06484v6） |
 | 邮箱 | PDF 首页未见邮箱明文（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -25502,13 +25040,13 @@
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 价值点：**网络剪枝 / 稀疏化 / 高效推理** → serves **SLM / pretrain / zhulong / harness / designflow**；未发信：无现行 A 级明文邮箱 + 无 xianlun 中文版。 |
 
-### 1935. Yoon Kim（待跟踪（只建档）· Sequence-Level Knowledge Distillation #1145 一作）
+### 1935. Yoon Kim（待跟踪（只建档）· Sequence-Level Knowledge Distillation #1145 一作 · **Parallelizing Linear Transformers with the Delta Rule over Sequence Length**（**#1693** 末作；NeurIPS 2024，arXiv:2406.06484v6））
 
 | 字段 | 内容 |
 |:--|:--|
 | 姓名 | Yoon Kim（`语言=한국어(判据=韩文姓名族属 Kim + 美国 Harvard/NYU 机构；具体韩文名未核；未发信)`） |
 | 机构 | 论文时 School of Engineering and Applied Sciences, Harvard University〔PDF 首页〕；#1381 论文时 New York University〔PDF 首页〕；现况未核 |
-| 代表论文 | **Gated Linear Attention Transformers with Hardware-Efficient Training（#1683 末位；ICML 2024，arXiv:2312.06635v6）** · Sequence-Level Knowledge Distillation（**#1145** 一作；EMNLP 2016 pp.1317–1327，DOI `10.18653/v1/D16-1139`）· **Convolutional Neural Networks for Sentence Classification（TextCNN；#1381 独著；EMNLP 2014 pp.1746–1751，DOI `10.3115/v1/D14-1181`，arXiv:1408.5882v2；论文时 New York University）** · **DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models（#1520 四作；ICLR 2024，arXiv:2309.03883v2）** |
+| 代表论文 | **Gated Linear Attention Transformers with Hardware-Efficient Training（#1683 末位；ICML 2024，arXiv:2312.06635v6）** · Sequence-Level Knowledge Distillation（**#1145** 一作；EMNLP 2016 pp.1317–1327，DOI `10.18653/v1/D16-1139`）· **Convolutional Neural Networks for Sentence Classification（TextCNN；#1381 独著；EMNLP 2014 pp.1746–1751，DOI `10.3115/v1/D14-1181`，arXiv:1408.5882v2；论文时 New York University）** · **DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models（#1520 四作；ICLR 2024，arXiv:2309.03883v2）** · **Parallelizing Linear Transformers with the Delta Rule over Sequence Length**（**#1693** 末作；NeurIPS 2024，arXiv:2406.06484v6） |
 | 邮箱 | PDF 首页明文 2016 旧邮箱 `yoonkim@seas.harvard.edu`〔仅记录，不用于联系〕；#1381 PDF 首页明文 2014 旧邮箱 `yhk255@nyu.edu`〔仅记录，不用于联系〕 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -44048,13 +43586,13 @@
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 价值点：1.2M 高质量详细图文描述 + Share-Captioner 扩增 + ShareGPT4V-7B 11 基准 9 项最优 → serves vision / data / pretrain / harness / zhulong / SLM / designflow；未发信：无 xianlun 中文版（`/abs/2311.12793v1`、`v2` 404 已核） + 2023 旧邮箱仅记录。 |
 
-### 3351. Conghui He（待跟踪（只建档）· ShareGPT4V #1418 五作）
+### 3351. Conghui He（待跟踪（只建档）· ShareGPT4V #1418 五作 · **Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling**（**#1692** 共作；InternVL 2.5；arXiv:2412.05271v5））
 
 | 字段 | 内容 |
 |:--|:--|
 | 姓名 | Conghui He（`语言=中文(判据=拼音姓名族属 + 中国科学技术大学 / 上海人工智能实验室 机构；未发信)`） |
 | 机构 | 论文时 University of Science and Technology of China / Shanghai AI Laboratory〔PDF 首页〕；现况未核 |
-| 代表论文 | ShareGPT4V: Improving Large Multi-Modal Models with Better Captions（**#1418** 五作（共 8 位）；ECCV 2024，arXiv:2311.12793v2） |
+| 代表论文 | ShareGPT4V: Improving Large Multi-Modal Models with Better Captions（**#1418** 五作（共 8 位）；ECCV 2024，arXiv:2311.12793v2） · **Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling**（**#1692** 共作；InternVL 2.5；arXiv:2412.05271v5） |
 | 邮箱 | PDF 首页明文 `heconghui@pjlab.org.cn`（2023 旧邮箱，仅记录不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -51601,7 +51139,7 @@
 |:--|:--|
 | 姓名 | Songlin Yang（`语言=中文(判据=拼音姓名族属 + 美国 MIT CSAIL 机构；姓名族属优先；未发信)`） |
 | 机构 | 论文时 MIT CSAIL〔PDF v3 首页〕；现况未核 |
-| 代表论文 | Gated Delta Networks: Improving Mamba2 with Delta Rule（**#1509** 一作；ICLR 2025；arXiv:2412.06464v3）· **Gated Linear Attention Transformers with Hardware-Efficient Training（#1683 共同一作；ICML 2024，arXiv:2312.06635v6）** · 另著 DeltaNet 并行化等线性注意力工作 |
+| 代表论文 | Gated Delta Networks: Improving Mamba2 with Delta Rule（**#1509** 一作；ICLR 2025；arXiv:2412.06464v3）· **Gated Linear Attention Transformers with Hardware-Efficient Training（#1683 共同一作；ICML 2024，arXiv:2312.06635v6）** · 另著 DeltaNet 并行化等线性注意力工作 · **Parallelizing Linear Transformers with the Delta Rule over Sequence Length**（**#1693** 一作；NeurIPS 2024，arXiv:2406.06484v6） |
 | 邮箱 | PDF v3 首页明示 `yangsl66@mit.edu`（仅记录、不据此发信） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -67063,7 +66601,7 @@
 |:--|:--|
 | 姓名 | Bailin Wang（`语言=中文(判据=拼音姓名族属 + 美国 MIT 机构；未发信)`） |
 | 机构 | Massachusetts Institute of Technology（PDF v6 首页）；现况未核 |
-| 代表论文 | **Gated Linear Attention Transformers with Hardware-Efficient Training**（**#1683** 共同一作；ICML 2024，arXiv:2312.06635v6） |
+| 代表论文 | **Gated Linear Attention Transformers with Hardware-Efficient Training**（**#1683** 共同一作；ICML 2024，arXiv:2312.06635v6） · **Parallelizing Linear Transformers with the Delta Rule over Sequence Length**（**#1693** 二作；NeurIPS 2024，arXiv:2406.06484v6） |
 | 邮箱 | PDF v6 首页明文 `bailinw@mit.edu`〔仅记录；未发信〕 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -67406,3 +66944,551 @@
 | 备注 | 新收 B 论文作者；价值点同 #1691；未发信：xianlun 无中文版 + 2015 旧邮箱 ⇒ 只建档。 |
 
 ---
+
+---
+
+### 5044. Weiyun Wang（待跟踪（只建档）· InternVL 2.5 #1692 第 2 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Weiyun Wang（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Fudan University / Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 2 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5045. Yangzhou Liu（待跟踪（只建档）· InternVL 2.5 #1692 第 4 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yangzhou Liu（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Nanjing University / Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 4 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5046. Zhangwei Gao（待跟踪（只建档）· InternVL 2.5 #1692 第 5 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zhangwei Gao（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai Jiao Tong University / Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 5 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5047. Erfei Cui（待跟踪（只建档）· InternVL 2.5 #1692 第 6 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Erfei Cui（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai Jiao Tong University / Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 6 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5048. Jinguo Zhu（待跟踪（只建档）· InternVL 2.5 #1692 第 7 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jinguo Zhu（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 7 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5049. Shenglong Ye（待跟踪（只建档）· InternVL 2.5 #1692 第 8 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shenglong Ye（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 8 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5050. Zhaoyang Liu（待跟踪（只建档）· InternVL 2.5 #1692 第 10 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zhaoyang Liu（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 10 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5051. Lixin Gu（待跟踪（只建档）· InternVL 2.5 #1692 第 11 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Lixin Gu（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 11 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5052. Xuehui Wang（待跟踪（只建档）· InternVL 2.5 #1692 第 12 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Xuehui Wang（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 12 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5053. Qingyun Li（待跟踪（只建档）· InternVL 2.5 #1692 第 13 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Qingyun Li（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 13 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5054. Yimin Reng（待跟踪（只建档）· InternVL 2.5 #1692 第 14 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yimin Reng（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Tsinghua University / Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 14 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5055. Zixuan Chen（待跟踪（只建档）· InternVL 2.5 #1692 第 15 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zixuan Chen（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **SenseTime Research**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 15 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5056. Jiapeng Luo（待跟踪（只建档）· InternVL 2.5 #1692 第 16 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jiapeng Luo（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **SenseTime Research**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 16 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5057. Jiahao Wang（待跟踪（只建档）· InternVL 2.5 #1692 第 17 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jiahao Wang（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **SenseTime Research**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 17 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5058. Tan Jiang（待跟踪（只建档）· InternVL 2.5 #1692 第 18 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Tan Jiang（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **SenseTime Research**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 18 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5059. Bo Wang（待跟踪（只建档）· InternVL 2.5 #1692 第 19 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Bo Wang（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **SenseTime Research**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 19 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5060. Botian Shi（待跟踪（只建档）· InternVL 2.5 #1692 第 21 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Botian Shi（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 21 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5061. Xingcheng Zhang（待跟踪（只建档）· InternVL 2.5 #1692 第 22 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Xingcheng Zhang（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 22 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5062. Han Lv（待跟踪（只建档）· InternVL 2.5 #1692 第 23 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Han Lv（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 23 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5063. Pei Chu（待跟踪（只建档）· InternVL 2.5 #1692 第 26 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Pei Chu（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 26 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5064. Zhongying Tu（待跟踪（只建档）· InternVL 2.5 #1692 第 27 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zhongying Tu（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 27 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5065. Huipeng Deng（待跟踪（只建档）· InternVL 2.5 #1692 第 30 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Huipeng Deng（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 30 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5066. Jiaye Ge（待跟踪（只建档）· InternVL 2.5 #1692 第 31 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jiaye Ge（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 31 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5067. Min Dou（待跟踪（只建档）· InternVL 2.5 #1692 第 35 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Min Dou（`语言=中文(判据=拼音姓名族属 + 中国机构；未发信)`） |
+| 机构 | 论文时 **Shanghai AI Laboratory**〔PDF v5 首页〕 |
+| 代表论文 | Expanding Performance Boundaries of Open-Source Multimodal Models with Model, Data, and Test-Time Scaling（**#1692** 第 35 作者；arXiv:2412.05271v5；InternVL 2.5） |
+| 邮箱 | 未找到（PDF 仅通讯作者邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1692；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5068. Arindam Mitra（待跟踪（只建档）· Orca 2 #1694 第 1 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Arindam Mitra（`语言=英文(印度姓名族属 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Microsoft Research**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 1 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5069. Luciano Del Corro（待跟踪（只建档）· Orca 2 #1694 第 2 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Luciano Del Corro（`语言=英文(姓名族属不明确 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Microsoft Research**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 2 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5070. Shweti Mahajan（待跟踪（只建档）· Orca 2 #1694 第 3 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shweti Mahajan（`语言=英文(印度姓名族属 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Microsoft Research**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 3 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5071. Andres Codas（待跟踪（只建档）· Orca 2 #1694 第 4 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Andres Codas（`语言=英文(姓名族属不明确 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Microsoft Research**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 4 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5072. Clarisse Simoes（待跟踪（只建档）· Orca 2 #1694 第 5 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Clarisse Simoes（`语言=英文(姓名族属不明确 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Microsoft Research**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 5 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5073. Sahaj Agarwal（待跟踪（只建档）· Orca 2 #1694 第 6 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Sahaj Agarwal（`语言=英文(印度姓名族属 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Microsoft Research**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 6 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5074. Xuxi Chen（待跟踪（只建档）· Orca 2 #1694 第 7 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Xuxi Chen（`语言=中文(拼音姓名族属 + 美国机构；姓名族属优先；未发信)`） |
+| 机构 | 论文时 **Microsoft Research (work done while at Microsoft)**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 7 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5075. Anastasia Razdaibiedina（待跟踪（只建档）· Orca 2 #1694 第 8 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Anastasia Razdaibiedina（`语言=英文(东欧姓名族属 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Microsoft Research (work done while at Microsoft)**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 8 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5076. Erik Jones（待跟踪（只建档）· Orca 2 #1694 第 9 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Erik Jones（`语言=英文(英语姓名族属 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Microsoft Research (work done while at Microsoft)**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 9 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5077. Kriti Aggarwal（待跟踪（只建档）· Orca 2 #1694 第 10 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Kriti Aggarwal（`语言=英文(印度姓名族属 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Microsoft Research (work done while at Microsoft)**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 10 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5078. Hamid Palangi（待跟踪（只建档）· Orca 2 #1694 第 11 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Hamid Palangi（`语言=英文(伊朗姓名族属 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Microsoft Research**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 11 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5079. Guoqing Zheng（待跟踪（只建档）· Orca 2 #1694 第 12 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Guoqing Zheng（`语言=中文(拼音姓名族属 + 美国机构；姓名族属优先；未发信)`） |
+| 机构 | 论文时 **Microsoft Research**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 12 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5080. Corby Rosset（待跟踪（只建档）· Orca 2 #1694 第 13 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Corby Rosset（`语言=英文(英语姓名族属 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Microsoft Research**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 13 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5081. Hamed Khanpour（待跟踪（只建档）· Orca 2 #1694 第 14 作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Hamed Khanpour（`语言=英文(伊朗姓名族属 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Microsoft Research**〔PDF v2 首页〕 |
+| 代表论文 | Orca 2: Teaching Small Language Models How to Reason（**#1694** 第 14 作者；arXiv:2311.11045v2） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录论文署名） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1694；未发信：xianlun 无中文版 + PDF 无个人明文邮箱 ⇒ 只建档。 |
+
+
+### 5082. Yu Zhang（待跟踪（只建档）· DeltaNet 并行化 #1693 三作；与 #2001 Yu Zhang 同名不同人）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yu Zhang（`语言=中文(判据=拼音姓名族属 + 中国 Soochow University 机构；未发信)`） |
+| 机构 | 论文时 **Soochow University**〔PDF v6 首页〕 |
+| 代表论文 | Parallelizing Linear Transformers with the Delta Rule over Sequence Length（**#1693** 三作；NeurIPS 2024，arXiv:2406.06484v6） |
+| 邮箱 | 未找到（PDF 无个人明文邮箱；仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；⚠️ 与 **#2001 Yu Zhang（Google/Conformer）同名不同人，不合并**；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
