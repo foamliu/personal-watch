@@ -51,10 +51,10 @@
 > skill 已入仓：`doc/personal-watch/run/skills/xianlun-paper-translate-upload/`（`SKILL.md` + `scripts/submit_form.py` + `scripts/publish.py`）——**开工前先读 `SKILL.md` 全文**（五条铁律 / 决策树 / 中文适配 / 校验 / 发布 / 验收清单都在里面）。
 >
 > - **每天 ≥1 篇**：当日 A 轨调研论文里挑一篇（优先与本书/在研方向相关、且有明确许可者）**译成中文 PDF 并发布到先论空间**（`identifier` = arXiv 号，如 `2612.27211v1`）；有余力可多篇。
-> - **先查重，不重译**：`curl -s -o /dev/null -w "%{http_code}" http://xianlun.cn/abs/<arXiv>v1`（200 即已在站上）+ 查 `doc/xianlun_papers/LEDGER.md`；重复的直接跳过、换下一篇。
+> - **先查重，不重译**：`curl -s -o /dev/null -w "%{http_code}" http://xianlun.cn/abs/<arXiv>v1`（200 即已在站上）+ 查 `xianlun_papers/LEDGER.md`；重复的直接跳过、换下一篇。
 > - **红线照 `SKILL.md`**：模版照旧（`\documentclass`/`.cls/.sty/.bst` 一字不动）、只加中文排版块、作者名保留英文原名、**无授权不发布**、口令只走环境变量 `XIANLUN_PASSWORD`（🚫 不写入任何文件/日志/git）。
-> - **发布走脚本**：站上无此条 → `scripts/submit_form.py`（网页表单首发）；已有条目换版 → `scripts/publish.py`。编译在服务器 xelatex 做（TeX Live 2023；样例见 `doc/xianlun_papers/1710.10903/NOTES_ZH.md` 与 `site_patch_2026-12-19/README.md`）。
-> - **工作目录**：`/home/liuyang/xianlun_work/<arXiv-id>/`（每篇 ≤200MB，出稿后清掉中间物）；出稿后 **`doc/xianlun_papers/LEDGER.md` 加一行**（日期 | arXiv | 标题 | 许可 | 页数 | MD5 | 链接 | 备注），并在 `research/<date>.md` / 日报里记一行「中文版：`<url>`」。
+> - **发布走脚本**：站上无此条 → `scripts/submit_form.py`（网页表单首发）；已有条目换版 → `scripts/publish.py`。编译在服务器 xelatex 做（TeX Live 2023；样例见 `xianlun_papers/1710.10903/NOTES_ZH.md` 与 `site_patch_2026-12-19/README.md`）。
+> - **工作目录**：`/home/liuyang/xianlun_work/<arXiv-id>/`（每篇 ≤200MB，出稿后清掉中间物）；出稿后 **`xianlun_papers/LEDGER.md` 加一行**（日期 | arXiv | 标题 | 许可 | 页数 | MD5 | 链接 | 备注），并在 `research/<date>.md` / 日报里记一行「中文版：`<url>`」。
 > - **交付判据**：`/abs/<id>` 200、`/pdf/<id>` 200、线上 MD5 == 本地 MD5、页数与 DB 一致（SKILL §7 验收清单逐项过）。
 > - **口令与依赖**：`export XIANLUN_PASSWORD=$(cat ~/.xianlun_password)`（服务器 600 文件，🚫 不入库/不进日志）；服务器 `python3` 已装 `requests` + `paramiko`，直接在服务器跑 `scripts/*.py` 即可。
 
@@ -270,9 +270,9 @@
 3. **拒绝名单：已拒绝过的作者不要再发**（`research/mail/DO_NOT_EMAIL.md`，发信前必查）。
    命中 -> **该人（任何邮箱 / 任何论文 / 任何机构）一律不发**。
 4. **实质回信的作者 -> 确保其论文已翻译成中文版并上传 `http://xianlun.cn/`**
-   （站点 identifier 用 arXiv 编号，如 `2612.27211v1`；翻译/上 Traditional 流程见 `doc/xianlun_papers/` 台账 `LEDGER.md` ＋ `doc/xianlun_papers/site_patch_2026-12-19/README.md`）。
+   （站点 identifier 用 arXiv 编号，如 `2612.27211v1`；翻译/上 Traditional 流程见 `xianlun_papers/` 台账 `LEDGER.md` ＋ `xianlun_papers/site_patch_2026-12-19/README.md`）。
 4.5 🆕 **发请教邮件之前，先确保该论文已翻译上传到 `http://xianlun.cn/`**（2026-12-19 用户令）：
-   - 查：`curl -s -o /dev/null -w "%{http_code}" http://xianlun.cn/abs/<arXiv>v1` → 200 即已上传；否则**先翻译并上传**（流程见 `doc/xianlun_papers/1710.10903/NOTES_ZH.md`、站点补丁 `doc/xianlun_papers/site_patch_2026-12-19/README.md`）。
+   - 查：`curl -s -o /dev/null -w "%{http_code}" http://xianlun.cn/abs/<arXiv>v1` → 200 即已上传；否则**先翻译并上传**（流程见 `xianlun_papers/1710.10903/NOTES_ZH.md`、站点补丁 `xianlun_papers/site_patch_2026-12-19/README.md`）。
    - ⚠️ **无中文版就不发信**（宁可等下一篇）。详情见 `RESEARCH_MAIL_SPEC.md` §4「发信前置」。
 5. **把中文的问题与回复（可适当整理/简化）以折叠旁注置于正文右侧**：
    **摘要页** `http://xianlun.cn/abs/<identifier>` 的**右栏「讨论」**（在「本页操作」下、「同分类最新」上）已显示折叠面板（`kind=question` → 标题「问题」+ bullet；`kind=reply` → 「作者回复（姓名，机构）」）。⚠️ `/pdf/<identifier>` 保持**直接返回 PDF**（勿改）。

@@ -5,7 +5,7 @@
 >
 > **用户原话**：「news 可否给 xianlun 引流。比如 research 找到的论文，翻译上传。news 生成带图的微头条发布，带上先论论文的链接」
 >
-> 上下游：research 线每天把当日 A 轨论文**译成中文并上传先论空间**（台账 `doc/xianlun_papers/LEDGER.md`，最新几行 = 最新译文，含 arXiv 编号 / 中文标题 / 站内链接；站点只有 **http**：`http://xianlun.cn/abs/<arXiv-id>`，`https` 不可用）。
+> 上下游：research 线每天把当日 A 轨论文**译成中文并上传先论空间**（台账 `xianlun_papers/LEDGER.md`，最新几行 = 最新译文，含 arXiv 编号 / 中文标题 / 站内链接；站点只有 **http**：`http://xianlun.cn/abs/<arXiv-id>`，`https` 不可用）。
 >
 > - **每轮发 1 条「先论论文」带图微头条**：从 `LEDGER.md` 里挑**还没按此发过**的译文（优先当天新增）→ 写成大众向解读（≤400 字：「这篇论文解决什么问题 / 一句话结论 / 为什么值得读」）→ **文末带先论文链接** `http://xianlun.cn/abs/<arXiv-id>`。
 > - **链接口径（本令覆盖旧红线 #10「正文不出现 http(s):// 文本」）**：只对**先论文链接**放行 —— 正文允许出现 `http://xianlun.cn/abs/<id>` 纯文本（不是可点击锚点）；**其它外链 / 二维码 / 微信号 / 联系方式仍 🚫**。若带链接发布被平台拦（审核不过 / 被删 / 限流提示）→ 退级写法 `xianlun.cn/abs/<id>`（不带协议头）→ 仍不行 → 「先论空间 xianlun.cn，论文编号 <id>」；**把实测结果写进 `news/toutiao/STYLE.md` 新增一节「§A.xx 先论引流实测」**（哪种写法通过、哪种被拦）。
