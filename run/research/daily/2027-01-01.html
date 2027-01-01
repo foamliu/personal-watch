@@ -981,8 +981,47 @@
   <tr><td>V4 改进报告</td><td><a href="../reports/report_v4_improve_research_zh.html">research/reports/report_v4_improve_research_zh.html</a>：58,759 B，sha256 <code>7be25cad7ed4d3010fd2492623fe1caebf9e5e2c54baf25dec939b9d7fbfce34</code>；自包含（0 script / 0 img / 2 表 / 36 链接）⇒ 保持有效。</td></tr>
 </table>
 
+
+<h3 class="sec">r720 增量经典论文（B 轨 +3 → 1712 · #1710–#1712）</h3>
+
+<div class="card">
+  <h4>#1710 An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks <span class="tag b">经典</span></h4>
+  <p class="kv"><span>arXiv:1312.6211v3</span><span>2013-12-21（v3 2015-03-04）</span><span>stat.ML</span><span>Ian J. Goodfellow / Mehdi Mirza / Da Xiao 等 5 位</span><span>OA 1,881</span><span>arXiv 预印本 2013</span></p>
+  <p><b>一句话</b>：灾难性遗忘系统实证——SGD vs dropout × 4 激活函数（sigmoid / ReLU / hard LWTA / maxout）× 3 类任务对（输入重排 / 相似 / 不相似）× 每条件 25 组随机超参；<b>dropout 对全部 8 方法 × 3 任务对均改善</b>旧/新任务权衡（在新/旧任务与权衡曲线都最好），激活函数排名依任务而变 ⇒ 应交叉验证；算力有限时作者推荐 maxout+dropout。<b>serves</b> §09 / harness / posttrain / zhulong / vision / data。</p>
+</div>
+
+<div class="card">
+  <h4>#1711 Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights <span class="tag b">经典</span></h4>
+  <p class="kv"><span>arXiv:1801.06519v2</span><span>2018-01-19（v2 2018-03-16）</span><span>cs.CV</span><span>Arun Mallya / Dillon Davis / Svetlana Lazebnik</span><span>OA 1,001 · CR 429</span><span>ECCV 2018</span></p>
+  <p><b>一句话</b>：固定预训练骨干权重，为每任务学习二值掩码（端到端可微，开销 1 bit/参数/任务）；无灾难性遗忘、任务间无竞争、与任务加入顺序无关；VGG-16 多任务 top-1 误差 20.99/11.87/7.19/29.91/22.70 与独立微调网络 21.30/12.49/7.35/29.84/23.54 相当或略优；1 模型 621 MB vs 6 模型 3,222 MB；Places365 46.71 vs 46.35；分割 mean IoU 61.41 vs 61.08。<b>serves</b> §09 / harness / vision / zhulong / posttrain / data。</p>
+</div>
+
+<div class="card">
+  <h4>#1712 Gradient based sample selection for online continual learning <span class="tag b">经典</span></h4>
+  <p class="kv"><span>arXiv:1903.08671v5</span><span>2019-03-20（v5 2019-10-31）</span><span>cs.LG</span><span>Rahaf Aljundi / Min Lin / Baptiste Goujaud / Yoshua Bengio</span><span>OA 1,274</span><span>NeurIPS 2019</span></p>
+  <p><b>一句话</b>：把在线持续学习 replay buffer 选样形式化为约束约简，证明等价于以参数梯度为特征最大化样本多样性；提出 GSS-IQP 与低成本贪心 GSS-Greedy；严格在线（无任务边界、共享头、单遍、batch=10、3 种子）；disjoint MNIST buffer 300：GSS-Greedy 82.6±2.9 vs Rand 37.5±1.3；permuted MNIST Avg 77.3 vs Rand 72.54；disjoint CIFAR-10 Avg 33.56 vs Rand 28.6；不平衡流 Reservoir 69.12 vs GSS-Greedy 77.96（最高 +15%）。<b>serves</b> §09 / data / harness / posttrain / zhulong / vision。</p>
+</div>
+
+<h3 class="sec">r720 增量建议（B 轨 #1710–#1712）</h3>
+<table class="lines">
+  <tr><th>线</th><th>可执行建议（r720 增量）</th></tr>
+  <tr><td>pretrain</td><td>顺序预训练/多阶段适配报旧/新任务权衡曲线并交叉验证正则/激活（#1710，辅）；Piggyback 固定骨干+任务掩码作不改权重、按需扩参数对照（#1711，辅）；原文均非 LLM。</td></tr>
+  <tr><td>vision</td><td>多任务/增量评测卡加 CUBS/Cars/Flowers/WikiArt/Sketch/Places365 + 每任务误差+总存储+顺序敏感性（#1711，主）；增量 replay 选样用梯度多样性 GSS-Greedy + 严格在线协议（#1712，辅）；激活/骨干须交叉验证（#1710，辅）。</td></tr>
+  <tr><td>harness</td><td>持续学习评测卡补：旧-新权衡前沿 + 25 组随机超参 + 任务相似度分层（#1710，主）；每任务误差+总存储+顺序敏感性（#1711，主）；无任务边界在线协议 + 共享头 + 单遍 + 3 种子 + buffer 扫描 + 不平衡序列（#1712，主）。</td></tr>
+  <tr><td>data</td><td>replay/exemplar 选样用梯度空间多样性（GSS-Greedy，n=10）+ 不平衡流鲁棒性（+15%）（#1712，主）；任务相似度分层作数据卡字段（#1710，辅）；多任务顺序与存储预算登记（#1711，辅）。</td></tr>
+  <tr><td>zhulong</td><td>成本口径：1 bit/参数/任务掩码（621 MB vs 3,222 MB）+ 掩码稀疏度 4.51%–34.14%（#1711，主）；GSS-Greedy vs GSS-IQP（constrained vs rehearsal）计算-精度权衡与 n/batch 消融（#1712，主）；SGD vs dropout × 激活 × 任务对消融模板（#1710，辅）。</td></tr>
+  <tr><td>designflow</td><td>正则/掩码/梯度选样三类方法均未测 EDA ⇒ 仅方法借鉴（#1710/#1711/#1712，辅）；无 EDA 直接证据。</td></tr>
+  <tr><td>posttrain / SLM</td><td>posttrain：顺序微调须报旧任务回退并交叉验证正则/激活；Replay 选样与掩码隔离作防遗忘对照（#1710/#1711/#1712，辅）；SLM：Piggyback 每任务 1 bit 开销作低存储多任务对照（#1711，辅）；均为作者自报、本线未复现。</td></tr>
+</table>
+
+<h3 class="sec">附 · r720 增量核验</h3>
+<table class="lines">
+  <tr><th>项目</th><th>结果</th></tr>
+  <tr><td>r720 增量</td><td>A 轨 0 新收（今日 5/5 已满，r699）；B 轨 +3 → 1712（#1710 An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks / #1711 Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights / #1712 Gradient based sample selection for online continual learning）；OpenAlex 3/3 <code>200</code>（1,881 / 1,001 / 1,274）；Crossref：Piggyback 会议 DOI <code>200</code>（429）+ arXiv DOI 3/3 <code>404</code>；S2 3/3 <code>429</code>；arXiv API 3/3 <code>200</code> + atom；abs 3/3 <code>200</code>（40,979 / 41,050 / 43,501 B）；PDF 3/3 <code>200</code>（9 / 16 / 13 页；4,692 / 7,014 / 7,041 词；690,262 / 897,530 / 629,007 B，均 &lt;5MiB 仅 /tmp）；归档 #1704–#1709 后 PAPERS <b>5,218,353 B</b> &lt; 5 MiB（余 24,527 B）；AUTHORS <b>5,200,523 B</b> &lt; 5 MiB（余 42,357 B）；PAPERS ARCHIVE <b>2,260,494 B</b>；AUTHORS ARCHIVE <b>730,252 B</b>；xianlun 三篇 <code>/abs</code> 与 <code>v1</code>–<code>v5</code> 全 <code>404</code>；DO_NOT_EMAIL 0 命中；作者网 +3 → 5148（X 252）；发信 0 → 413；IMAP 126（与 r712/r715/r717/r718/r719 一致、无增；0 实质回信）。V7 §07/§09 报告 <a href="../reports/report_v7_s07_s09_research_zh.html">research/reports/report_v7_s07_s09_research_zh.html</a> 107,280 B（sha256 <code>8127b22e…</code>，自包含；V7 源文件原路径本轮未见（上次核 md5 <code>3e558279…</code>）、报告保持有效未改）</td></tr>
+</table>
+
 <footer>
-  research 线 · <code>research/daily/2027-01-01.html</code> ｜ ⚠️ 推荐 = 待读线索，非结论；数字为作者自报、本线未复现 ｜ 生成：2027-01-01 19:xx CST（r699–r719 · 00:00 时窗 + 补轮 + 01:00–19:00 时窗）
+  research 线 · <code>research/daily/2027-01-01.html</code> ｜ ⚠️ 推荐 = 待读线索，非结论；数字为作者自报、本线未复现 ｜ 生成：2027-01-01 20:xx CST（r699–r720 · 00:00 时窗 + 补轮 + 01:00–20:00 时窗）
 </footer>
 </div>
 </body>

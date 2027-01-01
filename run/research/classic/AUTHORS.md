@@ -176,7 +176,7 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
-> **当前计数（2027-01-01 18:xx · r718 · 18:00 时窗）**：作者 **5145** 人（编号最大 **5145**，本轮 **+17**）：`#1707 Overcoming catastrophic forgetting with hard attention to the task` → 新 **#5129 Joan Serrà / #5130 Dídac Surís / #5131 Marius Miron / #5132 Alexandros Karatzoglou**（4；论文时 Telefónica Research / UPC / UPF〔PDF v3 首页〕；只建档）；`#1708 Reinforced Self-Training (ReST) for Language Modeling` → 新 **#5133 Tom Le Paine / #5134 Srivatsan Srinivasan / #5135 Ksenia Konyushkova / #5136 Lotte Weerts / #5137 Abhishek Sharma / #5138 Miaosen Wang / #5139 Chenjie Gu / #5140 Wolfgang Macherey / #5141 Arnaud Doucet / #5142 Orhan Firat**（10；论文时 Google DeepMind / Google Research〔PDF v2 首页〕；只建档；既有 **Caglar Gulcehre #3044 / Aditya Siddhant #1926 / Alex Ahern #2578 / Nando de Freitas #480** 增补 #1708 代表作）；`#1709 DER: Dynamically Expandable Representation for Class Incremental Learning` → 新 **#5143 Shipeng Yan / #5144 Jiangwei Xie / #5145 Xuming He**（3；论文时 ShanghaiTech University / SIMIT CAS / UCAS〔PDF v1 首页〕；只建档）；X 252 不变；未发信（xianlun 三篇 `/abs` 与 `v1`–`v4` 全 404；DO_NOT_EMAIL 0 命中）。
+> **当前计数（2027-01-01 20:xx · r720 · 20:00 时窗）**：作者 **5148** 人（编号最大 **5148**，本轮 **+3**）：`#1710 An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks` → 新 **#5146 Da Xiao**（1；论文时北京邮电大学（据 PDF 明文邮箱域 `bupt.edu.cn` 推断）；只建档）；`#1711 Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights` → 新 **#5147 Dillon Davis**（1；论文时 University of Illinois at Urbana-Champaign〔PDF v2 首页〕；只建档）；`#1712 Gradient based sample selection for online continual learning` → 新 **#5148 Baptiste Goujaud**（1；论文时 Mila〔PDF v5 首页〕；只建档）；既有 **Ian Goodfellow #98 / Yoshua Bengio #110 / Aaron C. Courville #420 / Mehdi Mirza #2069 / Rahaf Aljundi #3909 / Min Lin #3915 / Arun Mallya #5098 / Svetlana Lazebnik #5099** 增补 #1710–#1712 代表作；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
 > 📦 r712 计数快照 + 早期作者条目全文（35 条，#1806–#1840）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r717 体积滚动归档」；原文不改。
 > 📦 r711 计数快照 + 早期作者条目全文（35 条，#1771–#1805）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r712 体积滚动归档」；原文不改。
 > 📦 r710 计数快照 + 早期作者条目全文（35 条，#1736–#1770）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r711 体积滚动归档」；原文不改。
@@ -1488,7 +1488,7 @@
 |:--|:--|
 | 姓名 | Ian J. Goodfellow（英文写信） |
 | 机构 | **Aisle**（AI 安全研究实验室，本人 X bio 自述 `Co-founder of stealth startup`；论文时期为 **Université de Montréal**，OpenAlex authorships） |
-| 代表论文 | Generative Adversarial Networks（arXiv `1406.2661`，**一作**，B 轨 **#102**）· Deep Learning with Differential Privacy（**#955**，CCS '16 pp. 308–318，2016，三作，共 7 作者；论文时 Google / 脚注 OpenAI，work done while at Google）· Explaining and Harnessing Adversarial Examples（**#1042**，一作，arXiv `1412.6572v3`，ICLR 2015；论文时 Google）· Intriguing properties of neural networks（**#1116**，六作，arXiv `1312.6199v4`，ICLR 2014；论文时 Université de Montréal） · **TensorFlow: Large-Scale Machine Learning on Heterogeneous Distributed Systems（#1236，十二作；arXiv:1603.04467v2；2016 白皮书；论文时 Google Research）** · **Improved Techniques for Training GANs**（#1269 二作；arXiv:1606.03498v1 / NeurIPS 2016；论文时 OpenAI） · **MixMatch: A Holistic Approach to Semi-Supervised Learning（#1324 三作；NeurIPS 2019，arXiv:1905.02249v2；论文时 Google Research）** |
+| 代表论文 | Generative Adversarial Networks（arXiv `1406.2661`，**一作**，B 轨 **#102**）· Deep Learning with Differential Privacy（**#955**，CCS '16 pp. 308–318，2016，三作，共 7 作者；论文时 Google / 脚注 OpenAI，work done while at Google）· Explaining and Harnessing Adversarial Examples（**#1042**，一作，arXiv `1412.6572v3`，ICLR 2015；论文时 Google）· Intriguing properties of neural networks（**#1116**，六作，arXiv `1312.6199v4`，ICLR 2014；论文时 Université de Montréal） · **TensorFlow: Large-Scale Machine Learning on Heterogeneous Distributed Systems（#1236，十二作；arXiv:1603.04467v2；2016 白皮书；论文时 Google Research）** · **Improved Techniques for Training GANs**（#1269 二作；arXiv:1606.03498v1 / NeurIPS 2016；论文时 OpenAI） · **MixMatch: A Holistic Approach to Semi-Supervised Learning（#1324 三作；NeurIPS 2019，arXiv:1905.02249v2；论文时 Google Research）** · **An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks**（**#1710** 一作；arXiv:1312.6211v3，2013） |
 | 邮箱 | **未找到**（无公开个人主页 / CV；未擅自用论文 PDF 上的旧地址） |
 | 主页 | **未找到现行个人主页** |
 | X 账号 | **@goodfellow_ian**（核验：`x.com/goodfellow_ian` `HTTP 200`，`og:title` = `Ian Goodfellow (@goodfellow_ian) on X`，bio = `Co-founder of stealth startup. Inventor of GANs…` ⇒ 身份自证） |
@@ -1660,7 +1660,7 @@
 |:--|:--|
 | 姓名 | Yoshua Bengio |
 | 机构 | Université de Montréal · Mila（科学总监）· LawZero（据本人 X bio） |
-| 代表论文 | Deep Learning（Nature 2015，B 轨 #110，二作）· **Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation（#1556 一作；arXiv:1308.3432v1，2013；STE 出处）** · A Neural Probabilistic Language Model（**#882**，JMLR 2003，一作）· **Stacked Denoising Autoencoders（#1346 四作；JMLR 11(110):3371–3408，2010）**· Understanding the Difficulty of Training Deep Feedforward Neural Networks（**#985**，AISTATS 2010，二作；Xavier 归一化初始化）· Algorithms for Hyper-Parameter Optimization（**#1054**，NIPS 2011，三作；TPE/GP）· Curriculum Learning（**#1143**，ICML 2009 pp.41–48，一作）· FitNets: Hints for Thin Deep Nets（**#1148** 末位；ICLR 2015，arXiv:1412.6550v4）· **BinaryConnect: Training Deep Neural Networks with binary weights during propagations（#1218 二作；NIPS 2015，arXiv:1511.00363v3）** · **Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling（#1367 末作；NIPS 2014 Workshop，arXiv:1412.3555v1）** · **On the Properties of Neural Machine Translation: Encoder–Decoder Approaches（#1640 末位；SSST-8 2014，arXiv:1409.1259v2）** · **Machine Learning for Combinatorial Optimization: a Methodological Tour d'Horizon（#1642 一作；EJOR 2021，290(2):405–421，DOI 10.1016/j.ejor.2020.07.063，arXiv:1811.06128v2）** · 注意力 / 神经概率语言模型系列 |
+| 代表论文 | Deep Learning（Nature 2015，B 轨 #110，二作）· **Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation（#1556 一作；arXiv:1308.3432v1，2013；STE 出处）** · A Neural Probabilistic Language Model（**#882**，JMLR 2003，一作）· **Stacked Denoising Autoencoders（#1346 四作；JMLR 11(110):3371–3408，2010）**· Understanding the Difficulty of Training Deep Feedforward Neural Networks（**#985**，AISTATS 2010，二作；Xavier 归一化初始化）· Algorithms for Hyper-Parameter Optimization（**#1054**，NIPS 2011，三作；TPE/GP）· Curriculum Learning（**#1143**，ICML 2009 pp.41–48，一作）· FitNets: Hints for Thin Deep Nets（**#1148** 末位；ICLR 2015，arXiv:1412.6550v4）· **BinaryConnect: Training Deep Neural Networks with binary weights during propagations（#1218 二作；NIPS 2015，arXiv:1511.00363v3）** · **Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling（#1367 末作；NIPS 2014 Workshop，arXiv:1412.3555v1）** · **On the Properties of Neural Machine Translation: Encoder–Decoder Approaches（#1640 末位；SSST-8 2014，arXiv:1409.1259v2）** · **Machine Learning for Combinatorial Optimization: a Methodological Tour d'Horizon（#1642 一作；EJOR 2021，290(2):405–421，DOI 10.1016/j.ejor.2020.07.063，arXiv:1811.06128v2）** · 注意力 / 神经概率语言模型系列 · **An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks**（**#1710** 末作；arXiv:1312.6211v3，2013） · **Gradient based sample selection for online continual learning**（**#1712** 末作；NeurIPS 2019，arXiv:1903.08671v5） |
 | 邮箱 | **未找到**（`iro.umontreal.ca/~bengioy/` 返回 **反爬挑战页**（Anubis，`HTTP 200` 但正文是 challenge）；`mila.quebec/en/directory/yoshua-bengio` `200` / 209,040 B 只有**媒体联系人** `medias@mila.quebec`，**非本人邮箱**）⇒ **不猜、不发信** |
 | 主页 | <https://yoshuabengio.org/>（`200` / 48,108 B）· Mila 目录页（`200`） |
 | X 账号 | **@Yoshua_Bengio**（核验：Mila 目录页 `href="https://x.com/yoshua_bengio?lang=en"` + `x.com/Yoshua_Bengio` 页面 `og:title` = `Yoshua Bengio (@Yoshua_Bengio) on X`、bio 自述 `Turing Award recipient ... @UMontreal, @LawZero_ & @Mila_Quebec`） |
@@ -5918,7 +5918,7 @@
 |:--|:--|
 | 姓名 | Aaron C. Courville |
 | 机构 | **Mila – Quebec AI Institute / Université de Montréal** 教授（深度学习、生成模型） |
-| 代表论文 | **Show, Attend and Tell: Neural Image Caption Generation with Visual Attention**（`1502.03044`，B 轨 2026-11-28 收录，资深作者）；**FiLM: Visual Reasoning with a General Conditioning Layer**（`1709.07871`，B 轨 **#1287**，末位；AAAI 2018，论文时 MILA/Université de Montréal + CIFAR Fellow）· **Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation（#1556 末作；arXiv:1308.3432v1，2013）** |
+| 代表论文 | **Show, Attend and Tell: Neural Image Caption Generation with Visual Attention**（`1502.03044`，B 轨 2026-11-28 收录，资深作者）；**FiLM: Visual Reasoning with a General Conditioning Layer**（`1709.07871`，B 轨 **#1287**，末位；AAAI 2018，论文时 MILA/Université de Montréal + CIFAR Fellow）· **Estimating or Propagating Gradients Through Stochastic Neurons for Conditional Computation（#1556 末作；arXiv:1308.3432v1，2013）** · **An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks**（**#1710** 四作；arXiv:1312.6211v3，2013） |
 | 邮箱 | **A 级** `courvila@mila.quebec`（MILA 官方人员页 <https://mila.quebec/en/person/aaron-courville/> `HTTP 200` / 165,375 B 页内 `mailto:courvila@mila.quebec` 明文） |
 | 主页 | <https://mila.quebec/en/person/aaron-courville/>（`200` / 165,375 B） |
 | X 账号 | **未找到 X**（该页仅 Mila 机构账号 `@Mila_Quebec`，无本人 handle；未猜） |
@@ -25427,7 +25427,7 @@
 |:--|:--|
 | 姓名 | Mehdi Mirza（`语言=英文(判据=波斯姓名族属 Mehdi Mirza + 加拿大 Université de Montréal；英文兜底；未发信)`） |
 | 机构 | 论文时 Université de Montréal（Département d'informatique et de recherche opérationnelle）〔PDF 首页〕；现况未核 |
-| 代表论文 | Conditional Generative Adversarial Nets（**#1183** 一作；arXiv:1411.1784v1） |
+| 代表论文 | Conditional Generative Adversarial Nets（**#1183** 一作；arXiv:1411.1784v1） · **An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks**（**#1710** 二作；arXiv:1312.6211v3，2013） |
 | 邮箱 | PDF 首页明文 2014 旧邮箱 `mirzamom@iro.umontreal.ca`（仅记录，不用于联系）；未找到 A 级现行明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -49505,7 +49505,7 @@
 |:--|:--|
 | 姓名 | Rahaf Aljundi（`语言=英文(判据=阿拉伯姓名族属 + 比利时 KU Leuven 机构；英文兜底；未发信)`） |
 | 机构 | 论文时 KU Leuven〔PDF v3 首页〕；现况未核 |
-| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 一作；NeurIPS 2019，arXiv:1908.04742v3） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 一作；ECCV 2018，arXiv:1711.09601v4）
+| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 一作；NeurIPS 2019，arXiv:1908.04742v3） | · **Memory Aware Synapses: Learning what (not) to forget**（**#1702** 一作；ECCV 2018，arXiv:1711.09601v4） · **Gradient based sample selection for online continual learning**（**#1712** 一作；NeurIPS 2019，arXiv:1903.08671v5） |
 | 邮箱 | PDF 首页明文 `rahaf.aljundi@gmail.com`（2019 旧邮箱，未核现行、不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -49583,7 +49583,7 @@
 |:--|:--|
 | 姓名 | Min Lin（`语言=中文(判据=拼音姓名族属 + 加拿大 Mila 机构；未发信)`） |
 | 机构 | 论文时 Mila〔PDF v3 首页〕；现况未核 |
-| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 五作；NeurIPS 2019，arXiv:1908.04742v3） |
+| 代表论文 | Online Continual Learning with Maximally Interfered Retrieval（**#1505** 五作；NeurIPS 2019，arXiv:1908.04742v3） · **Gradient based sample selection for online continual learning**（**#1712** 二作；NeurIPS 2019，arXiv:1903.08671v5） |
 | 邮箱 | PDF 首页明文 `mavenlin@gmail.com`（2019 旧邮箱，未核现行、不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -66342,7 +66342,7 @@
 |:--|:--|
 | 姓名 | Arun Mallya（`语言=英文兜底(判据=印度姓名族属 + 美国 UIUC 机构；未发信)`） |
 | 机构 | 论文时 **University of Illinois at Urbana-Champaign**〔PDF v2 首页〕 |
-| 代表论文 | PackNet: Adding Multiple Tasks to a Single Network by Iterative Pruning（**#1699** 一作；CVPR 2018，arXiv:1711.05769v2） |
+| 代表论文 | PackNet: Adding Multiple Tasks to a Single Network by Iterative Pruning（**#1699** 一作；CVPR 2018，arXiv:1711.05769v2） · **Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights**（**#1711** 一作；ECCV 2018，arXiv:1801.06519v2） |
 | 邮箱 | PDF 明文 `amallya2@illinois.edu`（仅记录；未发信） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -66357,7 +66357,7 @@
 |:--|:--|
 | 姓名 | Svetlana Lazebnik（`语言=英文兜底(判据=东欧/斯拉夫姓名族属 + 美国 UIUC 机构；未发信)`） |
 | 机构 | 论文时 **University of Illinois at Urbana-Champaign**〔PDF v2 首页〕 |
-| 代表论文 | PackNet: Adding Multiple Tasks to a Single Network by Iterative Pruning（**#1699** 末作；CVPR 2018，arXiv:1711.05769v2） |
+| 代表论文 | PackNet: Adding Multiple Tasks to a Single Network by Iterative Pruning（**#1699** 末作；CVPR 2018，arXiv:1711.05769v2） · **Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights**（**#1711** 末作；ECCV 2018，arXiv:1801.06519v2） |
 | 邮箱 | PDF 明文 `slazebni@illinois.edu`（仅记录；未发信） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -67058,5 +67058,51 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 新收 B 论文作者；价值点同 #1709；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+---
+
+### 5146. Da Xiao（待跟踪（只建档）· Goodfellow 灾难性遗忘 #1710 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Da Xiao（`语言=中文(判据=拼音姓名族属 + 中国北京邮电大学邮箱域 bupt.edu.cn；未发信)`） |
+| 机构 | 论文时北京邮电大学（据 PDF 明文邮箱 `xiaoda99@bupt.edu.cn` 域推断；正文未列单位） |
+| 代表论文 | **An Empirical Investigation of Catastrophic Forgetting in Gradient-Based Neural Networks**（**#1710** 三作；arXiv:1312.6211v3，2013） |
+| 邮箱 | PDF 明文 `xiaoda99@bupt.edu.cn`（2013 旧邮箱，仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1710（灾难性遗忘实证 / dropout vs SGD / 激活函数交叉验证）；未发信：xianlun 无中文版（`/abs/1312.6211` 等 404 已核）+ PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5147. Dillon Davis（待跟踪（只建档）· Piggyback #1711 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Dillon Davis（`语言=英文兜底(判据=英文姓名族属 + 美国 UIUC 机构；未发信)`） |
+| 机构 | 论文时 **University of Illinois at Urbana-Champaign**〔PDF v2 首页〕 |
+| 代表论文 | **Piggyback: Adapting a Single Network to Multiple Tasks by Learning to Mask Weights**（**#1711** 二作；ECCV 2018，arXiv:1801.06519v2） |
+| 邮箱 | PDF 未列个人邮箱（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1711（固定骨干 + 二值掩码多任务 / 1 bit 开销 / 顺序无关）；未发信：xianlun 无中文版（`/abs/1801.06519` 等 404 已核）+ 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5148. Baptiste Goujaud（待跟踪（只建档）· GSS #1712 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Baptiste Goujaud（`语言=法文(判据=法文姓名族属 + 加拿大 Mila 机构；未发信)`） |
+| 机构 | 论文时 **Mila**〔PDF v5 首页〕 |
+| 代表论文 | **Gradient based sample selection for online continual learning**（**#1712** 三作；NeurIPS 2019，arXiv:1903.08671v5） |
+| 邮箱 | PDF 明文 `baptiste.goujaud@gmail.com`（2019 旧邮箱，仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1712（replay buffer 约束约简 / 梯度空间多样性 / GSS-Greedy）；未发信：xianlun 无中文版（`/abs/1903.08671` 等 404 已核）+ PDF 明文仅记录 ⇒ 只建档。 |
 
 ---
