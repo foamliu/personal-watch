@@ -3311,3 +3311,533 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 价值点：**Text-to-SQL 数据标注 / 语义解析** → serves **harness / data / designflow / posttrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+## r727 体积滚动归档（2027-01-02）
+
+移出 r726 计数快照原文（原文不改）：
+
+> **当前计数（2027-01-02 02:xx · r726 · 02:00 时窗）**：作者 **5214** 人（编号最大 **5214**，本轮 **+14**）：`#1728 InfographicVQA` → 新 **#5201 Viraj Bagal / #5202 Rubèn Pérez Tito / #5203 Dimosthenis Karatzas / #5204 Ernest Valveny**（4；论文时 IISER Pune / CVC, Universitat Autònoma de Barcelona〔PDF v2 首页〕；只建档；既有 **Minesh Mathew #518 / C. V. Jawahar #3524** 增补 #1728 代表作）；`#1729 LEMA` → 新 **#5205 Shengnan An / #5206 Zexiong Ma / #5207 Zeqi Lin / #5208 Nanning Zheng**（4；论文时 Xi'an Jiaotong University / Peking University / Microsoft〔PDF v4 首页〕；只建档；既有 **Jian-Guang Lou #4516 / Weizhu Chen #2324** 增补 #1729 代表作）；`#1730 RE-WARM` → 新 **#5209 Kshitij Gupta / #5210 Benjamin Thérien / #5211 Adam Ibrahim / #5212 Mats L. Richter / #5213 Quentin Anthony / #5214 Timothée Lesort**（6；论文时 Université de Montréal / Mila / EleutherAI〔PDF v2 首页〕；只建档；既有 **Eugene Belilovsky #3911 / Irina Rish #5153** 增补 #1730 代表作）；X 已核验 **252**（不变）；未发信（xianlun 三篇 `/abs` 与 `v1`–`v5` 全 404；DO_NOT_EMAIL 0 命中）。
+
+移出早期作者条目全文（40 条，#1881–#1920，原文不改）：
+
+### 1881. Qingning Yao（待跟踪（只建档）· Spider #1135 九作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Qingning Yao（`语言=中文(判据=拼音姓名族属 + 美国 Yale 机构；未发信)`） |
+| 机构 | 论文时 Department of Computer Science, Yale University〔PDF 首页〕；现况未核 |
+| 代表论文 | Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task（**#1135** 九作；EMNLP 2018 / arXiv:1809.08887v5） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**Text-to-SQL 数据标注 / 基准** → serves **harness / data / designflow / posttrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1882. Shanelle Roman（待跟踪（只建档）· Spider #1135 十作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shanelle Roman（`语言=英文(判据=姓名族属不明确 + 美国 Yale 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Department of Computer Science, Yale University〔PDF 首页〕；现况未核 |
+| 代表论文 | Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task（**#1135** 十作；EMNLP 2018 / arXiv:1809.08887v5） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**Text-to-SQL 数据标注 / 基准** → serves **harness / data / designflow / posttrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1883. Zilin Zhang（待跟踪（只建档）· Spider #1135 十一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zilin Zhang（`语言=中文(判据=拼音姓名族属 + 美国 Yale 机构；未发信)`） |
+| 机构 | 论文时 Department of Computer Science, Yale University〔PDF 首页〕；现况未核 |
+| 代表论文 | Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task（**#1135** 十一作；EMNLP 2018 / arXiv:1809.08887v5） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**Text-to-SQL 数据标注 / 基准** → serves **harness / data / designflow / posttrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1884. Dragomir R. Radev（待跟踪（只建档）· Spider #1135 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Dragomir R. Radev（`语言=英文(判据=斯拉夫/保加利亚姓名族属 + 美国 Yale 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Department of Computer Science, Yale University〔PDF 首页〕；现况未核 |
+| 代表论文 | Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task（**#1135** 末位；EMNLP 2018 / arXiv:1809.08887v5） |
+| 邮箱 | PDF 首页明文 2018 旧邮箱 `dragomir.radev@yale.edu`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**语义解析 / Text-to-SQL / 评测** → serves **harness / data / designflow / posttrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1885. Arthur Jacot（待跟踪（只建档）· Neural Tangent Kernel #1136 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Arthur Jacot（`语言=法文称谓问候+英文正文(判据=法语姓名族属 + 瑞士 EPFL 机构；未发信)`） |
+| 机构 | 论文时 École Polytechnique Fédérale de Lausanne〔PDF 首页〕；现况未核 |
+| 代表论文 | Neural Tangent Kernel: Convergence and Generalization in Neural Networks（**#1136** 一作；NeurIPS 31:8571–8580，2018，arXiv:1806.07572v4） |
+| 邮箱 | PDF 首页明文 2018 旧邮箱 `arthur.jacot@netopera.net`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**无限宽 NTK / 核梯度 / 收敛与泛化理论** → serves **pretrain / zhulong / harness**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1886. Franck Gabriel（待跟踪（只建档）· Neural Tangent Kernel #1136 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Franck Gabriel（`语言=法文称谓问候+英文正文(判据=法语姓名族属 + 英国 Imperial College London / 瑞士 EPFL 机构；未发信)`） |
+| 机构 | 论文时 Imperial College London / École Polytechnique Fédérale de Lausanne〔PDF 首页〕；现况未核 |
+| 代表论文 | Neural Tangent Kernel: Convergence and Generalization in Neural Networks（**#1136** 二作；NeurIPS 31:8571–8580，2018，arXiv:1806.07572v4） |
+| 邮箱 | PDF 首页明文 2018 旧邮箱 `franckrgabriel@gmail.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**无限宽 NTK / 随机矩阵与收敛理论** → serves **pretrain / zhulong / harness**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1887. Clément Hongler（待跟踪（只建档）· Neural Tangent Kernel #1136 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Clément Hongler（`语言=法文称谓问候+英文正文(判据=法语姓名族属 + 瑞士 EPFL 机构；未发信)`） |
+| 机构 | 论文时 École Polytechnique Fédérale de Lausanne〔PDF 首页〕；现况未核 |
+| 代表论文 | Neural Tangent Kernel: Convergence and Generalization in Neural Networks（**#1136** 末位；NeurIPS 31:8571–8580，2018，arXiv:1806.07572v4） |
+| 邮箱 | PDF 首页明文 2018 旧邮箱 `clement.hongler@gmail.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**无限宽 NTK / 正定性 / 核理论** → serves **pretrain / zhulong / harness**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1888. Shuo Ren（待跟踪（只建档）· GraphCodeBERT #1137 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shuo Ren（`语言=中文(判据=拼音姓名族属 + 论文时 Beihang University / Microsoft Research Asia 机构；未发信)`） |
+| 机构 | 论文时 Beihang University / Microsoft Research Asia（实习生）〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 二作；ICLR 2021，arXiv:2009.08366v4） · **WavLM: Large-Scale Self-Supervised Pre-Training for Full Stack Speech Processing（#1469 十三作；IEEE JSTSP 2022 16(6):1505–1518，arXiv:2110.13900v5）** | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 共同一作（*）；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1889. Shuai Lu（待跟踪（只建档）· GraphCodeBERT #1137 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shuai Lu（`语言=中文(判据=拼音姓名族属 + 论文时 Peking University / Microsoft Research Asia 机构；未发信)`） |
+| 机构 | 论文时 Peking University / Microsoft Research Asia（实习生）〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 三作；ICLR 2021，arXiv:2009.08366v4） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 共同一作（*）；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1890. Zhangyin Feng（待跟踪（只建档）· GraphCodeBERT #1137 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zhangyin Feng（`语言=中文(判据=拼音姓名族属 + 论文时 Harbin Institute of Technology / Microsoft Research Asia 机构；未发信)`） |
+| 机构 | 论文时 Harbin Institute of Technology / Microsoft Research Asia（实习生）〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 四作；ICLR 2021，arXiv:2009.08366v4）· **CodeBERT: A Pre-Trained Model for Programming and Natural Languages**（**#1174** 一作/共同一作；Findings of EMNLP 2020，arXiv:2002.08155v4） · **A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions**（**#1586** 第 5 作；ACM TOIS 43(2):1–55, 2025，arXiv:2311.05232v2） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1891. Duyu Tang（待跟踪（只建档）· GraphCodeBERT #1137 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Duyu Tang（`语言=中文(判据=拼音姓名族属 + 论文时 Microsoft Research Asia 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Research Asia〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 五作；ICLR 2021，arXiv:2009.08366v4）· **CodeBERT: A Pre-Trained Model for Programming and Natural Languages**（**#1174** 三作；Findings of EMNLP 2020，arXiv:2002.08155v4） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 十作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1892. Shujie Liu（待跟踪（只建档）· GraphCodeBERT #1137 六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shujie Liu（`语言=中文(判据=拼音姓名族属 + 论文时 Microsoft Research Asia 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Research Asia〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 六作；ICLR 2021，arXiv:2009.08366v4） | · Neural Codec Language Models are Zero-Shot Text to Speech Synthesizers（**#1306** 六作；IEEE TASLP 2025，arXiv:2301.02111v1） · **WavLM: Large-Scale Self-Supervised Pre-Training for Full Stack Speech Processing（#1469 五作；IEEE JSTSP 2022 16(6):1505–1518，arXiv:2110.13900v5）** | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 廿二作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1893. Nan Duan（待跟踪（只建档）· GraphCodeBERT #1137 八作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Nan Duan（`语言=中文(判据=拼音姓名族属 + 论文时 Microsoft Research Asia 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Research Asia〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 八作；ICLR 2021，arXiv:2009.08366v4）· **CodeBERT: A Pre-Trained Model for Programming and Natural Languages**（**#1174** 四作；Findings of EMNLP 2020，arXiv:2002.08155v4） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 十八作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1894. Alexey Svyatkovskiy（待跟踪（只建档）· GraphCodeBERT #1137 九作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Alexey Svyatkovskiy（`语言=俄文称谓问候+英文正文(判据=俄语姓名族属 + 美国 Microsoft DevDiv 机构；未发信)`） |
+| 机构 | 论文时 Microsoft DevDiv〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 九作；ICLR 2021，arXiv:2009.08366v4） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 五作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1895. Shengyu Fu（待跟踪（只建档）· GraphCodeBERT #1137 十作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shengyu Fu（`语言=中文(判据=拼音姓名族属 + 论文时 Microsoft DevDiv 机构；未发信)`） |
+| 机构 | 论文时 Microsoft DevDiv〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 十作；ICLR 2021，arXiv:2009.08366v4） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 廿一作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1896. Michele Tufano（待跟踪（只建档）· GraphCodeBERT #1137 十一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Michele Tufano（`语言=意大利语称谓问候+英文正文(判据=意大利语姓名族属 + 美国 Microsoft DevDiv 机构；未发信)`） |
+| 机构 | 论文时 Microsoft DevDiv〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 十一作；ICLR 2021，arXiv:2009.08366v4） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 十五作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1897. Shao Kun Deng（待跟踪（只建档）· GraphCodeBERT #1137 十二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shao Kun Deng（`语言=中文(判据=拼音姓名族属 + 论文时 Microsoft DevDiv 机构；未发信)`） |
+| 机构 | 论文时 Microsoft DevDiv〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 十二作；ICLR 2021，arXiv:2009.08366v4） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 二十作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1898. Colin Clement（待跟踪（只建档）· GraphCodeBERT #1137 十三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Colin Clement（`语言=英文(判据=英文姓名族属 + 美国 Microsoft DevDiv 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Microsoft DevDiv〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 十三作；ICLR 2021，arXiv:2009.08366v4） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 七作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1899. Dawn Drain（待跟踪（只建档）· GraphCodeBERT #1137 十四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Dawn Drain（`语言=英文(判据=英文姓名族属 + 美国 Microsoft DevDiv 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Microsoft DevDiv〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 十四作；ICLR 2021，arXiv:2009.08366v4）· **In-context Learning and Induction Heads**（**#1211** 十二作；arXiv:2209.11895v1；论文时 Anthropic） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 八作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1900. Neel Sundaresan（待跟踪（只建档）· GraphCodeBERT #1137 十五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Neel Sundaresan（`语言=英文(判据=印度姓名族属 + 美国 Microsoft DevDiv 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Microsoft DevDiv〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 十五作；ICLR 2021，arXiv:2009.08366v4） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 十九作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1901. Jian Yin（待跟踪（只建档）· GraphCodeBERT #1137 十六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jian Yin（`语言=中文(判据=拼音姓名族属 + 论文时 Sun Yat-sen University 机构；未发信)`） |
+| 机构 | 论文时 School of Computer Science and Engineering, Sun Yat-sen University〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 十六作；ICLR 2021，arXiv:2009.08366v4） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1902. Daxin Jiang（待跟踪（只建档）· GraphCodeBERT #1137 十七作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Daxin Jiang（`语言=中文(判据=拼音姓名族属 + 论文时 Microsoft STCA 机构；未发信)`） |
+| 机构 | 论文时 Microsoft STCA〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 十七作；ICLR 2021，arXiv:2009.08366v4）· **CodeBERT: A Pre-Trained Model for Programming and Natural Languages**（**#1174** 十作；Findings of EMNLP 2020，arXiv:2002.08155v4） · **Text Embeddings by Weakly-Supervised Contrastive Pre-training**（**#1477** 第 6 作者；arXiv preprint 2022，arXiv:2212.03533v2） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 九作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 图引导掩码注意力** → serves **pretrain / data / designflow / harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1903. Ming Zhou（待跟踪（只建档）· GraphCodeBERT #1137 末位 / UniLM #1138 八作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ming Zhou（`语言=中文(判据=拼音姓名族属 + 论文时 Microsoft Research Asia / Microsoft Research 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Research Asia / Microsoft Research〔PDF 首页〕；现况未核 |
+| 代表论文 | GraphCodeBERT: Pre-training Code Representations with Data Flow（**#1137** 末位；ICLR 2021，arXiv:2009.08366v4）· Unified Language Model Pre-training for Natural Language Understanding and Generation（**#1138** 八作；NeurIPS 2019，arXiv:1905.03197v3）· **CodeBERT: A Pre-Trained Model for Programming and Natural Languages**（**#1174** 末位/十一作；Findings of EMNLP 2020，arXiv:2002.08155v4） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 十七作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页明文 2019 旧邮箱 `mingzhou@microsoft.com`（UniLM 作者块组邮箱 `{xiaodl,yuwan,jfgao,mingzhou,hon}@microsoft.com`；仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**代码数据流预训练 / 统一预训练目标与自注意力掩码** → serves **pretrain / posttrain / data / harness / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1904. Nan Yang（待跟踪（只建档）· UniLM #1138 二作 / 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Nan Yang（`语言=中文(判据=拼音姓名族属 + 论文时 Microsoft Research 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Research〔PDF 首页〕；现况未核 |
+| 代表论文 | Unified Language Model Pre-training for Natural Language Understanding and Generation（**#1138** 二作 / 共同一作；NeurIPS 2019，arXiv:1905.03197v3） · **Text Embeddings by Weakly-Supervised Contrastive Pre-training**（**#1477** 第 2 作者；arXiv preprint 2022，arXiv:2212.03533v2） |
+| 邮箱 | PDF 首页明文 2019 旧邮箱 `nanya@microsoft.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**统一预训练目标（单向/双向/seq2seq）+ 自注意力掩码** → serves **pretrain / posttrain / data / harness / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1905. Xiaodong Liu（待跟踪（只建档）· UniLM #1138 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Xiaodong Liu（`语言=中文(判据=拼音姓名族属 + 论文时 Microsoft Research 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Research〔PDF 首页〕；现况未核 |
+| 代表论文 | Unified Language Model Pre-training for Natural Language Understanding and Generation（**#1138** 五作；NeurIPS 2019，arXiv:1905.03197v3） · **MS MARCO: A Human Generated MAchine Reading COmprehension Dataset**（**#1376** 六作（共 15 位）；NIPS 2016〔CoCo@NIPS〕，arXiv:1611.09268v3；论文时 Microsoft AI & Research） |
+| 邮箱 | PDF 首页明文 2019 旧邮箱 `xiaodl@microsoft.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**统一预训练目标（单向/双向/seq2seq）+ 自注意力掩码** → serves **pretrain / posttrain / data / harness / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1906. Yu Wang（待跟踪（只建档）· UniLM #1138 六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yu Wang（`语言=中文(判据=拼音姓名族属 + 论文时 Microsoft Research 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Research〔PDF 首页〕；现况未核 |
+| 代表论文 | Unified Language Model Pre-training for Natural Language Understanding and Generation（**#1138** 六作；NeurIPS 2019，arXiv:1905.03197v3） |
+| 邮箱 | PDF 首页明文 2019 旧邮箱 `yuwan@microsoft.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**统一预训练目标（单向/双向/seq2seq）+ 自注意力掩码** → serves **pretrain / posttrain / data / harness / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1907. Jianfeng Gao（待跟踪（只建档）· UniLM #1138 七作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jianfeng Gao（`语言=中文(判据=拼音姓名族属 + 论文时 Microsoft Research 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Research〔PDF 首页〕；现况未核 |
+| 代表论文 | Unified Language Model Pre-training for Natural Language Understanding and Generation（**#1138** 七作；NeurIPS 2019，arXiv:1905.03197v3） · **MS MARCO: A Human Generated MAchine Reading COmprehension Dataset**（**#1376** 五作（共 15 位）；NIPS 2016〔CoCo@NIPS〕，arXiv:1611.09268v3；论文时 Microsoft AI & Research） · Oscar: Object-Semantics Aligned Pre-training for Vision-Language Tasks（**#1435** 十二作/末位；ECCV 2020 LNCS pp.121–137，DOI `10.1007/978-3-030-58577-8_8`，arXiv:2004.06165v5） · VinVL: Revisiting Visual Representations in Vision-Language Models（**#1487** 八作/末位；CVPR 2021 pp.5575–5584，arXiv:2101.00529v2） · Grounded Language-Image Pre-training（**#1535** 十二作/末位；CVPR 2022，arXiv:2112.03857v2） · **PIQA: Reasoning about Physical Commonsense in Natural Language**（**#1687** 四作；AAAI 2020，arXiv:1911.11641v1） |
+| 邮箱 | PDF 首页明文 2019 旧邮箱 `jfgao@microsoft.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**统一预训练目标（单向/双向/seq2seq）+ 自注意力掩码** → serves **pretrain / posttrain / data / harness / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1908. Hsiao-Wuen Hon（待跟踪（只建档）· UniLM #1138 末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Hsiao-Wuen Hon（`语言=中文(判据=拼音/华人姓名族属 + 论文时 Microsoft Research 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Research〔PDF 首页〕；现况未核 |
+| 代表论文 | Unified Language Model Pre-training for Natural Language Understanding and Generation（**#1138** 末位；NeurIPS 2019，arXiv:1905.03197v3） |
+| 邮箱 | PDF 首页明文 2019 旧邮箱 `hon@microsoft.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**统一预训练目标（单向/双向/seq2seq）+ 自注意力掩码** → serves **pretrain / posttrain / data / harness / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1909. Gabriel Ilharco（待跟踪（只建档）· Model soups #1139 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Gabriel Ilharco（`语言=英文(判据=伊比利亚/葡语姓氏 + 美国 University of Washington 机构；判据不明确 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 University of Washington〔PDF 首页〕；现况未核 |
+| 代表论文 | Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time（**#1139** 二作；ICML 2022 / PMLR 162:23965–23998，arXiv:2203.05482v3） · **Editing Models with Task Arithmetic**（**#1495** 一作；ICLR 2023，arXiv:2212.04089v3） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**微调权重平均（model soups）与 OOD 鲁棒性** → serves **vision / posttrain / zhulong / harness / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1910. Samir Yitzhak Gadre（待跟踪（只建档）· Model soups #1139 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Samir Yitzhak Gadre（`语言=英文(判据=印度/南亚姓名族属 + 美国 Columbia University 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Columbia University〔PDF 首页〕；现况未核 |
+| 代表论文 | Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time（**#1139** 三作；ICML 2022 / PMLR 162:23965–23998，arXiv:2203.05482v3） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**微调权重平均（model soups）与 OOD 鲁棒性** → serves **vision / posttrain / zhulong / harness / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1911. Rebecca Roelofs（待跟踪（只建档）· Model soups #1139 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Rebecca Roelofs（`语言=荷兰语称谓问候+英文正文(判据=荷兰语姓氏族属 Roelofs + 美国 Google Research 机构；未发信)`） |
+| 机构 | 论文时 Google Research, Brain Team〔PDF 首页〕；现况未核 |
+| 代表论文 | Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time（**#1139** 四作；ICML 2022 / PMLR 162:23965–23998，arXiv:2203.05482v3） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**微调权重平均（model soups）与 OOD 鲁棒性** → serves **vision / posttrain / zhulong / harness / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1912. Raphael Gontijo-Lopes（待跟踪（只建档）· Model soups #1139 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Raphael Gontijo-Lopes（`语言=英文(判据=巴西/葡语姓名族属 + 美国 Google Research 机构；葡语不在母语外发清单 ⇒ 英文兜底；未发信)`） |
+| 机构 | 论文时 Google Research, Brain Team〔PDF 首页〕；现况未核 |
+| 代表论文 | Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time（**#1139** 五作；ICML 2022 / PMLR 162:23965–23998，arXiv:2203.05482v3） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**微调权重平均（model soups）与 OOD 鲁棒性** → serves **vision / posttrain / zhulong / harness / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1913. Ari S. Morcos（待跟踪（只建档）· Model soups #1139 六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ari S. Morcos（`语言=英文(判据=姓名族属不明确 + 美国 Meta AI Research 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Meta AI Research〔PDF 首页〕；现况未核 |
+| 代表论文 | Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time（**#1139** 六作；ICML 2022 / PMLR 162:23965–23998，arXiv:2203.05482v3） · Beyond Neural Scaling Laws: Beating Power Law Scaling via Data Pruning（**#1508** 末位/共 5 位；NeurIPS 2022 Outstanding Paper，arXiv:2206.14486v6；论文时 Meta AI (FAIR)） · **Human-level performance in 3D multiplayer games with population-based reinforcement learning（#1578 第九作；Science 364(6443):859–865，2019，DOI 10.1126/science.aau6249；arXiv:1807.01281v1）** · **Neural scene representation and rendering（#1599 第5作；Science 360(6394):1204–1210，2018，DOI 10.1126/science.aar6170）** · **SemDeDup: Data-efficient learning at web-scale through semantic deduplication（#1653 第 5 作者（通讯）；arXiv:2303.09540v3，2023）** |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**微调权重平均（model soups）与 OOD 鲁棒性** → serves **vision / posttrain / zhulong / harness / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1914. Hongseok Namkoong（待跟踪（只建档）· Model soups #1139 七作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Hongseok Namkoong（`语言=韩文(判据=韩文姓名族属 + 美国 Columbia University 机构；未发信)`） |
+| 机构 | 论文时 Columbia University〔PDF 首页〕；现况未核 |
+| 代表论文 | Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time（**#1139** 七作；ICML 2022 / PMLR 162:23965–23998，arXiv:2203.05482v3） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**微调权重平均（model soups）与 OOD 鲁棒性** → serves **vision / posttrain / zhulong / harness / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1915. Yair Carmon（待跟踪（只建档）· Model soups #1139 九作 / 共同贡献）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yair Carmon（`语言=英文(判据=希伯来/以色列姓名族属 + 以色列 Tel Aviv University 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Tel Aviv University〔PDF 首页〕；现况未核 |
+| 代表论文 | Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time（**#1139** 九作 / 共同贡献；ICML 2022 / PMLR 162:23965–23998，arXiv:2203.05482v3） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**微调权重平均（model soups）与 OOD 鲁棒性** → serves **vision / posttrain / zhulong / harness / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1916. Ludwig Schmidt（待跟踪（只建档）· Model soups #1139 末位 / 共同贡献）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ludwig Schmidt（`语言=德文称谓问候+英文正文(判据=德文姓名族属 + 美国 University of Washington 机构；未发信)`） |
+| 机构 | 论文时 University of Washington〔PDF 首页〕；现况未核 |
+| 代表论文 | Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time（**#1139** 末位 / 共同贡献；ICML 2022 / PMLR 162:23965–23998，arXiv:2203.05482v3）· Towards Deep Learning Models Resistant to Adversarial Attacks（**#1157** 三作；ICLR 2018，arXiv:1706.06083v4） · **Editing Models with Task Arithmetic**（**#1495** 五作；ICLR 2023，arXiv:2212.04089v3） · Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces（**#1528** 末位/共同作者；arXiv:2601.11868v1） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**微调权重平均（model soups）与 OOD 鲁棒性** → serves **vision / posttrain / zhulong / harness / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1917. Kihyuk Sohn（待跟踪（只建档）· FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence（**#1140** 一作 / 共同一作；NeurIPS 2020，arXiv:2001.07685v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Kihyuk Sohn（`语言=한국어(判据=韩文姓名族属 + 美国 Google Research 机构；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence（**#1140** 一作 / 共同一作；NeurIPS 2020，arXiv:2001.07685v2） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `kihyuks@google.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**半监督学习 / 伪标签 / 一致性正则** → serves **data / vision / harness / zhulong / posttrain / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1918. David Berthelot（待跟踪（只建档）· FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence（**#1140** 二作 / 共同一作；NeurIPS 2020，arXiv:2001.07685v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | David Berthelot（`语言=法文称谓问候+英文正文(判据=法语姓名族属 + 美国 Google Research 机构；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence（**#1140** 二作 / 共同一作；NeurIPS 2020，arXiv:2001.07685v2） · **MixMatch: A Holistic Approach to Semi-Supervised Learning（#1324 一作；NeurIPS 2019，arXiv:1905.02249v2；论文时 Google Research）** |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `dberth@google.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**半监督学习 / 伪标签 / 一致性正则** → serves **data / vision / harness / zhulong / posttrain / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1919. Chun-Liang Li（待跟踪（只建档）· FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence（**#1140** 三作；NeurIPS 2020，arXiv:2001.07685v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Chun-Liang Li（`语言=中文(判据=拼音/华人姓名族属 + 美国 Google Research 机构；具体汉字未逐字核，不臆造；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence（**#1140** 三作；NeurIPS 2020，arXiv:2001.07685v2） · **Distilling Step-by-Step! Outperforming Larger Language Models with Less Training Data and Smaller Model Sizes（#1622，第 2 作；Findings of ACL 2023，arXiv:2305.02301v2）** |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `chunliang@google.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**半监督学习 / 伪标签 / 一致性正则** → serves **data / vision / harness / zhulong / posttrain / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1920. Zizhao Zhang（待跟踪（只建档）· FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence（**#1140** 四作；NeurIPS 2020，arXiv:2001.07685v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zizhao Zhang（`语言=中文(判据=拼音姓名族属 + 美国 Google Research 机构；具体汉字未逐字核，不臆造；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence（**#1140** 四作；NeurIPS 2020，arXiv:2001.07685v2）· **Learning to Prompt for Continual Learning**（**#1489** 二作；CVPR 2022 pp.139–149，DOI `10.1109/cvpr52688.2022.00024`，arXiv:2112.08654v2） · **DualPrompt: Complementary Prompting for Rehearsal-free Continual Learning**（**#1539** 二作；ECCV 2022 pp.631–648，DOI `10.1007/978-3-031-19809-0_36`，arXiv:2204.04799v2） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `zizhaoz@google.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**半监督学习 / 伪标签 / 一致性正则** → serves **data / vision / harness / zhulong / posttrain / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+

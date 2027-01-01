@@ -6441,3 +6441,65 @@
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 价值点：K-Adapter（冻结 RoBERTa + 知识专属 adapter；5.5M 事实关系句 + 依存句法；~42M/ adapter；adapter 间无信息流可持续注入；OpenEntity +2.88 macro F1 vs WKLM、CosmosQA +1.24%、SearchQA +4.01 F1、Quasar-T +3.1 F1、TACRED 72.04；Findings ACL 2021；OA 753）→ serves **§09 / harness / posttrain / data / pretrain / zhulong**；语言（判据=姓名族属 + 机构）：Ruize Wang / Zhongyu Wei / Jianshu Ji / Guihong Cao 华人姓名族属 + 复旦/Microsoft（中文），Duyu Tang / Nan Duan / Xuanjing Huang / Daxin Jiang / Ming Zhou 沿用既有条目；未发信：xianlun 无中文版（`/abs/2002.01808`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
 
+
+---
+
+## r727 体积滚动全文归档（2027-01-02）
+
+## 1728. InfographicVQA（InfographicVQA · 信息图问答基准：5,485 张信息图 / 30,035 问 / 2,594 域 · 需联合推理版面+文本+图形+数据可视化+基础算术 · 人类 ANLS 0.980 / 95.70%，最佳基线 LayoutLM test ANLS 0.272 / 19.74%，M4C 0.147 / 6.64% · WACV 2022）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | InfographicVQA |
+| 作者（前 3） | **Minesh Mathew** · **Viraj Bagal** · **Rubèn Pérez Tito**（共 **6** 位：+ Dimosthenis Karatzas · Ernest Valveny · C. V. Jawahar；论文时 CVIT, IIIT Hyderabad / IISER Pune / CVC, Universitat Autònoma de Barcelona〔PDF v2 首页〕；明文邮箱 `minesh.mathew@research.iiit.ac.in` / `viraj.bagal@students.iiserpune.ac.in` / `rperez@cvc.uab.cat`（仅记录）；既有 **Minesh Mathew #518 / C. V. Jawahar #3524** 增补 #1728 代表作；新增 **#5201–#5204**） |
+| 年份 | **2021**（arXiv:2104.12756v2，published 2021-04-26T17:45:54Z / v2 updated 2021-08-22T04:27:56Z，primary cs.CV；comment 无；PDF v2 **27 页**） |
+| 会议 / 期刊 | **WACV 2022**（2022 IEEE/CVF Winter Conference on Applications of Computer Vision，pp. **2582–2591**，DOI **10.1109/wacv51458.2022.00264**；OpenAlex `conference-paper` W4213213306；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **527**（W4213213306；conference-paper；2022；查询日 **2027-01-02**）/ Crossref **252**（会议 DOI；查询日 2027-01-02）/ Semantic Scholar `429`（限速未取得；查询日 2027-01-02；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/2104.12756v2>（`200`，41,451 B；PDF v2 `200`，**8,778,220 B / 27 页 / 11,144 词**〔>5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.1109/wacv51458.2022.00264> |
+| 一句话贡献 | 据摘要/PDF（§3、§5、Table 2/4/5/6 已核）：提出 InfographicVQA——**5,485 张信息图 / 30,035 个问答 / 2,594 个网页域**；问题需联合推理**文档版面、文本内容、图形元素与数据可视化**，强调初等推理与基础算术；划分 train 23,946 问 / 4,406 图、val 2,801 问 / 500 图、test 3,288 问 / 579 图；以 ANLS（主指标）+ Accuracy 评测，并按 Answer-source / Evidence（Text·Figure·Table/List·Map·Visual/Layout）/ Operation（Counting·Sorting·Arithmetic）分层标注。作者自报：**人类 ANLS 0.980 / 准确率 95.70%**；最佳基线 LayoutLM val ANLS 0.250 / 18.14%、test **0.272 / 19.74%**；M4C test **ANLS 0.147 / 6.64%**；Vocab+OCR 上界 test **77.4%**（答案多数可在 OCR 词表/文本片段中找到，但联合视觉/版面/算术推理仍极难）。局限：作者自报、本线未复现；英文信息图、数据集较旧；非 EDA。 |
+| 与我们工作的关系 | **§07 领域多模态感知（主 · 视觉补位与「读图很难」的证据）**：给 V7「结构化优先 / 视觉补位」提供反向量化——当图表/信息图只能以图像给出时，强文档 VQA 基线 test ANLS 仅 0.272、准确率 19.7%，与人类 0.980/95.70% 差距大，支持「视觉输出必须落成低置信观测 + 可核验事实」而非直接当测量值。<br>**harness（主 · 感知评测协议）**：ANLS+Accuracy 双指标、Answer-source/Evidence/Operation 分层，可区分「感知字段错误」与「下游推理错误」；公开 split 可做 held-out 回归。<br>**vision（主 · 复杂文档/图表理解）**：版面+文本+图形+数据可视化联合推理的公开基准与失败模式（算术、跨图元定位）。<br>**data（辅 · 数据来源与标注维度）**：2,594 域 + 证据类型/操作类型标注卡，可作为 Engineering State「观测事实及来源」字段设计参考。<br>**designflow（辅 · 可验证判分）**：evidence-grounded 的问答与可解释标注可借鉴到设计流程报告图表的核验。<br>**zhulong（辅 · 成本口径）**：视觉读图 vs OCR/结构化源读取的 token 与调用成本应分列。<br>**pretrain / posttrain / SLM**：无直接建议（原文未做预训练/指令微调/小模型实验，显式写「无」）。 |
+| 首次收录 | **2027-01-02**（r726） |
+| 核验状态 | 条目级查重 0（`2104.12756` / `InfographicVQA` 在 PAPERS.md 仅别篇引用提及、0 顶层条目；ARCHIVE 0 顶层条目）；arXiv API `200` + atom（published 2021-04-26T17:45:54Z / v2 updated 2021-08-22T04:27:56Z / cs.CV / 6 作者）；abs v2 `200`（41,451 B）；OpenAlex `200`（527 / W4213213306 / conference-paper / 2022 / WACV pp.2582–2591）；Crossref `200`（252 / 10.1109/wacv51458.2022.00264 / pp.2582–2591）；Crossref arXiv DOI `404`；Semantic Scholar `429`；PDF v2 `200`（8,778,220 B / 27 页 / 11,144 词；`%PDF-` + `pdftotext` 核 5,485 / 30,035 / 2,594 / 0.980 / 95.70 / 0.272 / 19.74 / 0.147 / 6.64）；xianlun `/abs/2104.12756`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：InfographicVQA（5,485 图 / 30,035 问 / 2,594 域；人类 0.980/95.70% vs LayoutLM 0.272/19.74% vs M4C 0.147/6.64%；ANLS+Accuracy；WACV 2022；OA 527）→ serves **§07 / harness / vision / data / designflow / zhulong**；语言（判据=姓名族属 + 机构）：Minesh Mathew / Viraj Bagal / Rubèn Pérez Tito / Dimosthenis Karatzas / Ernest Valveny / C. V. Jawahar 印度/西班牙姓名族属 + 印度/西班牙机构（英文兜底）；未发信：xianlun 无中文版（`/abs/2104.12756`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+## 1729. Learning From Mistakes Makes LLM Better Reasoner（LEMA · 错误-修正数据对 SFT：收集错误推理路径 + GPT-4 作 corrector 定位错步/解释/改正 + correction-centric evolution 扩题 · 5 模型 × 5 任务 · LLaMA-2-70B GSM8K 83.5 vs 81.4、MATH 25.0 vs 23.6、演化后 25.0→29.3 · arXiv 2023）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Learning From Mistakes Makes LLM Better Reasoner |
+| 作者（前 3） | **Shengnan An**（共同一作） · **Zexiong Ma**（共同一作） · **Zeqi Lin**（共 **6** 位：+ Nanning Zheng · Jian-Guang Lou · Weizhu Chen；论文时 IAIR, Xi'an Jiaotong University / Microsoft Corporation / Peking University〔PDF v4 首页〕；明文邮箱 `mazexiong@stu.pku.edu.cn`（仅记录）；既有 **Jian-Guang Lou #4516 / Weizhu Chen #2324** 增补 #1729 代表作；新增 **#5205–#5208**） |
+| 年份 | **2023**（arXiv:2310.20689v4，published 2023-10-31T17:52:22Z / v4 updated 2024-03-29T07:17:39Z，primary cs.CL；comment `23 pages, 13 figures, 6 tables`；PDF v4 **23 页**） |
+| 会议 / 期刊 | **arXiv 预印本**（OpenAlex `preprint` W4388185044；2023；无会议 DOI；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **175**（W4388185044；preprint；2023；查询日 **2027-01-02**）/ Crossref arXiv DOI `404`（查询日 2027-01-02）/ Semantic Scholar `429`（限速未取得；查询日 2027-01-02；禁跨源比较）— 方法论常青（错误-修正数据与「从失败中学习」被后续工作引用/对比） |
+| arXiv / DOI | <https://arxiv.org/abs/2310.20689v4>（`200`，41,762 B；PDF v4 `200`，**2,050,120 B / 23 页 / 12,310 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.2310.20689>（OpenAlex DOI） |
+| 一句话贡献 | 据摘要/PDF（§1、§4、Table 1–3 已核）：提出 **LEMA**（LEarn from MistAkes）——先采样得到**错误推理路径**，再用 **GPT-4 作 corrector** 识别错误步骤、解释原因、改正并生成最终答案，得到 **mistake–correction 数据对**；再加 **correction-centric evolution**（围绕修正数据扩题）。在 5 个开源 LLM × 5 个推理任务上，与仅 CoT 微调相比一致提升；作者自报：**LLaMA-2-70B GSM8K 83.5% vs 81.4%（+2.1）**、**MATH 25.0% vs 23.6%（+1.4）**，在 MATH 上加演化策略 **25.0→29.3%**；构造 correction 对：GSM8K 12,523 / MATH 6,306 / CSQA 7,241；受控同 token 预算（5.8M）显示 CoT 与 correction 数据**效果非同质**、混合优于单一数据源；越强 backbone 从错误中学习越有效。局限：作者自报、本线未复现；依赖 GPT-4 生成修正数据（教师信号成本与潜在错误未独立核验）；任务为数学/常识推理，非 EDA/agent 工流。 |
+| 与我们工作的关系 | **§09 持续学习（主 · Negative Experience / 错误经验如何被验证与利用）**：给 V7「Negative Experience」四类资产一个早期方法学样本——不是把失败轨迹直接存库，而是把「错步定位 + 原因解释 + 修正」加工成**可监督训练对**，并配**受控数据量消融**区分 CoT 与 correction 数据贡献；同时暴露风险：corrector 本身（GPT-4）未独立验证，若错误修正被写入知识库即会放大（对应 V7「如何避免错误经验传播」）。<br>**harness（主 · 失败归因与消融协议）**：错误步骤定位 + 原因解释 + 修正答案可作 agent 失败归因字段；同 token 预算对照（CoT vs correction vs 混合）可复用为 §09 逐级对照的预算控制。<br>**data（主 · 负样本数据卡）**：mistake–correction pair 的抽取/质量分级（论文分 3 级）与构造流程可借鉴到经验库数据管线。<br>**posttrain（主 · 错误驱动 SFT）**：把「错解→改错」加入 SFT 数据混合可作 posttrain 对照臂。<br>**zhulong（辅 · 教师成本）**：GPT-4 生成 correction 的 token/调用成本须单独记账。<br>**vision / pretrain / designflow / SLM**：无直接建议（原文无对应实验，显式写「无」）。 |
+| 首次收录 | **2027-01-02**（r726） |
+| 核验状态 | 条目级查重 0（`2310.20689` / `Learning From Mistakes` 在 PAPERS.md、ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2023-10-31T17:52:22Z / v4 updated 2024-03-29T07:17:39Z / cs.CL / 6 作者 / comment 23 pages, 13 figures, 6 tables）；abs v4 `200`（41,762 B）；OpenAlex `200`（175 / W4388185044 / preprint / 2023）；Crossref arXiv DOI `404`；Semantic Scholar `429`；PDF v4 `200`（2,050,120 B / 23 页 / 12,310 词；`%PDF-` + `pdftotext` 核 83.5 / 81.4 / 25.0 / 23.6 / 29.3 / 12,523 / 6,306 / 7,241 / 5.8M）；xianlun `/abs/2310.20689`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：LEMA（错误推理路径 + GPT-4 corrector 生成 mistake–correction 对 + correction-centric evolution；LLaMA-2-70B GSM8K 83.5 vs 81.4、MATH 25.0 vs 23.6、演化 29.3；5 模型 × 5 任务；同 5.8M token 对照；arXiv 2023；OA 175）→ serves **§09 / harness / data / posttrain / zhulong**；语言（判据=姓名族属 + 机构）：Shengnan An / Zexiong Ma / Zeqi Lin / Nanning Zheng / Jian-Guang Lou / Weizhu Chen 华人姓名族属 + 中国高校/Microsoft（中文）；未发信：xianlun 无中文版（`/abs/2310.20689`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+## 1730. Continual Pre-Training of Large Language Models: How to (re)warm your model?（RE-WARM · 持续预训练的学习率重新升温：Pile 300B → SlimPajama 297B · Pythia 410M · 线性 warmup + cosine · 重新升温长期优于 from-scratch；最大 LR 权衡上下游；最新 checkpoint 最佳 · ICML 2023 ES-FoMo Workshop）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Continual Pre-Training of Large Language Models: How to (re)warm your model? |
+| 作者（前 3） | **Kshitij Gupta**（共同一作） · **Benjamin Thérien**（共同一作） · **Adam Ibrahim**（共同一作；共 **8** 位：+ Mats L. Richter · Quentin Anthony · Eugene Belilovsky · Irina Rish · Timothée Lesort；论文时 Université de Montréal / Mila / EleutherAI / Concordia University〔PDF v2 首页〕；通讯明文 `benjamin.therien@umontreal.ca`（仅记录）；既有 **Eugene Belilovsky #3911 / Irina Rish #5153** 增补 #1730 代表作；新增 **#5209–#5214**） |
+| 年份 | **2023**（arXiv:2308.04014v2，published 2023-08-08T03:18:18Z / v2 updated 2023-09-06T23:13:07Z，primary cs.CL；comment 无；PDF v2 **11 页**） |
+| 会议 / 期刊 | **ES-FoMo Workshop @ ICML 2023**（PDF 页脚 `Work presented at the ES-FoMo Workshop at the 40th International Conference on Machine Learning, Honolulu`；无会议 DOI；OpenAlex `preprint` W4385714663；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **222**（W4385714663；preprint；2023；查询日 **2027-01-02**）/ Crossref arXiv DOI `404`（查询日 2027-01-02）/ Semantic Scholar `429`（限速未取得；查询日 2027-01-02；禁跨源比较）— 方法论常青（持续预训练 warmup 策略常被引用/复现） |
+| arXiv / DOI | <https://arxiv.org/abs/2308.04014v2>（`200`，43,450 B；PDF v2 `200`，**691,502 B / 11 页 / 6,508 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.2308.04014>（OpenAlex DOI） |
+| 一句话贡献 | 据摘要/PDF（§2–§4、Fig.1–4 已核）：研究**持续预训练（continual pre-training）**如何「重新升温」学习率。设定：Pythia **410M** 先在 **Pile（上游 300B tokens）**预训练，再在 **SlimPajama（下游 ~297B tokens / ~316M 验证 tokens）**继续训练，采用 linear warmup + cosine decay；扫描 checkpoint、最大学习率 {1.5e-4, 3e-4, 6e-4} 与 warmup 长度（0/0.5/1/2%）。作者自报结论：① **重新升温后长期下游表现优于从头训练**（即便下游数据很大）；② **最大学习率是上下游权衡旋钮**——越大越适应下游但上游遗忘/困惑度损失越大，越小越保上游；③ **最新预训练 checkpoint 持续训练最好**；④ warmup 长度对最终 Pile/SlimPajama 损失影响不显著（直接以最大 LR 起训会有初始 loss spike / stability gap，后续无碍）；⑤ 只在 SlimPajama 上训练的模型仍差于 Pile 预训练后再训（正向迁移）；constant LR 短期在 Pile 占优，但训练足够久后优势消失。局限：作者自报、本线未复现；410M 小模型、Pile/SlimPajama 同源度高、以困惑度为主、未覆盖下游任务/在线轨迹/参数高效场景。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 参数内化 / 跨任务积累）**：给 V7「三时间尺度（参数内化）」与「参数内化不能直接用在线轨迹」一个可复现的对照——持续预训练不是简单把新数据继续训：**LR 需重新升温**、最大 LR 决定「学新 vs 忘旧」、必须保存并优先用**最新 checkpoint**；也说明「参数内化」有明确成本（上下游 PPL 权衡）及需要 held-out 监控。<br>**pretrain（主 · CPT 配方）**：warmup 长度 / 最大 LR / checkpoint 选择 / constant vs cosine 的消融模板，可直接进 pretrain 线的持续预训练 checklist。<br>**harness（主 · 长期评测协议）**：同时报上游（Pile）与下游（SlimPajama）验证困惑度曲线，按 checkpoint 与 token 预算比较——与 §09「长期能力曲线」逐级对照同构。<br>**data（辅 · 分布相似度）**：论文强调 Pile/SlimPajama 高相似度，跨域迁移结论需谨慎外推。<br>**posttrain（辅 · 学习率调度）**：重新升温与 cosine 衰减可作顺序 SFT 的学习率对照。<br>**zhulong（辅 · 成本口径）**：从头训练 vs 持续预训练的算力/能耗对比与最大 LR/warmup/checkpoint 成本。<br>**vision / designflow / SLM**：无直接建议（原文无对应实验，显式写「无」）。 |
+| 首次收录 | **2027-01-02**（r726） |
+| 核验状态 | 条目级查重 0（`2308.04014` / `How to (re)warm` / `Continual Pre-Training of Large Language Models` 在 PAPERS.md、ARCHIVE 均 0 命中）；arXiv API `200` + atom（published 2023-08-08T03:18:18Z / v2 updated 2023-09-06T23:13:07Z / cs.CL / 8 作者）；abs v2 `200`（43,450 B）；OpenAlex `200`（222 / W4385714663 / preprint / 2023）；Crossref arXiv DOI `404`；Semantic Scholar `429`；PDF v2 `200`（691,502 B / 11 页 / 6,508 词；`%PDF-` + `pdftotext` 核 Pythia 410M / 300B / 297B / 1.5e-4 / 3e-4 / 6e-4 / ES-FoMo）；xianlun `/abs/2308.04014`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：持续预训练 re-warm（Pile 300B → SlimPajama 297B；Pythia 410M；LR 重新升温优于 from-scratch；最大 LR 权衡上下游；最新 checkpoint 最佳；warmup 长度影响小；ICML 2023 ES-FoMo Workshop；OA 222）→ serves **§09 / pretrain / harness / data / posttrain / zhulong**；语言（判据=姓名族属 + 机构）：Kshitij Gupta 印度姓名族属 + 加拿大（英文兜底），Benjamin Thérien / Mats L. Richter / Timothée Lesort 法语/德语姓名族属 + 加拿大（母语称谓+英文正文），Adam Ibrahim / Quentin Anthony / Eugene Belilovsky 英文/斯拉夫姓名族属 + 加拿大（英文兜底），Irina Rish 沿用 #5153；未发信：xianlun 无中文版（`/abs/2308.04014`、`v1`–`v5` 404 已核）+ PDF 明文通讯邮箱仅记录 ⇒ 只建档。 |
+
+---
+
