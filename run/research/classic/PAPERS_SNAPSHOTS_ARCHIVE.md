@@ -6563,3 +6563,63 @@
 | 备注 | 价值点：DePlot（plot-to-table 中间表示 + one-shot LLM；ChartQA human 67.6 vs 38.2；表重建 78% RMSF1；PlotQA 合成题反向 64.3 vs 91.5；Findings ACL 2023；OA 361）→ serves **§07 / harness / vision / data / designflow / zhulong**；语言（判据=姓名族属 + 机构）：Fangyu Liu 中文（拼音姓名族属 + Cambridge，沿用 #549 刘方宇），Julian Martin Eisenschlos 英文/德西姓名族属（英文兜底），Francesco Piccinno 意大利（母语问候+英文；沿用 #2442 规则），Syrine Krichene 阿拉伯/突尼斯姓名族属（英文兜底），Chenxi Pang 拼音姓名族属（中文），Kenton Lee 英文，Mandar Joshi 印度姓名族属（英文兜底），Wenhu Chen 中文（沿用 #184），Nigel Collier 英文，Yasemin Altun 土耳其姓名族属（英文兜底）；未发信：xianlun 无中文版（`/abs/2212.10505`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
 
 ---
+
+## r729 体积滚动全文归档（2027-01-02）
+
+## 1734. Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory（Mem0 · 记忆中心架构：动态抽取/合并/检索 + 图记忆变体 Mem0g · LOCOMO 10 段长对话 ≈26k tokens · LLM-as-a-Judge J：Mem0 66.88% / Mem0g 68.44% vs OpenAI 52.90% / Zep 65.99% · 较 OpenAI 相对 +26%、p95 时延降 91%、token 省 >90% · arXiv 2025）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory |
+| 作者（前 3） | **Prateek Chhikara** · **Dev Khant** · **Saket Aryan**（共 **5** 位：+ **Taranjeet Singh** · **Deshraj Yadav**；论文时 Mem0〔PDF v1 首页仅列 `research@mem0.ai`，无机构行〕；明文联系邮箱 `research@mem0.ai`（仅记录）；新增 **#5230–#5234**） |
+| 年份 | **2025**（arXiv:2504.19413v1，published **2025-04-28**T01:46:35Z / v1 updated 2025-04-28T01:46:35Z，primary cs.CL；comment 无；PDF v1 **23 页**） |
+| 会议 / 期刊 | **arXiv 预印本**（OpenAlex `preprint` W4416895257；2025；无会议 DOI；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **1,787**（W4416895257；preprint；2025；查询日 **2027-01-02**）/ Crossref arXiv DOI `404`（查询日 2027-01-02）/ Semantic Scholar `429`（限速未取得；查询日 2027-01-02；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/2504.19413v1>（`200`，43,010 B；PDF v1 `200`，**1,144,031 B / 23 页 / 9,891 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.2504.19413>（OpenAlex DOI） |
+| 一句话贡献 | 据摘要/PDF（§1–§4、Table 1–2、Fig.1–3 已核）：提出 **Mem0**——面向多轮会话的**记忆中心架构**，从持续对话中动态**抽取、合并/更新、检索**显著信息，避免固定上下文窗口导致的状态重置；进一步提出图记忆变体 **Mem0g**（显式建模会话元素间关系）。在 **LOCOMO**（10 段长对话、每段约 600 轮对话 / 约 26,000 tokens；4 类问题：single-hop / temporal / multi-hop / open-domain）上与 6 类基线（记忆增强系统、RAG 各 chunk/k、full-context、开源记忆、闭源模型系统、记忆管理平台）比较。作者自报（Table 2 总体 LLM-as-a-Judge J）：**Mem0 66.88% / Mem0g 68.44%** vs **OpenAI 52.90%** / **Zep 65.99%**；相对 OpenAI **+26%**，Mem0g 比 Mem0 约 **+2%**；相对 full-context **p95 时延降 91%**、**token 成本省 >90%**（正文另报 Mem0 p95 1.44 s〔降 92%〕/ Mem0g 2.6 s〔降 85%〕）。局限：作者自报、本线未复现；LOCOMO 为会话记忆基准、LLM-as-a-Judge 评测，非 EDA/工程事实；图记忆与延迟结果依赖实现与硬件。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 记忆/经验资产的可操作对照）**：给 V7「四类资产 + 经验命中率 / 重复探索减少率」一个直接对照——把「记忆」拆成**抽取-合并-检索**流水线 + 图关系变体，并同时报**准确率（J）、token 成本、p50/p95 时延**；可用于设计「经验库收益是否抵过检索/维护成本」的三联指标，也提醒记忆条目会随更新漂移（对应 V7 错误经验传播风险）。<br>**harness（主 · 记忆评测协议）**：LOCOMO 4 类问题 × 6 基线 + J 指标 + latency/token 记分卡 + Mem0 vs Mem0g 消融，可复用为 §09 经验检索评测卡。<br>**data（辅 · 记忆 schema）**：抽取/合并/更新/检索的流水线字段可映射到 Negative Experience / API Memory 的结构化存储与冲突合并。<br>**designflow（辅 · 结构化经验沉淀）**：把会话事件抽成可检索记忆条目 + 关系的做法可借到设计流程经验记录。<br>**zhulong（辅 · 成本口径）**：p95 时延与 memory tokens 统计口径可作为成本审计模板。<br>**pretrain / posttrain / vision / SLM**：无直接建议（原文无对应实验，显式写「无」）。 |
+| 首次收录 | **2027-01-02**（r728） |
+| 核验状态 | 条目级查重 0（`2504.19413` / `Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory` 在 PAPERS.md、ARCHIVE 均 0 顶层条目）；arXiv API `200` + atom（published 2025-04-28T01:46:35Z / v1 updated 2025-04-28T01:46:35Z / cs.CL / 5 作者 / comment 无）；abs v1 `200`（43,010 B）；OpenAlex `200`（1,787 / W4416895257 / preprint / 2025）；Crossref arXiv DOI `404`；Semantic Scholar `429`；PDF v1 `200`（1,144,031 B / 23 页 / 9,891 词；`%PDF-` + `pdftotext` 核 66.88 / 68.44 / 52.90 / 65.99 / 26% / 91% / 90% / 1.44 / 2.6 / LOCOMO）；xianlun `/abs/2504.19413`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：Mem0（记忆中心抽取-合并-检索 + 图记忆 Mem0g；LOCOMO 4 类 × 6 基线；J 66.88 / 68.44 vs OpenAI 52.90 / Zep 65.99；+26% 相对；p95 -91%、token -90%；arXiv 2025；OA 1,787）→ serves **§09 / harness / data / designflow / zhulong**；语言（判据=姓名族属 + 机构）：Prateek Chhikara / Dev Khant / Saket Aryan / Taranjeet Singh / Deshraj Yadav 印度姓名族属 + Mem0（英文兜底）；未发信：xianlun 无中文版（`/abs/2504.19413`、`v1`–`v5` 404 已核）+ 仅机构公共邮箱 ⇒ 只建档。 |
+
+---
+
+## 1735. DeepSeek-VL: Towards Real-World Vision-Language Understanding（DeepSeek-VL · 开源 1.3B/7B 视觉语言模型 · 混合视觉编码器 SigLIP-L 384² + SAM-B 1024² 固定 token 预算 · 7B MMMU 36.6 / MMB 73.2 / SEED 70.4 / OCRBench 456 / MathVista 36.1 · arXiv 2024）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | DeepSeek-VL: Towards Real-World Vision-Language Understanding |
+| 作者（前 3） | **Haoyu Lu**（共同一作） · **Wen Liu**（共同一作） · **Bo Zhang**（共同一作/项目 lead；共 **15** 位：+ Bingxuan Wang · Kai Dong · Bo Liu · Jingxiang Sun · Tongzheng Ren · Zhuoshu Li · Hao Yang · Yaofeng Sun · Chengqi Deng · Hanwei Xu · Zhenda Xie · Chong Ruan；论文时 DeepSeek-AI〔PDF v2 首页〕；明文联系邮箱 `{neal,liuwen,bo}@deepseek.com`（仅记录）；既有 **#2836/#2832/#2855/#2809/#2831/#2852/#2845/#2853/#2807/#2865/#2862/#2847** 增补 #1735 代表作；新增 **#5235–#5237**） |
+| 年份 | **2024**（arXiv:2403.05525v2，published **2024-03-08**T18:46:00Z / v2 updated 2024-03-11T16:47:41Z，primary cs.AI；comment 仅 GitHub 链接；PDF v2 **33 页**） |
+| 会议 / 期刊 | **arXiv 预印本**（OpenAlex `preprint` W4392678661；2024；无会议 DOI；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **1,380**（W4392678661；preprint；2024；查询日 **2027-01-02**）/ Crossref arXiv DOI `404`（查询日 2027-01-02）/ Semantic Scholar `429`（限速未取得；查询日 2027-01-02；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/2403.05525v2>（`200`，44,568 B；PDF v2 `200`，**6,079,366 B / 33 页 / 14,759 词**〔>5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.2403.05525>（OpenAlex DOI） |
+| 一句话贡献 | 据摘要/PDF（§2–§4、Table 2/4/5/6 已核）：开源 **DeepSeek-VL** 家族（**1.3B / 7B**），围绕三条主线：① **数据构建**——覆盖网页截图、PDF、OCR、图表与知识型内容（教材/专家知识），并按真实使用场景建**用例分类法**构造多模态 SFT 数据（混合图文与纯文本 SFT）；② **架构**——**混合视觉编码器**：SigLIP-L（384×384 粗粒度语义）+ SAM-B（ViTDet，1024×1024 高分辨率细节），在**固定 token 预算**下处理 1024×1024 图像，再接 vision adaptor 与语言模型；③ **训练**——三阶段联合视觉-语言预训练/对齐。作者自报（Table 5/6，生成式贪婪解码）：**7B** MMMU **36.6** / CMMMU **37.9** / MMB **73.2** / MMC **72.8** / SEED **70.4** / OCRBench **456** / POPE **88.1** / MathVista **36.1** / MMVet **41.5**；**1.3B** MMMU **32.2** / MMB **64.6** / SEED **66.7** / OCRBench **409** / POPE **87.6** / MathVista **31.1** / MMVet **34.8**；与 GPT-4V 对比 SEED 70.4 vs 71.6、MathVista 36.1 vs 47.8。局限：作者自报、本线未复现；通用视觉语言基准、非 EDA；2024 快照，后续 VLM 已大幅演进；OCRBench 为绝对分（非百分比）。 |
+| 与我们工作的关系 | **§07 领域多模态感知（主 · 视觉入口的工程参考）**：给出「高分辨率 + 固定 token 预算」的**混合视觉编码器**方案（SigLIP 语义 + SAM 细节），可直接对照 V7「视觉补位」在版图/SEM/波形渲染图上的分辨率-成本权衡；用例分类法 + 多模态 SFT 配方可借到 EDA 领域视觉数据构建。<br>**vision（主 · 编码器与数据）**：SigLIP+SAM 双塔、1024² 输入、三阶段训练与公开榜单基线。<br>**data（主 · 多模态数据配比）**：网页/PDF/OCR/图表/知识五类数据与 in-house 用例 taxonomy。<br>**harness（主 · 公开多模态评测套件）**：MMMU/CMMMU/MMB/MMC/SEED/OCRBench/POPE/MathVista/MMVet 的评测口径与数字。<br>**posttrain（辅 · 多模态 SFT）**：纯文本 SFT 与视觉 SFT 联合、按用例配比。<br>**pretrain（辅 · 联合预训练阶段）**：视觉编码器与 LLM 的对齐/预训练流程。<br>**zhulong（辅 · 成本口径）**：固定 token 预算与双编码器开销。<br>**SLM（辅 · 1.3B 小模型）**：1.3B 在 MMB 64.6 / SEED 66.7 的小模型对照。<br>**designflow**：无直接建议（原文无 EDA/设计流程实验，显式写「无」）。 |
+| 首次收录 | **2027-01-02**（r728） |
+| 核验状态 | 条目级查重 0（`2403.05525` / `DeepSeek-VL: Towards Real-World Vision-Language Understanding` 在 PAPERS.md、ARCHIVE 均 0 顶层条目；注：`2403.05530` 为 Gemini 1.5 #167，非本文）；arXiv API `200` + atom（published 2024-03-08T18:46:00Z / v2 updated 2024-03-11T16:47:41Z / cs.AI / 15 作者）；abs v2 `200`（44,568 B）；OpenAlex `200`（1,380 / W4392678661 / preprint / 2024）；Crossref arXiv DOI `404`；Semantic Scholar `429`；PDF v2 `200`（6,079,366 B / 33 页 / 14,759 词；`%PDF-` + `pdftotext` 核 1024 / SigLIP / SAM-B / 384 / 36.6 / 73.2 / 70.4 / 456 / 36.1 / 64.6）；xianlun `/abs/2403.05525`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：DeepSeek-VL（开源 1.3B/7B；混合视觉编码器 SigLIP-L 384² + SAM-B 1024²；1024×1024 固定 token 预算；数据五类 + 用例 taxonomy；7B MMMU 36.6 / MMB 73.2 / SEED 70.4 / OCRBench 456 / MathVista 36.1；arXiv 2024；OA 1,380）→ serves **§07 / vision / data / harness / posttrain / pretrain / zhulong / SLM**；语言（判据=姓名族属 + 机构）：Haoyu Lu / Wen Liu / Bo Zhang / Bingxuan Wang / Kai Dong / Bo Liu / Jingxiang Sun / Tongzheng Ren / Zhuoshu Li / Hao Yang / Yaofeng Sun / Chengqi Deng / Hanwei Xu / Zhenda Xie / Chong Ruan 均为中文姓名族属 + DeepSeek-AI（中文）；未发信：xianlun 无中文版（`/abs/2403.05525`、`v1`–`v5` 404 已核）+ 仅机构公共邮箱 ⇒ 只建档。 |
+
+---
+
+## 1736. Ferret: Refer and Ground Anything Anywhere at Any Granularity（Ferret · 混合区域表示（离散坐标 + 连续特征）+ 任意形状指代/定位 · GRIT 1.1M 指令数据 + 95K 难负例 · RefCOCO val 87.49/89.48（7B/13B）· ICLR 2024）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Ferret: Refer and Ground Anything Anywhere at Any Granularity |
+| 作者（前 3） | **Haoxuan You**（共同一作） · **Haotian Zhang**（共同一作） · **Zhe Gan**（共 **9** 位：+ Xianzhi Du · Bowen Zhang · Zirui Wang · Liangliang Cao · Shih-Fu Chang · Yinfei Yang；论文时 Columbia University / Apple AI/ML〔PDF v1 首页〕；明文联系邮箱 `haoxuan.you@cs.columbia.edu` / `{haotian zhang2,zhe.gan,yinfeiy}@apple.com`（仅记录）；新增 **#5238–#5246**；⚠️ Haotian Zhang / Zhe Gan 与既有同名 #4192〔UW/GLIP〕/ #3456〔Microsoft/UNITER〕机构不同，本轮未合并） |
+| 年份 | **2023**（arXiv:2310.07704v1，published **2023-10-11**T17:55:15Z / v1 updated 2023-10-11T17:55:15Z，primary cs.CV；comment `30 pages, 10 figures`；PDF v1 **30 页**） |
+| 会议 / 期刊 | **ICLR 2024**（OpenAlex `conference-paper` W4387596621；ICLR 2024，pp. **57153–57180**；无 DOI；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **735**（W4387596621；conference-paper；2024；查询日 **2027-01-02**）/ Crossref 题名查询无精确匹配 + arXiv DOI `404`（ICLR 无 Crossref DOI；查询日 2027-01-02）/ Semantic Scholar `429`（限速未取得；查询日 2027-01-02；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/2310.07704v1>（`200`，43,451 B；PDF v1 `200`，**29,348,480 B / 30 页 / 15,513 词**〔>5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.48550/arXiv.2310.07704>（OpenAlex DOI） |
+| 一句话贡献 | 据摘要/PDF（§1–§5、Table 2–9 已核）：提出 **Ferret**——支持**任意形状/粒度指代（point / box / free-form shape）**与**开放词表定位（grounding）**的 MLLM。核心是**混合区域表示（hybrid region representation）**：把区域写成 `⟨region name⟩ ⟨coordinates⟩ ⟨SPE⟩`，离散坐标作文本 token + **spatial-aware visual sampler** 采出的连续视觉特征，避免引入额外专用 token；配套 **GRIT**（Ground-and-Refer Instruction-Tuning）数据集 **1.1M** 样本（含 **95K** 难负例），覆盖 object / relationship / region description / complex reasoning 层级与 text-in-location-out、location-in-text-out 两类任务。作者自报（Acc@0.5）：**7B / 13B** 在 RefCOCO val/testA/testB = **87.49/91.35/82.45** 与 **89.48/92.41/84.36**；RefCOCO+ = **80.78/87.38/73.14** 与 **82.81/88.14/75.17**；RefCOCOg = **83.93/84.76** 与 **85.83/86.34**；Flickr30k Entities = **80.39/82.21** 与 **81.13/84.76**；Ferret-Bench 平均 **64.5 / 66.3**。局限：作者自报、本线未复现；通用视觉定位基准、非 EDA；GRIT 依赖 GPT 辅助构造（教师成本/噪声）；不同论文榜单设置需对齐。 |
+| 与我们工作的关系 | **§07 领域多模态感知（主 · 空间/区域证据接口）**：给出「区域坐标 + 连续视觉特征」的**混合区域表示**与任意形状指代/定位接口，可直接映射 V7 Engineering State 里「异常位置（bbox/point/多边形） + 观测特征」字段；也为「视觉模型返回可核验事实与不确定性」提供区域级 grounding 机制。<br>**vision（主 · referring/grounding 能力）**：RefCOCO/+/g、Flickr30k Entities、Ferret-Bench 的任务定义与指标。<br>**harness（主 · 定位评测）**：Acc@0.5、指代对象分类、grounded captioning 的评测协议。<br>**data（主 · GRIT 数据构造）**：1.1M 指令样本 + 95K 难负例的分层构造可借到 EDA 版图/SEM 的区域标注数据。<br>**designflow（辅 · 区域证据）**：bbox/多边形坐标作为设计流程异常定位的可复核字段。<br>**zhulong（辅 · 视觉 token/采样）**：spatial-aware sampler 的采样点与区域 token 成本。<br>**pretrain / posttrain / SLM**：无直接建议（原文无对应独立实验，显式写「无」）。 |
+| 首次收录 | **2027-01-02**（r728） |
+| 核验状态 | 条目级查重 0（`2310.07704` / `Ferret: Refer and Ground Anything Anywhere at Any Granularity` 在 PAPERS.md、ARCHIVE 均 0 顶层条目）；arXiv API `200` + atom（published 2023-10-11T17:55:15Z / v1 updated 2023-10-11T17:55:15Z / cs.CV / 9 作者 / comment 30 pages, 10 figures）；abs v1 `200`（43,451 B）；OpenAlex `200`（735 / W4387596621 / conference-paper / 2024 / ICLR pp.57153–57180）；Crossref 题名查询无精确匹配（ICLR 无 Crossref DOI）+ arXiv DOI `404`；Semantic Scholar `429`；PDF v1 `200`（29,348,480 B / 30 页 / 15,513 词；`%PDF-` + `pdftotext` 核 1.1M / 95K / 87.49 / 91.35 / 82.45 / 89.48 / 80.78 / 83.93 / 80.39 / GRIT / hybrid region）；xianlun `/abs/2310.07704`、`v1`–`v5` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：Ferret（混合区域表示 = 离散坐标 + 连续特征；point/box/free-form 指代 + grounding；GRIT 1.1M + 95K 难负例；RefCOCO val 87.49/89.48；ICLR 2024；OA 735）→ serves **§07 / vision / harness / data / designflow / zhulong**；语言（判据=姓名族属 + 机构）：Haoxuan You / Haotian Zhang / Zhe Gan / Xianzhi Du / Bowen Zhang / Zirui Wang / Liangliang Cao / Shih-Fu Chang / Yinfei Yang 均为中文姓名族属 + 美国 Columbia/Apple（中文）；未发信：xianlun 无中文版（`/abs/2310.07704`、`v1`–`v5` 404 已核）+ PDF 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+

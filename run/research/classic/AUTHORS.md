@@ -7106,7 +7106,7 @@
 |:--|:--|
 | 姓名 | Peter Clark（`语言=英文(判据=英文姓名族属 + 美国机构)`） |
 | 机构 | **Allen Institute for AI（AI2）**（ARC `1803.05457` 一作；2018） |
-| 代表论文 | Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge（arXiv `1803.05457`，B 轨 **#546**，**一作**；共 7 位，末位 Oyvind Tafjord）<br>Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question Answering（**#1530** 第 8 位/共 9 位；NeurIPS 2022，arXiv:2209.09513v2） · **Can a Suit of Armor Conduct Electricity? A New Dataset for Open Book Question Answering**（**#1688** 二作；EMNLP 2018，arXiv:1809.02789v1） |
+| 代表论文 | Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge（arXiv `1803.05457`，B 轨 **#546**，**一作**；共 7 位，末位 Oyvind Tafjord）<br>Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question Answering（**#1530** 第 8 位/共 9 位；NeurIPS 2022，arXiv:2209.09513v2） · **Can a Suit of Armor Conduct Electricity? A New Dataset for Open Book Question Answering**（**#1688** 二作；EMNLP 2018，arXiv:1809.02789v1） · **CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization**（**#1737** 末位；COLM 2024 pp.4735–4757，arXiv:2310.10134v1） |
 | 邮箱 | **A 级** `peterc@allenai.org`（AI2 官方个人页 <https://allenai.org/team/peterc> `200` 明文；且 arXiv PDF 首页 `{peterc,...}@allenai.org` 佐证，2026-12-01 21:0x 复核） |
 | 主页 | <https://allenai.org/team/peterc>（`200`，17,611 B） |
 | X 账号 | **未找到 X**（官方页无本人 X 外链，不猜 handle） |
@@ -49496,7 +49496,7 @@
 |:--|:--|
 | 姓名 | Chris Callison-Burch（`语言=英文兜底(判据=姓名族属未明/非中日韩 + Allen Institute for AI (Ai2) / University of Washington 机构；未发信)`） |
 | 机构 | 论文时 Allen Institute for AI (Ai2) / University of Washington〔PDF v2 首页〕；现况未核 |
-| 代表论文 | Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models（**#1513** 第 19 作者；arXiv:2409.17146v2） |
+| 代表论文 | Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models（**#1513** 第 19 作者；arXiv:2409.17146v2） · **CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization**（**#1737** 七作；COLM 2024 pp.4735–4757，arXiv:2310.10134v1） |
 | 邮箱 | PDF v2 未列个人明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -51822,7 +51822,7 @@
 |:--|:--|
 | 姓名 | Mike A. Merrill（`语言=英文(判据=英语姓名族属 + 美国 Stanford University 机构)；未发信`） |
 | 机构 | 论文时 Stanford University〔PDF v1 首页 / 机构脚注 #1；共同一作/通讯〕；现况未核 |
-| 代表论文 | Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces（**#1528** 一作/共同一作/通讯；arXiv:2601.11868v1，2026） |
+| 代表论文 | Terminal-Bench: Benchmarking Agents on Hard, Realistic Tasks in Command Line Interfaces（**#1528** 一作/共同一作/通讯；arXiv:2601.11868v1，2026） · **Are Language Models Actually Useful for Time Series Forecasting?**（**#1738** 二作；NeurIPS 2024 Spotlight pp.60162–60191，DOI `10.52202/079017-1922`，arXiv:2406.16964v2） |
 | 邮箱 | 未找到 A 级现行明文（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -52439,7 +52439,7 @@
 |:--|:--|
 | 姓名 | Oyvind Tafjord（`语言=英文兜底(判据=挪威姓氏族属 Tafjord + 美国 Allen Institute for AI 机构冲突 ⇒ 英文；未发信)`） |
 | 机构 | 论文时 Allen Institute for AI〔PDF v2 首页〕；现况未核 |
-| 代表论文 | Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question Answering（**#1530** 七作；NeurIPS 2022，arXiv:2209.09513v2）· 另有 ARC #546 共著记录（见 #511 条目） · **#1581** |
+| 代表论文 | Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question Answering（**#1530** 七作；NeurIPS 2022，arXiv:2209.09513v2）· 另有 ARC #546 共著记录（见 #511 条目） · **#1581** · **CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization**（**#1737** 四作；COLM 2024 pp.4735–4757，arXiv:2310.10134v1） |
 | 邮箱 | PDF v2 首页明文 `oyvindt@allenai.org`（2022 旧邮箱，未核现行、不用于联系） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -63382,7 +63382,7 @@
 |:--|:--|
 | 姓名 | Bodhisattwa Prasad Majumder（`语言=英文兜底(判据=印度姓名族属 + UC San Diego；非中/日/韩/德法西意荷北欧俄)；未发信`） |
 | 机构 | UC San Diego（PDF v2 首页）；现况未核 |
-| 代表论文 | **ReZero is All You Need: Fast Convergence at Large Depth**（**#1671** 共同一作（二作）；arXiv 2020，arXiv:2003.04887v2） |
+| 代表论文 | **ReZero is All You Need: Fast Convergence at Large Depth**（**#1671** 共同一作（二作）；arXiv 2020，arXiv:2003.04887v2） · **CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization**（**#1737** 一作；COLM 2024 pp.4735–4757，DOI `10.52202/087200-0196`，arXiv:2310.10134v1） |
 | 邮箱 | PDF v2 首页明文 `bmajumde@eng.ucsd.edu`〔仅记录；未发信〕 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -67473,5 +67473,272 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 新收 B 论文作者；价值点同 #1736；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+
+### 5247. Bhavana Dalvi Mishra（待跟踪（只建档）· CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization（**#1737** 二作；COLM 2024 pp.4735–4757，arXiv:2310.10134v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Bhavana Dalvi Mishra（`语言=英文兜底(判据=印度姓名族属 + 美国 Allen Institute for AI 机构)；未发信`） |
+| 机构 | 论文时 Allen Institute for AI〔PDF v1 首页〕；现况未核 |
+| 代表论文 | CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization（**#1737** 二作；COLM 2024 pp.4735–4757，arXiv:2310.10134v1） |
+| 邮箱 | PDF v1 首页明文 `bhavanad@allenai.org`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1737；未发信：xianlun 无中文版（`/abs/2310.10134`、`v1`–`v5` 404 已核）+ 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5248. Peter Jansen（待跟踪（只建档）· CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization（**#1737** 三作；COLM 2024 pp.4735–4757，arXiv:2310.10134v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Peter Jansen（`语言=英文(判据=英文姓名族属 + 美国 University of Arizona 机构)；未发信`） |
+| 机构 | 论文时 Allen Institute for AI / University of Arizona〔PDF v1 首页〕；现况未核 |
+| 代表论文 | CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization（**#1737** 三作；COLM 2024 pp.4735–4757，arXiv:2310.10134v1） |
+| 邮箱 | PDF v1 首页无个人明文邮箱（仅机构联系邮箱；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1737；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5249. Niket Tandon（待跟踪（只建档）· CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization（**#1737** 五作；COLM 2024 pp.4735–4757，arXiv:2310.10134v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Niket Tandon（`语言=英文兜底(判据=印度姓名族属 + 美国 Allen Institute for AI 机构)；未发信`） |
+| 机构 | 论文时 Allen Institute for AI〔PDF v1 首页〕；现况未核 |
+| 代表论文 | CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization（**#1737** 五作；COLM 2024 pp.4735–4757，arXiv:2310.10134v1） |
+| 邮箱 | PDF v1 首页无个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1737；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5250. Li Zhang（待跟踪（只建档）· CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization（**#1737** 六作；COLM 2024 pp.4735–4757，arXiv:2310.10134v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Li Zhang（`语言=中文(判据=中文姓名族属 + 美国 University of Pennsylvania 机构)；未发信`） |
+| 机构 | 论文时 University of Pennsylvania〔PDF v1 首页〕；现况未核 |
+| 代表论文 | CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization（**#1737** 六作；COLM 2024 pp.4735–4757，arXiv:2310.10134v1） |
+| 邮箱 | PDF v1 首页无个人明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；⚠️ 与既有 #1337 Li Zhang（Google / DP-SGD）同名不同机构，未合并；价值点同 #1737；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+### 5251. Mingtian Tan（待跟踪（只建档）· Are Language Models Actually Useful for Time Series Forecasting?（**#1738** 一作；NeurIPS 2024 Spotlight pp.60162–60191，DOI `10.52202/079017-1922`，arXiv:2406.16964v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Mingtian Tan（`语言=中文(判据=中文姓名族属 + 美国 University of Virginia 机构)；未发信`） |
+| 机构 | 论文时 University of Virginia〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Are Language Models Actually Useful for Time Series Forecasting?（**#1738** 一作；NeurIPS 2024 Spotlight pp.60162–60191，DOI `10.52202/079017-1922`，arXiv:2406.16964v2） |
+| 邮箱 | PDF v2 首页明文 `wtd3gz@virginia.edu`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1738；未发信：xianlun 无中文版（`/abs/2406.16964`、`v1`–`v5` 404 已核）+ 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5252. Vinayak Gupta（待跟踪（只建档）· Are Language Models Actually Useful for Time Series Forecasting?（**#1738** 三作；NeurIPS 2024 Spotlight pp.60162–60191，arXiv:2406.16964v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Vinayak Gupta（`语言=英文兜底(判据=印度姓名族属 + 美国 University of Washington 机构)；未发信`） |
+| 机构 | 论文时 University of Washington〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Are Language Models Actually Useful for Time Series Forecasting?（**#1738** 三作；NeurIPS 2024 Spotlight pp.60162–60191，arXiv:2406.16964v2） |
+| 邮箱 | PDF v2 首页明文 `vinayak@cs.washington.edu`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1738；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5253. Tim Althoff（待跟踪（只建档）· Are Language Models Actually Useful for Time Series Forecasting?（**#1738** 四作；NeurIPS 2024 Spotlight pp.60162–60191，arXiv:2406.16964v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Tim Althoff（`语言=英文兜底(判据=德/英文姓名族属 + 美国 University of Washington 机构)；未发信`） |
+| 机构 | 论文时 University of Washington〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Are Language Models Actually Useful for Time Series Forecasting?（**#1738** 四作；NeurIPS 2024 Spotlight pp.60162–60191，arXiv:2406.16964v2） |
+| 邮箱 | PDF v2 首页明文 `althoff@cs.washington.edu`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1738；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5254. Thomas Hartvigsen（待跟踪（只建档）· Are Language Models Actually Useful for Time Series Forecasting?（**#1738** 末位；NeurIPS 2024 Spotlight pp.60162–60191，arXiv:2406.16964v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Thomas Hartvigsen（`语言=英文兜底(判据=英文/北欧姓名族属 + 美国 University of Virginia 机构)；未发信`） |
+| 机构 | 论文时 University of Virginia〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Are Language Models Actually Useful for Time Series Forecasting?（**#1738** 末位；NeurIPS 2024 Spotlight pp.60162–60191，arXiv:2406.16964v2） |
+| 邮箱 | PDF v2 首页明文 `hartvigsen@virginia.edu`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1738；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5255. Ming Jin（待跟踪（只建档）· Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 共同一作；ICLR 2024，arXiv:2310.01728v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ming Jin（`语言=中文(判据=中文姓名族属 + 澳大利亚 Monash University 机构)；未发信`） |
+| 机构 | 论文时 Monash University〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 共同一作；ICLR 2024，arXiv:2310.01728v2） |
+| 邮箱 | PDF v2 首页明文 `ming.jin@monash.edu`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1739；未发信：xianlun 无中文版（`/abs/2310.01728`、`v1`–`v5` 404 已核）+ 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5256. Shiyu Wang（待跟踪（只建档）· Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 共同一作；ICLR 2024，arXiv:2310.01728v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shiyu Wang（`语言=中文(判据=中文姓名族属 + 蚂蚁集团 Ant Group 机构)；未发信`） |
+| 机构 | 论文时 Ant Group〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 共同一作；ICLR 2024，arXiv:2310.01728v2） |
+| 邮箱 | PDF v2 首页明文 `weiming.wsy@antgroup.com`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；⚠️ 与既有 #2856 Shiyu Wang（DeepSeek-AI）同名不同机构，未合并；价值点同 #1739；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5257. Lintao Ma（待跟踪（只建档）· Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 三作；ICLR 2024，arXiv:2310.01728v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Lintao Ma（`语言=中文(判据=中文姓名族属 + 蚂蚁集团 Ant Group 机构)；未发信`） |
+| 机构 | 论文时 Ant Group〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 三作；ICLR 2024，arXiv:2310.01728v2） |
+| 邮箱 | PDF v2 首页明文 `lintao.mlt@antgroup.com`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1739；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5258. Zhixuan Chu（待跟踪（只建档）· Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 四作；ICLR 2024，arXiv:2310.01728v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zhixuan Chu（`语言=中文(判据=中文姓名族属 + 蚂蚁集团 Ant Group 机构)；未发信`） |
+| 机构 | 论文时 Ant Group〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 四作；ICLR 2024，arXiv:2310.01728v2） |
+| 邮箱 | PDF v2 首页明文 `chuzhixuan.czx@antgroup.com`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1739；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5259. James Y. Zhang（待跟踪（只建档）· Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 五作；ICLR 2024，arXiv:2310.01728v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | James Y. Zhang（`语言=中文(判据=中文姓氏族属 + 蚂蚁集团 Ant Group 机构)；未发信`） |
+| 机构 | 论文时 Ant Group〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 五作；ICLR 2024，arXiv:2310.01728v2） |
+| 邮箱 | PDF v2 首页明文 `james.z@antgroup.com`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1739；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5260. Xiaoming Shi（待跟踪（只建档）· Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 六作；ICLR 2024，arXiv:2310.01728v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Xiaoming Shi（`语言=中文(判据=中文姓名族属 + 蚂蚁集团 Ant Group 机构)；未发信`） |
+| 机构 | 论文时 Ant Group〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 六作；ICLR 2024，arXiv:2310.01728v2） |
+| 邮箱 | PDF v2 首页明文 `peter.sxm@antgroup.com`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1739；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5261. Pin-Yu Chen（待跟踪（只建档）· Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 七作；ICLR 2024，arXiv:2310.01728v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Pin-Yu Chen（`语言=中文(判据=中文姓名族属 + 美国 IBM Research 机构)；未发信`） |
+| 机构 | 论文时 IBM Research〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 七作；ICLR 2024，arXiv:2310.01728v2） |
+| 邮箱 | PDF v2 首页明文 `pin-yu.chen@ibm.com`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1739；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5262. Yuxuan Liang（待跟踪（只建档）· Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 八作；ICLR 2024，arXiv:2310.01728v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yuxuan Liang（`语言=中文(判据=中文姓名族属 + 香港科技大学（广州）机构)；未发信`） |
+| 机构 | 论文时 The Hong Kong University of Science and Technology (Guangzhou)〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 八作；ICLR 2024，arXiv:2310.01728v2） |
+| 邮箱 | PDF v2 首页明文 `yuxliang@outlook.com`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1739；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5263. Yuan-Fang Li（待跟踪（只建档）· Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 九作；ICLR 2024，arXiv:2310.01728v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yuan-Fang Li（`语言=中文(判据=中文姓名族属 + 澳大利亚 Monash University 机构)；未发信`） |
+| 机构 | 论文时 Monash University〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 九作；ICLR 2024，arXiv:2310.01728v2） |
+| 邮箱 | PDF v2 首页明文 `yuanfang.li@monash.edu`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1739；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5264. Shirui Pan（待跟踪（只建档）· Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 十作；ICLR 2024，arXiv:2310.01728v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shirui Pan（`语言=中文(判据=中文姓名族属 + 澳大利亚 Griffith University 机构)；未发信`） |
+| 机构 | 论文时 Griffith University〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 十作；ICLR 2024，arXiv:2310.01728v2） |
+| 邮箱 | PDF v2 首页明文 `s.pan@griffith.edu.au`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1739；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
+
+---
+### 5265. Qingsong Wen（待跟踪（只建档）· Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 末位；ICLR 2024，arXiv:2310.01728v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Qingsong Wen（`语言=中文(判据=中文姓名族属 + 阿里巴巴集团 Alibaba Group 机构)；未发信`） |
+| 机构 | 论文时 Alibaba Group〔PDF v2 首页〕；现况未核 |
+| 代表论文 | Time-LLM: Time Series Forecasting by Reprogramming Large Language Models（**#1739** 末位；ICLR 2024，arXiv:2310.01728v2） |
+| 邮箱 | PDF v2 首页明文 `qingsongedu@gmail.com`（仅记录，不用于发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1739；未发信：xianlun 无中文版 + 明文邮箱仅记录 ⇒ 只建档。 |
 
 ---
