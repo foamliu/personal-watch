@@ -5909,3 +5909,6 @@
 | 2027-01-01 | 2612.46404 | Where Should Capacity Go? Rethinking Channel Pruning in Mixture-of-Experts Language Models | cs.LG | 收录 |
 | 2027-01-01 | 2612.43935 | YuLan-Hybrid: A MoE Language Model with Hybrid Linear and Sparse Attention | cs.CL | 收录 |
 | 2027-01-01 | 2612.49105 | When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing | cs.LG | 收录 |
+| 2027-01-02 | 2612.51103 | Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory | cs.LG | 收录 |
+| 2027-01-02 | 2612.49797 | Language models infer atomic structures from multimodal characterization data | cond-mat.mtrl-sci | 收录 |
+| 2027-01-02 | 2612.48915 | EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses | cs.AI | 收录 |

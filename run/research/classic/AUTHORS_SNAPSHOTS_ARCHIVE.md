@@ -3840,4 +3840,524 @@
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 价值点：**半监督学习 / 伪标签 / 一致性正则** → serves **data / vision / harness / zhulong / posttrain / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
 
+## r730 体积滚动归档（2027-01-02）· 早期作者条目全文（40 条，#1921–#1960）
 
+### 1921. Ekin D. Cubuk（待跟踪（只建档）· FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence（**#1140** 六作；NeurIPS 2020，arXiv:2001.07685v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ekin D. Cubuk（`语言=英文(判据=土耳其姓名族属 + 美国 Google Research 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence（**#1140** 六作；NeurIPS 2020，arXiv:2001.07685v2） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `cubuk@google.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**半监督学习 / 数据增广（AutoAugment/RandAugment 系）** → serves **data / vision / harness / zhulong / posttrain / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1922. Alexey Kurakin（待跟踪（只建档）· FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence（**#1140** 七作；NeurIPS 2020，arXiv:2001.07685v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Alexey Kurakin（`语言=俄文称谓问候+英文正文(判据=俄语姓名族属 + 美国 Google Research 机构；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | FixMatch: Simplifying Semi-Supervised Learning with Consistency and Confidence（**#1140** 七作；NeurIPS 2020，arXiv:2001.07685v2） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `kurakin@google.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**半监督学习 / 对抗样本与鲁棒性** → serves **data / vision / harness / zhulong / posttrain / pretrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1923. Linting Xue（待跟踪（只建档）· mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer（**#1141** 一作 / 共同一作；NAACL-HLT 2021，arXiv:2010.11934v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Linting Xue（`语言=中文(判据=拼音姓名族属 + 美国 Google Research 机构；具体汉字未逐字核，不臆造；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer（**#1141** 一作 / 共同一作；NAACL-HLT 2021，arXiv:2010.11934v3） · **ByT5: Towards a token-free future with pre-trained byte-to-byte models（#1325 共同一作 ∗；TACL 2022，arXiv:2105.13626v3；论文时 Google Research）** |
+| 邮箱 | PDF 首页明文 2020/2021 旧邮箱 `lintingx@google.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**多语言预训练 / mC4 语料 / 语言采样** → serves **pretrain / data / harness / zhulong / posttrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1924. Noah Constant（待跟踪（只建档）· mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer（**#1141** 二作 / 共同一作；NAACL-HLT 2021，arXiv:2010.11934v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Noah Constant（`语言=英文(判据=英文姓名族属 + 美国 Google Research 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer（**#1141** 二作 / 共同一作；NAACL-HLT 2021，arXiv:2010.11934v3） · **ByT5: Towards a token-free future with pre-trained byte-to-byte models（#1325 共同一作 ∗；TACL 2022，arXiv:2105.13626v3；论文时 Google Research）** |
+| 邮箱 | PDF 首页明文 2020/2021 旧邮箱 `nconstant@google.com`（仅记录，不用于联系） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**多语言预训练 / mC4 语料 / 语言采样** → serves **pretrain / data / harness / zhulong / posttrain / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版。 |
+
+### 1925. Mihir Sanjay Kale（待跟踪（只建档）· mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer（**#1141** 四作；NAACL-HLT 2021，arXiv:2010.11934v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Mihir Sanjay Kale（`语言=英文(判据=印度姓名族属 + 美国 Google Research 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer（**#1141** 四作；NAACL-HLT 2021，arXiv:2010.11934v3） · **ByT5: Towards a token-free future with pre-trained byte-to-byte models（#1325 六作，本论文署名 Mihir Kale；TACL 2022，arXiv:2105.13626v3；论文时 Google Research）** |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**多语言预训练 / 文本生成评测** → serves **pretrain / data / harness / zhulong / posttrain / designflow**；未发信：无 A 级明文邮箱 + 无 xianlun 中文版。 |
+
+### 1926. Aditya Siddhant（待跟踪（只建档）· mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer（**#1141** 六作；NAACL-HLT 2021，arXiv:2010.11934v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Aditya Siddhant（`语言=英文(判据=印度姓名族属 + 美国 Google Research 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer（**#1141** 六作；NAACL-HLT 2021，arXiv:2010.11934v3） · **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 七作；arXiv:2308.08998v2，2023） |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**多语言预训练 / 零样本跨语言迁移** → serves **pretrain / data / harness / zhulong / posttrain / designflow**；未发信：无 A 级明文邮箱 + 无 xianlun 中文版。 |
+
+### 1927. Aditya Barua（待跟踪（只建档）· mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer（**#1141** 七作；NAACL-HLT 2021，arXiv:2010.11934v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Aditya Barua（`语言=英文(判据=印度/孟加拉姓名族属 + 美国 Google Research 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
+| 代表论文 | mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer（**#1141** 七作；NAACL-HLT 2021，arXiv:2010.11934v3） · **ByT5: Towards a token-free future with pre-trained byte-to-byte models（#1325 共同一作 ∗；TACL 2022，arXiv:2105.13626v3；论文时 Google Research）** |
+| 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**多语言预训练 / 数据管线** → serves **pretrain / data / harness / zhulong / posttrain / designflow**；未发信：无 A 级明文邮箱 + 无 xianlun 中文版。 |
+
+### 1928. Charles R. Qi（待跟踪（只建档）· PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space（**#1142** 一作；NeurIPS 2017，arXiv:1706.02413v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Charles R. Qi（`语言=中文(判据=华人姓名族属 Qi（Charles Ruizhongtai Qi）+ 美国 Stanford 机构；具体汉字未逐字核，不臆造；未发信)`） |
+| 机构 | 论文时 Stanford University〔PDF 首页〕；现况未核 |
+| 代表论文 | PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space（**#1142** 一作；NeurIPS 2017，arXiv:1706.02413v1） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**点云 / 3D 层级特征学习 / 密度自适应** → serves **vision / designflow / data / harness / zhulong / pretrain / posttrain**；未发信：无 A 级明文邮箱 + 无 xianlun 中文版。 |
+
+### 1929. Li Yi（待跟踪（只建档）· PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space（**#1142** 二作；NeurIPS 2017，arXiv:1706.02413v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Li Yi（`语言=中文(判据=拼音姓名族属 + 美国 Stanford 机构；具体汉字未逐字核，不臆造；未发信)`） |
+| 机构 | 论文时 Stanford University〔PDF 首页〕；现况未核 |
+| 代表论文 | PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space（**#1142** 二作；NeurIPS 2017，arXiv:1706.02413v1） · **ShapeNet: An Information-Rich 3D Model Repository**（**#1478** 第 12 作者；arXiv 技术报告 2015，arXiv:1512.03012v1） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**点云 / 3D 层级特征学习 / 部件分割** → serves **vision / designflow / data / harness / zhulong / pretrain / posttrain**；未发信：无 A 级明文邮箱 + 无 xianlun 中文版。 |
+
+### 1930. Hao Su（待跟踪（只建档）· PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space（**#1142** 三作；NeurIPS 2017，arXiv:1706.02413v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Hao Su（`语言=中文(判据=拼音姓名族属 + 美国 Stanford / Johns Hopkins 机构；具体汉字未逐字核，不臆造；未发信)`） |
+| 机构 | 论文时 Stanford University / Johns Hopkins University〔PDF 首页 / OpenAlex〕；现况未核 |
+| 代表论文 | PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space（**#1142** 三作；NeurIPS 2017，arXiv:1706.02413v1）· **TD-MPC2: Scalable, Robust World Models for Continuous Control**（**#1464** 第 2 作者〔equal advising †〕；ICLR 2024，arXiv:2310.16828v2） · **ShapeNet: An Information-Rich 3D Model Repository**（**#1478** 第 10 作者〔联系作者 *〕；arXiv 技术报告 2015，arXiv:1512.03012v1） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**点云 / 3D 几何深度学习** → serves **vision / designflow / data / harness / zhulong / pretrain / posttrain**；未发信：无 A 级明文邮箱 + 无 xianlun 中文版。 |
+
+### 1931. Leonidas J. Guibas（待跟踪（只建档）· PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space（**#1142** 末位；NeurIPS 2017，arXiv:1706.02413v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Leonidas J. Guibas（`语言=英文(判据=希腊姓名族属 + 美国 Stanford 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Stanford University〔PDF 首页〕；现况未核 |
+| 代表论文 | PointNet++: Deep Hierarchical Feature Learning on Point Sets in a Metric Space（**#1142** 末位；NeurIPS 2017，arXiv:1706.02413v1） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**计算几何 / 3D 点集表示学习** → serves **vision / designflow / data / harness / zhulong / pretrain / posttrain**；未发信：无 A 级明文邮箱 + 无 xianlun 中文版。 |
+
+### 1932. Jérôme Louradour（待跟踪（只建档）· Curriculum Learning #1143 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jérôme Louradour（`语言=法文(判据=法语姓名族属 + 加拿大 Université de Montréal / 法国 A2iA 机构；未发信)`） |
+| 机构 | 论文时 Université de Montréal / A2iA SA（Paris, France）〔PDF 首页〕 |
+| 代表论文 | Curriculum Learning（**#1143** 二作；ICML 2009 pp.41–48，DOI `10.1145/1553374.1553380`） |
+| 邮箱 | PDF 首页明文 2009 旧邮箱 `jeromelouradour@gmail.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**课程学习 / 难度调度 / 序列与语音识别** → serves **data / pretrain / zhulong / harness / designflow**；未发信：无现行 A 级明文邮箱 + 无 xianlun 中文版。 |
+
+### 1933. Jeff Pool（待跟踪（只建档）· Learning both Weights and Connections #1144 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jeff Pool（`语言=英文(判据=英语姓名族属 + 美国 NVIDIA 机构；未发信)`） |
+| 机构 | 论文时 NVIDIA〔PDF 首页〕；现况未核 |
+| 代表论文 | Learning both Weights and Connections for Efficient Neural Networks（**#1144** 二作；NeurIPS 2015 pp.1135–1143，arXiv:1506.02626v3） |
+| 邮箱 | PDF 首页明文 2015 旧邮箱 `jpool@nvidia.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**网络剪枝 / 稀疏化 / 高效训练与推理** → serves **SLM / pretrain / zhulong / harness / designflow**；未发信：无现行 A 级明文邮箱 + 无 xianlun 中文版。 |
+
+### 1934. John Tran（待跟踪（只建档）· Learning both Weights and Connections #1144 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | John Tran（`语言=英文(判据=英语姓名族属 + 美国 NVIDIA 机构；未发信)`） |
+| 机构 | 论文时 NVIDIA〔PDF 首页〕；现况未核 |
+| 代表论文 | Learning both Weights and Connections for Efficient Neural Networks（**#1144** 三作；NeurIPS 2015 pp.1135–1143，arXiv:1506.02626v3） |
+| 邮箱 | PDF 首页明文 2015 旧邮箱 `johntran@nvidia.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**网络剪枝 / 稀疏化 / 高效推理** → serves **SLM / pretrain / zhulong / harness / designflow**；未发信：无现行 A 级明文邮箱 + 无 xianlun 中文版。 |
+
+### 1935. Yoon Kim（待跟踪（只建档）· Sequence-Level Knowledge Distillation #1145 一作 · **Parallelizing Linear Transformers with the Delta Rule over Sequence Length**（**#1693** 末作；NeurIPS 2024，arXiv:2406.06484v6））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yoon Kim（`语言=한국어(判据=韩文姓名族属 Kim + 美国 Harvard/NYU 机构；具体韩文名未核；未发信)`） |
+| 机构 | 论文时 School of Engineering and Applied Sciences, Harvard University〔PDF 首页〕；#1381 论文时 New York University〔PDF 首页〕；现况未核 |
+| 代表论文 | **Gated Linear Attention Transformers with Hardware-Efficient Training（#1683 末位；ICML 2024，arXiv:2312.06635v6）** · Sequence-Level Knowledge Distillation（**#1145** 一作；EMNLP 2016 pp.1317–1327，DOI `10.18653/v1/D16-1139`）· **Convolutional Neural Networks for Sentence Classification（TextCNN；#1381 独著；EMNLP 2014 pp.1746–1751，DOI `10.3115/v1/D14-1181`，arXiv:1408.5882v2；论文时 New York University）** · **DoLa: Decoding by Contrasting Layers Improves Factuality in Large Language Models（#1520 四作；ICLR 2024，arXiv:2309.03883v2）** · **Parallelizing Linear Transformers with the Delta Rule over Sequence Length**（**#1693** 末作；NeurIPS 2024，arXiv:2406.06484v6） · **Self-Adapting Language Models（#1731 五作；NeurIPS 2025，arXiv:2506.10943v2）** |
+| 邮箱 | PDF 首页明文 2016 旧邮箱 `yoonkim@seas.harvard.edu`〔仅记录，不用于联系〕；#1381 PDF 首页明文 2014 旧邮箱 `yhk255@nyu.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**知识蒸馏 / NMT / 序列级训练目标** → serves **posttrain / SLM / data / harness / zhulong / designflow**；未发信：无现行 A 级明文邮箱 + 无 xianlun 中文版。 |
+
+### 1936. Alexander M. Rush（待跟踪（只建档）· Sequence-Level Knowledge Distillation #1145 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Alexander M. Rush（`语言=英文(判据=英语姓名族属 + 美国 Harvard 机构；未发信)`） |
+| 机构 | 论文时 School of Engineering and Applied Sciences, Harvard University〔PDF 首页〕；现况未核 |
+| 代表论文 | Sequence-Level Knowledge Distillation（**#1145** 二作；EMNLP 2016 pp.1317–1327，DOI `10.18653/v1/D16-1139`） · **OBELICS: An Open Web-Scale Filtered Dataset of Interleaved Image-Text Documents（#1352 九作/资深 †；NeurIPS 2023，DOI 10.52202/075280-3138，arXiv:2306.16527v2）** · **Transformers: State-of-the-Art Natural Language Processing（#1639 第 22 位/末位；EMNLP 2020 Demo，arXiv:1910.03771v5）** |
+| 邮箱 | PDF 首页明文 2016 旧邮箱 `srush@seas.harvard.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**NLP 生成 / 蒸馏 / 结构化预测** → serves **posttrain / SLM / data / harness / zhulong / designflow**；未发信：无现行 A 级明文邮箱 + 无 xianlun 中文版。 |
+
+### 1937. Benoit Jacob（待跟踪（只建档）· Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Benoit Jacob（`语言=法文(判据=法语姓名族属 + 美国 Google 机构；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference（**#1146** 一作；CVPR 2018 pp.2704–2713，DOI `10.1109/CVPR.2018.00286`，arXiv:1712.05877v1） |
+| 邮箱 | PDF 首页明文 `{benoitjacob,skligys,bochen,menglong,mttang,howarda,hadam,dkalenichenko}@google.com`〔2018 旧邮箱，仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**整数算术-only 量化 / 量化感知训练 / 端侧推理** → serves **SLM / vision / zhulong / posttrain / pretrain / harness**；未发信：无 xianlun 中文版； |
+
+### 1938. Skirmantas Kligys（待跟踪（只建档）· Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Skirmantas Kligys（`语言=英文(判据=立陶宛姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference（**#1146** 二作；CVPR 2018，arXiv:1712.05877v1） |
+| 邮箱 | PDF 首页组邮箱（2018 旧，仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**8-bit 量化 / 整数内核 / 端侧推理** → serves **SLM / vision / zhulong / posttrain**；未发信：无 xianlun 中文版； |
+
+### 1939. Bo Chen（待跟踪（只建档）· Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Bo Chen（`语言=中文(判据=拼音姓名族属 + 美国 Google 机构；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference（**#1146** 三作；CVPR 2018，arXiv:1712.05877v1） | · **MnasNet: Platform-Aware Neural Architecture Search for Mobile（#1244，二作；arXiv:1807.11626v3；CVPR 2019；论文时 Google Inc.）**
+| 邮箱 | PDF 首页组邮箱（2018 旧，仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**量化推理 / 模型压缩** → serves **SLM / vision / zhulong / posttrain**；未发信：无 xianlun 中文版； |
+
+### 1940. Menglong Zhu（待跟踪（只建档）· Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Menglong Zhu（`语言=中文(判据=拼音姓名族属 + 美国 Google 机构；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference（**#1146** 四作；CVPR 2018，arXiv:1712.05877v1） |
+| 邮箱 | PDF 首页组邮箱（2018 旧，仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**量化 / 端侧视觉模型** → serves **SLM / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1941. Matthew Tang（待跟踪（只建档）· Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Matthew Tang（`语言=英文(判据=英语姓名族属 + 美国 Google 机构；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference（**#1146** 五作；CVPR 2018，arXiv:1712.05877v1） |
+| 邮箱 | PDF 首页组邮箱（2018 旧，仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**量化推理 / 移动端部署** → serves **SLM / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1942. Andrew Howard（待跟踪（只建档）· Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Andrew Howard（`语言=英文(判据=英语姓名族属 + 美国 Google 机构；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference（**#1146** 六作；CVPR 2018，arXiv:1712.05877v1） | · **MnasNet: Platform-Aware Neural Architecture Search for Mobile（#1244，六作；arXiv:1807.11626v3；CVPR 2019；论文时 Google Inc.）**
+| 邮箱 | PDF 首页组邮箱（2018 旧，仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**移动端视觉 / 高效模型** → serves **SLM / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1943. Hartwig Adam（待跟踪（只建档）· Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Hartwig Adam（`语言=德文(判据=德语姓名族属 + 美国 Google 机构；母语称谓+英文兜底；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference（**#1146** 七作；CVPR 2018，arXiv:1712.05877v1）· **Rethinking Atrous Convolution for Semantic Image Segmentation（DeepLabv3）**（**#1258** 末位；arXiv:1706.05587v3 / 2017 预印本） |
+| 邮箱 | PDF 首页组邮箱（2018 旧，仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**移动视觉 / 量化部署** → serves **SLM / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1944. Dmitry Kalenichenko（待跟踪（只建档）· Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Dmitry Kalenichenko（`语言=英文(判据=俄语姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference（**#1146** 八作；CVPR 2018，arXiv:1712.05877v1）；FaceNet: A Unified Embedding for Face Recognition and Clustering（**#1182** 二作；CVPR 2015，arXiv:1503.03832v3） |
+| 邮箱 | PDF 首页组邮箱（2018 旧，仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**量化推断 / 移动端视觉** → serves **SLM / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1945. Max Willsey（待跟踪（只建档）· egg: Fast and Extensible Equality Saturation）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Max Willsey（`语言=英文(判据=英语姓名族属 + 美国 University of Washington 机构；未发信)`） |
+| 机构 | 论文时 University of Washington〔PDF v3 首页〕；现况未核 |
+| 代表论文 | egg: Fast and Extensible Equality Saturation（**#1147** 一作；POPL 2021 / PACMPL 5(POPL):1–29，DOI `10.1145/3434304`，arXiv:2004.03082v3） |
+| 邮箱 | PDF 未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**E-graph / 等式饱和 / 程序重写优化** → serves **designflow / harness / zhulong / data**；未发信：无 xianlun 中文版； |
+
+### 1946. Chandrakana Nandi（待跟踪（只建档）· egg: Fast and Extensible Equality Saturation）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Chandrakana Nandi（`语言=英文(判据=印度裔姓名族属 + 美国 University of Washington 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 University of Washington〔PDF v3 首页〕；现况未核 |
+| 代表论文 | egg: Fast and Extensible Equality Saturation（**#1147** 二作；POPL 2021，arXiv:2004.03082v3） |
+| 邮箱 | PDF 未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**等式饱和 / 程序综合 / 3D 建模优化** → serves **designflow / harness / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1947. Yisu Remy Wang（待跟踪（只建档）· egg: Fast and Extensible Equality Saturation）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yisu Remy Wang（`语言=中文(判据=拼音姓名族属 + 美国 University of Washington 机构；未发信)`） |
+| 机构 | 论文时 University of Washington〔PDF v3 首页〕；现况未核 |
+| 代表论文 | egg: Fast and Extensible Equality Saturation（**#1147** 三作；POPL 2021，arXiv:2004.03082v3） |
+| 邮箱 | PDF 未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**E-graph / 程序优化 / 查询优化** → serves **designflow / harness / zhulong / data**；未发信：无 xianlun 中文版； |
+
+### 1948. Oliver Flatt（待跟踪（只建档）· egg: Fast and Extensible Equality Saturation）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Oliver Flatt（`语言=英文(判据=英语姓名族属 + 美国 University of Utah 机构；未发信)`） |
+| 机构 | 论文时 University of Utah〔PDF v3 首页〕；现况未核 |
+| 代表论文 | egg: Fast and Extensible Equality Saturation（**#1147** 四作；POPL 2021，arXiv:2004.03082v3） |
+| 邮箱 | PDF 未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**E-graph 库实现 / 重写优化** → serves **designflow / harness / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1949. Zachary Tatlock（待跟踪（只建档）· egg: Fast and Extensible Equality Saturation）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zachary Tatlock（`语言=英文(判据=英语姓名族属 + 美国 University of Washington 机构；未发信)`） |
+| 机构 | 论文时 University of Washington〔PDF v3 首页〕；现况未核 |
+| 代表论文 | egg: Fast and Extensible Equality Saturation（**#1147** 五作；POPL 2021，arXiv:2004.03082v3） |
+| 邮箱 | PDF 未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**程序验证 / 编译器优化 / 等价饱和** → serves **designflow / harness / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1950. Pavel Panchekha（待跟踪（只建档）· egg: Fast and Extensible Equality Saturation）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Pavel Panchekha（`语言=英文(判据=俄语姓名族属 + 美国 University of Utah 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 University of Utah〔PDF v3 首页〕；现况未核 |
+| 代表论文 | egg: Fast and Extensible Equality Saturation（**#1147** 末位；POPL 2021，arXiv:2004.03082v3） |
+| 邮箱 | PDF 未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**数值程序优化 / E-graph 应用** → serves **designflow / harness / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1951. Adriana Romero（待跟踪（只建档）· FitNets: Hints for Thin Deep Nets）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Adriana Romero（`语言=西班牙语(判据=西语姓名族属 + 西班牙 Universitat de Barcelona 机构；未发信)`） |
+| 机构 | 论文时 Universitat de Barcelona〔PDF v4 首页〕；现况未核 |
+| 代表论文 | FitNets: Hints for Thin Deep Nets（**#1148** 一作；ICLR 2015，arXiv:1412.6550v4） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**知识蒸馏 / 中间层提示 / 瘦深网络** → serves **SLM / posttrain / vision / zhulong / pretrain**；未发信：无 xianlun 中文版； |
+
+### 1952. Samira Ebrahimi Kahou（待跟踪（只建档）· FitNets: Hints for Thin Deep Nets）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Samira Ebrahimi Kahou（`语言=英文(判据=伊朗/法语区姓名族属难判 + 加拿大 École Polytechnique de Montréal 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 École Polytechnique de Montréal〔PDF v4 首页〕；现况未核 |
+| 代表论文 | FitNets: Hints for Thin Deep Nets（**#1148** 三作；ICLR 2015，arXiv:1412.6550v4） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**深度学习 / 知识蒸馏 / 多模态** → serves **SLM / posttrain / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1953. Antoine Chassang（待跟踪（只建档）· FitNets: Hints for Thin Deep Nets）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Antoine Chassang（`语言=法文(判据=法语姓名族属 + 加拿大 Université de Montréal 机构；未发信)`） |
+| 机构 | 论文时 Université de Montréal〔PDF v4 首页〕；现况未核 |
+| 代表论文 | FitNets: Hints for Thin Deep Nets（**#1148** 四作；ICLR 2015，arXiv:1412.6550v4） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**知识蒸馏 / 深层网络训练** → serves **SLM / posttrain / vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1954. Carlo Gatta（待跟踪（只建档）· FitNets: Hints for Thin Deep Nets）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Carlo Gatta（`语言=意大利语(判据=意大利姓名族属 + 西班牙 Centre de Visió per Computador 机构；未发信)`） |
+| 机构 | 论文时 Centre de Visió per Computador〔PDF v4 首页〕；现况未核 |
+| 代表论文 | FitNets: Hints for Thin Deep Nets（**#1148** 五作；ICLR 2015，arXiv:1412.6550v4） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**计算机视觉 / 模型压缩 / 蒸馏** → serves **vision / SLM / posttrain / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1955. Samuli Laine（待跟踪（只建档）· Analyzing and Improving the Image Quality of StyleGAN）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Samuli Laine（`语言=芬兰语称谓问候+英文正文(判据=芬兰姓名族属 + 美国 NVIDIA 机构；北欧系口径；未发信)`） |
+| 机构 | 论文时 NVIDIA〔PDF 首页〕；现况未核 |
+| 代表论文 | Analyzing and Improving the Image Quality of StyleGAN（**#1149** 二作；CVPR 2020，arXiv:1912.04958v2）；Elucidating the Design Space of Diffusion-Based Generative Models（**#1184** 四作；NeurIPS 2022，arXiv:2206.00364v2） · Progressive Growing of GANs for Improved Quality, Stability, and Variation（**#1195** 三作；ICLR 2018，arXiv:1710.10196v3） · Alias-Free Generative Adversarial Networks（**#1226** 三作；NeurIPS 2021，arXiv:2106.12423v4） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**生成式视觉 / 神经渲染 / 归一化** → serves **vision / pretrain / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1956. Miika Aittala（待跟踪（只建档）· Analyzing and Improving the Image Quality of StyleGAN）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Miika Aittala（`语言=芬兰语称谓问候+英文正文(判据=芬兰姓名族属 + 美国 NVIDIA 机构；北欧系口径；未发信)`） |
+| 机构 | 论文时 NVIDIA〔PDF 首页〕；现况未核 |
+| 代表论文 | Analyzing and Improving the Image Quality of StyleGAN（**#1149** 三作；CVPR 2020，arXiv:1912.04958v2）；Elucidating the Design Space of Diffusion-Based Generative Models（**#1184** 二作；NeurIPS 2022，arXiv:2206.00364v2） · Alias-Free Generative Adversarial Networks（**#1226** 二作；NeurIPS 2021，arXiv:2106.12423v4） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**生成式视觉 / 纹理与图像质量** → serves **vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1957. Jaakko Lehtinen（待跟踪（只建档）· Analyzing and Improving the Image Quality of StyleGAN）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jaakko Lehtinen（`语言=芬兰语称谓问候+英文正文(判据=芬兰姓名族属 + 美国 NVIDIA / 芬兰 Aalto University 机构；北欧系口径；未发信)`） |
+| 机构 | 论文时 NVIDIA and Aalto University〔PDF 首页〕；现况未核 |
+| 代表论文 | Analyzing and Improving the Image Quality of StyleGAN（**#1149** 四作；CVPR 2020，arXiv:1912.04958v2） · Progressive Growing of GANs for Improved Quality, Stability, and Variation（**#1195** 四作；ICLR 2018，arXiv:1710.10196v3） · Alias-Free Generative Adversarial Networks（**#1226** 六作；NeurIPS 2021，arXiv:2106.12423v4） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**生成式视觉 / 神经渲染 / 表征反演** → serves **vision / pretrain / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1958. Janne Hellsten（待跟踪（只建档）· Analyzing and Improving the Image Quality of StyleGAN）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Janne Hellsten（`语言=芬兰语称谓问候+英文正文(判据=芬兰姓名族属 + 美国 NVIDIA 机构；北欧系口径；未发信)`） |
+| 机构 | 论文时 NVIDIA〔PDF 首页〕；现况未核 |
+| 代表论文 | Analyzing and Improving the Image Quality of StyleGAN（**#1149** 五作；CVPR 2020，arXiv:1912.04958v2） · Alias-Free Generative Adversarial Networks（**#1226** 五作；NeurIPS 2021，arXiv:2106.12423v4） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**生成式视觉 / 训练系统** → serves **vision / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1959. Timo Aila（待跟踪（只建档）· Analyzing and Improving the Image Quality of StyleGAN）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Timo Aila（`语言=芬兰语称谓问候+英文正文(判据=芬兰姓名族属 + 美国 NVIDIA 机构；北欧系口径；未发信)`） |
+| 机构 | 论文时 NVIDIA〔PDF 首页〕；现况未核 |
+| 代表论文 | Analyzing and Improving the Image Quality of StyleGAN（**#1149** 六作；CVPR 2020，arXiv:1912.04958v2）；Elucidating the Design Space of Diffusion-Based Generative Models（**#1184** 三作；NeurIPS 2022，arXiv:2206.00364v2） · Progressive Growing of GANs for Improved Quality, Stability, and Variation（**#1195** 二作；ICLR 2018，arXiv:1710.10196v3） · Alias-Free Generative Adversarial Networks（**#1226** 七作；NeurIPS 2021，arXiv:2106.12423v4） |
+| 邮箱 | PDF 首页未见邮箱明文（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**生成式视觉 / 深度学习训练** → serves **vision / pretrain / zhulong**；未发信：无 xianlun 中文版； |
+
+### 1960. Forrest N. Iandola（待跟踪（只建档）· SqueezeNet）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Forrest N. Iandola（`语言=英文(判据=英文姓名族属 + 美国 DeepScale & UC Berkeley 机构；未发信)`） |
+| 机构 | 论文时 DeepScale & UC Berkeley〔PDF v4 首页〕；现况未核 |
+| 代表论文 | SqueezeNet: AlexNet-level accuracy with 50x fewer parameters and <0.5MB model size（**#1150** 一作；ICLR 2017，arXiv:1602.07360v4） |
+| 邮箱 | PDF 首页明文 2016 旧邮箱 `forresti@eecs.berkeley.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：**小模型架构 / 模型压缩 / 端侧部署** → serves **SLM / vision / zhulong**；未发信：无 xianlun 中文版； |

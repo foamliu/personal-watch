@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>论文观察日报 · 2027-01-02 · research 线</title>
+<style>
+  :root { --primary:#0b3d6e; --accent:#1f6feb; --bg:#f6f8fa; --card:#fff; --border:#d0d7de; --text:#1f2328; --muted:#59636e; --ok:#1a7f37; --warn:#9a6700; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+         color:var(--text); background:var(--bg); line-height:1.72; font-size:15px; }
+  .wrap { max-width:980px; margin:0 auto; padding:30px 20px 80px; }
+  header.hero { background:linear-gradient(135deg,#0b3d6e 0%,#1f6feb 100%); color:#fff; border-radius:14px;
+                padding:26px 30px; margin-bottom:20px; box-shadow:0 8px 24px rgba(11,61,110,.18); }
+  header.hero h1 { margin:0 0 7px; font-size:24px; }
+  header.hero .sub { font-size:14px; opacity:.95; }
+  header.hero .meta { margin-top:10px; font-size:13px; opacity:.92; }
+  .note { background:#fff8ef; border:1px solid #f0d9b5; border-left:4px solid #9a6700; border-radius:8px;
+          padding:10px 16px; font-size:13px; color:#6a4a00; margin-bottom:18px; }
+  h3.sec { color:var(--primary); border-bottom:2px solid #d8e3ef; padding-bottom:6px; margin:30px 0 16px; font-size:18px; }
+  .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:18px 20px; margin:14px 0;
+          box-shadow:0 1px 3px rgba(0,0,0,.04); }
+  .card h2 { font-size:16.5px; margin:0 0 10px; color:var(--primary); line-height:1.5; }
+  .card h4 { margin:0 0 10px; color:var(--primary); }
+  table.kv { border-collapse:collapse; width:100%; font-size:14px; }
+  table.kv th, table.kv td { border:1px solid var(--border); padding:8px 11px; text-align:left; vertical-align:top; }
+  table.kv th { width:112px; background:#eef3f8; color:var(--primary); font-weight:600; white-space:nowrap; }
+  table.lines { border-collapse:collapse; width:100%; font-size:14px; }
+  table.lines th, table.lines td { border:1px solid var(--border); padding:8px 11px; text-align:left; vertical-align:top; }
+  table.lines th { background:#eef3f8; color:var(--primary); font-weight:600; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .tag { display:inline-block; padding:1px 8px; border-radius:999px; font-size:12.5px; background:#e8f0fe; color:#1a4d8f; }
+  .tag.sci { background:#eef7ee; color:#1a7f37; }
+  .tag.b { background:#f3eefc; color:#6f42c1; }
+  ul { margin:8px 0 4px 20px; padding:0; }
+  li { margin:4px 0; }
+  .small { font-size:13.5px; color:var(--muted); }
+  code { background:#f0f3f6; padding:1px 5px; border-radius:4px; font-size:13px; }
+  details { border:1px dashed var(--border); border-radius:10px; padding:8px 14px; margin:12px 0; background:#fbfcfe; }
+  details summary { cursor:pointer; font-weight:600; color:var(--primary); }
+  footer { margin-top:36px; padding-top:14px; border-top:1px solid var(--border); color:var(--muted); font-size:12.5px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="hero">
+  <h1>论文观察日报 · 2027-01-02</h1>
+  <div class="sub">research 线 · 双轨（A 最新论文 50% / B 经典论文 50%）· <b>r730（06:00 时窗 · 今日第七轮 · 早报）</b> · A 轨 3/5（早报）· B 轨 +3 → 1742（#1740–#1742）；作者网 5291（X 252）；发信 413（今日 0/36）</div>
+  <div class="meta">今日进度：A 轨 <b>3 / 5</b>（早报 3 篇；晚报复盘 2 篇待 18:00 时窗）｜ B 轨 <b>+3 → 1742</b> ｜ 作者网 <b>5291</b>（X 252；r730 +26）｜ 发信 <b>413</b>（今日 0/36）｜ 回信 <b>0 新</b>（IMAP 125；实质 27 封/26 人 ≈6.54% + 婉拒 4 + 自动 1 = 31/30 ≈7.51%）｜ 每日译介 0/2 待办 ｜ 每日视频 0/1 待办</div>
+  <div class="meta">数据源：arXiv API（<code>export.arxiv.org</code>，r730 15/15 查询 <code>HTTP 200</code> + XML + 真实 <code>published</code>；<code>window_mode=override</code> 96h，kept 268 / dropped 305；A 轨 3/3 abs+PDF 实测核）· OpenAlex · Crossref · Semantic Scholar（查询日 2027-01-02，禁跨源比较）</div>
+</header>
+<div class="note">⚠️ <b>推荐 = 待读线索，非结论</b>。所有论文数字均为<b>作者自报</b>，本线<b>未复现</b>；A 轨每条 abs 均实测 <code>HTTP 200</code> + XML + 真实 <code>published</code>，PDF <code>%PDF-</code> + <code>pdftotext</code> 核；B 轨为经典论文（不计入每日 5 篇额度）。</div>
+
+<h3 class="sec">A 轨 · 今日推荐（早报 3 / 5）</h3>
+
+<div class="card">
+  <h2>1. Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory</h2>
+  <table class="kv">
+    <tr><th>中文一句话</th><td>研究「从版本化事实库继续训练」到底需要什么，才能同时做到<b>保留旧知 / 学会事实已改 / 应用变更</b>。作者自报：逐字重放 phase-1 训练行把遗忘从 <b>50–94%</b> 降到 <b>4–18%</b>（7B 到 397B MoE 基座皆然）；用未见模板从当前事实渲染的回放行守住预注册 5 个百分点内（5.0% vs 3.1%），旧值返回率 <b>4%</b> vs 保留被替换行时 <b>26%</b>；但学会变更难得多——重命名 API 省略旧名无效、需明示纠正，且模型按所写配对（含故意写错）方向学习；模型把新调用排第一 59–88% 却只 15–30% 写到 stub、可执行通过率 7–17%；提问时读库在 31 晚 Wikidata 编辑流上追平/超过训练权重；4-bit LoRA 适配器在他人单条事实 95.1% vs 86.9%、supersession 探针 17 vs 8/35。</td></tr>
+    <tr><th>作者/机构</th><td>Oliver Zahn（代表 Sapience Labs team；Sapience Labs）〔PDF 第 1 页〕；联系邮箱 <code>lvrzhn@gmail.com</code>（仅记录）</td></tr>
+    <tr><th>提交/更新</th><td>2026-12-31（v1；70 页 / 16 图 / 19 表；50,894 词；PDF 1.66MB；主实验预注册）</td></tr>
+    <tr><th>分类 + 标签</th><td><code>cs.LG</code>（cross <code>cs.AI</code>）· <span class="tag">借鉴</span> <span class="tag sci">科普</span> · 持续学习 / 版本化事实库 / replay / 事实更新 / LoRA / 预注册</td></tr>
+    <tr><th>arXiv abs</th><td><a href="https://arxiv.org/abs/2612.51103">arxiv.org/abs/2612.51103v1</a></td></tr>
+    <tr><th>推荐理由</th><td>直接服务 <b>§09 持续学习（主）</b>：给 V7「经验先验证再入长期知识 / 三时间尺度」一套可复现的条件匹配协议——重放、更正、应用分开测；「学会变更」与「提问时检索」的对比说明「存进知识库」≠「参数内化」。<b>harness（主）</b>：预注册 + 确定性 scorer + held-out 模板；<b>data（主）</b>：版本化事实库 + superseded 边；<b>designflow / zhulong（辅）</b>：训练行数与优化步匹配、读库 token 成本口径。</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h2>2. Language models infer atomic structures from multimodal characterization data</h2>
+  <table class="kv">
+    <tr><th>中文一句话</th><td>提出 <b>CharacterizationBench</b>：把晶体结构与 <b>8 种模拟表征</b>（NQR、IR、Raman、INS、UV-Vis、eDOS、XRD、STEM）配对，微调 14 个语言/视觉语言模型（270M–14B）生成完整结构，共 <b>528</b> 次微调运行。作者自报：知道<b>空间群</b>把结构匹配率中位提升 <b>17 个百分点</b>（超过任何单一测量增益的 <b>5 倍</b>）；XRD 与电子显微最有帮助（全体中位约 +2/+3pp；无空间群时 STEM +13pp、有时无增益）；<b>图像与文本输入表现相当</b>（中位差 &lt;1pp，图像多数对比 ccRMSD 更低）；更大模型更好。</td></tr>
+    <tr><th>作者/机构</th><td>Charles Rhys Campbell · Akshaya Ajith · Anuj Waje 等 5 位（+ Jaehyung Lee · Kamal Choudhary；Johns Hopkins University）〔PDF 第 1 页〕；通讯 <code>kchoudh2@jh.edu</code>（仅记录）</td></tr>
+    <tr><th>提交/更新</th><td>2026-12-31（v1；36 页（comment 记 37 页含 SI）/ 27,956 词；PDF 6.70MB）</td></tr>
+    <tr><th>分类 + 标签</th><td><code>cond-mat.mtrl-sci</code> · <span class="tag">借鉴</span> <span class="tag sci">科普</span> · 多模态感知 / 科学表征 / XRD / STEM / 晶体结构生成 / CharacterizationBench</td></tr>
+    <tr><th>arXiv abs</th><td><a href="https://arxiv.org/abs/2612.49797">arxiv.org/abs/2612.49797v1</a></td></tr>
+    <tr><th>推荐理由</th><td>直接服务 <b>§07 领域多模态感知（主）</b>：给「结构化优先 / 视觉补位」一条硬证据——<b>已知结构化先验（空间群）≫ 任何单一原始测量</b>；且「图像 vs 文本输入」几乎等价，提醒不要默认像素一定更强或文本一定更好，应按任务做对照。<b>vision（主）</b> 显微/衍射多模态入口；<b>data（主）</b> 8 模态基准与 528 次微调网格；<b>harness（主）</b> 受控消融表；<b>designflow / zhulong（辅）</b> 结构化约束字段与微调成本口径。</td></tr>
+  </table>
+  <details class="news-ready">
+    <summary>📰 news_ready · 可发头条</summary>
+    <ul>
+      <li><b>大众标题</b>：让 AI 别忘旧事、还能改错：重放旧数据比硬训更管用</li>
+      <li><b>一句话事实</b>：研究者用版本化事实库做继续训练，重放旧数据把遗忘从 50–94% 降到 4–18%（7B 到 397B）；但让模型真正改用一个改名后的 API，需要明确纠正。</li>
+      <li><b>可用数字</b>：遗忘 50–94% → 4–18%（摘要/§3.2）→ 7B–397B MoE 基座；旧值返回 4% vs 26%（摘要/§3.2）；新调用排第一 59–88% 但只 15–30% 写对 stub（§1）；可执行通过率 7–17%（摘要）；LoRA 适配器 95.1% vs 86.9%（摘要）。</li>
+      <li><b>配图</b>：Figure 1（PDF 第 2 页，版本化事实库 + 回放/纠正流程）；引用请标注：Oliver Zahn, arXiv 2612.51103。</li>
+      <li><b>一手信源</b>：Sapience Labs · Oliver Zahn · <a href="https://arxiv.org/abs/2612.51103">arXiv abs</a></li>
+      <li><b>话题点</b>：大模型上线后世界还在变：更新知识怎么才能既不「学新忘旧」又不「嘴上会、手上不会」？</li>
+      <li><b>不适合发的理由</b>：预印本、作者自报未复现；实验用 Llama-3.1-8B / Qwen2.5-7B 4-bit LoRA；非 EDA 场景。</li>
+    </ul>
+  </details>
+</div>
+
+<div class="card">
+  <h2>3. EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses</h2>
+  <table class="kv">
+    <tr><th>中文一句话</th><td>重测 OfficeQA 上 <b>63 个</b>「改了 harness 后 agent 就做对了」的表观修复：其中 <b>23</b> 个案例此前全部尝试失败，但即便这组里原 harness 在 6 次新试验中平均通过率 <b>31.9%</b>，编辑只在 <b>12/23</b> 比较中胜出（平均 31.9→50.0%）。提出 <b>EviMap</b> 共享记忆：把运行链接到编辑，区分整体增益与单任务可复现改变；VERSE 上较 Meta-Harness 均值高 <b>+6.3pp</b>（OfficeQA）/ <b>+8.6pp</b>（BrowseComp-Plus），用地图+指引替代提议者日记把 OfficeQA <b>62.6→64.8%</b>；较 edit ledger 对照 +9.2pp OfficeQA / +4.8pp BrowseComp-Plus；独立 judge 与基准一致 <b>96.3%</b>（2,719 答案）。</td></tr>
+    <tr><th>作者/机构</th><td>Yan Zhan* · Ziteng Feng* · Yuxiang Xie* 等 11 位（+ Zhenyu Cui · Mengkai Hou · Wanting Zhang · Tingyuan Zhu · Xin Wang · Yunze Song · Shaobo Liu · Zhijun Gao；Peking University / USTC / Southeast University / Institute of Science Tokyo / NUS / Shenzhen University / BYD）〔PDF 第 1 页〕；联系 <code>gaozhijun@pku.edu.cn</code>（仅记录）</td></tr>
+    <tr><th>提交/更新</th><td>2026-12-30（v1；23 页 / 6 图 / 9 表；12,046 词；PDF 2.07MB）</td></tr>
+    <tr><th>分类 + 标签</th><td><code>cs.AI</code>（cross <code>cs.CL</code> / <code>cs.LG</code>）· <span class="tag">借鉴</span> <span class="tag sci">科普</span> · agent harness / 经验验证 / 复测 / 共享记忆 / 自我改进</td></tr>
+    <tr><th>arXiv abs</th><td><a href="https://arxiv.org/abs/2612.48915">arxiv.org/abs/2612.48915v1</a></td></tr>
+    <tr><th>推荐理由</th><td>直接服务 <b>§09 持续学习（主）</b>：给「候选经验 → 同条件复现 → 主动找反例 → 迁移」一条可落地反例——<b>表观修复必须重测</b>（12/23 胜出），否则错误经验会跨轮传播；<b>harness（主）</b>：共享 evidence map、整体增益 vs 单任务复现分离；<b>data / designflow（辅）</b>：失败-成功配对的轨迹 schema 与判分门禁；<b>zhulong（辅）</b>：搜索预算口径（12 轮 × ≤3 编辑 × 3 次独立搜索）。</td></tr>
+  </table>
+  <details class="news-ready">
+    <summary>📰 news_ready · 可发头条</summary>
+    <ul>
+      <li><b>大众标题</b>：改完 AI 智能体就答对？先别急，可能只是这次碰巧</li>
+      <li><b>一句话事实</b>：研究者重测 OfficeQA 上 63 个 harness「修复」，其中 23 个案例此前全部尝试失败；但在这 23 个里原版 harness 在 6 次新试验中仍平均通过 31.9%，编辑只在 12/23 中胜出。</li>
+      <li><b>可用数字</b>：63 个表观修复 / 23 个此前全错（摘要）；原版平均 31.9% vs 编辑后 50.0%，仅 12/23 比较胜出（§1 / Table 4）；EviMap 较 Meta-Harness +6.3pp（OfficeQA）/ +8.6pp（BrowseComp-Plus）（摘要 / Table 1）；用地图+指引替日记 62.6→64.8%（摘要 / §4.3）；独立 judge 一致率 96.3%（2,719 答案）（§4.2）。</li>
+      <li><b>配图</b>：Figure 1（PDF 第 2 页，Meta-Harness diary vs EviMap 示意）；引用请标注：Yan Zhan et al., EviMap, arXiv 2612.48915。</li>
+      <li><b>一手信源</b>：Peking University 等 · Yan Zhan / Ziteng Feng / Yuxiang Xie 等 11 位 · <a href="https://arxiv.org/abs/2612.48915">arXiv abs</a></li>
+      <li><b>话题点</b>：AI 会改自己的提示词和工具链了：怎么区分「真修好了」和「只是这次运气好」？</li>
+      <li><b>不适合发的理由</b>：预印本、作者自报未复现；OfficeQA / BrowseComp-Plus / AppWorld 非 EDA；AppWorld 上各优化器均未超过 No Search Normal（§4.2）。</li>
+    </ul>
+  </details>
+</div>
+
+
+<h3 class="sec">B 轨 · 今日经典（+3 → 1742 · #1740–#1742）</h3>
+
+<div class="card">
+  <h4>#1740 Why there are complementary learning systems in the hippocampus and neocortex: Insights from the successes and failures of connectionist models of learning and memory <span class="tag b">经典</span></h4>
+  <table class="kv">
+    <tr><th>作者/机构</th><td>James L. McClelland · Bruce L. McNaughton · Randall C. O'Reilly（3 位；论文时 Carnegie Mellon University 等〔OpenAlex authorships；其余机构未列全〕）</td></tr>
+    <tr><th>出处</th><td>Psychological Review **102**(3):419–457，1995；DOI <a href="https://doi.org/10.1037/0033-295x.102.3.419">10.1037/0033-295x.102.3.419</a>（无 arXiv；PDF 付费墙未取得）</td></tr>
+    <tr><th>被引</th><td>OpenAlex <b>7,051</b>（W2047057213）· Crossref <b>4,299</b> · Semantic Scholar <b>5,857</b>（查询日 2027-01-02，禁跨源比较）— ≥500 ✔</td></tr>
+    <tr><th>一句话贡献</th><td>提出互补学习系统（CLS）理论：新皮层慢速、交错/重放学习以提取结构；海马快速、稀疏模式分离做情景记忆；用连接主义模型的成功与失败论证单靠慢速权重顺序学习会灾难性干扰，因此快/慢系统必须互补。</td></tr>
+    <tr><th>与我们工作的关系</th><td><b>§09（主）</b> 理论源头：快 episodic vs 慢 parametric 分工，解释 replay / interleaved 数据配比为何有效（A 轨 2612.51103 / 2612.51130 均引用）；<b>harness（辅）</b> 交错/重放与保留-学习权衡评测；<b>data（辅）</b> replay 配比；<b>pretrain / designflow / zhulong（辅）</b>；vision / posttrain / SLM：无直接建议。</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h4>#1741 Catastrophic Interference in Connectionist Networks: The Sequential Learning Problem <span class="tag b">经典</span></h4>
+  <table class="kv">
+    <tr><th>作者/机构</th><td>Michael E. McCloskey · Neal J. Cohen（2 位；论文时机构 OpenAlex 未列全〔仅列 School of Arts and Sciences〕）</td></tr>
+    <tr><th>出处</th><td>The Psychology of Learning and Motivation **24**:109–165，1989；DOI <a href="https://doi.org/10.1016/s0079-7421(08)60536-8">10.1016/s0079-7421(08)60536-8</a>（无 arXiv；PDF 付费墙未取得）</td></tr>
+    <tr><th>被引</th><td>OpenAlex <b>6,817</b>（W1682403713）· Crossref <b>2,691</b> · Semantic Scholar <b>5,802</b>（查询日 2027-01-02，禁跨源比较）— ≥500 ✔</td></tr>
+    <tr><th>一句话贡献</th><td>提出并命名灾难性干扰（catastrophic interference）：分布式连接主义网络顺序学习新任务/新事实会覆盖旧知识；给出最初的机制解释，为持续学习问题定名与定义失败模式。</td></tr>
+    <tr><th>与我们工作的关系</th><td><b>§09（主）</b> 问题命名与负向起点：无 replay / 无约束的顺序更新会覆盖旧能力；<b>harness（辅）</b> 保留率/遗忘率指标；<b>data（辅）</b> replay/交错数据；<b>pretrain / designflow / zhulong（辅）</b>；vision / posttrain / SLM：无直接建议。</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h4>#1742 LayoutLMv2: Multi-modal Pre-training for Visually-rich Document Understanding <span class="tag b">经典</span></h4>
+  <table class="kv">
+    <tr><th>作者/机构</th><td>Yang Xu* · Yiheng Xu* · Tengchao Lv* 等 12 位（+ Lei Cui · Furu Wei · Guoxin Wang · Yijuan Lu · Dinei Florencio · Cha Zhang · Wanxiang Che · Min Zhang · Lidong Zhou；Harbin Institute of Technology / Microsoft Research Asia / Microsoft Azure AI / Soochow University）</td></tr>
+    <tr><th>出处</th><td>ACL 2021，Long Papers pp.2579–2591，DOI <a href="https://doi.org/10.18653/v1/2021.acl-long.201">10.18653/v1/2021.acl-long.201</a>；arXiv:2012.14740v4（2020-12-29 / v4 2022-01-10，cs.CL；13 页 / 7,731 词 / 982,675 B）</td></tr>
+    <tr><th>被引</th><td>OpenAlex <b>1,043</b>（W3176851559）· Crossref <b>404</b> · Semantic Scholar <b>831</b>（查询日 2027-01-02，禁跨源比较）— ≥500 ✔</td></tr>
+    <tr><th>一句话贡献</th><td>两流多模态 Transformer 联合建模文本+布局+图像，加入空间感知自注意力与 text-image alignment / matching 预训练任务；作者自报 FUNSD 0.7895→0.8420、CORD 0.9493→0.9601、SROIE 0.9524→0.9781、Kleister-NDA 0.8340→0.8520、RVL-CDIP 0.9443→0.9564、DocVQA 0.7295→0.8672。</td></tr>
+    <tr><th>与我们工作的关系</th><td><b>§07（主）</b> 结构化版面+文本+图像联合感知先例：把布局/坐标当一等输入（与 2612.49797「结构化先验 > 原始模态」互补）；<b>vision（主）</b>；<b>data / pretrain / harness / designflow / zhulong（辅）</b>；posttrain / SLM：无直接建议。</td></tr>
+  </table>
+</div>
+
+
+<h3 class="sec">对各线的可执行建议（6 线 · r730 增量）</h3>
+<table class="lines">
+  <tr><th>线</th><th>可执行建议（r730 增量）</th></tr>
+  <tr><td><b>pretrain</b></td><td>无直接建议（三篇均非从头预训练，显式「无」）；可引 #1740/#1741 CLS 与灾难性干扰作顺序预训练/持续预训练的理论依据（辅）。</td></tr>
+  <tr><td><b>vision</b></td><td>① 感知器选型加「结构化先验 vs 原始模态」对照（2612.49797：空间群 +17pp > 任何单一测量 5 倍）；② 图像 vs 文本输入做等价性测试（中位差 <1pp）；③ 文档/图表类感知参考 #1742 的文本+布局+图像联合。</td></tr>
+  <tr><td><b>harness</b></td><td>① 引入复测门禁：像 2612.48915 对表观修复重测 ≥6 次，区分整体增益与单任务可复现改善（12/23 仅胜）；② 记录每次编辑↔运行链接，失败/被推翻经验也入账（Negative Experience）；③ 评测卡加入「保留旧知 vs 应用更新」两类指标（2612.51103）。</td></tr>
+  <tr><td><b>data</b></td><td>① 建版本化事实库并保留 superseded 旧值边（2612.51103：旧值仍回放时 26% 返回旧值 vs 4%）；② 经验入库走「候选→核对→复现→反例→迁移」；③ 留 held-out 新模板（unseen templates）；④ #1742 文本/布局/图像三模态预训练数据思路。</td></tr>
+  <tr><td><b>zhulong</b></td><td>① 训练成本口径分列 replay 行数 / 优化步数匹配 / 适配器参数 / 提问时读库 token（2612.51103）；② 感知微调网格成本：8 模态 × 14 模型 × 528 runs（2612.49797）；③ harness 搜索预算：12 轮 × 每轮 ≤3 编辑 × 3 次独立搜索（2612.48915）。</td></tr>
+  <tr><td><b>designflow</b></td><td>① 「结构化优先」可落成设计约束/字段进 Engineering State（空间群效应→已知约束应进 state/prompt，而非让视觉模型猜）；② 评测先 pre-registration + 确定性 scorer（2612.51103）；③ 复测门禁放进设计流 benchmark 判分流程（2612.48915）。</td></tr>
+  <tr><td><b>posttrain</b></td><td>① LoRA 4-bit 持续训练把「保留旧知」与「应用更新」分开评（2612.51103）；② 明示纠正比省略旧值有效（负/纠正数据设计）；③ #1740/#1741 支持 replay/interleaved 作为防遗忘基线。</td></tr>
+  <tr><td><b>SLM</b></td><td>无直接建议（三篇未做小模型独立实验；显式「无」）。</td></tr>
+</table>
+
+<h3 class="sec">附 · r730 检索、核验与运行状态</h3>
+<table class="lines">
+  <tr><th>项目</th><th>结果</th></tr>
+  <tr><td>检索</td><td>15/15 查询 <code>HTTP 200</code> + <code>application/atom+xml; charset=utf-8</code>；96h 窗口 kept <b>268</b> / dropped 305；公告批最新 2026-12-31；A 3 篇与 SEEN / papers.jsonl / TOP_K.jsonl / 近 7 天 daily 查重 0</td></tr>
+  <tr><td>A 轨实测</td><td>abs 3/3 <code>200</code>（43,795 / 41,196 / 41,612 B）；PDF 3/3 <code>200</code> + <code>%PDF-</code>：2612.51103 1,659,921 B / 70 页 / 50,894 词；2612.49797 6,704,420 B / 36 页 / 27,956 词〔&gt;5MiB 仅 /tmp〕；2612.48915 2,070,495 B / 23 页 / 12,046 词</td></tr>
+  <tr><td>B 轨核验</td><td>OpenAlex 3/3 <code>200</code>（7,051 / 6,817 / 1,043；W2047057213 / W1682403713 / W3176851559）；Crossref 3/3 <code>200</code>（4,299 / 2,691 / 404）；Semantic Scholar 3/3 <code>200</code>（5,857 / 5,802 / 831）；#1742 arXiv API <code>200</code> + atom、abs 37,036 B、PDF 982,675 B / 13 页 / 7,731 词；#1740/#1741 无 arXiv（1995/1989），PDF 付费墙未取得（仅 OpenAlex/Crossref 元数据核）</td></tr>
+  <tr><td>作者网</td><td>+26 → <b>5291</b>（X 252 不变；新 #5266–#5291；既有配合作者增补 #1742 代表作；⚠️ Xin Wang #5279 与既有 Microsoft Research Xin Wang 同名不同机构未合并）；归档 #1921–#1960 全文 → <code>AUTHORS_SNAPSHOTS_ARCHIVE.md</code>（819,768 → 860,688 B）</td></tr>
+  <tr><td>发信 / 回信</td><td>发信 <b>+0 → 413</b>（今日 0/36；六篇 xianlun <code>/abs</code> 与 <code>v1</code>–<code>v5</code> 全 404 ⇒ 不发信；DO_NOT_EMAIL 0 命中）；IMAP 只读 <b>125</b>（与 r724–r729 持平；msg123–125 为 GitHub Actions 通知，非回信）；0 新实质回信/婉拒/退信</td></tr>
+  <tr><td>译介 / 视频</td><td>每日译介 0 新（今日 0/2 待办；<code>0807.3917v1</code> 仍 BLOCKED 缺 <code>pstricks.tex</code>）；每日视频今日 0/1 待办（12-26 已完成 <code>2612.41332</code>，待发布）</td></tr>
+  <tr><td>体积</td><td>归档 #1737–#1739 全文 → <code>PAPERS_SNAPSHOTS_ARCHIVE.md</code>（2,424,905 → 2,445,695 B）；<code>PAPERS.md</code> <b>5,225,597 B</b> &lt; 5 MiB（余 17,283 B）；<code>AUTHORS.md</code> <b>5,213,774 B</b> &lt; 5 MiB（余 29,106 B）</td></tr>
+  <tr><td>V7 §07/§09 报告</td><td>107,280 B（sha256 <code>8127b22e…</code>；自包含 0 script / 0 img / 7 表 / 247 链接 / 3 处 TODO(BLOCKED)）；V7 源 copy md5 <code>3e558279…</code> 未变 ⇒ 保持有效未改；V4 报告 58,759 B（sha256 <code>7be25cad…</code>）保持有效</td></tr>
+  <tr><td>news_ready / voice_ready</td><td>📰 news_ready <b>2 条</b>（2612.51103 / 2612.48915）；🗣 voice_ready <b>0 条</b>（本期无）</td></tr>
+</table>
+
+<footer>
+  research 线 · <code>research/daily/2027-01-02.html</code> ｜ ⚠️ 推荐 = 待读线索，非结论；数字为作者自报、本线未复现 ｜ 生成：2027-01-02 06:xx CST（r730 · 06:00 时窗 · 早报）
+</footer>
+</div>
+</body>
+</html>
