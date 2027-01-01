@@ -176,7 +176,7 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
-> **当前计数（2027-01-01 17:xx · r717 · 17:00 时窗）**：作者 **5128** 人（编号最大 **5128**，本轮 **+7**）：`#1704 Efficient Lifelong Learning with A-GEM` → 新 **#5122 Arslan Chaudhry**（1；论文时 University of Oxford；只建档；既有 **Marc'Aurelio Ranzato #2391 / Marcus Rohrbach #3071 / Mohamed Elhoseiny #519** 增补 #1704 代表作）；`#1705 Progress & Compress` → 新 **#5123 Jelena Luketina**（1；论文时 University of Oxford；只建档；既有 **Jonathan Schwarz #3903 / Wojciech M. Czarnecki #2357 / Agnieszka Grabska-Barwińska #4526 / Yee Whye Teh #600 / Razvan Pascanu #677 / Raia Hadsell #2925** 增补 #1705 代表作）；`#1706 Large Scale Incremental Learning（BiC）` → 新 **#5124 Yinpeng Chen / #5125 Yuancheng Ye / #5126 Yandong Guo / #5127 Yun Fu / #5128 Yue Wu**（5；论文时 Microsoft Research / CUNY / Northeastern University；只建档；既有 **Zicheng Liu #3268 / Lijuan Wang #3269** 增补 #1706 代表作）；⚠️ #5128 Yue Wu（Northeastern）与既有 #2648 Yue Wu（Huawei Noah's Ark Lab）/ #3735 Yue Wu（Microsoft Research）同名不同人、不合并；X 已核验 **252**（不变）；新作者均只建档，X 未找到（不猜）。
+> **当前计数（2027-01-01 18:xx · r718 · 18:00 时窗）**：作者 **5145** 人（编号最大 **5145**，本轮 **+17**）：`#1707 Overcoming catastrophic forgetting with hard attention to the task` → 新 **#5129 Joan Serrà / #5130 Dídac Surís / #5131 Marius Miron / #5132 Alexandros Karatzoglou**（4；论文时 Telefónica Research / UPC / UPF〔PDF v3 首页〕；只建档）；`#1708 Reinforced Self-Training (ReST) for Language Modeling` → 新 **#5133 Tom Le Paine / #5134 Srivatsan Srinivasan / #5135 Ksenia Konyushkova / #5136 Lotte Weerts / #5137 Abhishek Sharma / #5138 Miaosen Wang / #5139 Chenjie Gu / #5140 Wolfgang Macherey / #5141 Arnaud Doucet / #5142 Orhan Firat**（10；论文时 Google DeepMind / Google Research〔PDF v2 首页〕；只建档；既有 **Caglar Gulcehre #3044 / Aditya Siddhant #1926 / Alex Ahern #2578 / Nando de Freitas #480** 增补 #1708 代表作）；`#1709 DER: Dynamically Expandable Representation for Class Incremental Learning` → 新 **#5143 Shipeng Yan / #5144 Jiangwei Xie / #5145 Xuming He**（3；论文时 ShanghaiTech University / SIMIT CAS / UCAS〔PDF v1 首页〕；只建档）；X 252 不变；未发信（xianlun 三篇 `/abs` 与 `v1`–`v4` 全 404；DO_NOT_EMAIL 0 命中）。
 > 📦 r712 计数快照 + 早期作者条目全文（35 条，#1806–#1840）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r717 体积滚动归档」；原文不改。
 > 📦 r711 计数快照 + 早期作者条目全文（35 条，#1771–#1805）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r712 体积滚动归档」；原文不改。
 > 📦 r710 计数快照 + 早期作者条目全文（35 条，#1736–#1770）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r711 体积滚动归档」；原文不改。
@@ -6701,7 +6701,7 @@
 |:--|:--|
 | 姓名 | Nando de Freitas（葡萄牙/巴西姓名族属 + 英国机构 ⇒ 英文信；本轮仅建档、不发） |
 | 机构 | **University of Oxford**（Department of Computer Science 教授）· Google DeepMind（论文时；未逐字核当前头衔） |
-| 代表论文 | **Dueling Network Architectures for Deep Reinforcement Learning**（2016，B 轨 **#513**，arXiv `1511.06581`，**末位作者**；ICML 2016）· 深度 RL / 概率模型系列 | · **Learning to learn by gradient descent by gradient descent**（**#1302** 末位（八作）；NeurIPS 2016，arXiv:1606.04474v2） |
+| 代表论文 | **Dueling Network Architectures for Deep Reinforcement Learning**（2016，B 轨 **#513**，arXiv `1511.06581`，**末位作者**；ICML 2016）· 深度 RL / 概率模型系列 | · **Learning to learn by gradient descent by gradient descent**（**#1302** 末位（八作）；NeurIPS 2016，arXiv:1606.04474v2） · **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 末位（14 作）；arXiv:2308.08998v2，2023） |
 | 邮箱 | **未公开**（牛津官方页 <https://www.cs.ox.ac.uk/people/nando.defreitas/> `HTTP 200` / 35,586 B，仅院系通用邮箱 `enquiries@cs.ox.ac.uk`，**非本人**；🚫 不臆造） |
 | 主页 | <https://www.cs.ox.ac.uk/people/nando.defreitas/>（`200` / 35,586 B；2026-11-30 15:0x） |
 | X 账号 | **`@NandoDF`**（本人牛津页外链 `twitter.com/NandoDF` + 代理抓 `x.com/NandoDF` `200` / 205,566 B，`og:title`=`Nando de Freitas (@NandoDF) on X`、bio=`I seek to understand intelligence & agency and build AI aligned with compassion...` ⇒ **双源、已核验**） |
@@ -23568,7 +23568,7 @@
 |:--|:--|
 | 姓名 | Aditya Siddhant（`语言=英文(判据=印度姓名族属 + 美国 Google Research 机构；英文兜底；未发信)`） |
 | 机构 | 论文时 Google Research〔PDF 首页〕；现况未核 |
-| 代表论文 | mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer（**#1141** 六作；NAACL-HLT 2021，arXiv:2010.11934v3） |
+| 代表论文 | mT5: A Massively Multilingual Pre-trained Text-to-Text Transformer（**#1141** 六作；NAACL-HLT 2021，arXiv:2010.11934v3） · **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 七作；arXiv:2308.08998v2，2023） |
 | 邮箱 | PDF 首页未见个人邮箱明文（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -32180,7 +32180,7 @@
 |:--|:--|
 | 姓名 | Alex Ahern（`语言=英文(判据=英文姓名族属 + Google DeepMind 英国机构)；未发信`） |
 | 机构 | 论文时 Google DeepMind (United Kingdom)〔OpenAlex〕；现况未核 |
-| 代表论文 | Faster sorting algorithms discovered using deep reinforcement learning（**#1292** 十作；Nature 618(7964):257–263，2023） |
+| 代表论文 | Faster sorting algorithms discovered using deep reinforcement learning（**#1292** 十作；Nature 618(7964):257–263，2023） · **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 八作；arXiv:2308.08998v2，2023） |
 | 邮箱 | 无全文明文邮箱（不猜）；无 A 级现行明文邮箱 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -38238,7 +38238,7 @@
 |:--|:--|
 | 姓名 | Caglar Gulcehre（`语言=英文(判据=土耳其姓名族属 + 加拿大 Université de Montréal；英文兜底)；未发信`） |
 | 机构 | 论文时 Université de Montréal〔PDF 首页〕；现况未核 |
-| 代表论文 | Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling（**#1367** 二作（共 4 位）；NIPS 2014 Workshop，arXiv:1412.3555v1） |
+| 代表论文 | Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling（**#1367** 二作（共 4 位）；NIPS 2014 Workshop，arXiv:1412.3555v1） · **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 一作；arXiv:2308.08998v2，2023） |
 | 邮箱 | PDF 未列邮箱（仅记录无明文地址）；未找到 A 级现行明文邮箱（不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -66800,5 +66800,263 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 新收 B 论文作者；价值点同 #1706（BiC 偏置校正）；⚠️ 与既有 #2648 Yue Wu（Huawei Noah's Ark Lab，PixArt-α）及 #3735 Yue Wu（Microsoft Research，Phi-4）同名不同人，不合并；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+
+---
+
+### 5129. Joan Serrà（待跟踪（只建档）· Overcoming catastrophic forgetting with HAT #1707 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Joan Serrà（`语言=加泰/西语(判据=姓名族属 + 西班牙 Telefónica Research 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Telefónica Research, Barcelona**〔PDF v3 首页〕 |
+| 代表论文 | **Overcoming catastrophic forgetting with hard attention to the task**（**#1707** 一作；ICML 2018 / PMLR 80，arXiv:1801.01423v3） |
+| 邮箱 | PDF 明文通讯 `joan.serra@telefonica.com`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1707（HAT / 任务级硬注意力掩码 / 遗忘率 ρ）；未发信：xianlun 无中文版（`/abs/1801.01423` 等 404 已核）+ PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5130. Dídac Surís（待跟踪（只建档）· Overcoming catastrophic forgetting with HAT #1707 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Dídac Surís（`语言=加泰/西语(判据=姓名族属 + 西班牙 UPC 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Telefónica Research** · **Universitat Politècnica de Catalunya**〔PDF v3 首页〕 |
+| 代表论文 | **Overcoming catastrophic forgetting with hard attention to the task**（**#1707** 二作；ICML 2018 / PMLR 80，arXiv:1801.01423v3） |
+| 邮箱 | PDF 未列个人邮箱（仅通讯邮箱在首页；仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1707；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5131. Marius Miron（待跟踪（只建档）· Overcoming catastrophic forgetting with HAT #1707 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Marius Miron（`语言=英文(判据=罗马尼亚姓名族属 + 西班牙机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Telefónica Research** · **Universitat Pompeu Fabra**〔PDF v3 首页〕 |
+| 代表论文 | **Overcoming catastrophic forgetting with hard attention to the task**（**#1707** 三作；ICML 2018 / PMLR 80，arXiv:1801.01423v3） |
+| 邮箱 | PDF 未列个人邮箱（仅通讯邮箱在首页；仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1707；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5132. Alexandros Karatzoglou（待跟踪（只建档）· Overcoming catastrophic forgetting with HAT #1707 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Alexandros Karatzoglou（`语言=英文(判据=希腊姓名族属 + 西班牙机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Telefónica Research**〔PDF v3 首页〕 |
+| 代表论文 | **Overcoming catastrophic forgetting with hard attention to the task**（**#1707** 四作；ICML 2018 / PMLR 80，arXiv:1801.01423v3） |
+| 邮箱 | PDF 未列个人邮箱（仅通讯邮箱在首页；仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1707；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5133. Tom Le Paine（待跟踪（只建档）· ReST #1708 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Tom Le Paine（`语言=英文(判据=英文姓名族属 + 英国/美国 Google DeepMind；未发信)`） |
+| 机构 | 论文时 **Google DeepMind**〔PDF v2 首页〕 |
+| 代表论文 | **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 共同一作；arXiv:2308.08998v2，2023） |
+| 邮箱 | PDF 未列个人邮箱（通讯 `ca9lar@gmail.com` 仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1708（ReST / Grow-Improve / 离线 RL）；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5134. Srivatsan Srinivasan（待跟踪（只建档）· ReST #1708 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Srivatsan Srinivasan（`语言=英文(判据=印度姓名族属 + Google DeepMind 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Google DeepMind**〔PDF v2 首页〕 |
+| 代表论文 | **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 共同一作；arXiv:2308.08998v2，2023） |
+| 邮箱 | PDF 未列个人邮箱（仅记录通讯邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1708；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5135. Ksenia Konyushkova（待跟踪（只建档）· ReST #1708 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ksenia Konyushkova（`语言=俄语姓名族属(俄语称谓+英文正文) + Google DeepMind 机构；未发信`） |
+| 机构 | 论文时 **Google DeepMind**〔PDF v2 首页〕 |
+| 代表论文 | **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 四作；arXiv:2308.08998v2，2023） |
+| 邮箱 | PDF 未列个人邮箱（仅记录通讯邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1708；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5136. Lotte Weerts（待跟踪（只建档）· ReST #1708 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Lotte Weerts（`语言=荷兰语姓名族属(荷语称谓+英文正文) + Google DeepMind 机构；未发信`） |
+| 机构 | 论文时 **Google DeepMind**〔PDF v2 首页〕 |
+| 代表论文 | **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 五作；arXiv:2308.08998v2，2023） |
+| 邮箱 | PDF 未列个人邮箱（仅记录通讯邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1708；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5137. Abhishek Sharma（待跟踪（只建档）· ReST #1708 六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Abhishek Sharma（`语言=英文(判据=印度姓名族属 + Google DeepMind 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Google DeepMind**〔PDF v2 首页〕 |
+| 代表论文 | **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 六作；arXiv:2308.08998v2，2023） |
+| 邮箱 | PDF 未列个人邮箱（仅记录通讯邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1708；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5138. Miaosen Wang（待跟踪（只建档）· ReST #1708 九作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Miaosen Wang（`语言=中文(判据=拼音姓名族属 + 美国 Google DeepMind 机构；未发信)`） |
+| 机构 | 论文时 **Google DeepMind**〔PDF v2 首页〕 |
+| 代表论文 | **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 九作；arXiv:2308.08998v2，2023） |
+| 邮箱 | PDF 未列个人邮箱（仅记录通讯邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1708；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5139. Chenjie Gu（待跟踪（只建档）· ReST #1708 十作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Chenjie Gu（`语言=中文(判据=拼音姓名族属 + 美国 Google DeepMind 机构；未发信)`） |
+| 机构 | 论文时 **Google DeepMind**〔PDF v2 首页〕 |
+| 代表论文 | **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 十作；arXiv:2308.08998v2，2023） |
+| 邮箱 | PDF 未列个人邮箱（仅记录通讯邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1708；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5140. Wolfgang Macherey（待跟踪（只建档）· ReST #1708 十一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Wolfgang Macherey（`语言=德文姓名族属(德语称谓+英文正文) + Google Research 机构；未发信`） |
+| 机构 | 论文时 **Google Research**〔PDF v2 首页〕 |
+| 代表论文 | **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 十一作；arXiv:2308.08998v2，2023） |
+| 邮箱 | PDF 未列个人邮箱（仅记录通讯邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1708；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5141. Arnaud Doucet（待跟踪（只建档）· ReST #1708 十二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Arnaud Doucet（`语言=法文姓名族属(法语称谓+英文正文) + Google DeepMind 机构；未发信`） |
+| 机构 | 论文时 **Google DeepMind**〔PDF v2 首页〕 |
+| 代表论文 | **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 十二作；arXiv:2308.08998v2，2023） |
+| 邮箱 | PDF 未列个人邮箱（仅记录通讯邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1708；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5142. Orhan Firat（待跟踪（只建档）· ReST #1708 十三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Orhan Firat（`语言=土耳其姓名族属 + Google DeepMind 机构；英文兜底；未发信`） |
+| 机构 | 论文时 **Google DeepMind**〔PDF v2 首页〕 |
+| 代表论文 | **Reinforced Self-Training (ReST) for Language Modeling**（**#1708** 十三作；arXiv:2308.08998v2，2023） |
+| 邮箱 | PDF 未列个人邮箱（仅记录通讯邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1708；未发信：xianlun 无中文版 + 无个人明文邮箱 ⇒ 只建档。 |
+
+---
+
+### 5143. Shipeng Yan（待跟踪（只建档）· DER #1709 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shipeng Yan（`语言=中文(判据=拼音姓名族属 + 中国 ShanghaiTech / SIMIT CAS / UCAS 机构；未发信)`） |
+| 机构 | 论文时 **ShanghaiTech University** · **Shanghai Institute of Microsystem and Information Technology, CAS** · **University of Chinese Academy of Sciences**〔PDF v1 首页〕 |
+| 代表论文 | **DER: Dynamically Expandable Representation for Class Incremental Learning**（**#1709** 共同一作；CVPR 2021 Oral，arXiv:2103.16788v1） |
+| 邮箱 | PDF 明文 `yanshp@shanghaitech.edu.cn`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1709（DER / 动态扩展表征 / 通道掩码剪枝）；未发信：xianlun 无中文版（`/abs/2103.16788` 等 404 已核）+ PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5144. Jiangwei Xie（待跟踪（只建档）· DER #1709 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jiangwei Xie（`语言=中文(判据=拼音姓名族属 + 中国 ShanghaiTech University 机构；未发信)`） |
+| 机构 | 论文时 **ShanghaiTech University**〔PDF v1 首页〕 |
+| 代表论文 | **DER: Dynamically Expandable Representation for Class Incremental Learning**（**#1709** 共同一作；CVPR 2021 Oral，arXiv:2103.16788v1） |
+| 邮箱 | PDF 明文 `xiejw@shanghaitech.edu.cn`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1709；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
+
+---
+
+### 5145. Xuming He（待跟踪（只建档）· DER #1709 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Xuming He（`语言=中文(判据=拼音姓名族属 + 中国 ShanghaiTech University 机构；未发信)`） |
+| 机构 | 论文时 **ShanghaiTech University** · **Shanghai Engineering Research Center of Intelligent Vision and Imaging**〔PDF v1 首页〕 |
+| 代表论文 | **DER: Dynamically Expandable Representation for Class Incremental Learning**（**#1709** 三作；CVPR 2021 Oral，arXiv:2103.16788v1） |
+| 邮箱 | PDF 明文 `hexm@shanghaitech.edu.cn`（仅记录；未发信） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1709；未发信：xianlun 无中文版 + PDF 明文仅记录 ⇒ 只建档。 |
 
 ---

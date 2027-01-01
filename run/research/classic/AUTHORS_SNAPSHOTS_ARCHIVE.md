@@ -2751,3 +2751,10 @@
 > **当前计数（2027-01-01 12:xx · r712 · 12:00 时窗）**：作者 **5102** 人（编号最大 **5102**，本轮 **+8**）：`#1698 Don't Stop Pretraining` → 新 **#5095 Ana Marasović / #5096 Swabha Swayamdipta / #5097 Doug Downey**（3；论文时 Allen Institute for AI / University of Washington〔PDF v3 首页〕；只建档；既有 **Suchin Gururangan #3866 / Kyle Lo #3973 / Iz Beltagy #145 / Noah A. Smith #202** 增补 #1698 代表作）；`#1699 PackNet` → 新 **#5098 Arun Mallya / #5099 Svetlana Lazebnik**（2；论文时 UIUC；只建档）；`#1700 TimesNet` → 新 **#5100 Tengge Hu / #5101 Yong Liu / #5102 Hang Zhou**（3；论文时 Tsinghua University；只建档；既有 **Haixu Wu #4275 / Jianmin Wang #4277 / Mingsheng Long #4278** 增补 #1700 代表作）；X 已核验 **252**（不变）；新作者均只建档，X 未找到（不猜）。
 
 **本轮快照（r717 · 2027-01-01 17:00 时窗）**：作者 **5128** 人（r717 +7：#5122 Arslan Chaudhry / #5123 Jelena Luketina / #5124 Yinpeng Chen / #5125 Yuancheng Ye / #5126 Yandong Guo / #5127 Yun Fu / #5128 Yue Wu；既有 #519/#600/#677/#2357/#2391/#2925/#3071/#3268/#3269/#3903/#4526 增补 #1704–#1706 代表作；X 已核验 252 不变）；本轮归档 #1806–#1840 全文 + r712 计数快照 → 本文件。
+
+
+---
+
+**r718 体积滚动归档（2027-01-01）**：移出 r717 计数快照原文（原文不改）：
+
+> **当前计数（2027-01-01 17:xx · r717 · 17:00 时窗）**：作者 **5128** 人（编号最大 **5128**，本轮 **+7**）：`#1704 Efficient Lifelong Learning with A-GEM` → 新 **#5122 Arslan Chaudhry**（1；论文时 University of Oxford；只建档；既有 **Marc'Aurelio Ranzato #2391 / Marcus Rohrbach #3071 / Mohamed Elhoseiny #519** 增补 #1704 代表作）；`#1705 Progress & Compress` → 新 **#5123 Jelena Luketina**（1；论文时 University of Oxford；只建档；既有 **Jonathan Schwarz #3903 / Wojciech M. Czarnecki #2357 / Agnieszka Grabska-Barwińska #4526 / Yee Whye Teh #600 / Razvan Pascanu #677 / Raia Hadsell #2925** 增补 #1705 代表作）；`#1706 Large Scale Incremental Learning（BiC）` → 新 **#5124 Yinpeng Chen / #5125 Yuancheng Ye / #5126 Yandong Guo / #5127 Yun Fu / #5128 Yue Wu**（5；论文时 Microsoft Research / CUNY / Northeastern University；只建档；既有 **Zicheng Liu #3268 / Lijuan Wang #3269** 增补 #1706 代表作）；⚠️ #5128 Yue Wu（Northeastern）与既有 #2648 Yue Wu（Huawei Noah's Ark Lab）/ #3735 Yue Wu（Microsoft Research）同名不同人、不合并；X 已核验 **252**（不变）；新作者均只建档，X 未找到（不猜）。
