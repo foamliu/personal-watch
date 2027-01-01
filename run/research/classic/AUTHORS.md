@@ -176,7 +176,8 @@
 
 > 📦 早期计数快照（2 条，r705/r706）已按 §5 体积滚动原样归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r707 体积滚动归档（2027-01-01）」；原文不改。
 
-> **当前计数（2027-01-01 08:xx · r708 · 08:00 时窗）**：作者 **5032** 人（编号最大 **5032**，本轮 **+4**）：`#1686 FEVER` → 新 **#5029 Andreas Vlachos / #5030 Christos Christodoulopoulos / #5031 Arpit Mittal**（3；既有 #63 增补）；`#1687 PIQA` → 0 新（既有 #1441/#510/#2937/#1907/#2939 增补）；`#1688 OpenBookQA` → 新 **#5032 Todor Mihaylov**（1；既有 #511/#3328/#3334 增补）；均只建档，X 未找到（不猜）；X 已核验 **252** 不变。
+> **当前计数（2027-01-01 09:xx · r709 · 09:00 时窗）**：作者 **5043** 人（编号最大 **5043**，本轮 **+11**）：`#1689 Prometheus` → 新 **#5033 Seungone Kim / #5034 Jamin Shin / #5035 Yejin Cho / #5036 Joel Jang / #5037 Shayne Longpre / #5038 Hwaran Lee / #5039 Seongjin Shin / #5040 Sungdong Kim**（8；论文时 KAIST AI / NAVER AI Lab / NAVER Cloud / University of Washington / MIT〔PDF v2 首页〕；只建档；既有 **Sangdoo Yun / James Thorne #63 / Minjoon Seo** 增补 #1689 代表作）；`#1690 JudgeLM` → 0 新（**Lianghui Zhu / Xinggang Wang / Xinlong Wang** 均既有，增补 #1690 代表作）；`#1691 ORB-SLAM` → 新 **#5041 Raul Mur-Artal / #5042 J. M. M. Montiel / #5043 Juan D. Tardós**（3；论文时 Universidad de Zaragoza (I3A)〔PDF v2 首页〕；只建档；2015 旧邮箱仅记录）；X 已核验 **252**（不变）；新作者均只建档，X 未找到（不猜）。
+> 📦 r708 计数快照 + 早期作者条目全文（12 条，#1689–#1700）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r709 体积滚动归档」；原文不改。
 > 📦 r707 计数快照 + 早期作者条目全文（3 条）已归档 → `AUTHORS_SNAPSHOTS_ARCHIVE.md`「r708 体积滚动归档」；原文不改。
 
 
@@ -1007,7 +1008,7 @@
 |:--|:--|
 | 姓名 | James Thorne |
 | 机构 | **Theia Insights（CTO，X bio 自述）**；论文发表时为 **KAIST AI** |
-| 代表论文 | ORPO（`2403.07691`，**三作 / 通讯**） · **FEVER: a large-scale dataset for Fact Extraction and VERification**（**#1686** 一作；NAACL-HLT 2018，arXiv:1803.05355v3） |
+| 代表论文 | ORPO（`2403.07691`，**三作 / 通讯**） · **FEVER: a large-scale dataset for Fact Extraction and VERification**（**#1686** 一作；NAACL-HLT 2018，arXiv:1803.05355v3） · **Prometheus: Inducing Fine-grained Evaluation Capability in Language Models**（**#1689** 共作；ICLR 2024，arXiv:2310.08491v2） |
 | 邮箱 | **thorne@kaist.ac.kr**（来源：论文 HTML 作者块逐字 `{jiwoo_hong, noah.lee, thorne}@kaist.ac.kr`，ar5iv 实测 `HTTP 200` / 59,114 B）；⚠️ **本人当前主页不可用**（`j6mes.com` 实测 `000`；`james-thorne.github.io` 返回 GitHub Pages「Site not found」）⇒ 只能用论文通讯地址，**若退信记「通道失效」不重发** |
 | 主页 | **未找到**（上述两个候选均不可用；🚫 不写猜测链接） |
 | X 账号 | **@j6mes**（核验：`x_fetch.py` 实测 `200`，`og:description` = `CTO at Theia Insights. PhD from @cambridge_cl. Co-organiser of fever workshop`） |
@@ -8270,7 +8271,7 @@
 |:--|:--|
 | 姓名 | Sangdoo Yun（윤상두；韩文姓名族属 ⇒ 发信用 **한국어**） |
 | 机构 | **NAVER**（Clova AI Research）；CutMix 发表时亦关联 Korea University |
-| 代表论文 | **CutMix: Regularization Strategy to Train Strong Classifiers with Localizable Features**（`1905.04899`，B 轨 **#638**，一作，ICCV 2019 oral）· OCR-free Document Understanding Transformer（Donut，**#1342** 共作；ECCV 2022 pp.498–517，arXiv:2111.15664v5） · Character Region Awareness for Text Detection（CRAFT，**#1423** 四作；CVPR 2019 pp.9357–9366，arXiv:1904.01941v1） |
+| 代表论文 | **CutMix: Regularization Strategy to Train Strong Classifiers with Localizable Features**（`1905.04899`，B 轨 **#638**，一作，ICCV 2019 oral）· OCR-free Document Understanding Transformer（Donut，**#1342** 共作；ECCV 2022 pp.498–517，arXiv:2111.15664v5） · Character Region Awareness for Text Detection（CRAFT，**#1423** 四作；CVPR 2019 pp.9357–9366，arXiv:1904.01941v1） · **Prometheus: Inducing Fine-grained Evaluation Capability in Language Models**（**#1689** 共作；ICLR 2024，arXiv:2310.08491v2） |
 | 邮箱 | **oodgnas@gmail.com**（A 级：本人主页 <https://sangdooyun.github.io/> `200` / 10,115 B，页内明文 `mailto:oodgnas@gmail.com`，2026-12-05 核验） |
 | 主页 | <https://sangdooyun.github.io/>（`200`） |
 | X 账号 | 未找到 X（主页无 X 外链；不猜） |
@@ -22453,174 +22454,6 @@
 | 备注 | **机器学习 / 文本挖掘 / 信息检索 / NAS** → serves **pretrain / zhulong / designflow / harness / data / vision / posttrain**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
 
 
-### 1689. Afshin Rostamizadeh（待跟踪（只建档）· Hyperband #1084 四作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Afshin Rostamizadeh（`语言=英文(判据=姓名族属不明确 + 美国 Google Research；英文兜底；未发信)`） |
-| 机构 | 论文时 **Google Research, New York**〔PDF 首页〕 |
-| 代表论文 | Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization（**#1084** 四作；JMLR 18(185):1–52，2018，arXiv:1603.06560v4） |
-| 邮箱 | PDF 首页明文 `rostami@google.com`〔2018 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **机器学习 / 超参优化 / 回归与学习理论** → serves **zhulong / harness / pretrain / data / posttrain / vision / designflow**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1690. Ameet Talwalkar（待跟踪（只建档）· Hyperband #1084 五作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Ameet Talwalkar（`语言=英文(判据=印度姓名族属 + 美国 CMU / Determined AI；未发信)`） |
-| 机构 | 论文时 **Carnegie Mellon University / Determined AI**〔PDF 首页〕 |
-| 代表论文 | Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization（**#1084** 五作；JMLR 18(185):1–52，2018，arXiv:1603.06560v4） |
-| 邮箱 | PDF 首页明文 `talkal@cmu.edu`〔2018 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **机器学习系统 / 超参优化 / 分布式训练** → serves **zhulong / harness / pretrain / data / posttrain / vision / designflow**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1691. Daniel Kroening（待跟踪（只建档）· CBMC #1085 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Daniel Kroening（`语言=德文称谓问候+英文正文(判据=德文姓名族属 + 英国机构；未发信)`） |
-| 机构 | 论文时 **Carnegie Mellon University**〔PDF 首页〕；现 Oxford 官方页 `https://www.cs.ox.ac.uk/people/daniel.kroening/` `200` |
-| 代表论文 | A Tool for Checking ANSI-C Programs（**#1085** 二作；TACAS 2004 LNCS 2988:168–176，DOI `10.1007/978-3-540-24730-2_15`） |
-| 邮箱 | PDF 无明文邮箱；Oxford 官方页本轮 `200` 仅院系通用邮箱、无个人明文 ⇒ 只建档 |
-| 主页 | <https://www.cs.ox.ac.uk/people/daniel.kroening/>（`200`） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **形式验证 / 有界模型检查 / 程序分析 / SAT/SMT** → serves **harness / designflow / zhulong / data / pretrain / posttrain / vision**；未发信：无 A 级现行明文个人邮箱 + 无 xianlun 中文版。 |
-
-
-### 1692. Flavio Lerda（待跟踪（只建档）· CBMC #1085 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Flavio Lerda（`语言=英文(判据=意大利姓名族属 + 美国机构；英文兜底；未发信)`） |
-| 机构 | 论文时 **Carnegie Mellon University**〔PDF 首页〕 |
-| 代表论文 | A Tool for Checking ANSI-C Programs（**#1085** 三作；TACAS 2004 LNCS 2988:168–176，DOI `10.1007/978-3-540-24730-2_15`） |
-| 邮箱 | PDF 无明文邮箱；无 A 级现行明文页 ⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **形式验证 / 软件工程 / 程序分析** → serves **harness / designflow / zhulong / data / pretrain / posttrain / vision**；未发信：无 A 级现行明文邮箱 + 无 xianlun 中文版。 |
-
-
-### 1693. Solomon Kullback（只留史 · On Information and Sufficiency #1086 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Solomon Kullback（`语言=英文(判据=英语姓名族属 + 美国机构；历史作者)`） |
-| 机构 | 论文时机构未核（OpenAlex/Crossref 无 affiliation）；据 Wikipedia 曾任 NSA 首席科学家、后至 George Washington University |
-| 代表论文 | On Information and Sufficiency（**#1086** 一作；The Annals of Mathematical Statistics 22(1):79–86，1951-03，DOI `10.1214/aoms/1177729694`） |
-| 邮箱 | 历史作者（1907–1994，据 Wikipedia 已故），无现行联系邮箱 ⇒ 只留史 |
-| 主页 | 未找到（历史作者，不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **只留史** |
-| 备注 | **KL 散度 / 信息论 / 统计充分性** → serves **pretrain / posttrain / zhulong / harness / data / vision / designflow**；只留史，不发信。 |
-
-
-### 1694. R. A. Leibler（只留史 · On Information and Sufficiency #1086 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | R. A. Leibler（Richard A. Leibler，据 Wikipedia；`语言=英文(判据=英语姓名族属 + 美国机构；历史作者)`） |
-| 机构 | 论文时机构未核（OpenAlex/Crossref 无 affiliation）；据 Wikipedia 为美国数学家/密码分析员（NSA） |
-| 代表论文 | On Information and Sufficiency（**#1086** 二作；The Annals of Mathematical Statistics 22(1):79–86，1951-03，DOI `10.1214/aoms/1177729694`） |
-| 邮箱 | 历史作者（1914–2003，据 Wikipedia 已故），无现行联系邮箱 ⇒ 只留史 |
-| 主页 | 未找到（历史作者，不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **只留史** |
-| 备注 | **KL 散度 / 信息论 / 密码分析** → serves **pretrain / posttrain / zhulong / harness / data / vision / designflow**；只留史，不发信。 |
-
-
-### 1695. Cameron Browne（待跟踪（只建档）· MCTS 综述 #1087 一作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Cameron Browne（`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
-| 机构 | 论文时 **Department of Computing, Imperial College London**〔PDF 首页〕 |
-| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 一作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
-| 邮箱 | PDF 首页明文 `camb@doc.ic.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **MCTS / 树搜索 / 游戏 AI / 规划** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1696. Edward Powley（待跟踪（只建档）· MCTS 综述 #1087 二作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Edward Powley（`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
-| 机构 | 论文时 **School of Computing, Informatics and Media, University of Bradford**〔PDF 首页〕 |
-| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 二作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
-| 邮箱 | PDF 首页明文 `e.powley@bradford.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **MCTS / 游戏 AI / 搜索** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1697. Daniel Whitehouse（待跟踪（只建档）· MCTS 综述 #1087 三作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Daniel Whitehouse（`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
-| 机构 | 论文时 **School of Computing, Informatics and Media, University of Bradford**〔PDF 首页〕 |
-| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 三作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
-| 邮箱 | PDF 首页明文 `d.whitehouse1@bradford.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **MCTS / 树搜索 / 游戏 AI** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1698. Simon Lucas（待跟踪（只建档）· MCTS 综述 #1087 四作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Simon Lucas（OpenAlex 记 Simon Mark Lucas；`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
-| 机构 | 论文时 **School of Computer Science and Electronic Engineering, University of Essex**〔PDF 首页〕 |
-| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 四作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
-| 邮箱 | PDF 首页明文 `sml@essex.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **MCTS / 游戏 AI / 计算智能** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1699. Peter I. Cowling（待跟踪（只建档）· MCTS 综述 #1087 五作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Peter I. Cowling（`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
-| 机构 | 论文时 **School of Computing, Informatics and Media, University of Bradford**〔PDF 首页〕 |
-| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 五作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
-| 邮箱 | PDF 首页明文 `p.i.cowling@bradford.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **MCTS / 游戏 AI / 搜索与优化** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
-### 1700. Philipp Rohlfshagen（待跟踪（只建档）· MCTS 综述 #1087 六作）
-
-| 字段 | 内容 |
-|:--|:--|
-| 姓名 | Philipp Rohlfshagen（`语言=英文(判据=德语姓名族属 + 英国机构；英文兜底；未发信)`） |
-| 机构 | 论文时 **School of Computer Science and Electronic Engineering, University of Essex**〔PDF 首页〕 |
-| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 六作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
-| 邮箱 | PDF 首页明文 `prohlf@essex.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
-| 主页 | 未找到可访问现行个人页（不猜） |
-| X 账号 | 未找到 X（不猜） |
-| 状态 | **待跟踪（只建档）** |
-| 备注 | **MCTS / 进化计算 / 游戏 AI** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
-
-
 ### 1701. Stephen Tavener（待跟踪（只建档）· MCTS 综述 #1087 七作）
 
 | 字段 | 内容 |
@@ -23585,7 +23418,7 @@
 |:--|:--|
 | 姓名 | Minjoon Seo（`语言=韩文(判据=韩语姓名族属 + 韩国 KAIST 机构；未发信)`） |
 | 机构 | 论文时 KAIST〔PDF 首页〕；现况未核 |
-| 代表论文 | REPLUG: Retrieval-Augmented Black-Box Language Models（**#1109** 四作；arXiv:2301.12652v4 / NAACL 2024） |
+| 代表论文 | REPLUG: Retrieval-Augmented Black-Box Language Models（**#1109** 四作；arXiv:2301.12652v4 / NAACL 2024） · **Prometheus: Inducing Fine-grained Evaluation Capability in Language Models**（**#1689** 末位/通讯；ICLR 2024，arXiv:2310.08491v2） |
 | 邮箱 | 未找到 A 级明文现行邮箱（PDF 仅通讯邮箱；不猜） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -26728,7 +26561,7 @@
 |:--|:--|
 | 姓名 | Lianghui Zhu（`语言=中文(判据=拼音姓名族属 + 中国 HUST 机构；未发信)`） |
 | 机构 | 论文时 School of EIC, Huazhong University of Science & Technology〔PDF 首页〕；现况未核 |
-| 代表论文 | Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 一作；ICML 2024，arXiv:2401.09417v3） |
+| 代表论文 | Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 一作；ICML 2024，arXiv:2401.09417v3） · **JudgeLM: Fine-tuned Large Language Models are Scalable Judges**（**#1690** 一作；ICLR 2025，arXiv:2310.17631v2） |
 | 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 仅见通讯 `xgwang@hust.edu.cn`〔2024 旧邮箱〕） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -26767,7 +26600,7 @@
 |:--|:--|
 | 姓名 | Xinlong Wang（`语言=中文(判据=拼音姓名族属 + 中国 BAAI 机构；未发信)`） |
 | 机构 | 论文时 Beijing Academy of Artificial Intelligence〔PDF 首页〕；现况未核 |
-| 代表论文 | Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 四作；ICML 2024，arXiv:2401.09417v3） |
+| 代表论文 | Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 四作；ICML 2024，arXiv:2401.09417v3） · **JudgeLM: Fine-tuned Large Language Models are Scalable Judges**（**#1690** 通讯；ICLR 2025，arXiv:2310.17631v2） |
 | 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 仅见通讯 `xgwang@hust.edu.cn`〔2024 旧邮箱〕） |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -26793,7 +26626,7 @@
 |:--|:--|
 | 姓名 | Xinggang Wang（`语言=中文(判据=拼音姓名族属 + 中国 HUST 机构；未发信)`） |
 | 机构 | 论文时 School of EIC, Huazhong University of Science & Technology〔PDF 首页〕；现况未核 |
-| 代表论文 | Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 末位/通讯；ICML 2024，arXiv:2401.09417v3） |
+| 代表论文 | Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 末位/通讯；ICML 2024，arXiv:2401.09417v3） · **JudgeLM: Fine-tuned Large Language Models are Scalable Judges**（**#1690** 通讯；ICLR 2025，arXiv:2310.17631v2） |
 | 邮箱 | PDF 首页明文 2024 旧邮箱 `xgwang@hust.edu.cn`〔仅记录，不用于联系〕 |
 | 主页 | 未找到可访问现行个人页（不猜） |
 | X 账号 | 未找到 X（不猜） |
@@ -67404,5 +67237,172 @@
 | X 账号 | 未找到 X（不猜） |
 | 状态 | **待跟踪（只建档）** |
 | 备注 | 新收 B 论文作者；价值点同 #1688；未发信：xianlun 无中文版（`/abs/1809.02789` 等 404 已核）⇒ 只建档。 |
+
+---
+
+---
+
+### 5033. Seungone Kim（待跟踪（只建档）· Prometheus #1689 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Seungone Kim（`语言=韩文(判据=韩语姓名族属 + 韩国 KAIST 机构；未发信)`） |
+| 机构 | 论文时 KAIST AI / NAVER AI Lab（实习）〔PDF v2 首页〕 |
+| 代表论文 | **Prometheus: Inducing Fine-grained Evaluation Capability in Language Models**（**#1689** 共同一作；ICLR 2024，arXiv:2310.08491v2） |
+| 邮箱 | PDF 明文 `seungone@kaist.ac.kr`（仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1689；未发信：xianlun 无中文版（`/abs/2310.08491` 等 404 已核）⇒ 只建档。 |
+
+---
+
+### 5034. Jamin Shin（待跟踪（只建档）· Prometheus #1689 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jamin Shin（`语言=韩文(判据=韩语姓名族属 + NAVER 机构；未发信)`） |
+| 机构 | 论文时 NAVER AI Lab / NAVER Cloud〔PDF v2 首页〕 |
+| 代表论文 | **Prometheus: Inducing Fine-grained Evaluation Capability in Language Models**（**#1689** 共同一作；ICLR 2024，arXiv:2310.08491v2） |
+| 邮箱 | PDF 明文 `jamin.shin@outlook.com`（仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1689；未发信：xianlun 无中文版 ⇒ 只建档。 |
+
+---
+
+### 5035. Yejin Cho（待跟踪（只建档）· Prometheus #1689 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yejin Cho（`语言=韩文(判据=韩语姓名族属 + 韩国 KAIST 机构；未发信)`） |
+| 机构 | 论文时 KAIST AI〔PDF v2 首页〕 |
+| 代表论文 | **Prometheus: Inducing Fine-grained Evaluation Capability in Language Models**（**#1689** 共同一作；ICLR 2024，arXiv:2310.08491v2） |
+| 邮箱 | PDF 明文邮箱组 `{seungone, yejin cho, minjoon}@kaist.ac.kr`（仅记录） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1689；未发信：xianlun 无中文版 ⇒ 只建档。 |
+
+---
+
+### 5036. Joel Jang（待跟踪（只建档）· Prometheus #1689 共作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Joel Jang（`语言=韩文(判据=韩语姓名族属 + 美国 University of Washington 机构；未发信)`） |
+| 机构 | 论文时 University of Washington〔PDF v2 首页〕 |
+| 代表论文 | **Prometheus: Inducing Fine-grained Evaluation Capability in Language Models**（**#1689** 共作；ICLR 2024，arXiv:2310.08491v2） |
+| 邮箱 | 未找到（PDF 未列；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1689；未发信：xianlun 无中文版 ⇒ 只建档。 |
+
+---
+
+### 5037. Shayne Longpre（待跟踪（只建档）· Prometheus #1689 共作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Shayne Longpre（`语言=英文(判据=英语姓名族属 + 美国 MIT 机构；未发信)`） |
+| 机构 | 论文时 MIT〔PDF v2 首页〕 |
+| 代表论文 | **Prometheus: Inducing Fine-grained Evaluation Capability in Language Models**（**#1689** 共作；ICLR 2024，arXiv:2310.08491v2） |
+| 邮箱 | 未找到（PDF 未列；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1689；未发信：xianlun 无中文版 ⇒ 只建档。 |
+
+---
+
+### 5038. Hwaran Lee（待跟踪（只建档）· Prometheus #1689 共作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Hwaran Lee（`语言=韩文(判据=韩语姓名族属 + NAVER 机构；未发信)`） |
+| 机构 | 论文时 NAVER AI Lab / NAVER Cloud〔PDF v2 首页〕 |
+| 代表论文 | **Prometheus: Inducing Fine-grained Evaluation Capability in Language Models**（**#1689** 共作；ICLR 2024，arXiv:2310.08491v2） |
+| 邮箱 | 未找到（PDF 未列；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1689；未发信：xianlun 无中文版 ⇒ 只建档。 |
+
+---
+
+### 5039. Seongjin Shin（待跟踪（只建档）· Prometheus #1689 共作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Seongjin Shin（`语言=韩文(判据=韩语姓名族属 + NAVER 机构；未发信)`） |
+| 机构 | 论文时 NAVER Cloud〔PDF v2 首页〕 |
+| 代表论文 | **Prometheus: Inducing Fine-grained Evaluation Capability in Language Models**（**#1689** 共作；ICLR 2024，arXiv:2310.08491v2） |
+| 邮箱 | 未找到（PDF 未列；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1689；未发信：xianlun 无中文版 ⇒ 只建档。 |
+
+---
+
+### 5040. Sungdong Kim（待跟踪（只建档）· Prometheus #1689 共作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Sungdong Kim（`语言=韩文(判据=韩语姓名族属 + 韩国 KAIST 机构；未发信)`） |
+| 机构 | 论文时 KAIST AI / NAVER AI Lab / NAVER Cloud〔PDF v2 首页〕 |
+| 代表论文 | **Prometheus: Inducing Fine-grained Evaluation Capability in Language Models**（**#1689** 共作；ICLR 2024，arXiv:2310.08491v2） |
+| 邮箱 | 未找到（PDF 未列；不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1689；未发信：xianlun 无中文版 ⇒ 只建档。 |
+
+---
+
+### 5041. Raul Mur-Artal（待跟踪（只建档）· ORB-SLAM #1691 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Raul Mur-Artal（`语言=西班牙文(判据=西班牙姓名族属 + Universidad de Zaragoza；按令母语称谓问候一句 + 英文正文；未发信)`） |
+| 机构 | 论文时 Instituto de Investigación en Ingeniería de Aragón (I3A), Universidad de Zaragoza, Spain〔PDF v2 首页〕 |
+| 代表论文 | **ORB-SLAM: a Versatile and Accurate Monocular SLAM System**（**#1691** 一作/通讯；IEEE T-RO 2015，arXiv:1502.00956v2） |
+| 邮箱 | PDF 明文 `raulmur@unizar.es`〔2015 旧邮箱，仅记录〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1691；未发信：xianlun 无中文版（`/abs/1502.00956` 等 404 已核）+ 2015 旧邮箱 ⇒ 只建档。 |
+
+---
+
+### 5042. J. M. M. Montiel（待跟踪（只建档）· ORB-SLAM #1691 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | J. M. M. Montiel（`语言=西班牙文(判据=西班牙姓名族属 + Universidad de Zaragoza；按令母语称谓问候一句 + 英文正文；未发信)`） |
+| 机构 | 论文时 Instituto de Investigación en Ingeniería de Aragón (I3A), Universidad de Zaragoza, Spain〔PDF v2 首页〕 |
+| 代表论文 | **ORB-SLAM: a Versatile and Accurate Monocular SLAM System**（**#1691** 二作；IEEE T-RO 2015，arXiv:1502.00956v2） |
+| 邮箱 | PDF 明文 `josemari@unizar.es`〔2015 旧邮箱，仅记录〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1691；未发信：xianlun 无中文版 + 2015 旧邮箱 ⇒ 只建档。 |
+
+---
+
+### 5043. Juan D. Tardós（待跟踪（只建档）· ORB-SLAM #1691 末作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Juan D. Tardós（`语言=西班牙文(判据=西班牙姓名族属 + Universidad de Zaragoza；按令母语称谓问候一句 + 英文正文；未发信)`） |
+| 机构 | 论文时 Instituto de Investigación en Ingeniería de Aragón (I3A), Universidad de Zaragoza, Spain〔PDF v2 首页〕 |
+| 代表论文 | **ORB-SLAM: a Versatile and Accurate Monocular SLAM System**（**#1691** 末作；IEEE T-RO 2015，arXiv:1502.00956v2） |
+| 邮箱 | PDF 明文 `tardos@unizar.es`〔2015 旧邮箱，仅记录〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 新收 B 论文作者；价值点同 #1691；未发信：xianlun 无中文版 + 2015 旧邮箱 ⇒ 只建档。 |
 
 ---

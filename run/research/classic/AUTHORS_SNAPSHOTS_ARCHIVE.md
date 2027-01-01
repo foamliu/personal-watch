@@ -541,3 +541,182 @@
 | 备注 | **在线学习 / bandit / 理论分析** → serves **zhulong / harness / pretrain / data / posttrain / vision / designflow**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
 
 ---
+
+---
+
+## r709 体积滚动归档（2027-01-01）· 早期计数快照 + 早期作者条目全文
+
+> （保留原文，不改）
+
+> **当前计数（2027-01-01 08:xx · r708 · 08:00 时窗）**：作者 **5032** 人（编号最大 **5032**，本轮 **+4**）：`#1686 FEVER` → 新 **#5029 Andreas Vlachos / #5030 Christos Christodoulopoulos / #5031 Arpit Mittal**（3；既有 #63 增补）；`#1687 PIQA` → 0 新（既有 #1441/#510/#2937/#1907/#2939 增补）；`#1688 OpenBookQA` → 新 **#5032 Todor Mihaylov**（1；既有 #511/#3328/#3334 增补）；均只建档，X 未找到（不猜）；X 已核验 **252** 不变。
+
+---
+
+### 1689. Afshin Rostamizadeh（待跟踪（只建档）· Hyperband #1084 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Afshin Rostamizadeh（`语言=英文(判据=姓名族属不明确 + 美国 Google Research；英文兜底；未发信)`） |
+| 机构 | 论文时 **Google Research, New York**〔PDF 首页〕 |
+| 代表论文 | Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization（**#1084** 四作；JMLR 18(185):1–52，2018，arXiv:1603.06560v4） |
+| 邮箱 | PDF 首页明文 `rostami@google.com`〔2018 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **机器学习 / 超参优化 / 回归与学习理论** → serves **zhulong / harness / pretrain / data / posttrain / vision / designflow**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+### 1690. Ameet Talwalkar（待跟踪（只建档）· Hyperband #1084 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ameet Talwalkar（`语言=英文(判据=印度姓名族属 + 美国 CMU / Determined AI；未发信)`） |
+| 机构 | 论文时 **Carnegie Mellon University / Determined AI**〔PDF 首页〕 |
+| 代表论文 | Hyperband: A Novel Bandit-Based Approach to Hyperparameter Optimization（**#1084** 五作；JMLR 18(185):1–52，2018，arXiv:1603.06560v4） |
+| 邮箱 | PDF 首页明文 `talkal@cmu.edu`〔2018 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **机器学习系统 / 超参优化 / 分布式训练** → serves **zhulong / harness / pretrain / data / posttrain / vision / designflow**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+### 1691. Daniel Kroening（待跟踪（只建档）· CBMC #1085 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Daniel Kroening（`语言=德文称谓问候+英文正文(判据=德文姓名族属 + 英国机构；未发信)`） |
+| 机构 | 论文时 **Carnegie Mellon University**〔PDF 首页〕；现 Oxford 官方页 `https://www.cs.ox.ac.uk/people/daniel.kroening/` `200` |
+| 代表论文 | A Tool for Checking ANSI-C Programs（**#1085** 二作；TACAS 2004 LNCS 2988:168–176，DOI `10.1007/978-3-540-24730-2_15`） |
+| 邮箱 | PDF 无明文邮箱；Oxford 官方页本轮 `200` 仅院系通用邮箱、无个人明文 ⇒ 只建档 |
+| 主页 | <https://www.cs.ox.ac.uk/people/daniel.kroening/>（`200`） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **形式验证 / 有界模型检查 / 程序分析 / SAT/SMT** → serves **harness / designflow / zhulong / data / pretrain / posttrain / vision**；未发信：无 A 级现行明文个人邮箱 + 无 xianlun 中文版。 |
+
+
+### 1692. Flavio Lerda（待跟踪（只建档）· CBMC #1085 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Flavio Lerda（`语言=英文(判据=意大利姓名族属 + 美国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **Carnegie Mellon University**〔PDF 首页〕 |
+| 代表论文 | A Tool for Checking ANSI-C Programs（**#1085** 三作；TACAS 2004 LNCS 2988:168–176，DOI `10.1007/978-3-540-24730-2_15`） |
+| 邮箱 | PDF 无明文邮箱；无 A 级现行明文页 ⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **形式验证 / 软件工程 / 程序分析** → serves **harness / designflow / zhulong / data / pretrain / posttrain / vision**；未发信：无 A 级现行明文邮箱 + 无 xianlun 中文版。 |
+
+
+### 1693. Solomon Kullback（只留史 · On Information and Sufficiency #1086 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Solomon Kullback（`语言=英文(判据=英语姓名族属 + 美国机构；历史作者)`） |
+| 机构 | 论文时机构未核（OpenAlex/Crossref 无 affiliation）；据 Wikipedia 曾任 NSA 首席科学家、后至 George Washington University |
+| 代表论文 | On Information and Sufficiency（**#1086** 一作；The Annals of Mathematical Statistics 22(1):79–86，1951-03，DOI `10.1214/aoms/1177729694`） |
+| 邮箱 | 历史作者（1907–1994，据 Wikipedia 已故），无现行联系邮箱 ⇒ 只留史 |
+| 主页 | 未找到（历史作者，不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **只留史** |
+| 备注 | **KL 散度 / 信息论 / 统计充分性** → serves **pretrain / posttrain / zhulong / harness / data / vision / designflow**；只留史，不发信。 |
+
+
+### 1694. R. A. Leibler（只留史 · On Information and Sufficiency #1086 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | R. A. Leibler（Richard A. Leibler，据 Wikipedia；`语言=英文(判据=英语姓名族属 + 美国机构；历史作者)`） |
+| 机构 | 论文时机构未核（OpenAlex/Crossref 无 affiliation）；据 Wikipedia 为美国数学家/密码分析员（NSA） |
+| 代表论文 | On Information and Sufficiency（**#1086** 二作；The Annals of Mathematical Statistics 22(1):79–86，1951-03，DOI `10.1214/aoms/1177729694`） |
+| 邮箱 | 历史作者（1914–2003，据 Wikipedia 已故），无现行联系邮箱 ⇒ 只留史 |
+| 主页 | 未找到（历史作者，不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **只留史** |
+| 备注 | **KL 散度 / 信息论 / 密码分析** → serves **pretrain / posttrain / zhulong / harness / data / vision / designflow**；只留史，不发信。 |
+
+
+### 1695. Cameron Browne（待跟踪（只建档）· MCTS 综述 #1087 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Cameron Browne（`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
+| 机构 | 论文时 **Department of Computing, Imperial College London**〔PDF 首页〕 |
+| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 一作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
+| 邮箱 | PDF 首页明文 `camb@doc.ic.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **MCTS / 树搜索 / 游戏 AI / 规划** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+### 1696. Edward Powley（待跟踪（只建档）· MCTS 综述 #1087 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Edward Powley（`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
+| 机构 | 论文时 **School of Computing, Informatics and Media, University of Bradford**〔PDF 首页〕 |
+| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 二作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
+| 邮箱 | PDF 首页明文 `e.powley@bradford.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **MCTS / 游戏 AI / 搜索** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+### 1697. Daniel Whitehouse（待跟踪（只建档）· MCTS 综述 #1087 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Daniel Whitehouse（`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
+| 机构 | 论文时 **School of Computing, Informatics and Media, University of Bradford**〔PDF 首页〕 |
+| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 三作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
+| 邮箱 | PDF 首页明文 `d.whitehouse1@bradford.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **MCTS / 树搜索 / 游戏 AI** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+### 1698. Simon Lucas（待跟踪（只建档）· MCTS 综述 #1087 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Simon Lucas（OpenAlex 记 Simon Mark Lucas；`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
+| 机构 | 论文时 **School of Computer Science and Electronic Engineering, University of Essex**〔PDF 首页〕 |
+| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 四作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
+| 邮箱 | PDF 首页明文 `sml@essex.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **MCTS / 游戏 AI / 计算智能** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+### 1699. Peter I. Cowling（待跟踪（只建档）· MCTS 综述 #1087 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Peter I. Cowling（`语言=英文(判据=英语姓名族属 + 英国机构；未发信)`） |
+| 机构 | 论文时 **School of Computing, Informatics and Media, University of Bradford**〔PDF 首页〕 |
+| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 五作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
+| 邮箱 | PDF 首页明文 `p.i.cowling@bradford.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **MCTS / 游戏 AI / 搜索与优化** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
+### 1700. Philipp Rohlfshagen（待跟踪（只建档）· MCTS 综述 #1087 六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Philipp Rohlfshagen（`语言=英文(判据=德语姓名族属 + 英国机构；英文兜底；未发信)`） |
+| 机构 | 论文时 **School of Computer Science and Electronic Engineering, University of Essex**〔PDF 首页〕 |
+| 代表论文 | A Survey of Monte Carlo Tree Search Methods（**#1087** 六作；IEEE TCIAIG 4(1):1–43，2012-03，DOI `10.1109/TCIAIG.2012.2186810`） |
+| 邮箱 | PDF 首页明文 `prohlf@essex.ac.uk`〔2012 旧邮箱，未核现行主页〕⇒ 只建档 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | **MCTS / 进化计算 / 游戏 AI** → serves **harness / zhulong / designflow / posttrain / pretrain / data / vision**；未发信：仅旧邮箱 + 无 xianlun 中文版。 |
+
+
