@@ -1,0 +1,977 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{59}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter does
+%%% not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+\makeatletter
+\@ifundefined{NAT@parse@date}{}{\let\NAT@parse@date@orig\NAT@parse@date}
+\@ifundefined{NAT@parse@date}{}{\def\NAT@parse@date#1#2#3#4#5#6@@{\NAT@parse@date@orig#1#2#3#4#5#6@@\def\NAT@tempyear{0000}\def\NAT@tempexlab{{?}}\ifx\NAT@year\NAT@tempyear\ifx\NAT@exlab\NAT@tempexlab\def\NAT@date{[n.\,d.]}\else\edef\NAT@date{[n.\,d.]\NAT@exlab}\fi\fi}}
+\makeatother
+
+\bibitem[{Amazon Web Services}(nd)]%
+        {aws-expression-alias}
+\bibfield{author}{\bibinfo{person}{{Amazon Web Services}}.}
+  \bibinfo{year}{n.d}\natexlab{}.
+\newblock \bibinfo{title}{Expression attribute names (aliases) in {DynamoDB}}.
+\newblock \bibinfo{howpublished}{Amazon DynamoDB Developer Guide}.
+\newblock
+\urldef\tempurl%
+\url{https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/Expressions.ExpressionAttributeNames.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Bouzenia and Pradel(2025)]%
+        {thought-action-result}
+\bibfield{author}{\bibinfo{person}{Islem Bouzenia} {and}
+  \bibinfo{person}{Michael Pradel}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{Understanding Software Engineering Agents: A Study
+  of Thought-Action-Result Trajectories}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 40th IEEE/ACM International
+  Conference on Automated Software Engineering (ASE)}}.
+  \bibinfo{publisher}{IEEE}, \bibinfo{address}{Piscataway, NJ, USA},
+  \bibinfo{pages}{2846--2857}.
+\newblock
+\href{https://doi.org/10.1109/ASE63991.2025.00234}{doi:\nolinkurl{10.1109/ASE63991.2025.00234}}
+
+
+\bibitem[Ceka et~al\mbox{.}(2026)]%
+        {traceability-agents}
+\bibfield{author}{\bibinfo{person}{Ira Ceka}, \bibinfo{person}{Hailie
+  Mitchell}, \bibinfo{person}{Saurabh Pujar}, \bibinfo{person}{Luca Buratti},
+  \bibinfo{person}{Shyam Ramji}, \bibinfo{person}{Junfeng Yang},
+  \bibinfo{person}{Gail Kaiser}, {and} \bibinfo{person}{Baishakhi Ray}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{Understanding Automated Program Repair Agents
+  through the Lens of Traceability: An Empirical Study}.
+\newblock \bibinfo{journal}{\emph{Proceedings of the ACM on Software
+  Engineering}} \bibinfo{volume}{3}, \bibinfo{number}{ISSTA}
+  (\bibinfo{year}{2026}), \bibinfo{pages}{4450--4473}.
+\newblock
+\href{https://doi.org/10.1145/3832285}{doi:\nolinkurl{10.1145/3832285}}
+
+
+\bibitem[Cemri et~al\mbox{.}(2025)]%
+        {cemri2025mast}
+\bibfield{author}{\bibinfo{person}{Mert Cemri}, \bibinfo{person}{Melissa~Z.
+  Pan}, \bibinfo{person}{Shuyi Yang}, \bibinfo{person}{Lakshya~A. Agrawal},
+  \bibinfo{person}{Bhavya Chopra}, \bibinfo{person}{Rishabh Tiwari},
+  \bibinfo{person}{Kurt Keutzer}, \bibinfo{person}{Aditya Parameswaran},
+  \bibinfo{person}{Dan Klein}, \bibinfo{person}{Kannan Ramchandran},
+  \bibinfo{person}{Matei~A. Zaharia}, \bibinfo{person}{Joseph~E. Gonzalez},
+  {and} \bibinfo{person}{Ion Stoica}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{Why Do Multi-Agent {LLM} Systems Fail?}. In
+  \bibinfo{booktitle}{\emph{Advances in Neural Information Processing
+  Systems}}, Vol.~\bibinfo{volume}{38}. \bibinfo{publisher}{Neural Information
+  Processing Systems Foundation, Inc.}, \bibinfo{address}{San Diego, CA, USA},
+  \bibinfo{pages}{135676--135729}.
+\newblock
+\href{https://doi.org/10.52202/085713-4082}{doi:\nolinkurl{10.52202/085713-4082}}
+
+
+\bibitem[Chen et~al\mbox{.}(2026a)]%
+        {chen-etal-2026-seeing}
+\bibfield{author}{\bibinfo{person}{Mengzhuo Chen}, \bibinfo{person}{Junjie
+  Wang}, \bibinfo{person}{Fangwen Mu}, \bibinfo{person}{Yawen Wang},
+  \bibinfo{person}{Zhe Liu}, \bibinfo{person}{Huanxiang Feng}, {and}
+  \bibinfo{person}{Qing Wang}.} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \showarticletitle{Seeing the Whole Elephant: A Benchmark for Failure
+  Attribution in {LLM}-based Multi-Agent Systems}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 64th Annual Meeting of the
+  {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)}},
+  \bibfield{editor}{\bibinfo{person}{Maria Liakata},
+  \bibinfo{person}{Viviane~P. Moreira}, \bibinfo{person}{Jiajun Zhang}, {and}
+  \bibinfo{person}{David Jurgens}} (Eds.). \bibinfo{publisher}{Association for
+  Computational Linguistics}, \bibinfo{address}{San Diego, California, United
+  States}, \bibinfo{pages}{19888--19905}.
+\newblock
+\showISBNx{979-8-89176-390-6}
+\href{https://doi.org/10.18653/v1/2026.acl-long.912}{doi:\nolinkurl{10.18653/v1/2026.acl-long.912}}
+
+
+\bibitem[Chen et~al\mbox{.}(2026b)]%
+        {chen2026evoltool}
+\bibfield{author}{\bibinfo{person}{Shuo Chen}, \bibinfo{person}{Zhangyue Yin},
+  \bibinfo{person}{Yuxin Wang}, \bibinfo{person}{Jiajun Chen},
+  \bibinfo{person}{Chen Hu}, \bibinfo{person}{Qifeng Wu},
+  \bibinfo{person}{Yining Zheng}, \bibinfo{person}{Xinchi Chen},
+  \bibinfo{person}{Xuanjing Huang}, {and} \bibinfo{person}{Xipeng Qiu}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{When {APIs} Change: Benchmarking {LLM} Agent
+  Robustness under Tool Evolution}.
+\newblock
+\urldef\tempurl%
+\url{https://github.com/evoltool-benchmark-project/EvolTool}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Accepted at NLPCC 2026}.
+
+
+\bibitem[Chen et~al\mbox{.}(1998)]%
+        {mt-original}
+\bibfield{author}{\bibinfo{person}{T.~Y. Chen}, \bibinfo{person}{S.~C. Cheung},
+  {and} \bibinfo{person}{S.~M. Yiu}.} \bibinfo{year}{1998}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Metamorphic Testing: A New Approach for
+  Generating Next Test Cases}}.
+\newblock \bibinfo{type}{{T}echnical {R}eport} HKUST-CS98-01.
+  \bibinfo{institution}{Hong Kong University of Science and Technology},
+  \bibinfo{address}{Hong Kong}.
+\newblock
+\urldef\tempurl%
+\url{https://cse.hkust.edu.hk/faculty/scc/publ/CS98-01-metamorphictesting.pdf}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Chen et~al\mbox{.}(2018)]%
+        {mt-survey}
+\bibfield{author}{\bibinfo{person}{Tsong~Yueh Chen}, \bibinfo{person}{Fei-Ching
+  Kuo}, \bibinfo{person}{Huai Liu}, \bibinfo{person}{Pak-Lok Poon},
+  \bibinfo{person}{Dave Towey}, \bibinfo{person}{T.~H. Tse}, {and}
+  \bibinfo{person}{Zhi~Quan Zhou}.} \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{Metamorphic Testing: A Review of Challenges and
+  Opportunities}.
+\newblock \bibinfo{journal}{\emph{Comput. Surveys}} \bibinfo{volume}{51},
+  \bibinfo{number}{1} (\bibinfo{year}{2018}), \bibinfo{pages}{1--27}.
+\newblock
+\href{https://doi.org/10.1145/3143561}{doi:\nolinkurl{10.1145/3143561}}
+
+
+\bibitem[Cheney et~al\mbox{.}(2011)]%
+        {cheney2011dependency}
+\bibfield{author}{\bibinfo{person}{James Cheney}, \bibinfo{person}{Amal Ahmed},
+  {and} \bibinfo{person}{Umut~A. Acar}.} \bibinfo{year}{2011}\natexlab{}.
+\newblock \showarticletitle{Provenance as dependency analysis}.
+\newblock \bibinfo{journal}{\emph{Mathematical Structures in Computer Science}}
+  \bibinfo{volume}{21}, \bibinfo{number}{6} (\bibinfo{year}{2011}),
+  \bibinfo{pages}{1301--1337}.
+\newblock
+\href{https://doi.org/10.1017/S0960129511000211}{doi:\nolinkurl{10.1017/S0960129511000211}}
+
+
+\bibitem[Cho et~al\mbox{.}(2026)]%
+        {cho2026automata}
+\bibfield{author}{\bibinfo{person}{Seonglae Cho},
+  \bibinfo{person}{Franklin~Cardenoso Fernandez}, \bibinfo{person}{Umar
+  Mohammed}, \bibinfo{person}{Zekun Wu}, \bibinfo{person}{Kleyton~Da Costa},
+  \bibinfo{person}{Ilham Wicaksono}, {and} \bibinfo{person}{Adriano
+  Koshiyama}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{Automata from Agent Traces: Failure and Next-Step
+  Prediction}.
+\newblock \bibinfo{howpublished}{arXiv:2608.23670}.
+\newblock
+\href{https://doi.org/10.48550/arXiv.2608.23670}{doi:\nolinkurl{10.48550/arXiv.2608.23670}}
+\newblock
+\shownote{Accepted at {NeurIPS} 2026}.
+
+
+\bibitem[{DeepSeek-AI}(2026a)]%
+        {deepseek2026flash1214}
+\bibfield{author}{\bibinfo{person}{{DeepSeek-AI}}.}
+  \bibinfo{year}{2026}\natexlab{a}.
+\newblock \bibinfo{title}{{DeepSeek-V4.1-Flash-1214}: More Autonomy, Less
+  Effort}.
+\newblock
+  \bibinfo{howpublished}{\url{https://api-docs.deepseek.com/news/news261214/}}.
+\newblock
+
+
+\bibitem[{DeepSeek-AI}(2026b)]%
+        {deepseek2026v41flash}
+\bibfield{author}{\bibinfo{person}{{DeepSeek-AI}}.}
+  \bibinfo{year}{2026}\natexlab{b}.
+\newblock \bibinfo{title}{{DeepSeek-V4.1-Flash}: Pushing the Limits of {KV}
+  Cache Compression}.
+\newblock
+\showeprint[arxiv]{2609.19969}
+\href{https://doi.org/10.48550/arXiv.2609.19969}{doi:\nolinkurl{10.48550/arXiv.2609.19969}}
+
+
+\bibitem[Ge et~al\mbox{.}(2025)]%
+        {famas}
+\bibfield{author}{\bibinfo{person}{Yu Ge}, \bibinfo{person}{Linna Xie},
+  \bibinfo{person}{Zhong Li}, \bibinfo{person}{Yu Pei}, {and}
+  \bibinfo{person}{Tian Zhang}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{Who is Introducing the Failure? Automatically
+  Attributing Failures of Multi-Agent Systems via Spectrum Analysis}.
+\newblock
+\showeprint[arxiv]{2509.13782}~[cs.SE]
+\href{https://doi.org/10.48550/arXiv.2509.13782}{doi:\nolinkurl{10.48550/arXiv.2509.13782}}
+
+
+\bibitem[He et~al\mbox{.}(2025)]%
+        {he2025midlog}
+\bibfield{author}{\bibinfo{person}{Minghua He}, \bibinfo{person}{Tong Jia},
+  \bibinfo{person}{Chiming Duan}, \bibinfo{person}{Huaqian Cai},
+  \bibinfo{person}{Ying Li}, {and} \bibinfo{person}{Gang Huang}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{Weakly-Supervised Log-Based Anomaly Detection with
+  Inexact Labels via Multi-Instance Learning}. In
+  \bibinfo{booktitle}{\emph{2025 IEEE/ACM 47th International Conference on
+  Software Engineering (ICSE)}}. \bibinfo{publisher}{IEEE},
+  \bibinfo{address}{Piscataway, NJ, USA}, \bibinfo{pages}{2918--2930}.
+\newblock
+\href{https://doi.org/10.1109/ICSE55347.2025.00189}{doi:\nolinkurl{10.1109/ICSE55347.2025.00189}}
+
+
+\bibitem[Hong et~al\mbox{.}(2024)]%
+        {metagpt}
+\bibfield{author}{\bibinfo{person}{Sirui Hong}, \bibinfo{person}{Mingchen
+  Zhuge}, \bibinfo{person}{Jonathan Chen}, \bibinfo{person}{Xiawu Zheng},
+  \bibinfo{person}{Yuheng Cheng}, \bibinfo{person}{Jinlin Wang},
+  \bibinfo{person}{Ceyao Zhang}, \bibinfo{person}{Zili Wang},
+  \bibinfo{person}{Steven Yau}, \bibinfo{person}{Zijuan Lin},
+  \bibinfo{person}{Liyang Zhou}, \bibinfo{person}{Chenyu Ran},
+  \bibinfo{person}{Lingfeng Xiao}, \bibinfo{person}{Chenglin Wu}, {and}
+  \bibinfo{person}{J{\"u}rgen Schmidhuber}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{MetaGPT: Meta Programming for a Multi-Agent
+  Collaborative Framework}. In \bibinfo{booktitle}{\emph{Proceedings of the
+  12th International Conference on Learning Representations}}.
+  \bibinfo{publisher}{ICLR}, \bibinfo{address}{Vienna, Austria},
+  \bibinfo{pages}{23247--23275}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.iclr.cc/paper_files/paper/2024/hash/6507b115562bb0a305f1958ccc87355a-Abstract-Conference.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Hua et~al\mbox{.}(2023)]%
+        {gdsmith}
+\bibfield{author}{\bibinfo{person}{Ziyue Hua}, \bibinfo{person}{Wei Lin},
+  \bibinfo{person}{Luyao Ren}, \bibinfo{person}{Zongyang Li},
+  \bibinfo{person}{Lu Zhang}, \bibinfo{person}{Wenpin Jiao}, {and}
+  \bibinfo{person}{Tao Xie}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{GDsmith: Detecting Bugs in Cypher Graph Database
+  Engines}. In \bibinfo{booktitle}{\emph{Proceedings of the 32nd ACM SIGSOFT
+  International Symposium on Software Testing and Analysis}} (Seattle, WA, USA)
+  \emph{(\bibinfo{series}{ISSTA '23})}. \bibinfo{publisher}{Association for
+  Computing Machinery}, \bibinfo{address}{New York, NY, USA},
+  \bibinfo{pages}{163--174}.
+\newblock
+\href{https://doi.org/10.1145/3597926.3598046}{doi:\nolinkurl{10.1145/3597926.3598046}}
+
+
+\bibitem[Huang et~al\mbox{.}(2026)]%
+        {huang-etal-2026-toposhield}
+\bibfield{author}{\bibinfo{person}{Ruiyang Huang}, \bibinfo{person}{Chenxi
+  Wang}, \bibinfo{person}{Tinghe Zhang}, \bibinfo{person}{Fengrui Liu},
+  \bibinfo{person}{Jiayan Sun}, \bibinfo{person}{Haocheng Wang}, {and}
+  \bibinfo{person}{Yifan Wu}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{{T}opo{SHIELD}: Reshaping the Flow of Malice via
+  Spatio-Temporal Risk-Aware Topological Evolution in Multi-Agent Systems}. In
+  \bibinfo{booktitle}{\emph{Findings of the {A}ssociation for {C}omputational
+  {L}inguistics: {ACL} 2026}}. \bibinfo{publisher}{Association for
+  Computational Linguistics}, \bibinfo{address}{San Diego, California, United
+  States}, \bibinfo{pages}{8740--8768}.
+\newblock
+\href{https://doi.org/10.18653/v1/2026.findings-acl.426}{doi:\nolinkurl{10.18653/v1/2026.findings-acl.426}}
+
+
+\bibitem[{IBM Granite Team}(2025)]%
+        {ibm2025granite33}
+\bibfield{author}{\bibinfo{person}{{IBM Granite Team}}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Granite-3.3-2B-Instruct} Model Card}.
+\newblock
+  \bibinfo{howpublished}{\url{https://huggingface.co/ibm-granite/granite-3.3-2b-instruct}}.
+\newblock
+
+
+\bibitem[Jia et~al\mbox{.}(2026)]%
+        {jia2026masfire}
+\bibfield{author}{\bibinfo{person}{Jin Jia}, \bibinfo{person}{Zhiling Deng},
+  \bibinfo{person}{Zhuangbin Chen}, \bibinfo{person}{Yingqi Wang}, {and}
+  \bibinfo{person}{Zibin Zheng}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{MAS-FIRE}: Fault Injection and Reliability
+  Evaluation for {LLM}-Based Multi-Agent Systems}.
+\newblock \bibinfo{howpublished}{arXiv:2602.19843}.
+\newblock
+\href{https://doi.org/10.48550/arXiv.2602.19843}{doi:\nolinkurl{10.48550/arXiv.2602.19843}}
+
+
+\bibitem[Jimenez et~al\mbox{.}(2024)]%
+        {swebench}
+\bibfield{author}{\bibinfo{person}{Carlos~E. Jimenez}, \bibinfo{person}{John
+  Yang}, \bibinfo{person}{Alexander Wettig}, \bibinfo{person}{Shunyu Yao},
+  \bibinfo{person}{Kexin Pei}, \bibinfo{person}{Ofir Press}, {and}
+  \bibinfo{person}{Karthik~R. Narasimhan}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{SWE-bench: Can Language Models Resolve Real-World
+  GitHub Issues?}. In \bibinfo{booktitle}{\emph{Proceedings of the 12th
+  International Conference on Learning Representations}}.
+  \bibinfo{publisher}{ICLR}, \bibinfo{address}{Vienna, Austria},
+  \bibinfo{pages}{54107--54157}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Kamm et~al\mbox{.}(2023)]%
+        {graphdb-query-partitioning}
+\bibfield{author}{\bibinfo{person}{Matteo Kamm}, \bibinfo{person}{Manuel
+  Rigger}, \bibinfo{person}{Chengyu Zhang}, {and} \bibinfo{person}{Zhendong
+  Su}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Testing Graph Database Engines via Query
+  Partitioning}. In \bibinfo{booktitle}{\emph{Proceedings of the 32nd ACM
+  SIGSOFT International Symposium on Software Testing and Analysis}} (Seattle,
+  WA, USA) \emph{(\bibinfo{series}{ISSTA '23})}.
+  \bibinfo{publisher}{Association for Computing Machinery},
+  \bibinfo{address}{New York, NY, USA}, \bibinfo{pages}{140--149}.
+\newblock
+\href{https://doi.org/10.1145/3597926.3598044}{doi:\nolinkurl{10.1145/3597926.3598044}}
+
+
+\bibitem[Kim et~al\mbox{.}(2024)]%
+        {prometheus}
+\bibfield{author}{\bibinfo{person}{Seungone Kim}, \bibinfo{person}{Jamin Shin},
+  \bibinfo{person}{Yejin Cho}, \bibinfo{person}{Joel Jang},
+  \bibinfo{person}{Shayne Longpre}, \bibinfo{person}{Hwaran Lee},
+  \bibinfo{person}{Sangdoo Yun}, \bibinfo{person}{Seongjin Shin},
+  \bibinfo{person}{Sungdong Kim}, \bibinfo{person}{James Thorne}, {and}
+  \bibinfo{person}{Minjoon Seo}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Prometheus: Inducing Fine-Grained Evaluation
+  Capability in Language Models}. In \bibinfo{booktitle}{\emph{Proceedings of
+  the 12th International Conference on Learning Representations}},
+  \bibfield{editor}{\bibinfo{person}{B.~Kim}, \bibinfo{person}{Y.~Yue},
+  \bibinfo{person}{S.~Chaudhuri}, \bibinfo{person}{K.~Fragkiadaki},
+  \bibinfo{person}{M.~Khan}, {and} \bibinfo{person}{Y.~Sun}} (Eds.).
+  \bibinfo{publisher}{ICLR}, \bibinfo{address}{Vienna, Austria},
+  \bibinfo{pages}{29927--29962}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.iclr.cc/paper_files/paper/2024/hash/803485352e61e3ebf41221e4776c9fd4-Abstract-Conference.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Koutras et~al\mbox{.}(2021)]%
+        {koutras2020valentine}
+\bibfield{author}{\bibinfo{person}{Christos Koutras}, \bibinfo{person}{George
+  Siachamis}, \bibinfo{person}{Andra Ionescu}, \bibinfo{person}{Kyriakos
+  Psarakis}, \bibinfo{person}{Jerry Brons}, \bibinfo{person}{Marios
+  Fragkoulis}, \bibinfo{person}{Christoph Lofi}, \bibinfo{person}{Angela
+  Bonifati}, {and} \bibinfo{person}{Asterios Katsifodimos}.}
+  \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{Valentine: Evaluating Matching Techniques for
+  Dataset Discovery}. In \bibinfo{booktitle}{\emph{2021 IEEE 37th International
+  Conference on Data Engineering (ICDE)}}. \bibinfo{publisher}{IEEE},
+  \bibinfo{address}{Piscataway, NJ, USA}, \bibinfo{pages}{468--479}.
+\newblock
+\href{https://doi.org/10.1109/ICDE51399.2021.00047}{doi:\nolinkurl{10.1109/ICDE51399.2021.00047}}
+
+
+\bibitem[Lee et~al\mbox{.}(2024)]%
+        {slade}
+\bibfield{author}{\bibinfo{person}{Jongha Lee}, \bibinfo{person}{Sunwoo Kim},
+  {and} \bibinfo{person}{Kijung Shin}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{SLADE: Detecting Dynamic Anomalies in Edge Streams
+  without Labels via Self-Supervised Learning}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 30th ACM SIGKDD Conference on
+  Knowledge Discovery and Data Mining}} (Barcelona, Spain)
+  \emph{(\bibinfo{series}{KDD '24})}. \bibinfo{publisher}{Association for
+  Computing Machinery}, \bibinfo{address}{New York, NY, USA},
+  \bibinfo{pages}{1506--1517}.
+\newblock
+\href{https://doi.org/10.1145/3637528.3671845}{doi:\nolinkurl{10.1145/3637528.3671845}}
+
+
+\bibitem[Li et~al\mbox{.}(2024)]%
+        {drowzee}
+\bibfield{author}{\bibinfo{person}{Ningke Li}, \bibinfo{person}{Yuekang Li},
+  \bibinfo{person}{Yi Liu}, \bibinfo{person}{Ling Shi},
+  \bibinfo{person}{Kailong Wang}, {and} \bibinfo{person}{Haoyu Wang}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Drowzee: Metamorphic Testing for Fact-Conflicting
+  Hallucination Detection in Large Language Models}.
+\newblock \bibinfo{journal}{\emph{Proceedings of the ACM on Programming
+  Languages}} \bibinfo{volume}{8}, \bibinfo{number}{OOPSLA2}
+  (\bibinfo{year}{2024}), \bibinfo{pages}{1843--1872}.
+\newblock
+\href{https://doi.org/10.1145/3689776}{doi:\nolinkurl{10.1145/3689776}}
+
+
+\bibitem[Liu et~al\mbox{.}(2025)]%
+        {issue-failure-study}
+\bibfield{author}{\bibinfo{person}{Simiao Liu}, \bibinfo{person}{Fang Liu},
+  \bibinfo{person}{Liehao Li}, \bibinfo{person}{Xin Tan},
+  \bibinfo{person}{Yinghao Zhu}, \bibinfo{person}{Xiaoli Lian}, {and}
+  \bibinfo{person}{Li Zhang}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{An Empirical Study on Failures in Automated Issue
+  Solving}.
+\newblock
+\showeprint[arxiv]{2509.13941}~[cs.SE]
+\href{https://doi.org/10.48550/arXiv.2509.13941}{doi:\nolinkurl{10.48550/arXiv.2509.13941}}
+
+
+\bibitem[Liu et~al\mbox{.}(2023)]%
+        {geval}
+\bibfield{author}{\bibinfo{person}{Yang Liu}, \bibinfo{person}{Dan Iter},
+  \bibinfo{person}{Yichong Xu}, \bibinfo{person}{Shuohang Wang},
+  \bibinfo{person}{Ruochen Xu}, {and} \bibinfo{person}{Chenguang Zhu}.}
+  \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{G-Eval: NLG Evaluation Using GPT-4 with Better
+  Human Alignment}. In \bibinfo{booktitle}{\emph{Proceedings of the 2023
+  Conference on Empirical Methods in Natural Language Processing}},
+  \bibfield{editor}{\bibinfo{person}{Houda Bouamor}, \bibinfo{person}{Juan
+  Pino}, {and} \bibinfo{person}{Kalika Bali}} (Eds.).
+  \bibinfo{publisher}{Association for Computational Linguistics},
+  \bibinfo{address}{Singapore}, \bibinfo{pages}{2511--2522}.
+\newblock
+\href{https://doi.org/10.18653/v1/2023.emnlp-main.153}{doi:\nolinkurl{10.18653/v1/2023.emnlp-main.153}}
+
+
+\bibitem[Liu et~al\mbox{.}(2024)]%
+        {liu2024magneto}
+\bibfield{author}{\bibinfo{person}{Yurong Liu}, \bibinfo{person}{Eduardo Pena},
+  \bibinfo{person}{Aecio Santos}, \bibinfo{person}{Eden Wu}, {and}
+  \bibinfo{person}{Juliana Freire}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \bibinfo{title}{Magneto: Combining Small and Large Language Models
+  for Schema Matching}.
+\newblock \bibinfo{howpublished}{arXiv:2412.08194}.
+\newblock
+\urldef\tempurl%
+\url{https://arxiv.org/abs/2412.08194}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Lu et~al\mbox{.}(2025)]%
+        {exploring-autonomous-agents}
+\bibfield{author}{\bibinfo{person}{Ruofan Lu}, \bibinfo{person}{Yichen Li},
+  {and} \bibinfo{person}{Yintong Huo}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{Exploring Autonomous Agents: A Closer Look at Why
+  They Fail When Completing Tasks}. In \bibinfo{booktitle}{\emph{Proceedings of
+  the 40th IEEE/ACM International Conference on Automated Software Engineering
+  (ASE)}}. \bibinfo{publisher}{IEEE}, \bibinfo{address}{Piscataway, NJ, USA},
+  \bibinfo{pages}{3856--3860}.
+\newblock
+\href{https://doi.org/10.1109/ASE63991.2025.00330}{doi:\nolinkurl{10.1109/ASE63991.2025.00330}}
+
+
+\bibitem[Madhavan et~al\mbox{.}(2001)]%
+        {madhavan2001cupid}
+\bibfield{author}{\bibinfo{person}{Jayant Madhavan}, \bibinfo{person}{Philip~A.
+  Bernstein}, {and} \bibinfo{person}{Erhard Rahm}.}
+  \bibinfo{year}{2001}\natexlab{}.
+\newblock \showarticletitle{Generic Schema Matching with {Cupid}}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 27th International Conference on
+  Very Large Data Bases}}. \bibinfo{publisher}{Morgan Kaufmann},
+  \bibinfo{address}{San Francisco, CA, USA}, \bibinfo{pages}{49--58}.
+\newblock
+
+
+\bibitem[Majgaonkar et~al\mbox{.}(2025)]%
+        {code-agent-behaviour}
+\bibfield{author}{\bibinfo{person}{Oorja Majgaonkar}, \bibinfo{person}{Zhiwei
+  Fei}, \bibinfo{person}{Xiang Li}, \bibinfo{person}{Federica Sarro}, {and}
+  \bibinfo{person}{He Ye}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{Understanding Code Agent Behaviour: An Empirical
+  Study of Success and Failure Trajectories}.
+\newblock
+\showeprint[arxiv]{2511.00197}~[cs.SE]
+\href{https://doi.org/10.48550/arXiv.2511.00197}{doi:\nolinkurl{10.48550/arXiv.2511.00197}}
+
+
+\bibitem[Mansur et~al\mbox{.}(2023)]%
+        {datalog-mt}
+\bibfield{author}{\bibinfo{person}{Muhammad~Numair Mansur},
+  \bibinfo{person}{Valentin W\"{u}stholz}, {and} \bibinfo{person}{Maria
+  Christakis}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Dependency-Aware Metamorphic Testing of Datalog
+  Engines}. In \bibinfo{booktitle}{\emph{Proceedings of the 32nd ACM SIGSOFT
+  International Symposium on Software Testing and Analysis}} (Seattle, WA, USA)
+  \emph{(\bibinfo{series}{ISSTA 2023})}. \bibinfo{publisher}{Association for
+  Computing Machinery}, \bibinfo{address}{New York, NY, USA},
+  \bibinfo{pages}{236--247}.
+\newblock
+\showISBNx{9798400702211}
+\href{https://doi.org/10.1145/3597926.3598052}{doi:\nolinkurl{10.1145/3597926.3598052}}
+
+
+\bibitem[Marimuthu(2026)]%
+        {marimuthu2026morphagent}
+\bibfield{author}{\bibinfo{person}{Gopalakrishnan Marimuthu}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{Metamorphic Testing of Multi-Agent {LLM} Systems: A
+  Trace-Based Behavioral Oracle Framework}. In \bibinfo{booktitle}{\emph{2026
+  IEEE International Conference on Artificial Intelligence Testing (AITest)}}.
+  \bibinfo{publisher}{IEEE}, \bibinfo{address}{Piscataway, NJ, USA},
+  \bibinfo{pages}{185--192}.
+\newblock
+\href{https://doi.org/10.1109/AITest70988.2026.00036}{doi:\nolinkurl{10.1109/AITest70988.2026.00036}}
+
+
+\bibitem[Melnik et~al\mbox{.}(2002)]%
+        {melnik2002flooding}
+\bibfield{author}{\bibinfo{person}{Sergey Melnik}, \bibinfo{person}{Hector
+  Garcia-Molina}, {and} \bibinfo{person}{Erhard Rahm}.}
+  \bibinfo{year}{2002}\natexlab{}.
+\newblock \showarticletitle{Similarity Flooding: A Versatile Graph Matching
+  Algorithm and Its Application to Schema Matching}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 18th International Conference on
+  Data Engineering}}. \bibinfo{publisher}{IEEE}, \bibinfo{address}{Piscataway,
+  NJ, USA}, \bibinfo{pages}{117--128}.
+\newblock
+\href{https://doi.org/10.1109/ICDE.2002.994702}{doi:\nolinkurl{10.1109/ICDE.2002.994702}}
+
+
+\bibitem[M{\"u}ller et~al\mbox{.}(2018)]%
+        {mueller2018sql}
+\bibfield{author}{\bibinfo{person}{Tobias M{\"u}ller},
+  \bibinfo{person}{Benjamin Dietrich}, {and} \bibinfo{person}{Torsten Grust}.}
+  \bibinfo{year}{2018}\natexlab{}.
+\newblock \showarticletitle{You Say {‘What’}, {I} Hear {‘Where’} and
+  {‘Why’}: (Mis-)Interpreting {SQL} to Derive Fine-Grained Provenance}.
+\newblock \bibinfo{journal}{\emph{Proceedings of the VLDB Endowment}}
+  \bibinfo{volume}{11}, \bibinfo{number}{11} (\bibinfo{year}{2018}),
+  \bibinfo{pages}{1536--1549}.
+\newblock
+\href{https://doi.org/10.14778/3236187.3236204}{doi:\nolinkurl{10.14778/3236187.3236204}}
+
+
+\bibitem[Qian et~al\mbox{.}(2024)]%
+        {chatdev}
+\bibfield{author}{\bibinfo{person}{Chen Qian}, \bibinfo{person}{Wei Liu},
+  \bibinfo{person}{Hongzhang Liu}, \bibinfo{person}{Nuo Chen},
+  \bibinfo{person}{Yufan Dang}, \bibinfo{person}{Jiahao Li},
+  \bibinfo{person}{Cheng Yang}, \bibinfo{person}{Weize Chen},
+  \bibinfo{person}{Yusheng Su}, \bibinfo{person}{Xin Cong},
+  \bibinfo{person}{Juyuan Xu}, \bibinfo{person}{Dahai Li},
+  \bibinfo{person}{Zhiyuan Liu}, {and} \bibinfo{person}{Maosong Sun}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{ChatDev: Communicative Agents for Software
+  Development}. In \bibinfo{booktitle}{\emph{Proceedings of the 62nd Annual
+  Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1:
+  Long Papers)}}, \bibfield{editor}{\bibinfo{person}{Lun-Wei Ku},
+  \bibinfo{person}{Andre Martins}, {and} \bibinfo{person}{Vivek Srikumar}}
+  (Eds.). \bibinfo{publisher}{Association for Computational Linguistics},
+  \bibinfo{address}{Bangkok, Thailand}, \bibinfo{pages}{15174--15186}.
+\newblock
+\href{https://doi.org/10.18653/v1/2024.acl-long.810}{doi:\nolinkurl{10.18653/v1/2024.acl-long.810}}
+
+
+\bibitem[{Qwen Team}(2025)]%
+        {qwen2025qwen3}
+\bibfield{author}{\bibinfo{person}{{Qwen Team}}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{Qwen3} Technical Report}.
+\newblock
+\showeprint[arxiv]{2505.09388}~[cs.CL]
+\href{https://doi.org/10.48550/arXiv.2505.09388}{doi:\nolinkurl{10.48550/arXiv.2505.09388}}
+
+
+\bibitem[{Sentence Transformers}(2025)]%
+        {minilmCard}
+\bibfield{author}{\bibinfo{person}{{Sentence Transformers}}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{{all-MiniLM-L6-v2} Model Card}.
+\newblock
+  \bibinfo{howpublished}{\url{https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2}}.
+\newblock
+\newblock
+\shownote{Revision c9745ed}.
+
+
+\bibitem[Shi et~al\mbox{.}(2024)]%
+        {judgedeceiver}
+\bibfield{author}{\bibinfo{person}{Jiawen Shi}, \bibinfo{person}{Zenghui Yuan},
+  \bibinfo{person}{Yinuo Liu}, \bibinfo{person}{Yue Huang},
+  \bibinfo{person}{Pan Zhou}, \bibinfo{person}{Lichao Sun}, {and}
+  \bibinfo{person}{Neil~Zhenqiang Gong}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Optimization-based Prompt Injection Attack to
+  LLM-as-a-Judge}. In \bibinfo{booktitle}{\emph{Proceedings of the 2024 ACM
+  SIGSAC Conference on Computer and Communications Security}} (Salt Lake City,
+  UT, USA) \emph{(\bibinfo{series}{CCS '24})}. \bibinfo{publisher}{Association
+  for Computing Machinery}, \bibinfo{address}{New York, NY, USA},
+  \bibinfo{pages}{660--674}.
+\newblock
+\href{https://doi.org/10.1145/3658644.3690291}{doi:\nolinkurl{10.1145/3658644.3690291}}
+
+
+\bibitem[{SQLite}(nd)]%
+        {sqlite-view}
+\bibfield{author}{\bibinfo{person}{{SQLite}}.} \bibinfo{year}{n.d}\natexlab{}.
+\newblock \bibinfo{title}{{CREATE VIEW}}.
+\newblock
+\urldef\tempurl%
+\url{https://www.sqlite.org/lang_createview.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Steiner et~al\mbox{.}(2026)]%
+        {steiner2026madi}
+\bibfield{author}{\bibinfo{person}{Aaron Steiner}, \bibinfo{person}{Ralph
+  Peeters}, {and} \bibinfo{person}{Christian Bizer}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{MaDI-Bench}: An End-to-End Data Integration
+  Benchmark}.
+\newblock \bibinfo{howpublished}{arXiv:2606.30371}.
+\newblock
+\urldef\tempurl%
+\url{https://arxiv.org/abs/2606.30371}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Wang et~al\mbox{.}(2026a)]%
+        {wang-etal-2026-sight}
+\bibfield{author}{\bibinfo{person}{Chenxi Wang}, \bibinfo{person}{Ruiyang
+  Huang}, \bibinfo{person}{Jiayan Sun}, \bibinfo{person}{Lei Wei}, {and}
+  \bibinfo{person}{Yifan Wu}.} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \showarticletitle{Out of Sight, Not Out of Mind: Unveiling Latent
+  Attack in Latent-based Multi-Agent Systems}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 2026 Conference on Empirical
+  Methods in Natural Language Processing}}. \bibinfo{publisher}{Association for
+  Computational Linguistics}, \bibinfo{address}{Budapest, Hungary},
+  \bibinfo{pages}{47668--47696}.
+\newblock
+\href{https://doi.org/10.18653/2026.emnlp-main.2093}{doi:\nolinkurl{10.18653/2026.emnlp-main.2093}}
+
+
+\bibitem[Wang et~al\mbox{.}(2026b)]%
+        {wang2026agentspec}
+\bibfield{author}{\bibinfo{person}{Haoyu Wang}, \bibinfo{person}{Christopher~M.
+  Poskitt}, {and} \bibinfo{person}{Jun Sun}.} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \showarticletitle{{AgentSpec}: Customizable Runtime Enforcement for
+  Safe and Reliable {LLM} Agents}. In \bibinfo{booktitle}{\emph{2026 IEEE/ACM
+  48th International Conference on Software Engineering (ICSE)}}.
+  \bibinfo{publisher}{ACM}, \bibinfo{address}{New York, NY, USA},
+  \bibinfo{pages}{2938--2950}.
+\newblock
+\href{https://doi.org/10.1145/3744916.3764546}{doi:\nolinkurl{10.1145/3744916.3764546}}
+
+
+\bibitem[Wang et~al\mbox{.}(2020)]%
+        {wang2020minilm}
+\bibfield{author}{\bibinfo{person}{Wenhui Wang}, \bibinfo{person}{Furu Wei},
+  \bibinfo{person}{Li Dong}, \bibinfo{person}{Hangbo Bao}, \bibinfo{person}{Nan
+  Yang}, {and} \bibinfo{person}{Ming Zhou}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \showarticletitle{{MiniLM}: Deep Self-Attention Distillation for
+  Task-Agnostic Compression of Pre-Trained Transformers}. In
+  \bibinfo{booktitle}{\emph{Advances in Neural Information Processing
+  Systems}}, Vol.~\bibinfo{volume}{33}. \bibinfo{publisher}{Curran Associates,
+  Inc.}, \bibinfo{address}{Red Hook, NY, USA}, \bibinfo{pages}{5776--5788}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.neurips.cc/paper_files/paper/2020/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Wang et~al\mbox{.}(2025)]%
+        {openhands}
+\bibfield{author}{\bibinfo{person}{Xingyao Wang}, \bibinfo{person}{Boxuan Li},
+  \bibinfo{person}{Yufan Song}, \bibinfo{person}{Frank~F. Xu},
+  \bibinfo{person}{Xiangru Tang}, \bibinfo{person}{Mingchen Zhuge},
+  \bibinfo{person}{Jiayi Pan}, \bibinfo{person}{Yueqi Song},
+  \bibinfo{person}{Bowen Li}, \bibinfo{person}{Jaskirat Singh},
+  \bibinfo{person}{Hoang Tran}, \bibinfo{person}{Fuqiang Li},
+  \bibinfo{person}{Ren Ma}, \bibinfo{person}{Mingzhang Zheng},
+  \bibinfo{person}{Bill Qian}, \bibinfo{person}{Daniel Shao},
+  \bibinfo{person}{Niklas Muennighoff}, \bibinfo{person}{Yizhe Zhang},
+  \bibinfo{person}{Binyuan Hui}, \bibinfo{person}{Junyang Lin},
+  \bibinfo{person}{Robert Brennan}, \bibinfo{person}{Hao Peng},
+  \bibinfo{person}{Heng Ji}, {and} \bibinfo{person}{Graham Neubig}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{OpenHands: An Open Platform for AI Software
+  Developers as Generalist Agents}. In \bibinfo{booktitle}{\emph{Proceedings of
+  the 13th International Conference on Learning Representations}}.
+  \bibinfo{publisher}{ICLR}, \bibinfo{address}{Singapore},
+  \bibinfo{pages}{65882--65919}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.iclr.cc/paper_files/paper/2025/hash/a4b6ad6b48850c0c331d1259fc66a69c-Abstract-Conference.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Wei et~al\mbox{.}(2026a)]%
+        {wei-etal-2026-causal}
+\bibfield{author}{\bibinfo{person}{Lei Wei}, \bibinfo{person}{Ruiyang Huang},
+  \bibinfo{person}{Zhaolu Kang}, \bibinfo{person}{Qi Liu},
+  \bibinfo{person}{Xiao Peng}, \bibinfo{person}{Haoran Liu},
+  \bibinfo{person}{Zonghao Ying}, \bibinfo{person}{Haoyu Wang},
+  \bibinfo{person}{Ye Shen}, \bibinfo{person}{Xu Dong}, \bibinfo{person}{Hongyu
+  Li}, \bibinfo{person}{Kesu Wang}, \bibinfo{person}{Yukun Lian}, {and}
+  \bibinfo{person}{Sicong Xie}.} \bibinfo{year}{2026}\natexlab{a}.
+\newblock \showarticletitle{Causal Abstention for Cost-Aware Language-Agent
+  Collaboration}. In \bibinfo{booktitle}{\emph{Proceedings of the 2026
+  Conference on Empirical Methods in Natural Language Processing}}.
+  \bibinfo{publisher}{Association for Computational Linguistics},
+  \bibinfo{address}{Budapest, Hungary}, \bibinfo{pages}{50362--50381}.
+\newblock
+\href{https://doi.org/10.18653/2026.emnlp-main.2214}{doi:\nolinkurl{10.18653/2026.emnlp-main.2214}}
+
+
+\bibitem[Wei et~al\mbox{.}(2026b)]%
+        {pmlr-v306-wei26q}
+\bibfield{author}{\bibinfo{person}{Lei Wei}, \bibinfo{person}{Qi Liu},
+  \bibinfo{person}{Ruiyang Huang}, \bibinfo{person}{Xiao Peng},
+  \bibinfo{person}{Sicong Xie}, \bibinfo{person}{Lanbo Lin},
+  \bibinfo{person}{Chenhao Jiang}, \bibinfo{person}{Yuanwu Xu},
+  \bibinfo{person}{Tianyuan Yang}, \bibinfo{person}{Jiayao Liu},
+  \bibinfo{person}{Li Cai}, \bibinfo{person}{Zhaolu Kang}, {and}
+  \bibinfo{person}{Bin Wang}.} \bibinfo{year}{2026}\natexlab{b}.
+\newblock \showarticletitle{{EvoC2F}: Compiling Tool Orchestration for
+  Efficient and Evolvable {LLM} Agents}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 43rd International Conference on
+  Machine Learning}} \emph{(\bibinfo{series}{Proceedings of Machine Learning
+  Research}, Vol.~\bibinfo{volume}{306})}. \bibinfo{publisher}{PMLR},
+  \bibinfo{address}{Seoul, South Korea}, \bibinfo{pages}{133855--133884}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.mlr.press/v306/wei26q.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Wu et~al\mbox{.}(2022)]%
+        {wu2022contracts}
+\bibfield{author}{\bibinfo{person}{Chu-Fei Wu}, \bibinfo{person}{Shang-Pin Ma},
+  \bibinfo{person}{An-Chi Shau}, {and} \bibinfo{person}{Hang-Wei Yeh}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{Testing for Event-Driven Microservices Based on
+  Consumer-Driven Contracts and State Models}. In
+  \bibinfo{booktitle}{\emph{2022 29th Asia-Pacific Software Engineering
+  Conference (APSEC)}}. \bibinfo{publisher}{IEEE},
+  \bibinfo{address}{Piscataway, NJ, USA}, \bibinfo{pages}{467--471}.
+\newblock
+\href{https://doi.org/10.1109/APSEC57359.2022.00064}{doi:\nolinkurl{10.1109/APSEC57359.2022.00064}}
+
+
+\bibitem[Wu et~al\mbox{.}(2024)]%
+        {autogen}
+\bibfield{author}{\bibinfo{person}{Qingyun Wu}, \bibinfo{person}{Gagan Bansal},
+  \bibinfo{person}{Jieyu Zhang}, \bibinfo{person}{Yiran Wu},
+  \bibinfo{person}{Beibin Li}, \bibinfo{person}{Erkang Zhu},
+  \bibinfo{person}{Li Jiang}, \bibinfo{person}{Xiaoyun Zhang},
+  \bibinfo{person}{Shaokun Zhang}, \bibinfo{person}{Jiale Liu},
+  \bibinfo{person}{Ahmed~Hassan Awadallah}, \bibinfo{person}{Ryen~W. White},
+  \bibinfo{person}{Doug Burger}, {and} \bibinfo{person}{Chi Wang}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{AutoGen: Enabling Next-Gen LLM Applications via
+  Multi-Agent Conversations}. In \bibinfo{booktitle}{\emph{Proceedings of the
+  First Conference on Language Modeling}}. \bibinfo{publisher}{OpenReview.net},
+  \bibinfo{address}{Philadelphia, PA, USA}, \bibinfo{numpages}{46}~pages.
+\newblock
+\urldef\tempurl%
+\url{https://openreview.net/forum?id=BAakY1hNKS}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Xiao et~al\mbox{.}(2024)]%
+        {motifcar}
+\bibfield{author}{\bibinfo{person}{Chunjing Xiao}, \bibinfo{person}{Shikang
+  Pang}, \bibinfo{person}{Wenxin Tai}, \bibinfo{person}{Yanlong Huang},
+  \bibinfo{person}{Goce Trajcevski}, {and} \bibinfo{person}{Fan Zhou}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Motif-Consistent Counterfactuals with Adversarial
+  Refinement for Graph-level Anomaly Detection}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 30th ACM SIGKDD Conference on
+  Knowledge Discovery and Data Mining}} (Barcelona, Spain)
+  \emph{(\bibinfo{series}{KDD '24})}. \bibinfo{publisher}{Association for
+  Computing Machinery}, \bibinfo{address}{New York, NY, USA},
+  \bibinfo{pages}{3518--3526}.
+\newblock
+\showISBNx{9798400704901}
+\href{https://doi.org/10.1145/3637528.3672050}{doi:\nolinkurl{10.1145/3637528.3672050}}
+
+
+\bibitem[Xie et~al\mbox{.}(2024)]%
+        {logsd}
+\bibfield{author}{\bibinfo{person}{Yongzheng Xie}, \bibinfo{person}{Hongyu
+  Zhang}, {and} \bibinfo{person}{Muhammad~Ali Babar}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{LogSD: Detecting Anomalies from System Logs through
+  Self-Supervised Learning and Frequency-Based Masking}.
+\newblock \bibinfo{journal}{\emph{Proc. ACM Softw. Eng.}} \bibinfo{volume}{1},
+  \bibinfo{number}{FSE}, Article \bibinfo{articleno}{93} (\bibinfo{date}{July}
+  \bibinfo{year}{2024}), \bibinfo{numpages}{23}~pages.
+\newblock
+\href{https://doi.org/10.1145/3660800}{doi:\nolinkurl{10.1145/3660800}}
+
+
+\bibitem[Xu et~al\mbox{.}(2024)]%
+        {mr-adopt}
+\bibfield{author}{\bibinfo{person}{Congying Xu}, \bibinfo{person}{Songqiang
+  Chen}, \bibinfo{person}{Jiarong Wu}, \bibinfo{person}{Shing-Chi Cheung},
+  \bibinfo{person}{Valerio Terragni}, \bibinfo{person}{Hengcheng Zhu}, {and}
+  \bibinfo{person}{Jialun Cao}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{MR-Adopt: Automatic Deduction of Input
+  Transformation Function for Metamorphic Testing}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 39th IEEE/ACM International
+  Conference on Automated Software Engineering}} (Sacramento, CA, USA)
+  \emph{(\bibinfo{series}{ASE '24})}. \bibinfo{publisher}{Association for
+  Computing Machinery}, \bibinfo{address}{New York, NY, USA},
+  \bibinfo{pages}{557--569}.
+\newblock
+\showISBNx{9798400712487}
+\href{https://doi.org/10.1145/3691620.3696020}{doi:\nolinkurl{10.1145/3691620.3696020}}
+
+
+\bibitem[Yang et~al\mbox{.}(2024)]%
+        {sweagent}
+\bibfield{author}{\bibinfo{person}{John Yang}, \bibinfo{person}{Carlos~E.
+  Jimenez}, \bibinfo{person}{Alexander Wettig}, \bibinfo{person}{Kilian
+  Lieret}, \bibinfo{person}{Shunyu Yao}, \bibinfo{person}{Karthik Narasimhan},
+  {and} \bibinfo{person}{Ofir Press}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{SWE-agent: Agent-Computer Interfaces Enable
+  Automated Software Engineering}. In \bibinfo{booktitle}{\emph{Advances in
+  Neural Information Processing Systems}}, Vol.~\bibinfo{volume}{37}.
+  \bibinfo{publisher}{Curran Associates, Inc.}, \bibinfo{address}{Red Hook, NY,
+  USA}, \bibinfo{pages}{50528--50652}.
+\newblock
+\href{https://doi.org/10.52202/079017-1601}{doi:\nolinkurl{10.52202/079017-1601}}
+
+
+\bibitem[Yang et~al\mbox{.}(2025a)]%
+        {swebench-mm}
+\bibfield{author}{\bibinfo{person}{John Yang}, \bibinfo{person}{Carlos~E.
+  Jimenez}, \bibinfo{person}{Alex Zhang}, \bibinfo{person}{Kilian Lieret},
+  \bibinfo{person}{Joyce Yang}, \bibinfo{person}{Xindi Wu},
+  \bibinfo{person}{Ori Press}, \bibinfo{person}{Niklas Muennighoff},
+  \bibinfo{person}{Gabriel Synnaeve}, \bibinfo{person}{Karthik Narasimhan},
+  \bibinfo{person}{Diyi Yang}, \bibinfo{person}{Sida Wang}, {and}
+  \bibinfo{person}{Ofir Press}.} \bibinfo{year}{2025}\natexlab{a}.
+\newblock \showarticletitle{SWE-bench Multimodal: Do AI Systems Generalize to
+  Visual Software Domains?}. In \bibinfo{booktitle}{\emph{Proceedings of the
+  13th International Conference on Learning Representations}}.
+  \bibinfo{publisher}{ICLR}, \bibinfo{address}{Singapore},
+  \bibinfo{pages}{2794--2829}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.iclr.cc/paper_files/paper/2025/hash/07d6332ae36730707fddddba736d7b6c-Abstract-Conference.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Yang et~al\mbox{.}(2025b)]%
+        {yang2025gladpro}
+\bibfield{author}{\bibinfo{person}{Zhenyu Yang}, \bibinfo{person}{Ge Zhang},
+  \bibinfo{person}{Jia Wu}, \bibinfo{person}{Jian Yang}, \bibinfo{person}{Shan
+  Xue}, \bibinfo{person}{Amin Beheshti}, \bibinfo{person}{Hao Peng}, {and}
+  \bibinfo{person}{Quan~Z. Sheng}.} \bibinfo{year}{2025}\natexlab{b}.
+\newblock \showarticletitle{Global Interpretable Graph-Level Anomaly Detection
+  via Prototype}. In \bibinfo{booktitle}{\emph{Proceedings of the 31st ACM
+  SIGKDD Conference on Knowledge Discovery and Data Mining V.2}} (Toronto,
+  Canada) \emph{(\bibinfo{series}{KDD '25})}. \bibinfo{publisher}{Association
+  for Computing Machinery}, \bibinfo{address}{New York, NY, USA},
+  \bibinfo{pages}{3586--3597}.
+\newblock
+\href{https://doi.org/10.1145/3711896.3736983}{doi:\nolinkurl{10.1145/3711896.3736983}}
+
+
+\bibitem[Yao et~al\mbox{.}(2025)]%
+        {yao2025tau}
+\bibfield{author}{\bibinfo{person}{Shunyu Yao}, \bibinfo{person}{Noah Shinn},
+  \bibinfo{person}{Pedram Razavi}, {and} \bibinfo{person}{Karthik Narasimhan}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{{\benchTau-bench}: A Benchmark for Tool-Agent-User
+  Interaction in Real-World Domains}. In \bibinfo{booktitle}{\emph{Proceedings
+  of the Thirteenth International Conference on Learning Representations}}.
+  \bibinfo{publisher}{ICLR}, \bibinfo{address}{Singapore},
+  \bibinfo{numpages}{53}~pages.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b126cc38b8638e07bef37e7b2bb72bf-Abstract-Conference.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Zhang et~al\mbox{.}(2025)]%
+        {who-when}
+\bibfield{author}{\bibinfo{person}{Shaokun Zhang}, \bibinfo{person}{Ming Yin},
+  \bibinfo{person}{Jieyu Zhang}, \bibinfo{person}{Jiale Liu},
+  \bibinfo{person}{Zhiguang Han}, \bibinfo{person}{Jingyang Zhang},
+  \bibinfo{person}{Beibin Li}, \bibinfo{person}{Chi Wang},
+  \bibinfo{person}{Huazheng Wang}, \bibinfo{person}{Yiran Chen}, {and}
+  \bibinfo{person}{Qingyun Wu}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \showarticletitle{Which Agent Causes Task Failures and When? On
+  Automated Failure Attribution of LLM Multi-Agent Systems}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 42nd International Conference on
+  Machine Learning}} \emph{(\bibinfo{series}{Proceedings of Machine Learning
+  Research}, Vol.~\bibinfo{volume}{267})},
+  \bibfield{editor}{\bibinfo{person}{Aarti Singh}, \bibinfo{person}{Maryam
+  Fazel}, \bibinfo{person}{Daniel Hsu}, \bibinfo{person}{Simon Lacoste-Julien},
+  \bibinfo{person}{Felix Berkenkamp}, \bibinfo{person}{Tegan Maharaj},
+  \bibinfo{person}{Kiri Wagstaff}, {and} \bibinfo{person}{Jerry Zhu}} (Eds.).
+  \bibinfo{publisher}{PMLR}, \bibinfo{address}{Vancouver, Canada},
+  \bibinfo{pages}{76583--76599}.
+\newblock
+\urldef\tempurl%
+\url{https://proceedings.mlr.press/v267/zhang25cq.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Zhang et~al\mbox{.}(2024)]%
+        {autocoderover}
+\bibfield{author}{\bibinfo{person}{Yuntong Zhang}, \bibinfo{person}{Haifeng
+  Ruan}, \bibinfo{person}{Zhiyu Fan}, {and} \bibinfo{person}{Abhik
+  Roychoudhury}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{AutoCodeRover: Autonomous Program Improvement}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 33rd ACM SIGSOFT International
+  Symposium on Software Testing and Analysis}} (Vienna, Austria)
+  \emph{(\bibinfo{series}{ISSTA '24})}. \bibinfo{publisher}{Association for
+  Computing Machinery}, \bibinfo{address}{New York, NY, USA},
+  \bibinfo{pages}{1592--1604}.
+\newblock
+\href{https://doi.org/10.1145/3650212.3680384}{doi:\nolinkurl{10.1145/3650212.3680384}}
+
+
+\bibitem[Zheng et~al\mbox{.}(2023)]%
+        {llm-as-judge}
+\bibfield{author}{\bibinfo{person}{Lianmin Zheng}, \bibinfo{person}{Wei-Lin
+  Chiang}, \bibinfo{person}{Ying Sheng}, \bibinfo{person}{Siyuan Zhuang},
+  \bibinfo{person}{Zhanghao Wu}, \bibinfo{person}{Yonghao Zhuang},
+  \bibinfo{person}{Zi Lin}, \bibinfo{person}{Zhuohan Li},
+  \bibinfo{person}{Dacheng Li}, \bibinfo{person}{Eric Xing},
+  \bibinfo{person}{Hao Zhang}, \bibinfo{person}{Joseph Gonzalez}, {and}
+  \bibinfo{person}{Ion Stoica}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Judging LLM-as-a-Judge with MT-Bench and Chatbot
+  Arena}. In \bibinfo{booktitle}{\emph{Advances in Neural Information
+  Processing Systems}}, Vol.~\bibinfo{volume}{36}. \bibinfo{publisher}{Curran
+  Associates, Inc.}, \bibinfo{address}{Red Hook, NY, USA},
+  \bibinfo{pages}{46595--46623}.
+\newblock
+\href{https://doi.org/10.52202/075280-2020}{doi:\nolinkurl{10.52202/075280-2020}}
+
+
+\end{thebibliography}

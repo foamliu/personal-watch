@@ -1,0 +1,995 @@
+% 中文译版：原文 arXiv:2612.51150v1 (cs.SE, 2026-12-31)
+% Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach
+% 原作者：Ruiyang Huang, Chenxi Wang, Lei Wei, Fengrui Liu, Haoyu Wang, Junxiang Wu, Tinghe Zhang, Yifan Wu, Ying Li
+% 授权：CC BY 4.0（原文许可）；仅译正文，不改原模版。
+\documentclass[acmsmall,screen,nonacm]{acmart}
+\usepackage{array,amsmath,booktabs}
+\usepackage{tabularx}
+\usepackage{needspace}
+\usepackage{accsupp}
+
+\DeclareRobustCommand{\benchTau}{\BeginAccSupp{method=hex,unicode,ActualText=03C4}$\uptau$\EndAccSupp{}}
+\usepackage{algorithm,algpseudocode}
+\newcommand{\rqanswer}[2]{%
+    \begin{tcolorbox}[
+        enhanced,
+        colback=white,
+        colframe=RQBlueDark,
+        boxrule=0.35pt,
+        arc=2mm,
+        left=8pt,
+        right=7pt,
+        top=7pt,
+        bottom=3pt,
+        before skip=5pt,
+        after skip=3pt,
+        borderline west={3pt}{0pt}{RQBlue},
+        borderline west={0.7pt}{3.4pt}{RQGold},
+        interior style={
+            top color=RQBlueLight,
+            bottom color=white
+        },
+        title={{\normalfont\faCheckCircle}\hspace{3pt} 对 \rqlink{#1} 的回答},
+        fonttitle=\small\bfseries\sffamily,
+        coltitle=white,
+        attach boxed title to top left={xshift=6pt,yshift=-2.2mm},
+        boxed title style={
+            enhanced,
+            colback=RQBlueDark,
+            colframe=RQBlueDark,
+            boxrule=0pt,
+            arc=1.2mm,
+            left=5pt,
+            right=5pt,
+            top=1.2pt,
+            bottom=1.2pt,
+            drop fuzzy shadow=black!15,
+        },
+        ]
+        \normalsize\itshape #2
+    \end{tcolorbox}
+}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\usepackage{textcomp}
+\usepackage{xspace}
+\usepackage{colortbl}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,shadows,shadows.blur,shapes.geometric}
+
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=black}
+
+\definecolor{ConsBlue}{HTML}{2F5597}
+\definecolor{ConsBlueLight}{HTML}{F5F8FE}
+\definecolor{ConsGreen}{HTML}{2A9D8F}
+\definecolor{ConsGreenLight}{HTML}{EAF7F4}
+\definecolor{ConsCoral}{HTML}{E76F51}
+\definecolor{ConsCoralLight}{HTML}{FFF1EC}
+\definecolor{posblue}{RGB}{0,138,197}
+\definecolor{negred}{RGB}{204,34,63}
+\newcommand{\GraphMeta}{\textnormal{\textsc{GraphMeta}}\xspace}
+\newcommand{\GraphMetaBench}{\textnormal{\textsc{GraphMeta-Bench}}\xspace}
+\definecolor{RQBlue}{HTML}{1F5AA6}
+\definecolor{RQBlueDark}{HTML}{123C73}
+\definecolor{RQBlueLight}{HTML}{F3F7FF}
+\definecolor{RQBlueSoft}{HTML}{D8E6FF}
+\definecolor{RQGold}{HTML}{F4B942}
+\DeclareRobustCommand{\rqlink}[1]{{\hypersetup{hidelinks}\hyperlink{question-#1}{#1}}}
+\pdfstringdefDisableCommands{\def\rqlink#1{#1}}
+
+\setlist[itemize]
+{
+    leftmargin=1.05em,
+    itemsep=2.25pt, 
+    parsep=1.25pt,   
+    topsep=2.25pt,     
+    partopsep=2.75pt   
+}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+\setcopyright{none}
+\settopmatter{printacmref=false}
+\acmISBN{}
+\acmDOI{}
+\copyrightyear{}
+\input{experimental_plots.tex}
+
+% ---------------- 中文适配（唯一允许的新增）----------------
+\usepackage{xeCJK}
+\setCJKmainfont{Noto Serif CJK SC}[BoldFont=Noto Sans CJK SC]
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\xeCJKsetup{CJKecglue={\hskip 0.08em plus 0.04em minus 0.02em}}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\AtBeginDocument{\renewcommand{\refname}{参考文献}\renewcommand{\abstractname}{摘要}\renewcommand{\figurename}{图}\renewcommand{\tablename}{表}}
+% ----------------------------------------------------------
+\begin{document}
+
+\title[\textsc{GraphMeta}]{我们能在代码出现之前捕获智能体团队中的静默交接失败吗？\\ 一种蜕变测试方法}
+
+\author{Ruiyang Huang}
+\authornote{Ruiyang Huang 与 Chenxi Wang 贡献相同。}
+\email{ryhuang\_572@seu.edu.cn}
+\orcid{0009-0007-0178-8572}
+\affiliation{%
+  \department{网络空间安全学院}
+  \institution{东南大学}
+  \city{南京}
+  \state{江苏}
+  \country{中国}
+}
+\affiliation{%
+  \department{软件与微电子学院}
+  \institution{北京大学}
+  \city{北京}
+  \country{中国}
+}
+
+\author{Chenxi Wang}
+\authornotemark[1]\authornote{实习于北京大学计算机学院，北京，中国。}
+\email{213242706@seu.edu.cn}
+\orcid{0009-0006-9549-9204}
+\affiliation{%
+  \department{计算机科学与工程学院}
+  \institution{东南大学}
+  \city{南京}
+  \state{江苏}
+  \country{中国}
+}
+
+\author{Lei Wei}
+\email{2401210452@stu.pku.edu.cn}
+\orcid{0009-0004-2197-2869}
+\affiliation{%
+  \department{软件与微电子学院}
+  \institution{北京大学}
+  \city{北京}
+  \country{中国}
+}
+
+\author{Fengrui Liu}
+\authornote{实习于上海创智学院，上海，中国。}
+\email{FengruiLiu\_0419@stu.ecnu.edu.cn}
+\orcid{0009-0006-5646-990X}
+\affiliation{%
+  \department{计算机科学与技术学院}
+  \institution{华东师范大学}
+  \city{上海}
+  \country{中国}
+}
+
+\author{Haoyu Wang}
+\email{225085019@link.cuhk.edu.cn}
+\orcid{0009-0005-4002-5258}
+\affiliation{%
+  \department{人工智能学院}
+  \institution{香港中文大学（深圳）}
+  \city{深圳}
+  \state{广东}
+  \country{中国}
+}
+
+\author{Junxiang Wu}
+\authornote{实习于清华大学人工智能学院，北京，中国。}
+\email{jxwu@seu.edu.cn}
+\orcid{0009-0008-4592-9215}
+\affiliation{%
+  \department{吴健雄学院}
+  \institution{东南大学}
+  \city{南京}
+  \state{江苏}
+  \country{中国}
+}
+
+\author{Tinghe Zhang}
+\email{zhangtinghe2027@ia.ac.cn}
+\orcid{0009-0005-2577-8083}
+\affiliation{%
+  \department{自动化研究所}
+  \institution{中国科学院}
+  \city{北京}
+  \country{中国}
+}
+
+\author{Yifan Wu}
+\correspondingauthor
+\email{yifanwu@pku.edu.cn}
+\orcid{0000-0001-5847-3132}
+\affiliation{%
+  \department{计算机学院}
+  \institution{北京大学}
+  \city{北京}
+  \country{中国}
+}
+
+\author{Ying Li}
+\correspondingauthor
+\email{li.ying@pku.edu.cn}
+\orcid{0000-0002-6278-2357}
+\affiliation{%
+  \department{软件工程国家工程研究中心}
+  \institution{北京大学}
+  \city{北京}
+  \country{中国}
+}
+\begin{abstract}
+随着大语言模型（LLM）驱动的多智能体系统（MAS）快速发展，自主智能体团队越来越多地用于自动化软件开发和数据集成；在这些场景中，各具专长的智能体角色在编写代码之前先交接中间接口、模式映射与模块设计。然而，由于下游阶段直接依赖这些交接，细微的错误可能逐级级联，最终变成可运行的代码，静默地破坏输出数据或使依赖模块失效。因此，尽早捕获此类失败至关重要，但这也颇具挑战：中间阶段缺少测试预言，完整性检查会漏掉静默互换，而名称检查又会把无害的重命名误报出来，并且重试提示往往重复同样的错误。为应对这些挑战，我们观察到：尽管内部别名和条目顺序可能变化，一个可靠的智能体在等价改写之下应保持每个输出的来源或可达模块不变。受此启发，我们提出 \GraphMeta，一个蜕变测试框架：它在等价的交接版本上查询同一智能体，检查每个输出是否都追溯到同一来源，并把分歧转化为有优先级的开发者样例或安全的自动修复。在 \GraphMetaBench 上评估时，\GraphMeta 在 MaDI-Bench 上预测了 152 个后续 SQL 失败中的 51 个（重复运行仅 8 个），在 10\% 抽检预算下把修复数从 39.90 提升到 142.75（超过三倍），并且比直接链接检查多找出 46 个故障 Python 模块。总体而言，通过把蜕变测试推广到智能体内部交接，我们的工作成功地在代码出现之前捕获了静默失败。我们的代码与基准见 \hyperref[sec:code]{数据可用性}。
+\end{abstract}
+
+\ccsdesc[500]{Software and its engineering~Software testing and debugging}
+\ccsdesc[300]{Computing methodologies~Artificial intelligence}
+\keywords{蜕变测试, 软件智能体, 数据溯源, 失败诊断}
+
+
+% Place the teaser immediately above the Introduction, after the ACM front matter.
+\begin{teaserfigure}
+    \centering
+\includegraphics[width=\linewidth]{figures/fig1-teaser.pdf}
+\caption{在多智能体工作流中，一次等价的接口改写可以在重命名端口后保留全部绑定关系，却在声明重排时静默互换数据来源或丢失一条链接，使表层检查显示正常而下游代码已被破坏。在尚未存在任何可执行实现之前，开发者如何区分无害的接口变化与静默的交接失败？}
+\Description{本例中 HTTP 客户端发送 120 字节并接收 900 字节。把 k3 和 k6 重命名为 k4 和 k1 会保持服务器的出向与入向计数不变。颠倒声明顺序则会交叉绑定关系。在 DBpedia games 示例中，id 经由 k1 或 k2 跟随 wiki\_ref。颠倒后的回复让 id 得到一个空端口。随后的三个 SQL 查询都遗漏了这些 ID。}
+\label{fig:motivation}
+\end{teaserfigure}
+
+
+\makeatletter
+% Separate a department from its university in the contact block, even for a
+% second affiliation. Leave the list of institutions beside each author intact.
+\patchcmd{\@mkauthorsaddresses}{\gdef\@ACM@institution@separator{ and }}{}{}%
+  {\PackageWarning{main}{Check the second affiliation in the contact block}}
+\AddToHookNext{cmd/@mktitle/before}{\@ACM@journal@bibstrip@or@togtrue}
+\makeatother
+\maketitle
+\renewcommand{\shortauthors}{Huang 等}
+
+
+\section{引言}
+\label{sec:intro}
+
+由大语言模型（LLM）驱动的多智能体系统（MAS）越来越多地用于自动化软件开发和数据集成~\cite{wei-etal-2026-causal,sweagent,autocoderover,openhands}。MetaGPT~\cite{metagpt}、ChatDev~\cite{chatdev} 和 AutoGen~\cite{autogen} 等框架把复杂任务拆分到专门的智能体上，让它们彼此交接中间模式、字段映射与模块设计，然后才开始编写代码。由于后续智能体直接构建在这些交接之上，早期的错误很少导致崩溃~\cite{cemri2025mast,huang-etal-2026-toposhield,wang-etal-2026-sight}。相反，它会延续到可运行的代码中，静默地产生错误数据或使其他模块失效。
+
+实践中，简单的检查和重复运行无法判断一次智能体交接是否真正成功。图~\ref{fig:motivation} 展示了两个真实例子。在案例~A 中，智能体通过临时端口名映射 HTTP 流量字段。当我们把端口 \texttt{k3} 和 \texttt{k6} 重命名为 \texttt{k4} 和 \texttt{k1} 时，Qwen3-4B 仍然正确地保持 900 出向字节与 120 入向字节。然而，当我们仅仅把同一列表颠倒顺序时，Qwen3-4B 仍然毫无错误地填满全部六个字段，却在每一行上静默地把入向和出向流量互换。在 DBpedia games 表的案例~B 中，DeepSeek-V4.1-Flash-1214（Flash）在重复运行和重命名端口下都把 \texttt{id} 映射到 \texttt{wiki\_ref}，但在列表颠倒时丢掉了这条链接，导致后续三个 SQL 查询对每次查询的全部 46,579 行都返回 \texttt{NULL}。这两个错误都通过了基本的格式与完整性检查，而且案例~B 在重跑时甚至看起来稳定，而简单的名称匹配却会误报无害的端口重命名。如果在编写代码之前没有可靠的检查，开发者就只能手工审查交接，或者只有在运行代码之后才能发现错误结果。
+
+在编写代码之前自动检查交接面临三个挑战。\textbf{挑战 1：}实践中中间阶段缺少测试预言。与 SWE-bench~\cite{swebench,swebench-mm} 等依据标准答案检验完成补丁的基准不同，真实的多智能体工作流没有标准答案来判断系统是否正常工作或直接发现失败。失败归因与轨迹检测器~\cite{who-when,famas,chen-etal-2026-seeing,cho2026automata,logsd,he2025midlog} 只在失败已知之后检查已完成的运行，而重复同一提示往往重复同一错误。\textbf{挑战 2：}无害变化与真实错误难以区分。契约检查~\cite{wang2026agentspec,wu2022contracts} 需要预先知道正确答案，而 LLM 评委~\cite{llm-as-judge,judgedeceiver} 很容易被重新格式化所左右。与此同时，智能体可能安全地切换内部端口名，而软件模块可以保留其全部直接链接，却在几步之外静默丢失某个间接依赖。\textbf{挑战 3：}被标记的错误难以安全修复。当两次运行出现分歧时，我们仍不知道哪个答案是对的；要求开发者检查每个输出会浪费他们的时间，而盲目的自动修复又可能破坏本来正确的输出。
+
+为了在没有测试预言的情况下测试智能体交接，我们直接把蜕变测试~\cite{mt-original,mt-survey,mr-adopt,datalog-mt,drowzee} 应用于智能体之间的中间消息，以应对挑战 1。蜕变测试不依赖标准答案，而是对输入做等价改写，并检查输出是否仍满足某个预期关系。我们的关键洞见是：内部端口名和条目顺序并不改变任务的含义，因此可靠的智能体应当在等价改写之下，让每个输出在表上仍链接到同一来源列，或在依赖图上仍链接到同一批可达模块。在图~\ref{fig:motivation} 中，把每个输出追溯到其来源便可立即看出：重命名端口使 \texttt{bytes\_out} 仍读取 900 个响应字节、\texttt{id} 仍读取 \texttt{wiki\_ref}，而颠倒列表则在案例~A 中互换流量、在案例~B 中丢失 \texttt{id}。
+
+受此洞见启发，我们提出 \GraphMeta，在编写代码之前捕获脆弱交接并引导安全修复。\GraphMeta 保持上游消息与下游模型不变，让同一智能体阅读交接的等价版本——端口重命名、条目顺序颠倒或两者兼有。随后它把每个输出追溯回表上的来源列，或在模块图上沿所有直接与间接链接追踪，同时单独报告格式错误。这样，无害的重命名相互抵消，而静默互换与丢失的间接链接则凸显出来，应对挑战 2。为安全地修复分歧（挑战 3），当开发者的检查预算有限时，\GraphMeta 优先安排被标记字段，挑选一个数据行，用其中唯一的取值确认跨布局的真实来源。当没有人工样例可用时，它还可以同时更新交接的发布方与消费方两侧，并在额外的模型调用不再能改变最终修复时提前停止。
+
+为评估我们的方法，我们构建了 \GraphMetaBench，在 MaDI-Bench~\cite{steiner2026madi} 的表与 SQL 视图、MetaGPT 类图、Python 导入图、自定义与 Botocore 服务适配器，以及 EvolTool 有状态工具序列上提供可执行检查。我们通过回答以下三个研究问题来评估 \GraphMeta。
+
+\noindent\MakeLinkTarget*{question-RQ1}\textbf{RQ1：蜕变交接警告能否预测后续代码生成中的失败？}
+在本研究问题中，我们在 MaDI-Bench 上把 \GraphMeta 与重复运行及模式基线比较，以检验早期交接警告能否在 SQL 代码编写之前捕获错误。结果表明，\GraphMeta 预测的后续 SQL 失败远多于重复运行，并且当 SQL 编写者只能看到公开列名时仍然有效，证实早期交接测试捕获了真实的下游风险。
+
+\noindent\MakeLinkTarget*{question-RQ2}\textbf{RQ2：追踪间接链接何时比直接链接更能改进故障检测？}
+为看清追踪间接链接何时起作用，我们在类图与 Python 导入图上把完整依赖追踪与直接链接检查及基本结构检查进行比较。结果表明，基本检查能解决类图上的大部分错误，而追踪间接链接能发现许多被直接检查遗漏的故障 Python 模块，验证了 \GraphMeta 的分层设计。
+
+\noindent\MakeLinkTarget*{question-RQ3}\textbf{RQ3：\textsc{GraphMeta} 的警告对修复有故障的交接有多大帮助？}
+在本研究问题中，我们通过把 \GraphMeta 的警告优先级与可选联合修复同重复排序、模式匹配器及消融变体在 SQL 查询和适配器上比较，检验它们能否安全地修复损坏的交接。结果表明，\GraphMeta 在较小的检查预算下引导了多得多的 SQL 修复，而联合修复能用更少的损坏字段补全更多适配器，并通过提前停止跳过冗余的模型调用。
+
+综上，我们做出三项贡献：
+\begin{itemize}
+\item[$\star$] \textbf{蜕变交接测试。}我们把蜕变测试应用于智能体内部交接，在等价改写之下检查数据来源与可达模块，从而在编写代码之前、无需测试预言地捕获静默互换与丢失的间接链接。
+\item[$\star$] \textbf{\textsc{GraphMeta} 框架。}我们构建 \GraphMeta，结合等价交接改写、来源与模块追踪、带优先级的样例检查，以及带提前停止的可选联合修复。
+\item[$\star$] \textbf{交接测试基准。}我们发布 \GraphMetaBench，在表、软件图、适配器和有状态工具序列上提供可执行检查，展示早期警告如何聚焦审查并防止静默的下游错误。
+\end{itemize}
+
+
+
+
+
+
+
+
+\section{背景}
+\label{sec:background}
+
+我们首先说明智能体如何在多智能体工作流中交接中间接口，接着展示蜕变测试如何应用于这些交接，最后形式化我们的测试与修复问题。
+
+\subsection{多智能体工作流中的分阶段交接}
+
+在协作式多智能体工作流~\cite{metagpt,chatdev,autogen} 中，上游生产者发布一个中间接口，下游消费者读取它以编写查询、适配器或工具调用~\cite{pmlr-v306-wei26q}。实践中广泛出现两种交接模式。在表与服务适配器上，生产者通过字典用临时内部端口名暴露若干选定的输入列，消费者在编写代码之前把每个目标字段绑定到一个已暴露端口。在架构与构建任务上，上游角色传递一组有向模块链接，下游角色沿这些链接推理软件依赖关系。
+
+临时内部名与灵活条目顺序在真实软件接口中很常见。例如，Amazon DynamoDB 请求在表达式名称映射中把 \texttt{\#c} 这样的简短占位符映射到公开属性 \texttt{Comment}~\cite{aws-expression-alias}，而 SQLite 视图可以在内部别名下暴露某个基本列~\cite{sqlite-view}。如图~\ref{fig:motivation} 所示，同样的模式也出现在智能体交接内部：在案例~B 中把 \texttt{wiki\_ref} 的 \texttt{k1} 重命名为 \texttt{k2}，或在案例~A 中把 \texttt{k3} 与 \texttt{k6} 重命名为 \texttt{k4} 与 \texttt{k1}，只改变生产者与消费者之间的临时端口名，而公开输入与输出保持不变。因此，只要传给消费者的生产者映射同步更新，测试者就可以安全地重命名内部端口或重排条目。
+
+\subsection{面向智能体交接的蜕变测试}
+
+蜕变测试~\cite{mt-original,mt-survey} 通过对输入做等价改写并验证输出是否仍满足预期关系，在无需测试预言的情况下检查软件。直接文本比较在智能体交接上会失败，因为重命名内部端口会合理地改变原始回复，而模块依赖列表可以按任意顺序出现。相反，我们检查每个输出的底层公开依赖是否保持不变，即表与适配器上为某字段提供值的公开输入列，或软件图上从某根节点可达的模块集合。等价版本之间的任何不一致都表明至少有一个读取是错误的，而无需标准答案。
+
+\subsection{问题形式化}
+
+考虑一次固定的中间交接，其上游消息为 $H_0$，下游消费模型 $F$ 作用于公开输入 $X$ 与公开输出 $Y$。设 $\mathcal{T}=\{\tau_1,\ldots,\tau_k\}$ 为一组等价改写，只改变内部端口名或条目顺序而保持 $X$ 与 $Y$ 不变，产生 $k$ 个等价视图 $H_j=\tau_j(H_0)$（$j\in\{1,\ldots,k\}$）。给定任意视图 $H_j$ 与消费者回复 $F(H_j)$，确定性依赖追踪器 $D_j=\operatorname{Trace}(H_j,F(H_j))$ 把每个输出 $u\in Y$ 映射到其公开依赖：在表与适配器上是提供所复制值的单个输入列 $x\in X$，在软件图上是可达模块集合；可互换的输入被归为一个等价类或被排除。一个可靠的消费者应在等价视图之间保持每条被追踪的依赖不变，即
+\begin{equation}
+ D_j(u)=D_0(u)\qquad \forall\, j\in\{1,\ldots,k\},\;\forall\, u\in E_j,
+ \label{eq:invariance}
+\end{equation}
+其中 $E_j\subseteq Y$ 表示在视图 $0$ 与 $j$ 中通过结构筛选的输出。\GraphMeta 不依赖标准答案，也不假设任一回复 $F(H_j)$ 正确，它处理两个相互关联的任务。
+
+\noindent\textbf{蜕变依赖测试。}
+给定 $(H_0,F,\mathcal{T})$，识别违反式~\eqref{eq:invariance} 的合格输出所构成的警告集 $W\subseteq Y$，返回相互冲突的公开来源或模块差异，同时单独报告结构解析错误。
+
+\noindent\textbf{定向交接修复。}
+由于 $D_j(u)\neq D_0(u)$ 只暴露不稳定性而不指出哪个回复正确，需要把 $W$ 转化为两种模式下的安全编辑。给定检查预算 $b$ 与取值预言 $O$，对 $W$ 排序以发起至多 $b$ 次样例查询，输出经核验的公开绑定 $R:Y\rightharpoonup X\cup\{\bot\}$（$\bot$ 表示空值），使绑定能转移到下游布局而不引入损害。当 $O$ 不可用且输出需要互不相同的输入时，计算一个覆盖生产者导出与消费者绑定的唯一单射指派 $M^\star:Y\hookrightarrow X$，并在出现并列时弃权。
+
+
+
+
+
+
+
+
+
+
+
+
+\section{\textsc{GraphMeta} 方法}
+\label{sec:method}
+
+如图~\ref{fig:overview} 所示，\GraphMeta 通过三个核心测试阶段以及两种互补的消解策略来评估一次智能体交接。\GraphMeta 中的图抽象刻画了每个公开输出依赖什么：把扁平列字典表示为经由私有端口的短路径，把软件架构表示为可能共享中间模块的有向链接。通过在这些公开依赖图上形式化不变性，同一测试流程可统一应用于表格接口、服务适配器与模块依赖列表。
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig2-overview.pdf}
+\caption{\GraphMeta 概览。给定固定交接，\GraphMeta (a)~通过端口重命名与重排生成等价视图，(b)~追踪每个输出的公开来源或可达模块，(c)~标记分歧以引导样例检查或带提前停止的可选联合修复。}
+\Description{GraphMeta 在全新对话中查询同一消费者，标记两个流量计数器与游戏 ID 的来源变化，并在 Python 导入图中检测到距 types 两跳的差异。只有 wiki\_ref 单元格匹配样例 ID dbpedia\_1，因此用 k4 替换 NULL 可恢复每个布局的 46,579 个 ID。一个单独的适配器编辑器结合名称相似度与投票来选出互不相同的输入。一旦没有对手能追平或击败当前指派，它就跳过探测。}
+\label{fig:overview}
+\end{figure}
+
+\subsection{等价消息扰动}
+
+在第一阶段，\GraphMeta 固定一次生产者的决策，并在交接的等价呈现上查询同一消费模型；每次后续读取都从全新对话开始，任务指令与公开输出要求完全相同。对于字典交接，\GraphMeta 通过颠倒声明顺序、把私有端口名循环移位一位，以及同时组合这两种变化，构造三个后续视图。对于模块依赖列表，它颠倒依赖声明出现的顺序。
+
+形式化地，设 $A:P\to X$ 把私有端口 $P$ 映射到公开输入 $X$，$B:Y\rightharpoonup P$ 表示消费者从公开输出 $Y$ 到端口的局部映射。对私有端口名施加置换 $\rho$ 得到等价生产者映射 $A'=A\circ\rho^{-1}$。对消费者的后续回复 $B'$，\GraphMeta 施加蜕变关系
+\begin{equation}
+ A'(B'(y))=A(B(y)) \qquad \text{对每个 }y\in Y .
+ \label{eq:mr}
+\end{equation}
+只要消费者忠实适应重命名后的端口，即 $B'=\rho\circ B$，置换便干净地抵消，式~\eqref{eq:mr} 成立。颠倒声明顺序保持底层映射 $A$ 不变，同时检验消费者是否依赖位置捷径而非语义对齐。
+
+\subsection{公开依赖追踪}
+
+在第二阶段，\GraphMeta 把每个公开输出解析到其底层公开依赖，而不是比较表层端口名或局部链接。对于视图 $j$ 中的扁平字段复制，追踪沿着从输出 $y$ 经其绑定端口到来源输入列的路径进行，得到 $D_j(y)=A_j(B_j(y))$；若任一链接缺失，则得到哨兵 \textsc{blocked}。当每条路径都可解析且每个端口携带互不相同的公开输入时，比较追踪到的来源等价于在施加逆重命名 $\rho^{-1}$ 之后比较端口标识符，从而为扁平模式提供一个精确的轻量捷径。
+
+然而对于软件依赖图，局部邻居检查可能遗漏下游若干链接处的间接缺失。给定模块 $u$ 及其在视图 $j$ 中报告的直接依赖 $L_j(u)$，\GraphMeta 初始化 $S_0(u)=\{u\}$，并通过迭代
+\begin{equation}
+ S_{i+1}(u)=S_i(u)\,\cup\,\bigcup_{v\in S_i(u)} L_j(v)
+ \label{eq:closure}
+\end{equation}
+计算传递可达性，直到不动点，令 $D_j(u)=S_\infty(u)\setminus\{u\}$。从每个根节点运行广度优先搜索（BFS）的代价为 $O(n+m)$（$n$ 个模块、$m$ 条链接）。传递闭包能暴露若干跳之外的缺失或损坏链接，同时只要另一条有效路径保持可达性，就自然地容忍对直接链接的无害改写。
+
+\subsection{分歧定位}
+
+在第三阶段，\GraphMeta 比较所有 $k$ 个等价视图上追踪到的依赖，以隔离语义漂移的输出。设 $E_j$ 表示有资格与原始视图 $0$ 做蜕变比较的输出集合。扁平字段复制始终合格，两条被阻塞的路径视为一致。对于软件依赖图，\GraphMeta 在蜕变比较之前直接报告缺失或格式错误的链接，从而把结构解析缺陷与语义漂移分开。只有当两个读取都没有遗漏从某根模块出发可达的必需链接时，该根模块才进入 $E_j$；类图上的结构筛选拒绝环，而 Python 导入图允许环（相互导入是合法的）。每个在至少一个视图中追踪依赖发生分歧的合格输出只进入警告集一次，即
+\begin{equation}
+ W=\bigcup_{j=1}^{k}\left\{u\in E_j\mid D_j(u)\ne D_0(u)\right\}.
+ \label{eq:warn}
+\end{equation}
+对每个被标记输出，\GraphMeta 同时记录扁平模式上相互冲突的公开来源，以及依赖图上精确获得或丢失的模块。由于任何分歧都意味着至少有一个读取有误，却不指出哪一侧正确，而一个始终错误的答案仍可能在各视图间保持一致，\GraphMeta 因此把该警告集与下文的原则化消解流程配对。
+
+\subsection{借助样例的定向抽检}
+
+当开发者能够提供一小份预算为 $b$ 的可信样例值时，算法~\ref{alg:inspect} 把警告集 $W$ 转化为一个优先级抽检计划，使每单位检查带来的错误恢复最大化。在请求任何人工反馈之前，\GraphMeta 检查每个来源表，并挑选一个判别行 $r$，使该行内取值唯一的列数最大化——把常量 \texttt{NULL} 也视为一个独立条目，并按文件顺序处理并列。给定行 $r$ 上的可信输出值 $a=O(y,r)$，与该答案一致的候选输入集合为
+\[
+ C_r[a]=\{x\in X\mid r[x]=a\}\cup\{\bot\mid a=\texttt{NULL}\},
+\]
+其中 $\bot$ 表示空常量，两个空值视为相等。由于契约要求每个目标字段要么复制单个公开列，要么输出空值，真实依赖必然落在 $C_r[a]$ 之内。只要 $C_r[a]$ 是单元素集合 $\{x\}$ 且 $x$ 在 $\operatorname{im}(A)$ 中导出或等于 $\bot$，一个获批样例就能在表的每一行上唯一确定真实绑定。把未导出的输入也包含在 $X$ 内，可以防止当某个被遗漏的列与可见错误列共享同一单元格值时，可见的错误列默认胜出。
+
+\begin{algorithm}[!t]
+\caption{带判别样例的优先级交接抽检}
+\label{alg:inspect}
+\begin{algorithmic}[1]
+\Require 映射 $A$、视图 $A_1,\ldots,A_k$、消费者 $F$、字段 $Y$、行、取值预言 $O$、预算 $b$
+\State $D_0\gets\Call{Trace}{A,F(A)}$, \quad $W\gets\varnothing$, \quad $R\gets\varnothing$
+\For{$j=1,\ldots,k$}
+  \State $D_j\gets\Call{Trace}{A_j,F(A_j)}$
+  \State $W\gets W\cup\{y\in E_j\mid D_j(y)\ne D_0(y)\}$
+\EndFor
+\State $Q\gets\Call{Shuffle}{W}\mathbin{\Vert}\Call{Shuffle}{Y\setminus W}$ \Comment{优先抽检被警告的输出}
+\For{$Q$ 的前 $\min(b,|Y|)$ 个条目中的每个 $y$}
+  \State 取 $y$ 所属表的选定行 $r$，请求 $a\gets O(y,r)$
+  \If{$C_r[a]=\{x\}$ 且 $x\in\operatorname{im}(A)\cup\{\bot\}$}
+    \State $R[y]\gets x$ \Comment{记录公开来源或空常量}
+  \EndIf
+\EndFor
+\State \Return 警告 $W$ 与已解析绑定 $R$
+\end{algorithmic}
+\end{algorithm}
+
+\noindent\textbf{把已解析绑定翻译为可执行 SQL。}
+由于 $R$ 中的每个条目记录的是公开列名或 $\bot$ 而非临时别名，一个经核验的样例就能直接转移到任意视图布局下的下游代码中。在 SQL 修复过程中，\GraphMeta 把 $R$ 中的每个已解析绑定翻译为生成视图中分配给该列的别名，对 $\bot$ 输出 \texttt{NULL}。在图~\ref{fig:motivation} 案例~B 的 DBpedia games 表中，原始字典经由 \texttt{k1} 把 \texttt{id} 映射到 \texttt{wiki\_ref}，重命名把 \texttt{wiki\_ref} 移到 \texttt{k2} 而保持依赖完整，颠倒声明则使 \texttt{id} 未被绑定。\GraphMeta 在 SQL 合成开始之前就标记 \texttt{id}，在只有 \texttt{wiki\_ref} 匹配的判别行上请求一个值，随后把生成 SQL 视图中错误的 \texttt{NULL} 投影替换为该布局中绑定到 \texttt{wiki\_ref} 的别名 \texttt{k4}。歧义的候选集合、未导出的来源以及语法无效的查询会被安全跳过，以避免引入损害。
+
+\subsection{可选自动指派}
+
+对于每个输出字段都需要互不相同输入列、且没有人工预言可用的严格适配器契约，\GraphMeta 提供一种可选的自动指派模式，同时修复消费者与发布方。分阶段交接中的一个关键瓶颈是：每当发布方遗漏契约所需的某个输入时，仅靠编辑消费者无法恢复它，因为复合映射的像受发布方导出约束
+\begin{equation}
+ \operatorname{im}(A\circ B)\subseteq\operatorname{im}(A).
+ \label{eq:ceiling}
+\end{equation}
+为突破这一导出上限，\GraphMeta 发起一次全新的直接查询，要求消费者不经过中间端口，直接把公开输出字段与全部公开输入列匹配，从而让查询可以提名某个被遗漏的列。令 $d_{yx}\in\{0,1\}$ 指示直接查询是否把输出 $y$ 链接到输入 $x$，$s_{yx}$ 表示编码后字段名之间的余弦相似度，$p_{yx}\in[0,1]$ 记录四个交接视图中把 $y$ 连接到 $x$ 的比例（被阻塞路径计零），\GraphMeta 求解最大权重单射指派
+\begin{equation}
+ M^\star=\arg\max_{M:Y\hookrightarrow X}\,
+ \sum_{y\in Y}\left[s_{yM(y)}+\lambda\big(p_{yM(y)}+d_{yM(y)}\big)\right],
+ \label{eq:match}
+\end{equation}
+其中对于联合编辑，$X$ 覆盖全部公开输入；对于消费者编辑，$X$ 只覆盖已导出列。分数四舍五入到六位小数，当问题不可行或出现并列时编辑器弃权。任何缺失路径都无条件告警，而完整路径仅在唯一最优提议出现分歧时告警。执行联合编辑时，\GraphMeta 尽可能保留现有端口，为新增加的导出分配端口，并重放生产者与消费者两侧的查找。对任何有争议的输出，若 $M^\star(y)$ 不在 $\operatorname{im}(A)$ 中，责任直接指向发布方，否则指向集成方。
+
+\noindent\textbf{在所有探测完成之前的精确提前停止。}
+由于每个蜕变视图都需要一次额外的模型调用，\GraphMeta 可以认证剩余视图何时不再能改变最优指派 $M^\star$。在发起直接查询并观察到 $k$ 个交接视图之后，它用固定分母四计算当前下界边权重 $L$。由于只有在剩余 $4-k$ 个视图中指向已导出输入的边才能获得路径票，每条合格边至多增加 $\lambda(4-k)/4$。\GraphMeta 在 $L$ 下计算一个最优指派，把该最大可能增益授予该指派之外的每条合格边，并验证该指派是否对每个对手都保持严格最优。由于共享边会与任何竞争者相消，这一构造为每个替代指派赋予其所能设想的最大优势。通过依次禁止每条已选边来检验严格唯一性，至多需要对 $O(m^2n)$ 求解 $m+1$ 次（$m$ 个输出、$n\geq m$ 个输入），从而在跳过冗余探测的同时认证自动编辑结果完全相同。若改而需要完整的人工抽检警告集，则仍收集全部视图。
+
+
+
+
+
+
+
+
+
+
+
+
+\section{\textsc{GraphMeta-Bench}}
+\label{sec:benchmark}
+
+为在可执行检查下评估依赖警告、传递图诊断与下游编辑，我们围绕表~\ref{tab:benchmark} 总结的四类交接家族构建 \GraphMetaBench。被复制的字段值通过在具体数据行上执行生成的 SQL 查询与适配器查找来核验，而架构与模块依赖则对照精确的可达闭包核验。第~\ref{sec:stateful} 节进一步把该基准扩展到效果跨调用持续存在的那类有状态工具执行。
+
+\begin{table}[!t]
+\caption{\textsc{GraphMeta-Bench} 概览。}
+\label{tab:benchmark}
+\centering\begingroup
+\fontsize{8.4pt}{10pt}\selectfont
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\setlength{\tabcolsep}{7.5pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{l r >{\raggedright\arraybackslash}X l l}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{研究单元}} & \textcolor{white}{\textbf{数量}} & \textcolor{white}{\textbf{交接形式}} & \textcolor{white}{\textbf{消费者}} & \textcolor{white}{\textbf{顺序}} \\
+\midrule
+\rowcolor{RQBlue!10}\multicolumn{5}{l}{\textit{\quad MaDI-Bench 上的字段依赖}} \\
+来源表 & 64 & 列字典 & Flash & 打乱 \\
+预测查询 & 60 & SQLite 视图 & Flash & 打乱 \\
+修复查询 & 60 & 视图的新布局 & Flash & 打乱 \\
+\rowcolor{RQBlue!10}\multicolumn{5}{l}{\textit{\quad 软件工件中的可达依赖}} \\
+初始类图 & 57 & 类关系 & G, Q, L, Flash & 固定 \\
+验证类图 & 41 & 类关系 & G, Q & 打乱 \\
+测试类图 & 212 & 类关系 & G, Q & 打乱 \\
+初始图 & 74 & Python 导入 & G, Q & 打乱 \\
+验证图 & 123 & Python 导入 & G, Q & 打乱 \\
+测试图 & 115 & Python 导入 & G, Q & 打乱 \\
+\rowcolor{RQBlue!10}\multicolumn{5}{l}{\textit{\quad 下游修复任务}} \\
+适配器模式 & 32 & 每个模式六个绑定 & G, Q, L, Flash & 打乱 \\
+迁移任务 & 20 & 重排后的目标 & Flash, L & 打乱 \\
+\rowcolor{RQBlue!10}\multicolumn{5}{l}{\textit{\quad 向有状态工具有回放的扩展}} \\
+EvolTool 序列 & 156 & 工具参数 & Q & 固定 \\
+客户端接口 & 26 & SDK 签名 & Q, Flash & 打乱 \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape 注：\enspace 数量报告的是独立于重复读取的研究单元数。G 表示 Granite-3.3-2B，Q 表示 Qwen3-4B，L 表示 Qwen3-14B。顺序指任务内部的请求顺序。主要比较使用 Flash 做预测，使用 G 和 Q 做图诊断与适配器编辑。独立的对照复用了部分输入。\end{minipage}\par
+\endgroup
+\end{table}
+
+\subsection{扁平模式交接}
+
+对于数据集成交接，我们基于 MaDI-Bench~\cite{steiner2026madi} 构建，它覆盖五个领域的 20 个集成任务，其中每个任务把三或四张来源表对齐到单个目标模式。其 64 张来源表源自 16 个底层数据集，覆盖 892 个目标位置，其中 814 个需要复制某个输入列、78 个需要输出空值。MaDI-Bench 提供列名、具体记录与参考模式匹配。我们引入私有端口别名，把发布方的列导出决策与消费者的目标字段绑定解耦。
+
+每个任务分两个可执行阶段运行。首先，消费者把目标字段映射到已发布的字典别名。接着，我们把发布方字典编译为 SQLite 视图，并让一个全新的消费者智能体合成 \texttt{UNION ALL} 查询，把每个分支投影到目标模式，缺失属性用 \texttt{NULL} 填充。我们在包含重复与空值的带标记行以及完整发布记录上执行每个生成的查询，用独立的参考求值器核验精确的输出多重集。
+
+为研究对交接两侧的自动编辑，我们还组装了一套包含 64 个适配器模式的基准，划分为 32 个开发模式与 32 个测试模式。测试组由 16 个新编写的模式与 16 个取自 Botocore 1.27.28 的真实服务接口组成：按确定性哈希顺序为每个服务选取一个 shape，并优先选择在大小写之外仍有差异的线标识符与成员名。每个模式把六个目标输出与六个匹配输入以及两个干扰输入配对。发布方从八个输入中选择六个导出，集成方必须把全部六个输出连接到互不相同的来源。
+
+\subsection{软件依赖图}
+
+下游构建与重构智能体经常依赖早先以文字或图示形式发布的架构关系。为在真实的软件拓扑下评估传递依赖追踪，我们把智能体生成的类图与真实 Python 包导入图结合起来，后者的静态解析器标注提供精确的标准答案。
+
+对于架构图，我们收集 MetaGPT 在 SWE-bench Verified 与 SWE-bench Multimodal~\cite{swebench,swebench-mm} 的 169 个 issue 上的 1,212 次运行，其中产品经理与架构师至多进行三轮需求与系统设计交互。在核验工件发布与 Mermaid 语法之后，我们提取不带标签或重数的有向类边，并把图划分到 19 个初始、17 个验证与 94 个测试 issue 上，issue 集合互不重叠。我们在验证集上校准结构筛选，并在放宽的筛选（要求至少有一个无歧义的依赖）下，额外从 32 个更宽泛的 issue 中各收集一张图。
+
+对于间接模块图，我们对照发布元数据核验 Python 源文件，提取包括局部与受保护导入在内的字面导入，并在每个包分发中至多采样两个、每个至多九个模块的邻域。我们分配 41 个分发用于确立环处理规则、67 个分发用于验证。对于 65 个测试分发，我们排除此前见过的包名、重复的具名图以及共享的文件摘要。在得到的 115 张测试图中，27 张含环，60 张含最短依赖路径跨越两条以上链接的模块对。
+
+测试期间，AutoGen 在固定分支边并过滤未知或缺失答案的情况下，向消费模型查询每个只有一个出向链接的节点的目标。对每个具有出向链接的根节点，递归 SQL 查询把消费者报告的可达集合与参考闭包比较。保持模型读取与参考标注都相同，从而隔离传递遍历深度带来的精确贡献。
+
+
+
+
+
+
+
+
+
+
+
+
+\section{评估}
+\label{sec:evaluation}
+
+\subsection{实验设置}
+
+在所有针对 MaDI-Bench 表与适配器模式的主要实验中，我们为每个任务单元打乱七个请求，涵盖原始呈现、三次重复与三次蜕变变换，每个请求都在隔离对话中开始。一次单独的直接查询在不提供私有端口的情况下暴露公开输入与输出名。
+
+在 MaDI-Bench 上，我们以 JSON 模式、温度零评估 DeepSeek-V4.1-Flash-1214~\cite{deepseek2026v41flash,deepseek2026flash1214}，交替运行默认与高强度模式，输出词元上限分别为 512 与 8,192。发布方、直接查询与主字典排序在默认强度下运行。我们在 SQL 合成之前冻结字典警告排序。对于失败预测，我们为每张表交错三个全新的联合置换与三次重复，并在同样的六种打乱布局上评估 SQL，同时加上每个任务的七种原始比较。对于样例引导的编辑，我们为每个任务生成三个额外全新布局与三次重复，对得到的 60 个新 SQL 查询评分。为测试在没有私有别名时的迁移，Flash 为每个任务在别名的视图与公开列名上各合成一个 SQL 查询，使用相同的可用列与列顺序，并在相同的 814 个必需字段上评分。
+
+对于软件依赖图，Granite-3.3-2B~\cite{ibm2025granite33} 与 Qwen3-4B~\cite{qwen2025qwen3} 各自对每张测试类图读取三个打乱请求，涵盖原始列表、一次重复与一次声明颠倒。在 Python 导入图上，我们另外加入第二次重复以及一个先按目标再按来源排序、并列时循环移位的列表，并将声明颠倒与指定的第一次重复比较。对同一组图的另一次差分运行把不同的读取模型配对到相同列表上。
+
+对于适配器模式，我们在 AutoGen 中以 JSON 模式、温度零、512 词元上限、禁用推理来评估 Granite-3.3-2B、Qwen3-4B 与 Qwen3-14B~\cite{qwen2025qwen3}。在 64 个原始适配器交接中，有七个嵌套的 Granite-3.3-2B 字典在扁平契约下导出零列。
+
+\subsection{基线}
+
+我们把 \GraphMeta 与重复查询、结构捷径、模式匹配器及混合对照进行比较。重复在未改变的交接上再次查询消费者，逆重命名在反转别名置换后比较扁平端口绑定，直接链接在相同的图读取上比较直接邻居，差分测试在固定消息的同时替换消费模型。对于字典排序，我们还评估输入索引与端口索引对照（把每个提议来源与目标序位处的列比较）、直接不一致（把原始读取与无端口直接映射比较）以及缺失来源标记。
+
+对于模式匹配与指派，我们在标点和大小写边界处切分字段名，用 \texttt{all-MiniLM-L6-v2}~\cite{wang2020minilm,minilmCard} 编码，并在 Valentine 1.0.1~\cite{koutras2020valentine} 中运行阈值零的 Cupid~\cite{madhavan2001cupid} 以及 Similarity Flooding~\cite{melnik2002flooding}，全部强制来源互不相同并采用确定性并列处理。在 MaDI-Bench 上，MiniLM 配合直接查询标记出 78 条缺失路径（含八个必需绑定）与 19 个冲突；Assignment union 行把这些告警与重复警告或 \GraphMeta 警告合并。在适配器上，直接映射必须构成一个完整单射。我们在 32 个开发模式上校准 $\lambda=0.25$。来源投票对照赋予原始读取完整权重 $\lambda$，而两种六次调用的投票策略把原始读取分别与三次变换或三次重复配对。
+
+\subsection{评估指标}
+
+若任一保留的置换使某个必需的 MaDI-Bench 字段得到错误或缺失的来源，则警告命中该字段，每个字段只计一次；而回归则从正确的原始结果开始计。全部 892 个位置都可在 9、45、89 与 178 的检查预算下消耗检查，分别约对应位置的 1\%、5\%、10\% 与 20\%。对于 $N$ 个位置中的 $f$ 个警告里命中 $h$ 个、共 $F$ 个失败，当 $0<b\leq f$ 时预期命中为 $bh/f$，当 $b>f$ 时为 $h+(b-f)(F-h)/(N-f)$。在 SQL 编辑期间，获批值来自参考匹配，且无论是否发生检查，选定行都会从每张表中排除。一个样例跨布局迁移；若剩余的全部评估值都匹配则投影通过，无效查询使所有投影失败，预期程序通过数考虑无放回抽样，映射 F1 对任务取官方三元组得分的平均。
+
+图精确率、召回率与 F1 对通过结构筛选的故障原始根节点评分，分母中保留探测失败的原始项。适配器测试在三个不同行上执行两侧查找，统计正确绑定、编辑造成的损害（被破坏的正确字段）以及通过全部六个字段的完整映射。95\% 水平的配对自助法区间从整体模式、issue、分发或底层表重采 10,000 次，保留关联的模型与视图。精确符号检验忽略并列；跨领域的程序比较属描述性；批次计时运行至最终回复；策略运行时把并发请求延迟与编码耗时以及五次分析运行的中位数合并计算。
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\section{实验结果}
+\label{sec:results}
+
+本节中，我们围绕三个研究问题评估 \GraphMeta。表~\ref{tab:main} 总结了三个面板上的主要基线比较：面板~A 针对 \rqlink{RQ1}，覆盖 SQL 合成之前的失败预测；面板~B 针对 \rqlink{RQ2}，覆盖模块根诊断；面板~C 针对 \rqlink{RQ3}，覆盖可选自动适配器修复。
+
+\begin{table}[!tp]
+\caption{交接任务上的主要比较。}
+\label{tab:main}
+\centering\begingroup
+\fontsize{8.6pt}{10.3pt}\selectfont
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrrrrr}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{A. 失败预测}} & \multicolumn{3}{c}{\textcolor{white}{\textbf{覆盖率}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{SQL 命中}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{SQL 迁移}}} & \multicolumn{3}{c}{\textcolor{white}{\textbf{89 次检查下的编辑}}} \\
+\textit{\quad 排序方法} & \textbf{标记数} & \textbf{映射\,$\uparrow$} & \textbf{SQL\,$\uparrow$} & \textbf{9 次\,$\uparrow$} & \textbf{89 次\,$\uparrow$} & \textbf{别名\,$\uparrow$} & \textbf{公开\,$\uparrow$} & \textbf{修复\,$\uparrow$} & \textbf{单元格\,$\uparrow$} & \textbf{通过\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta（本文）}} & \textcolor{RQBlueDark}{\textbf{85}} & \textcolor{RQBlueDark}{\textbf{57}} & \textcolor{RQBlueDark}{\textbf{51}} & \textcolor{RQBlueDark}{\textbf{5.40}} & \textcolor{RQBlueDark}{\textbf{51.50}} & \textcolor{RQBlueDark}{\textbf{47}} & \textcolor{RQBlueDark}{\textbf{46}} & \textcolor{RQBlueDark}{\textbf{142.75}} & \textcolor{RQBlueDark}{\textbf{1,858,595}} & \textcolor{RQBlueDark}{\textbf{25.03}} \\
+三次重复 & 10 & 6 & 8 & 7.20 & 20.90 & 7 & 6 & 39.90 & 384,451 & 20.49 \\
+\rowcolor{black!3}直接不一致 & 27 & 16 & 9 & 3.00 & 19.25 & 8 & 7 & 35.85 & 742,180 & 23.24 \\
+MiniLM~\cite{wang2020minilm} + 直接 & 97 & 21 & 16 & 1.48 & 14.68 & 15 & 15 & 43.12 & 700,304 & 22.68 \\
+\rowcolor{black!3}缺失来源 & 78 & 7 & 8 & 0.92 & 9.95 & 8 & 8 & 35.53 & 218,745 & 20.08 \\
+输入索引 & 193 & 27 & 24 & 1.12 & 11.07 & 17 & 16 & 22.13 & 368,491 & 22.27 \\
+\rowcolor{black!3}端口索引 & 92 & 11 & 10 & 0.98 & 9.67 & 8 & 5 & 22.25 & 83,352 & 20.97 \\
+指派或重复 & 104 & 25 & 21 & 1.82 & 17.97 & 19 & 18 & 50.49 & 751,899 & 22.44 \\
+\rowcolor{black!3}指派或 GraphMeta & 156 & 63 & 57 & 3.29 & 32.52 & 53 & 52 & 96.99 & 1,149,545 & 22.73 \\
+逆重命名 & 85 & 57 & 51 & 5.40 & 51.50 & 47 & 46 & 142.75 & 1,858,595 & 25.03 \\
+\end{tabularx}\par
+\setlength{\tabcolsep}{6.7pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrrr}
+\midrule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{B. 根诊断}} & \multicolumn{4}{c}{\textcolor{white}{\textbf{类图}}} & \multicolumn{4}{c}{\textcolor{white}{\textbf{Python 导入}}} \\
+\textit{\quad 方法与读取器} & \textbf{TP\,$\uparrow$} & \textbf{FP\,$\downarrow$} & \textbf{P \%\,$\uparrow$} & \textbf{R \%\,$\uparrow$} & \textbf{TP\,$\uparrow$} & \textbf{FP\,$\downarrow$} & \textbf{P \%\,$\uparrow$} & \textbf{R \%\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta（本文），Granite-3.3-2B}} & \textcolor{RQBlueDark}{\textbf{7}} & \textcolor{RQBlueDark}{\textbf{9}} & \textcolor{RQBlueDark}{\textbf{43.75}} & \textcolor{RQBlueDark}{\textbf{20.59}} & \textcolor{RQBlueDark}{\textbf{70}} & \textcolor{RQBlueDark}{\textbf{43}} & \textcolor{RQBlueDark}{\textbf{61.95}} & \textcolor{RQBlueDark}{\textbf{57.85}} \\
+未变，Granite-3.3-2B & 0 & 0 & -- & 0.00 & 0 & 0 & -- & 0.00 \\
+\rowcolor{black!3}直接链接，Granite-3.3-2B & 7 & 6 & 53.85 & 20.59 & 44 & 31 & 58.67 & 36.36 \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta（本文），Qwen3-4B}} & \textcolor{RQBlueDark}{\textbf{3}} & \textcolor{RQBlueDark}{\textbf{3}} & \textcolor{RQBlueDark}{\textbf{50.00}} & \textcolor{RQBlueDark}{\textbf{60.00}} & \textcolor{RQBlueDark}{\textbf{42}} & \textcolor{RQBlueDark}{\textbf{49}} & \textcolor{RQBlueDark}{\textbf{46.15}} & \textcolor{RQBlueDark}{\textbf{80.77}} \\
+\rowcolor{black!3}未变，Qwen3-4B & 0 & 0 & -- & 0.00 & 6 & 1 & 85.71 & 11.54 \\
+直接链接，Qwen3-4B & 1 & 2 & 33.33 & 20.00 & 22 & 30 & 42.31 & 42.31 \\
+\end{tabularx}\par
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrr}
+\midrule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{C. 自动编辑}} & \multicolumn{3}{c}{\textcolor{white}{\textbf{64 个原始项}}} & \multicolumn{3}{c}{\textcolor{white}{\textbf{全部 256 个映射}}} & \multicolumn{1}{c}{\textcolor{white}{\textbf{冻结}}} \\
+\textit{\quad 适配器方法} & \textbf{正确\,$\uparrow$} & \textbf{损害\,$\downarrow$} & \textbf{通过\,$\uparrow$} & \textbf{正确\,$\uparrow$} & \textbf{损害\,$\downarrow$} & \textbf{通过\,$\uparrow$} & \textbf{通过\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta（本文）}} & \textcolor{RQBlueDark}{\textbf{353}} & \textcolor{RQBlueDark}{\textbf{1}} & \textcolor{RQBlueDark}{\textbf{47}} & \textcolor{RQBlueDark}{\textbf{1,412}} & \textcolor{RQBlueDark}{\textbf{5}} & \textcolor{RQBlueDark}{\textbf{188}} & \textcolor{RQBlueDark}{\textbf{72}} \\
+MiniLM~\cite{wang2020minilm} + 直接 + 重复投票 & 344 & 0 & 44 & 1,376 & 22 & 176 & 72 \\
+\rowcolor{black!3}MiniLM~\cite{wang2020minilm} + 直接 + 来源投票 & 343 & 0 & 44 & 1,372 & 22 & 176 & 72 \\
+MiniLM~\cite{wang2020minilm} + 直接 & 352 & 4 & 44 & 1,408 & 28 & 176 & 72 \\
+\rowcolor{black!3}MiniLM~\cite{wang2020minilm} & 312 & 26 & 34 & 1,248 & 114 & 136 & 64 \\
+直接查询 & 291 & 2 & 35 & 1,164 & 9 & 144 & 68 \\
+\rowcolor{black!3}Cupid~\cite{madhavan2001cupid} & 260 & 45 & 22 & 1,040 & 201 & 88 & 52 \\
+Similarity Flooding~\cite{melnik2002flooding} & 258 & 52 & 30 & 1,032 & 220 & 120 & 44 \\
+\rowcolor{black!3}不编辑 & 196 & 0 & 14 & 783 & 0 & 64 & 64 \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape 注：\enspace 面板 A 对 892 个位置排序，其中 Map 与 SQL 统计 150 与 152 个失败中的命中数，9 次与 89 次报告 1\% 与 10\% 抽检下的预期 SQL 命中数，Alias 与 Public 统计在另一对独立 SQL 中失败的 99 与 82 个必需字段中的命中数，Fixed、Cells 与 Pass 报告 60 个修复查询上的预期修正数、恢复单元格数与通过程序数。面板 B 对通过初始结构筛选的根节点评分。面板 C 统计正确字段、损害与完整映射，其中 Frozen 在 256 个映射上固定发布方。\end{minipage}\par
+\endgroup
+\end{table}
+
+\subsection{\rqlink{RQ1}：在代码生成之前预测失败}
+\label{sec:rq1}
+
+在等价改写之下测试列字典，能在 SQL 合成开始之前很久就暴露脆弱的绑定。在表~\ref{tab:main} 的面板~A 中，\GraphMeta 标记了 892 个字典位置中的 85 个，并预测了 152 个后续 SQL 失败中的 51 个，而三次重复运行仅捕获八个。这一优势在 MaDI-Bench 的全部五个领域中都成立，并延伸到原始字典绑定看似正确的潜在回归：\GraphMeta 预见了 122 个后续 SQL 回归中的 28 个，而重复为三个、配合直接查询的 MiniLM 为零个。
+
+\noindent\textbf{向公开列名的迁移。}
+关键是，这些警告反映的是真实的语义不确定性，而不仅仅是别名造成的假象。在面板~A 的 SQL 迁移列中，同样的 85 个字典警告在 SQL 编写者看到别名时预测了 47 个失败，在它只看到公开列名时预测了 46 个失败，在没有私有端口的情况下仍保持 54.1\% 的精确率。把它们与自动指派告警合并会多捕获少数失败，但几乎使警告列表翻倍，大幅降低警告精确率。
+
+\noindent\textbf{抽检预算下的效率。}
+面板~A 还展示了警告质量如何随开发者投入而变化。在仅九次检查的极小 1\% 预算下，重复一度略微领先，因为其十个标记中有八个是真实失败；但一旦这十个告警耗尽，它们就退回到均匀采样。到实用的 10\% 预算（89 次检查）时，\GraphMeta 把预期 SQL 检出数从重复的 20.90 提高到 51.50，增长超过一倍。
+
+\noindent\textbf{为何每个检测器组件都重要。}
+表~\ref{tab:testing} 的面板~A 报告了检测器消融，其中每个缩进行从 \GraphMeta 中移除一个组件，$\Delta$ 修复衡量 89 次检查下预期 SQL 修复的变化。等价改写、别名对齐、来源追踪与字段定位都不可或缺，移除任何一个都会造成 55.97 至 114.62 次修复的急剧损失。没有别名对齐时，大多数告警在无害重命名上变成虚警，而静默互换则被漏过；每次单独的改写探测都增加互补的覆盖，其中组合的重命名与颠倒探测贡献最大。
+
+\begin{table}[!t]
+\caption{\textsc{GraphMeta} 检测器组件的消融。}
+\label{tab:testing}
+\centering\begingroup
+\fontsize{8.6pt}{10.3pt}\selectfont
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\setlength{\tabcolsep}{6.5pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrr}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{A. 字典测试}} & \multicolumn{4}{c}{\textcolor{white}{\textbf{预测}}} & \multicolumn{3}{c}{\textcolor{white}{\textbf{样例引导修复}}} \\
+\textit{\quad 变体} & \textbf{标记数} & \textbf{映射命中\,$\uparrow$} & \textbf{SQL 命中\,$\uparrow$} & \textbf{89 次\,$\uparrow$} & \textbf{修复\,$\uparrow$} & \textbf{通过\,$\uparrow$} & \textbf{$\Delta$ 修复\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta（完整）}} & \textcolor{RQBlueDark}{\textbf{85}} & \textcolor{RQBlueDark}{\textbf{57}} & \textcolor{RQBlueDark}{\textbf{51}} & \textcolor{RQBlueDark}{\textbf{51.50}} & \textcolor{RQBlueDark}{\textbf{142.75}} & \textcolor{RQBlueDark}{\textbf{25.03}} & \textcolor{RQBlueDark}{\textbf{0.00}} \\
+\, -- \textit{去掉}变换 & 10 & 6 & 8 & 20.90 & 39.90 & 20.49 & $-102.85$ \\
+\rowcolor{black!3}\, -- \textit{去掉}别名对齐 & 810 & 136 & 143 & 15.71 & 28.13 & 20.59 & $-114.62$ \\
+\, -- \textit{去掉}来源同一性 & 37 & 26 & 23 & 30.85 & 74.17 & 24.37 & $-68.58$ \\
+\rowcolor{black!3}\, -- \textit{去掉}字段定位 & 280 & 131 & 129 & 41.00 & 86.78 & 22.02 & $-55.97$ \\
+\, -- \textit{去掉}颠倒探测 & 77 & 54 & 48 & 49.53 & 133.39 & 25.06 & $-9.36$ \\
+\rowcolor{black!3}\, -- \textit{去掉}重命名探测 & 83 & 56 & 49 & 49.76 & 137.16 & 22.07 & $-5.59$ \\
+\, -- \textit{去掉}组合探测 & 70 & 48 & 45 & 47.47 & 128.88 & 24.14 & $-13.87$ \\
+\end{tabularx}\par
+\setlength{\tabcolsep}{7.5pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrr}
+\midrule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{B. 导入测试}} & \multicolumn{3}{c}{\textcolor{white}{\textbf{诊断}}} & \multicolumn{4}{c}{\textcolor{white}{\textbf{检测质量}}} \\
+\textit{\quad 变体} & \textbf{TP\,$\uparrow$} & \textbf{FP\,$\downarrow$} & \textbf{FN\,$\downarrow$} & \textbf{P \%\,$\uparrow$} & \textbf{R \%\,$\uparrow$} & \textbf{F1 \%\,$\uparrow$} & \textbf{$\Delta$ F1\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta（完整）}} & \textcolor{RQBlueDark}{\textbf{112}} & \textcolor{RQBlueDark}{\textbf{92}} & \textcolor{RQBlueDark}{\textbf{61}} & \textcolor{RQBlueDark}{\textbf{54.90}} & \textcolor{RQBlueDark}{\textbf{64.74}} & \textcolor{RQBlueDark}{\textbf{59.42}} & \textcolor{RQBlueDark}{\textbf{0.00}} \\
+\, -- \textit{去掉}变换 & 6 & 1 & 167 & 85.71 & 3.47 & 6.67 & $-52.75$ \\
+\rowcolor{black!3}\, -- \textit{去掉}传递路径 & 66 & 61 & 107 & 51.97 & 38.15 & 44.00 & $-15.42$ \\
+\, -- \textit{去掉}两跳以上路径 & 97 & 85 & 76 & 53.30 & 56.07 & 54.65 & $-4.77$ \\
+\rowcolor{black!3}\, -- \textit{去掉}探测有效性检查 & 150 & 117 & 23 & 56.18 & 86.71 & 68.18 & $+8.76$ \\
+\, -- \textit{去掉}根定位 & 122 & 257 & 51 & 32.19 & 70.52 & 44.20 & $-15.22$ \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape 注：\enspace 每个缩进行从完整版中移除一个组件。面板 A 覆盖 892 个位置，报告 10\% 抽检下的预期 SQL 命中，以及在给定 89 个样例时对 60 个后续查询的预期修正与完整程序数。面板 B 汇总表~\ref{tab:main} 中两个读取器在 962 个通过根节点、173 个错误上的结果。$\Delta$ 等于变体减去完整版，F1 差以百分点计。\end{minipage}\par
+\endgroup
+\end{table}
+
+\rqanswer{RQ1}{在 MaDI-Bench 上，\GraphMeta 预测了 152 个后续 SQL 失败中的 51 个，而重复运行仅八个；在 10\% 抽检下把预期检出数翻倍至 51.50，并且即使 SQL 编写者只看到公开列名仍以 54.1\% 的精确率迁移。等价改写、别名对齐、来源追踪与字段定位各自驱动了这一增益。}
+
+\subsection{\rqlink{RQ2}：经由间接依赖诊断故障根}
+\label{sec:rq2}
+
+在模块依赖图上，下游若干跳处一条被遗漏的链接可能使一个直接邻居看似完好的根模块失效。例如在 \texttt{zipp} 3.23.1 中，\texttt{overlay} 经由 \texttt{zipp} 与 \texttt{glob} 间接到达 \texttt{py313}；Granite-3.3-2B 在原始读取中丢掉了 \texttt{py313} 并在颠倒后恢复，而 Qwen3-4B 则相反，把第一个差异置于三条链接之外，这正是直接链接检查所看不见的地方。
+
+\noindent\textbf{完整依赖追踪带来的增益。}
+表~\ref{tab:main} 的面板~B 报告了每个读取器在类图与 Python 导入上的准确率，而表~\ref{tab:testing} 的面板~B 在保持读取与参考标注相同的情况下，汇总了两个读取器在 962 个通过的 Python 导入根节点上的结果。与仅找到六个故障根节点的未变重复相比，\GraphMeta 捕获了 112 个。在完全相同的颠倒读取上直接对照检查直接链接，追踪完整传递路径净多发现 46 个故障模块，并把 F1 提高 15.42 个百分点（从 44.00\% 到 59.42\%），而按根定位警告避免了标记整张图，节省了 165 个虚警。
+
+\noindent\textbf{不稳定性告警意味着什么。}
+由于面板~B 对原始回复中的错误评分，全部 92 个虚警都对应于原始回复正确而颠倒视图出错的根节点，正如 Qwen3-4B 在 \texttt{overlay} 上的情形。因此每条警告都隔离出真实的消费者不稳定性，而非认证颠倒回复更优，这也证实了开发者应审查被标记的根节点，而不是盲目采纳后续输出。
+
+\noindent\textbf{类图上的分层筛选。}
+架构图凸显了为什么 \GraphMeta 在蜕变探测之前先做基本结构检查。在 212 张 MetaGPT 类图上，静态筛选就在任何颠倒运行之前解决了 562 个依赖错误中的 523 个；在 261 次测试运行中，发布与 Mermaid 语法检查以零虚警捕获了 101 个工作流失败中的 100 个。在少数残余的图错误上，间接遍历净多得到两个命中。在表~\ref{tab:testing} 面板~B 中，跳过探测筛选提高了召回，代价是额外虚警（尤其在类图上），这证实把结构筛选与语义探测分离可以让开发者有意地控制精确率。
+
+\noindent\textbf{对图表示法的敏感性。}
+图~\ref{fig:rates} 总结了初始正确的输出在不同模型与等价交接表示下回归的频率。Flash 在列表颠倒下保持全部 83 个跨越两条链接的答案完整，而切换到等价箭头表示会破坏其中 21 个，在较小模型上破坏高达 84.6\%，证实表示法风格强烈影响稳定性。允许合法的相互导入环也消除了大部分虚警；当有第二个读取模型可用时，把差分检查与颠倒配对可将合并后的总检出提升到 160 个故障根节点。
+
+\begin{figure}[!th]
+\plotRates
+\caption{不同模型与等价交接表示下初始正确来源输出的回归率。Repeat 使用一次未变对照，本地适配器使用随机请求，Flash 使用固定日程。}
+\label{fig:rates}
+\Description{等价箭头表示破坏了 Granite-3.3-2B 的 13 个初始正确查询中的 11 个、Qwen3-4B 的 73 个中的 48 个、Qwen3-14B 的 81 个中的 53 个、Flash 的 83 个中的 21 个。Flash 在 564 次比较中丢失三个适配器字段。}
+\end{figure}
+
+\rqanswer{RQ2}{在 Python 导入图上，追踪传递依赖比直接链接检查净多发现 46 个故障根节点，并把 F1 提高 15.42 个百分点，同时多出 31 个虚警，这些虚警反映真实的读取器不稳定性。在 MetaGPT 类图上，静态筛选已解决 562 个错误中的 523 个，间接遍历净增两个，这说明了为什么 \GraphMeta 在蜕变探测之前分层安排结构筛选。}
+
+\subsection{\rqlink{RQ3}：依据警告进行交接修复}
+\label{sec:rq3}
+
+当警告能转化为安全的下游修复而不破坏有效输出时，它们就具有实际价值。回到 DBpedia games 示例，重复运行与配合直接查询的 MiniLM 都漏掉了脆弱的 \texttt{id} 绑定，而 \GraphMeta 及早标记了它，一个获批值就为每个查询布局恢复了 46,579 个标识符。
+
+\noindent\textbf{借助样例的预算化 SQL 修复。}
+在表~\ref{tab:main} 面板~A 的最右列中，把 89 次样例检查花在 \GraphMeta 警告上，在 60 个查询中修复了预期 142.75 个 SQL 投影，而重复为 39.90，在零损害下把恢复量提升到三倍以上，并在各领域间保持一致。表~\ref{tab:editing} 的面板~A 在共享测试行上隔离算法~\ref{alg:inspect} 的每个组件，其中 $\Delta$ 通过报告完整通过程序的变化。警告优先级带来最大增益，判别行选择相比检查第一条记录再增加 25.14 次修复，唯一性守卫则消除了编辑损害。
+
+\begin{table}[!t]
+\caption{\textsc{GraphMeta} 修复组件的消融。}
+\label{tab:editing}
+\centering\begingroup
+\fontsize{8.6pt}{10.3pt}\selectfont
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\setlength{\tabcolsep}{4.5pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrr}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{A. SQL 编辑}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{投影}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{单元格}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{程序}}} \\
+\textit{\quad 变体} & \textbf{修复\,$\uparrow$} & \textbf{损害\,$\downarrow$} & \textbf{修复\,$\uparrow$} & \textbf{损害\,$\downarrow$} & \textbf{通过\,$\uparrow$} & \textbf{$\Delta$ 通过\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta（完整）}} & \textcolor{RQBlueDark}{\textbf{142.68}} & \textcolor{RQBlueDark}{\textbf{0.00}} & \textcolor{RQBlueDark}{\textbf{1,854,786}} & \textcolor{RQBlueDark}{\textbf{0}} & \textcolor{RQBlueDark}{\textbf{25.03}} & \textcolor{RQBlueDark}{\textbf{0.00}} \\
+\, -- \textit{去掉}警告优先级 & 27.94 & 0.00 & 270,915 & 0 & 20.55 & $-4.48$ \\
+\rowcolor{black!3}\, -- \textit{去掉}行选择 & 117.54 & 0.00 & 1,550,711 & 0 & 25.02 & $-0.01$ \\
+\, -- \textit{去掉}唯一性检查 & 143.70 & 4.53 & 1,856,790 & 9,716 & 23.47 & $-1.56$ \\
+\rowcolor{black!3}\, -- \textit{去掉}隐藏候选 & 142.68 & 0.00 & 1,854,786 & 0 & 25.03 & 0.00 \\
+\end{tabularx}\par
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrr}
+\midrule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{B. 自动指派}} & \multicolumn{4}{c}{\textcolor{white}{\textbf{对原始项的编辑}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{告警}}} & \multicolumn{1}{c}{\textcolor{white}{\textbf{变化}}} \\
+\textit{\quad 变体} & \textbf{提议数} & \textbf{正确\,$\uparrow$} & \textbf{损害\,$\downarrow$} & \textbf{通过\,$\uparrow$} & \textbf{FP\,$\downarrow$} & \textbf{FN\,$\downarrow$} & \textbf{$\Delta$ 通过\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta（完整）}} & \textcolor{RQBlueDark}{\textbf{64}} & \textcolor{RQBlueDark}{\textbf{353}} & \textcolor{RQBlueDark}{\textbf{1}} & \textcolor{RQBlueDark}{\textbf{47}} & \textcolor{RQBlueDark}{\textbf{1}} & \textcolor{RQBlueDark}{\textbf{9}} & \textcolor{RQBlueDark}{\textbf{0}} \\
+\, -- \textit{去掉}变换票 & 64 & 352 & 1 & 46 & 1 & 8 & $-1$ \\
+\rowcolor{black!3}\, -- \textit{去掉}原始票 & 64 & 356 & 1 & 48 & 1 & 7 & $+1$ \\
+\, -- \textit{去掉}全部路径票 & 64 & 352 & 4 & 44 & 4 & 5 & $-3$ \\
+\rowcolor{black!3}\, -- \textit{去掉}名称相似度 & 52 & 306 & 2 & 35 & 2 & 28 & $-12$ \\
+\, -- \textit{去掉}直接查询 & 64 & 330 & 5 & 39 & 5 & 16 & $-8$ \\
+\rowcolor{black!3}\, -- \textit{去掉}联合优化 & 54 & 326 & 1 & 45 & 1 & 31 & $-2$ \\
+\, -- \textit{去掉}发布方编辑 & 53 & 263 & 0 & 18 & 0 & 21 & $-29$ \\
+\end{tabularx}\par
+\setlength{\tabcolsep}{7.5pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrr}
+\midrule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{C. 停止准则}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{请求}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{编辑}}} & \multicolumn{1}{c}{\textcolor{white}{\textbf{时间}}} \\
+\textit{\quad 变体} & \textbf{调用\,$\downarrow$} & \textbf{节省\,$\uparrow$} & \textbf{正确\,$\uparrow$} & \textbf{通过\,$\uparrow$} & \textbf{秒\,$\downarrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta（完整）}} & \textcolor{RQBlueDark}{\textbf{241}} & \textcolor{RQBlueDark}{\textbf{143}} & \textcolor{RQBlueDark}{\textbf{353}} & \textcolor{RQBlueDark}{\textbf{47}} & \textcolor{RQBlueDark}{\textbf{17.97}} \\
+\, -- \textit{去掉}导出来源限制 & 255 & 129 & 353 & 47 & 19.44 \\
+\rowcolor{black!3}\, -- \textit{去掉}提前停止 & 384 & 0 & 353 & 47 & 26.79 \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape 注：\enspace 面板 A 在相同测试行上用每条策略 89 个答案评估全部选择器，把表~\ref{tab:main} 中的预期修正从 142.75 变为 142.68。面板 B 在 64 个原始适配器上评估 384 个字段，其中提议包含未变指派。面板 C 报告仅修复的 API 调用总数与每个原始适配器的估计秒数。差异相对于完整版。\end{minipage}\par
+\endgroup
+\end{table}
+
+\noindent\textbf{服务适配器上的可选联合修复。}
+当严格适配器契约上没有样例可用时，仅靠消费者编辑会撞上式~\eqref{eq:ceiling} 的导出上限，因为 64 个发布方中只有 18 个导出了全部六个必需输入。表~\ref{tab:main} 的面板~C 在 64 个原始交接以及四个视图下的全部 256 个映射上比较了自动编辑器，并附上固定发布方的 Frozen 列。\GraphMeta 优于每个模式匹配器与投票基线，在 256 个映射中补全 188 个，同时把跨视图的损坏字段从配合直接查询的 MiniLM 的 28 个降到五个。图~\ref{fig:recovery} 说明了为什么联合编辑是决定性的：它把 \GraphMeta 在冻结发布方下的 72 个通过提升到跨自定义模式与全部 128 个 Botocore 服务映射的 188 个。表~\ref{tab:editing} 的面板~B 证实发布方编辑、名称相似度、直接查询与路径票各自都有贡献，而冻结发布方编辑造成最陡的下降，少了 29 个完整适配器。
+
+\begin{figure}[!th]
+\plotRecovery
+\caption{在自编模式与 Botocore API 上、固定发布方或联合编辑时的完整适配器映射。我们在每个面板中对两个模型与全部四个视图联合重采 16 个模式。须线表示 95\% 自助法区间，在计数恒定时塌缩。}
+\label{fig:recovery}
+\Description{每个面板包含 128 个映射。联合编辑把 GraphMeta 的完整映射在自编模式上从 28 提高到 60，在服务 API 上从 44 提高到 128。MiniLM 与两个对照在联合编辑下也得到 128 个完整服务映射。}
+\end{figure}
+
+\noindent\textbf{精确提前停止带来的成本节省。}
+表~\ref{tab:editing} 的面板~C 评估我们的最优性界，其中 Calls 与 Saved 统计模型请求与被跳过的探测，Correct 与 Pass 核验编辑结果完全等价。提前停止在 64 个适配器中的 42 个上无需额外蜕变探测便认证最优指派，跳过 384 个请求中的 143 个，把修复时延从 26.79 秒降到 17.97 秒，同时保证编辑结果完全相同。在 Qwen3-14B 与随机化的 Flash 上也取得可比节省。
+
+\rqanswer{RQ3}{在 \GraphMeta 引导下使用 89 次样例检查，修复了预期 142.75 个 SQL 投影，而重复运行仅 39.90，且零损害。在没有样例的适配器上，可选联合修复越过发布方导出缺口，补全 256 个映射中的 188 个，同时把跨视图损坏字段从 28 个降到五个；精确提前停止在编辑结果相同的情况下跳过 384 次额外调用中的 143 次。}
+
+
+
+
+
+
+
+
+
+
+
+
+
+\section{讨论}
+\label{sec:discussion}
+
+\subsection{配置敏感性}
+
+\noindent\textbf{推理强度的影响。}
+更高的推理预算会减少但不能消除蜕变交接的脆弱性。在 64 张 MaDI-Bench 表上，启用高强度推理把 Flash 在联合正确绑定上的回归从 24 个降到三个，但仍有五个绑定在等价改写之下被破坏（重复下为一个），其中包括四个静默互换，例如把 \texttt{city} 与 \texttt{country} 对调。Qwen3-14B 在困难表上呈现同样趋势：启用推理时改写破坏三个绑定，而重复下为零。
+
+\noindent\textbf{采样温度的影响。}
+采样随机性同样无法解释变换脆弱性。在 32 个适配器发布方上对每个 Qwen3 模型在打乱块中用新种子把温度在 $0$、$0.3$ 与 $0.7$ 间变化，未变重复在每个温度下都破坏零个正确绑定，而等价改写始终暴露 Qwen3-4B 上 28 到 29 个回归、Qwen3-14B 上八到九个回归。
+
+\noindent\textbf{对加权参数 $\lambda$ 的敏感性。}
+表~\ref{tab:lambda} 评估式~\eqref{eq:match} 中的投票权重 $\lambda$ 如何在 $0$ 到 $2$ 的七个取值上影响完整适配器恢复，在全部三个模型组上比较重复票与 \GraphMeta 路径票。在 $\lambda=0$ 时移除投票会急剧降低每个模型的恢复。在每个正权重下，\GraphMeta 在 64 个主要适配器上追平或超过重复票，并在我们校准的设置 $\lambda=0.25$ 处跨三个组达到峰值。更强的消费者在 $\lambda\in[0.25,2]$ 上保持稳定，而设置 $\lambda\ge 1$ 会略微降低 Granite-3.3-2B，因为更嘈杂的模型票压过了名称相似度，这证实 $\lambda=0.25$ 位于一个宽广且稳健的平台上。
+
+\begin{table}[!t]
+\caption{适配器恢复对投票权重 $\lambda$ 的敏感性（0 表示仅名称，默认 0.25）。}
+\label{tab:lambda}
+\centering\begingroup
+\fontsize{8.6pt}{10.3pt}\selectfont
+\setlength{\aboverulesep}{0pt}
+\setlength{\belowrulesep}{0pt}
+\renewcommand{\arraystretch}{1.05}
+\setlength{\tabcolsep}{2.5pt}
+\definecolor{repeatInk}{HTML}{AF472B}
+\colorlet{pathInk}{RQBlueDark}
+% Each triple gives the weight and the two counts (Repeats, GraphMeta).
+% The seven settings are categorical. All panels use the same scale per adapter.
+\newcommand{\lambdaPanel}[2]{%
+  \begin{tikzpicture}[x=.137\linewidth,y=2.25pt,inner sep=0pt,
+      font=\sffamily\fontsize{7.6pt}{9pt}\selectfont,text=RQBlueDark]
+    \fill[RQBlue!9] (2.55,-5.6) rectangle (3.45,20);
+    \draw[black!25,line width=.35pt] (-.37,16) -- (-.37,-.6) -- (6,-.6);
+    \foreach \level in {0,8,16}{
+      \draw[black!40,line width=.35pt] (-.49,\level) -- (-.37,\level);
+      \node[anchor=east,text=black!65] at (-.59,\level) {\the\numexpr#1+\level\relax};
+    }
+    \foreach \weight/\rep/\gm [count=\i from 0] in {#2}{
+      \coordinate (r\i) at (\i,\rep-#1);
+      \coordinate (g\i) at (\i,\gm-#1);
+      % Allow space for the two longest tick labels without moving the points.
+      \node[text=black!85,xshift={.35*(\i==2)-2.4*(\i==1)}]
+        at (\i,-3.4) {\ifnum\i=3 \bfseries\color{RQBlueDark}\fi\weight};
+    }
+    \draw[pathInk,line width=1pt] (g0)--(g1)--(g2)--(g3)--(g4)--(g5)--(g6);
+    \draw[repeatInk,line width=.8pt,dash pattern=on 2.4pt off 1.5pt] (r0)--(r1)--(r2)--(r3)--(r4)--(r5)--(r6);
+    \foreach \weight/\rep/\gm [count=\i from 0] in {#2}{
+      \draw[repeatInk,fill=white,line width=.75pt] (r\i) circle[radius=2pt];
+      \filldraw[fill=pathInk,draw=white,line width=.35pt] (g\i) ++(-1.25pt,-1.25pt) rectangle ++(2.5pt,2.5pt);
+      \ifnum\rep=\gm
+        \node[above=3.6pt,xshift={-1*(\i==0)}]
+          at (g\i) {\textbf{\gm}};
+      \else
+        \ifnum\rep<\gm
+          \node[below=3.5pt,text=repeatInk,xshift={2*(\i==1)}] at (r\i) {\rep};
+          \node[above=2.8pt,text=pathInk] at (g\i) {\textbf{\gm}};
+        \else
+          \node[above=3.5pt,text=repeatInk] at (r\i) {\rep};
+          \node[below=2.8pt,text=pathInk] at (g\i) {\textbf{\gm}};
+        \fi
+      \fi
+    }
+  \end{tikzpicture}%
+}
+\begin{tabularx}{\linewidth}{*{3}{>{\centering\arraybackslash}X}}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{主要 (64)\enspace 通过\,$\uparrow$}} & \textcolor{white}{\textbf{Qwen3-14B (32)\enspace 通过\,$\uparrow$}} & \textcolor{white}{\textbf{Flash (32)\enspace 通过\,$\uparrow$}} \\
+\midrule
+\lambdaPanel{32}{0/34/34,0.0625/43/44,0.125/44/45,0.25/44/47,0.5/43/46,1.0/42/46,2.0/42/44} &
+\lambdaPanel{16}{0/17/17,0.0625/26/26,0.125/28/28,0.25/30/30,0.5/30/30,1.0/30/29,2.0/30/29} &
+\lambdaPanel{16}{0/17/17,0.0625/26/26,0.125/27/27,0.25/29/29,0.5/29/29,1.0/29/29,2.0/29/29} \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape 注：\enspace
+\tikz[baseline=-2pt]{\draw[repeatInk,line width=.8pt,dash pattern=on 2.4pt off 1.5pt] (0,0)--(14pt,0);\draw[repeatInk,fill=white,line width=.75pt] (7pt,0) circle[radius=2pt];} 重复\quad
+\tikz[baseline=-2pt]{\draw[pathInk,line width=1pt] (0,0)--(14pt,0);\fill[pathInk] (5.8pt,-1.2pt) rectangle (8.2pt,1.2pt);} \textcolor{RQBlueDark}{\textbf{\upshape GraphMeta}}。\enspace
+标签统计完整通过适配器的数量。并列共享一个标签。主要组（Granite-3.3-2B 与 Qwen3-4B）与 Qwen3-14B 使用随机请求。Flash 使用固定日程。\end{minipage}\par
+\endgroup
+\end{table}
+
+\subsection{生产规模的下游迁移}
+\label{sec:transfer}
+
+\noindent\textbf{向新 SQL 消费者的迁移。}
+从默认 Flash 字典收集一次的警告，在更强或不同的模型编写 SQL 时仍然有效。表~\ref{tab:transfer} 在四个下游 SQL 编写器上比较 89 次样例检查，涵盖默认 Flash、重试被截断回复前后的高强度 Flash，以及 Qwen3-14B。即使不在新消费者上重跑字典探测，\GraphMeta 在高强度 Flash 上引导的修复仍是重复的七到九倍，在 Qwen3-14B 上接近三倍，表明早期交接警告能干净地跨模型迁移。
+
+\begin{table}[!t]
+\caption{跨下游 SQL 消费者的迁移。}
+\label{tab:transfer}
+\centering\begingroup
+\fontsize{8.6pt}{10.3pt}\selectfont
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrrr}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{SQL 消费者}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{Flash}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{Flash（高强度）}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{高强度，重试}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{Qwen3-14B}}} \\
+\textit{\quad 排序方法} & \textbf{修复\,$\uparrow$} & \textbf{通过\,$\uparrow$} & \textbf{修复\,$\uparrow$} & \textbf{通过\,$\uparrow$} & \textbf{修复\,$\uparrow$} & \textbf{通过\,$\uparrow$} & \textbf{修复\,$\uparrow$} & \textbf{通过\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta（本文）}} & \textcolor{RQBlueDark}{\textbf{48.23}} & \textcolor{RQBlueDark}{\textbf{10.02}} & \textcolor{RQBlueDark}{\textbf{19.02}} & \textcolor{RQBlueDark}{\textbf{13.00}} & \textcolor{RQBlueDark}{\textbf{35.10}} & \textcolor{RQBlueDark}{\textbf{13.01}} & \textcolor{RQBlueDark}{\textbf{44.42}} & \textcolor{RQBlueDark}{\textbf{3.01}} \\
+三次重复 & 13.88 & 9.28 & 2.06 & 12.00 & 5.02 & 12.00 & 16.11 & 3.19 \\
+\rowcolor{black!3}MiniLM~\cite{wang2020minilm} + 直接 & 15.60 & 9.00 & 2.75 & 12.00 & 9.18 & 12.00 & 11.93 & 3.00 \\
+均匀 & 9.38 & 9.31 & 2.29 & 12.00 & 5.59 & 12.00 & 12.87 & 3.21 \\
+\rowcolor{black!3}新 SQL 对比直接 & 67.35 & 12.05 & 19.26 & 13.01 & 46.18 & 13.02 & 70.85 & 4.58 \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape 注：\enspace 每对报告在 89 个获批值下、20 个中的预期投影修正与完整通过程序数。High 启用推理，Retry 替换被截断的回复。GraphMeta 与三次重复严格从默认 Flash 字典导出优先级。只有标记为直接的行使用无端口 Flash 映射，底行还额外检查合成后的 SQL。\end{minipage}\par
+\endgroup
+\end{table}
+
+在没有样例的情况下确认自动 SQL 编辑时，把较弱的编写器与较强的确认模型配对能进一步提高安全性。对照 Flash 的直接映射核验 Qwen3-14B 查询，把通过程序从三个提高到七个，同时避免了盲目复用造成的 70 个损坏投影；而在相同调用预算下，生成独立 SQL 分支比合成整条查询略差。
+
+\noindent\textbf{对分析报告的影响。}
+一次静默互换就会扭曲数千条记录的下游分析报告。在全部 16 张 MaDI-Bench 基表与 48 个变体上，等价改写破坏了 842 个初始正确投影中的 34 个，而每次重复为三个。在 DBLP 中，轮换 \texttt{page\_finish} 的别名会把 5,780 个页码移入引用，破坏 11,560 个单元格，使下游书目连接中每个年份组的末页都归零。在 59 个可执行修复查询上，342 个错误列来源中有 340 个改变了实际发布值；由蜕变视图支持的自动确认恢复了 1,613,947 个单元格，仅损害 7,002 个单元格，而重复为 41,473 个。
+
+\subsection{探测与投票的实证分析}
+\label{sec:probing}
+
+一项核心实证结论是：有效暴露脆弱绑定的变换应与不加权多数投票解耦。在 16 张困难 MaDI-Bench 表上用 Qwen3-14B，等价改写暴露了 151 个初始正确绑定中的 55 个不稳定性，而重复暴露零个；但把扰动视图直接送入多数投票会把平均映射 F1 从 81.24\% 降到 79.90\%，正如在 MusicBrainz 字段 \texttt{tk} 上所见。投票时只保留原始路径可维持 81.24\% 的 F1，同时 \GraphMeta 仍标记全部 55 个不稳定性供审查；图~\ref{fig:tasks} 展示了 Qwen3-4B 在各领域与各档位上相应的增益与损失。
+
+\begin{figure}[!th]
+\plotTasks
+\caption{Qwen3-4B 在五个领域与四个难度档位上的 MaDI-Bench 模式匹配 F1。蓝色单元格报告 F1，青色和红色单元格报告相对原始交接的增益与损失。}
+\label{fig:tasks}
+\Description{两张带标注的热力图在四个档位上比较五个领域。困难 games 任务增益超过 22 分。中等 music 任务损失约 12 分。}
+\end{figure}
+
+同样的精确性原则也支配自动 SQL 编辑与始终错误的交接。要求在直接公开映射之外再做蜕变确认，可把 60 个程序上的 SQL 编辑损害从 50 降到仅两个投影，而重复确认则为七个。相反，由于某些错误在等价视图间保持不变（例如 18 个固定的 Flash 适配器错误中的八个），把蜕变探测与直接公开检查或第二个消费模型配对，可为不稳定交接与始终错误交接提供互补覆盖。
+
+\subsection{向有状态工具回放的扩展}
+\label{sec:stateful}
+
+在有状态工作流中，一次写参数的错误绑定可能使持久存储过时，并破坏后续参数本身正确的读取，正如在两个 EvolTool 航空行李序列上观察到的那样。表~\ref{tab:stateful} 总结了我们在 156 个源自 \benchTau-bench~\cite{yao2025tau} 的 EvolTool~\cite{chen2026evoltool} 序列与 26 个合成 Python SDK 客户端上的扩展，把面板~A 中的有状态回放与面板~B 中的生成客户端分开。
+
+\begin{table}[!t]
+\caption{EvolTool 上的有状态工具回放。}
+\label{tab:stateful}
+\centering\begingroup
+\fontsize{8.6pt}{10.3pt}\selectfont
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\setlength{\tabcolsep}{7.5pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrr}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{A. 有状态工具回放 (EvolTool)}} & \textcolor{white}{\textbf{序列}} & \textcolor{white}{\textbf{回复差异\,$\downarrow$}} & \textcolor{white}{\textbf{状态差异\,$\downarrow$}} & \textcolor{white}{\textbf{通过\,$\uparrow$}} \\
+\midrule
+缺失绑定 & 109 & 109 & 50 & -- \\
+\rowcolor{black!3}被标记的参数分歧 & 14 & 14 & 13 & -- \\
+参数映射一致 & 33 & 0 & 0 & -- \\
+\rowcolor{black!3}仅直接字段复制 & 156 & -- & -- & 116 \\
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{带经核验的类型编解码器（本文）}} & \textcolor{RQBlueDark}{\textbf{156}} & \textcolor{RQBlueDark}{\textbf{--}} & \textcolor{RQBlueDark}{\textbf{--}} & \textcolor{RQBlueDark}{\textbf{156}} \\
+\end{tabularx}\par
+\setlength{\tabcolsep}{6.0pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrr}
+\midrule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{B. 合成 SDK 客户端（26 个接口）}} & \textcolor{white}{\textbf{有效\,$\uparrow$}} & \textcolor{white}{\textbf{工具\,$\uparrow$}} & \textcolor{white}{\textbf{参数\,$\uparrow$}} & \textcolor{white}{\textbf{通过\,$\uparrow$}} & \textcolor{white}{\textbf{修复\,$\uparrow$}} & \textcolor{white}{\textbf{损害\,$\downarrow$}} \\
+\midrule
+Flash，全部策略 & 26 & 26 & 740 & 156 & 0 & 0 \\
+\rowcolor{black!3}Qwen3-4B 标准，重复 & 3 & 3 & 85 & 11 & 0 & 0 \\
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{Qwen3-4B 标准，GraphMeta}} & \textcolor{RQBlueDark}{\textbf{7}} & \textcolor{RQBlueDark}{\textbf{6}} & \textcolor{RQBlueDark}{\textbf{165}} & \textcolor{RQBlueDark}{\textbf{14}} & \textcolor{RQBlueDark}{\textbf{3}} & \textcolor{RQBlueDark}{\textbf{0}} \\
+\rowcolor{black!3}Qwen3-4B 内联，重复 & 8 & 6 & 158 & 16 & 7 & 0 \\
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{Qwen3-4B 内联，GraphMeta}} & \textcolor{RQBlueDark}{\textbf{14}} & \textcolor{RQBlueDark}{\textbf{12}} & \textcolor{RQBlueDark}{\textbf{278}} & \textcolor{RQBlueDark}{\textbf{52}} & \textcolor{RQBlueDark}{\textbf{43}} & \textcolor{RQBlueDark}{\textbf{0}} \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape 注：\enspace 面板 A 覆盖在隔离数据库副本上 156 个固定 EvolTool 序列的 740 次工具调用。回复与状态差异统计各组内与参考偏离的序列数。传播写警告把回复检出从 381 提高到 383，仅多一个虚警。面板 B 在 26 个接口与 156 个回放序列上对合成的 Python 客户端评分，报告有效客户端、通过工具、匹配参数元组、通过序列、相对来源的修复与损害。\end{minipage}\par
+\endgroup
+\end{table}
+
+在面板~A 中，扩展 \GraphMeta 使每次读取都继承该记录上最近一次尝试写入的警告，从而捕获两个航空行李回归。在没有缺失绑定的 47 个序列中，14 个被标记的参数分歧每一个都改变了工具回复，其中 13 个改变了最终数据库状态，而全部 33 个一致序列都保持回复与存储不变。对于需要结构化转换的 40 个序列，在忽略键序的 JSON 相等意义下，通过
+\begin{equation}
+ d(\pi z)=d(z),\qquad e(d(z))=z
+ \label{eq:typed}
+\end{equation}
+核验类型编解码器 $d$ 与 $e$ 对 JSON 键置换 $\pi$ 的一致性，可把完成数从 116 提升到全部 156 个序列。在面板~B 中，Flash 在所有呈现下通过每个 SDK 接口；而在按位置内联的 Qwen3-4B 客户端上，跨变换视图投票把通过接口从重复的六个翻倍到十二个，并把通过序列从 16 提升到 52 以上、超过三倍，且零损害。
+
+\subsection{实践测试指南}
+
+\noindent\ding{182}\enspace\textbf{让追踪匹配接口结构。}在扁平双射列字典上，撤销别名重命名与完整路径追踪效果相同且开销可忽略；而软件依赖图需要在静态语法筛选后做传递可达性分析，才能捕获直接邻居之外的间接遗漏。\noindent\ding{183}\enspace\textbf{用判别样例消解不稳定性。}只要存在少量核验预算，把检查花在被警告字段的最大判别行上就能以零损害跨布局消歧绑定；当没有样例时，把蜕变确认与直接查询配对可最小化自动编辑的回归。\noindent\ding{184}\enspace\textbf{把探测与独立检查结合。}由于一致性错误在各呈现间保持一致，用无端口直接查询或第二个消费模型补充 \GraphMeta，可同时暴露表示脆弱性与稳定误解。
+
+\subsection{效度威胁}
+
+\noindent\textbf{内部效度。}
+主要实验在块内随机化处理顺序，而初始图、早期 Flash 适配器、Qwen3-4B 表匹配与 EvolTool 映射使用固定日程，导入组共享底层邻域。次级自助法区间未做校正，计时估计依赖并发服务。我们对所有比较方法固定随机种子、温度与确定性求值器，以最小化方差。
+
+\noindent\textbf{外部效度。}
+内部端口别名表示限定在单个接口内的临时名称；公开列迁移虽证实字典警告在无别名时也成立，但别名的普遍程度因部署的多智能体系统而异。64 张 MaDI-Bench 表源自 16 个数据集，输入到一份固定的连接报告；EvolTool 回放固定序列。把 \GraphMeta 扩展到计算表达式、自由文本交付物与动态工具轨迹仍属未来工作。
+
+
+
+
+
+
+
+
+
+
+
+
+\section{相关工作}
+\label{sec:related}
+
+\noindent\textbf{智能体工作流中的失败分析。}
+实证研究记录了智能体如何在规划、工具使用与协调中失败~\cite{issue-failure-study,exploring-autonomous-agents,code-agent-behaviour,thought-action-result,traceability-agents}，而 MAS-FIRE 在提示、消息与路由中注入故障以研究错误传播~\cite{jia2026masfire}。为检测损坏的运行，图与轨迹异常检测器对结构模体、原型与边流建模~\cite{motifcar,yang2025gladpro,slade}，而归因方法在轨迹已知失败后定位故障步骤~\cite{famas}。与这些只在失败发生后才诊断运行的方法不同，\GraphMeta 在编写代码之前捕获脆弱的交接，阻止静默错误向下游级联。
+
+\noindent\textbf{面向 AI 系统的蜕变测试。}
+除传统软件测试外，蜕变关系也已被应用于图查询引擎~\cite{gdsmith,graphdb-query-partitioning} 以及 MorphAgent 中智能体的整体轨迹行为~\cite{marimuthu2026morphagent}。与无法隔离哪个字段或链接损坏的轨迹扰动、需要预定义规则且静态的契约~\cite{wang2026agentspec,wu2022contracts}，以及依赖不稳定主观评分的自动评估器~\cite{geval,prometheus} 不同，\GraphMeta 在不依赖标准答案或人工规范的情况下确定性地精确定位故障绑定。
+
+\noindent\textbf{数据溯源分析。}
+数据溯源与依赖分析通过程序切片~\cite{cheney2011dependency} 或 SQL 查询重写~\cite{mueller2018sql} 追踪输入如何塑造输出。这些技术要求可执行代码或查询才能运行，而 \GraphMeta 在代码存在之前就捕获静默互换与缺失的间接链接，即使动态值恰好相同或某条导入从未执行。
+
+\noindent\textbf{自动模式匹配。}
+Valentine~\cite{koutras2020valentine} 等模式匹配基准评估包括 Cupid~\cite{madhavan2001cupid} 与 Similarity Flooding~\cite{melnik2002flooding} 在内的结构与词汇匹配器，而 Magneto~\cite{liu2024magneto} 把轻量编码器与 LLM 结合。仅靠匹配器可能自信地把错误列排在首位并静默破坏有效字段，而 \GraphMeta 及早暴露不确定绑定，并以远更小的编辑损害修复故障映射。
+
+
+
+
+
+
+\section{结论}
+\label{sec:conclusion}
+
+我们提出 \GraphMeta，一个在可执行代码出现之前捕获并修复损坏的智能体交接的蜕变测试框架。\GraphMeta 把每个输出的底层数据来源或可达模块视为在等价交接版本间保持不变，从而精确定位脆弱绑定，并把分歧转化为有优先级的开发者样例或安全的自动修复。在 \GraphMetaBench 上，\GraphMeta 预见了 152 个后续 SQL 失败中的 51 个（重复运行为八个），在 10\% 抽检下把下游 SQL 修复从 39.90 提升到 142.75（超过三倍），在 Python 导入上比直接链接多发现 46 个故障模块，并把跨布局的适配器编辑错误从 28 个字段降到五个。通过把多智能体质量保证从后期执行检查前移到早期交接测试，我们的工作为构建可靠的软件智能体团队提供了实用基础。
+
+
+
+
+
+\section*{数据可用性}
+\label{sec:code}
+代码见 \faGithub\ GitHub 仓库 \url{https://github.com/NoWall-572/GraphMeta}。数据集及其他材料已上传至 Hugging Face 平台 \url{https://huggingface.co/datasets/NoWall-572/graphmeta-bench}。
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,976 @@
+\documentclass[acmsmall,screen,nonacm]{acmart}
+\usepackage{array,amsmath,booktabs}
+\usepackage{tabularx}
+\usepackage{needspace}
+\usepackage{accsupp}
+
+\DeclareRobustCommand{\benchTau}{\BeginAccSupp{method=hex,unicode,ActualText=03C4}$\uptau$\EndAccSupp{}}
+\usepackage{algorithm,algpseudocode}
+\newcommand{\rqanswer}[2]{%
+    \begin{tcolorbox}[
+        enhanced,
+        colback=white,
+        colframe=RQBlueDark,
+        boxrule=0.35pt,
+        arc=2mm,
+        left=8pt,
+        right=7pt,
+        top=7pt,
+        bottom=3pt,
+        before skip=5pt,
+        after skip=3pt,
+        borderline west={3pt}{0pt}{RQBlue},
+        borderline west={0.7pt}{3.4pt}{RQGold},
+        interior style={
+            top color=RQBlueLight,
+            bottom color=white
+        },
+        title={{\normalfont\faCheckCircle}\hspace{3pt} Answer to \rqlink{#1}},
+        fonttitle=\small\bfseries\sffamily,
+        coltitle=white,
+        attach boxed title to top left={xshift=6pt,yshift=-2.2mm},
+        boxed title style={
+            enhanced,
+            colback=RQBlueDark,
+            colframe=RQBlueDark,
+            boxrule=0pt,
+            arc=1.2mm,
+            left=5pt,
+            right=5pt,
+            top=1.2pt,
+            bottom=1.2pt,
+            drop fuzzy shadow=black!15,
+        },
+        ]
+        \normalsize\itshape #2
+    \end{tcolorbox}
+}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+\usepackage{textcomp}
+\usepackage{xspace}
+\usepackage{colortbl}
+\usepackage[most]{tcolorbox}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,shadows,shadows.blur,shapes.geometric}
+
+\hypersetup{colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=black}
+
+\definecolor{ConsBlue}{HTML}{2F5597}
+\definecolor{ConsBlueLight}{HTML}{F5F8FE}
+\definecolor{ConsGreen}{HTML}{2A9D8F}
+\definecolor{ConsGreenLight}{HTML}{EAF7F4}
+\definecolor{ConsCoral}{HTML}{E76F51}
+\definecolor{ConsCoralLight}{HTML}{FFF1EC}
+\definecolor{posblue}{RGB}{0,138,197}
+\definecolor{negred}{RGB}{204,34,63}
+\newcommand{\GraphMeta}{\textnormal{\textsc{GraphMeta}}\xspace}
+\newcommand{\GraphMetaBench}{\textnormal{\textsc{GraphMeta-Bench}}\xspace}
+\definecolor{RQBlue}{HTML}{1F5AA6}
+\definecolor{RQBlueDark}{HTML}{123C73}
+\definecolor{RQBlueLight}{HTML}{F3F7FF}
+\definecolor{RQBlueSoft}{HTML}{D8E6FF}
+\definecolor{RQGold}{HTML}{F4B942}
+\DeclareRobustCommand{\rqlink}[1]{{\hypersetup{hidelinks}\hyperlink{question-#1}{#1}}}
+\pdfstringdefDisableCommands{\def\rqlink#1{#1}}
+
+\setlist[itemize]
+{
+    leftmargin=1.05em,
+    itemsep=2.25pt, 
+    parsep=1.25pt,   
+    topsep=2.25pt,     
+    partopsep=2.75pt   
+}
+
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+
+\setcopyright{none}
+\settopmatter{printacmref=false}
+\acmISBN{}
+\acmDOI{}
+\copyrightyear{}
+\input{experimental_plots.tex}
+\begin{document}
+
+\title[\textsc{GraphMeta}]{Can We Catch Silent Handoff Failures in Agent Teams\\ Before Code Exists? A~Metamorphic Testing Approach}
+
+\author{Ruiyang Huang}
+\authornote{Ruiyang Huang and Chenxi Wang contributed equally.}
+\email{ryhuang\_572@seu.edu.cn}
+\orcid{0009-0007-0178-8572}
+\affiliation{%
+  \department{School of Cyber Science and Engineering}
+  \institution{Southeast University}
+  \city{Nanjing}
+  \state{Jiangsu}
+  \country{China}
+}
+\affiliation{%
+  \department{School of Software and Microelectronics}
+  \institution{Peking University}
+  \city{Beijing}
+  \country{China}
+}
+
+\author{Chenxi Wang}
+\authornotemark[1]\authornote{Internship at the School of Computer Science, Peking University, Beijing, China.}
+\email{213242706@seu.edu.cn}
+\orcid{0009-0006-9549-9204}
+\affiliation{%
+  \department{School of Computer Science and Engineering}
+  \institution{Southeast University}
+  \city{Nanjing}
+  \state{Jiangsu}
+  \country{China}
+}
+
+\author{Lei Wei}
+\email{2401210452@stu.pku.edu.cn}
+\orcid{0009-0004-2197-2869}
+\affiliation{%
+  \department{School of Software and Microelectronics}
+  \institution{Peking University}
+  \city{Beijing}
+  \country{China}
+}
+
+\author{Fengrui Liu}
+\authornote{Internship at Shanghai Innovation Institute, Shanghai, China.}
+\email{FengruiLiu\_0419@stu.ecnu.edu.cn}
+\orcid{0009-0006-5646-990X}
+\affiliation{%
+  \department{School of Computer Science and Technology}
+  \institution{East China Normal University}
+  \city{Shanghai}
+  \country{China}
+}
+
+\author{Haoyu Wang}
+\email{225085019@link.cuhk.edu.cn}
+\orcid{0009-0005-4002-5258}
+\affiliation{%
+  \department{School of Artificial Intelligence}
+  \institution{The Chinese University of Hong Kong, Shenzhen}
+  \city{Shenzhen}
+  \state{Guangdong}
+  \country{China}
+}
+
+\author{Junxiang Wu}
+\authornote{Internship at the College of AI, Tsinghua University, Beijing, China.}
+\email{jxwu@seu.edu.cn}
+\orcid{0009-0008-4592-9215}
+\affiliation{%
+  \department{Chien-Shiung Wu College}
+  \institution{Southeast University}
+  \city{Nanjing}
+  \state{Jiangsu}
+  \country{China}
+}
+
+\author{Tinghe Zhang}
+\email{zhangtinghe2027@ia.ac.cn}
+\orcid{0009-0005-2577-8083}
+\affiliation{%
+  \department{Institute of Automation}
+  \institution{Chinese Academy of Sciences}
+  \city{Beijing}
+  \country{China}
+}
+
+\author{Yifan Wu}
+\correspondingauthor
+\email{yifanwu@pku.edu.cn}
+\orcid{0000-0001-5847-3132}
+\affiliation{%
+  \department{School of Computer Science}
+  \institution{Peking University}
+  \city{Beijing}
+  \country{China}
+}
+
+\author{Ying Li}
+\correspondingauthor
+\email{li.ying@pku.edu.cn}
+\orcid{0000-0002-6278-2357}
+\affiliation{%
+  \department{National Engineering Research Center for Software Engineering}
+  \institution{Peking University}
+  \city{Beijing}
+  \country{China}
+}
+\begin{abstract}
+With the rapid development of multi-agent systems (MAS) powered by large language models (LLMs), autonomous agent teams are increasingly deployed for automated software development and data integration, in which specialized agent roles collaborate by handing off intermediate interfaces, schema mappings, and module designs before writing code. However, because downstream stages depend directly on these handoffs, subtle errors can cascade into runnable code that silently corrupts output data or breaks dependent modules. Catching such failures early is therefore essential, yet challenging because intermediate stages lack test oracles, completeness checks miss silent swaps while name checks flag harmless renamings, and retrying a prompt often repeats the same error. To address these challenges, we observe that although internal aliases and item order may vary, a reliable agent should preserve each output's source or reachable modules under equivalent rewrites. Motivated by this insight, we propose \GraphMeta, a metamorphic testing framework that queries the same agent on equivalent handoff versions, checks whether every output traces to the same origin, and turns disagreements into prioritized developer examples or safe automatic fixes. Evaluated on \GraphMetaBench, \GraphMeta predicts 51 of 152 later SQL failures on MaDI-Bench versus eight for repeats, more than triples fixes from 39.90 to 142.75 at 10\% inspection, and finds 46 more faulty Python modules than direct link checks. Overall, by extending metamorphic testing to internal agent handoffs, our work successfully catches silent failures before code exists. Our code and benchmark are available at \hyperref[sec:code]{Data Availability}.
+\end{abstract}
+
+\ccsdesc[500]{Software and its engineering~Software testing and debugging}
+\ccsdesc[300]{Computing methodologies~Artificial intelligence}
+\keywords{metamorphic testing, software agents, data provenance, failure diagnosis}
+
+
+% Place the teaser immediately above the Introduction, after the ACM front matter.
+\begin{teaserfigure}
+    \centering
+\includegraphics[width=\linewidth]{figures/fig1-teaser.pdf}
+\caption{In multi-agent workflows, an equivalent interface rewrite can preserve every binding under renamed ports yet silently swap data sources or drop a link when declarations are reordered, leaving surface checks green while corrupting downstream code. Before any executable implementation exists, how can developers tell harmless interface variations from silent handoff failures?}
+\Description{The HTTP client sends 120 bytes and receives 900 in this example. Renaming k3 and k6 to k4 and k1 preserves the server's outgoing and incoming counts. Reversing the declarations crosses the bindings. In the DBpedia games example, id follows wiki\_ref through k1 or k2. The reply after reversal gives id an empty port. Three subsequent SQL queries omit the IDs.}
+\label{fig:motivation}
+\end{teaserfigure}
+
+
+\makeatletter
+% Separate a department from its university in the contact block, even for a
+% second affiliation. Leave the list of institutions beside each author intact.
+\patchcmd{\@mkauthorsaddresses}{\gdef\@ACM@institution@separator{ and }}{}{}%
+  {\PackageWarning{main}{Check the second affiliation in the contact block}}
+\AddToHookNext{cmd/@mktitle/before}{\@ACM@journal@bibstrip@or@togtrue}
+\makeatother
+\maketitle
+\renewcommand{\shortauthors}{Huang et al.}
+
+
+\section{Introduction}
+\label{sec:intro}
+
+Multi-agent systems (MAS) powered by large language models (LLMs) are increasingly used to automate software development and data integration~\cite{wei-etal-2026-causal,sweagent,autocoderover,openhands}. Frameworks such as MetaGPT~\cite{metagpt}, ChatDev~\cite{chatdev}, and AutoGen~\cite{autogen} split complex tasks across specialized agents that pass intermediate schemas, field mappings, and module designs to one another before writing code. Because later agents build directly on these handoffs, an early mistake rarely causes a crash~\cite{cemri2025mast,huang-etal-2026-toposhield,wang-etal-2026-sight}. Instead, it carries over into runnable code that silently produces wrong data or breaks other modules.
+
+In practice, simple checks and repeated runs cannot tell whether an agent handoff actually worked. Figure~\ref{fig:motivation} shows two real examples. In Case~A, an agent maps HTTP traffic fields through temporary port names. When we rename ports \texttt{k3} and \texttt{k6} to \texttt{k4} and \texttt{k1}, Qwen3-4B keeps the 900 outgoing and 120 incoming bytes right. Yet when we simply reverse the order of the same list, Qwen3-4B still fills all six fields without error while silently swapping incoming and outgoing traffic on every row. In Case~B on a DBpedia games table, DeepSeek-V4.1-Flash-1214 (Flash) maps \texttt{id} to \texttt{wiki\_ref} across repeated runs and renamed ports, yet drops the link when the list is reversed, leaving three later SQL queries to return \texttt{NULL} for all 46,579 rows per query. Both mistakes pass basic format and completeness checks and Case~B even looks stable when rerun, whereas simple name matching falsely flags the harmless port renames. Without a reliable check before code is written, developers must review handoffs by hand or spot wrong results only after running the code.
+
+Checking handoffs automatically before code is written faces three challenges. \textbf{Challenge 1:} Intermediate stages lack test oracles in practice. Unlike benchmarks such as SWE-bench~\cite{swebench,swebench-mm} that check finished patches against ground truth, real multi-agent workflows have no standard answer to judge whether the system is working properly or spot failures directly. Failure attribution and trace detectors~\cite{who-when,famas,chen-etal-2026-seeing,cho2026automata,logsd,he2025midlog} only inspect finished runs after a failure is known, and repeating the same prompt often repeats the same mistake. \textbf{Challenge 2:} Harmless changes are hard to separate from real errors. Contract checks~\cite{wang2026agentspec,wu2022contracts} require knowing the right answers in advance and LLM judges~\cite{llm-as-judge,judgedeceiver} are easily swayed by reformatting. Meanwhile, an agent may safely switch internal port names, whereas a software module can keep all of its direct links yet silently lose an indirect dependency a few steps away. \textbf{Challenge 3:} Flagged errors are hard to fix safely. When two runs disagree, we still do not know which answer is right; asking developers to check every output wastes their time, while blind automatic fixes can break outputs that were already right.
+
+To test agent handoffs without test oracles, we apply metamorphic testing~\cite{mt-original,mt-survey,mr-adopt,datalog-mt,drowzee} directly to intermediate messages between agents, addressing Challenge 1. Instead of comparing against ground truth, metamorphic testing rewrites an input in an equivalent way and checks whether the outputs still satisfy an expected relation. Our key insight is that internal port names and item order do not change a task's meaning, so a reliable agent should keep each output linked to the same source column on tables, or to the same reachable modules on dependency graphs, across equivalent rewrites. In Figure~\ref{fig:motivation}, tracing each output back to its source shows right away that renaming ports keeps \texttt{bytes\_out} reading 900 response bytes and \texttt{id} reading \texttt{wiki\_ref}, while reversing the list swaps traffic in Case~A and drops \texttt{id} in Case~B.
+
+Motivated by this insight, we propose \GraphMeta to catch fragile handoffs and guide safe fixes before code is written. Keeping the upstream message and downstream model fixed, \GraphMeta asks the same agent to read equivalent versions of the handoff with renamed ports, reversed item order, or both. It then traces each output back to its source column on tables, or follows all direct and indirect links on module graphs, while reporting format errors separately. In this way, harmless renames cancel out while silent swaps and missing indirect links stand out, addressing Challenge 2. To fix disagreements safely for Challenge 3, \GraphMeta puts flagged fields first when developers have a small check budget, picking one data row whose unique values confirm the true source across layouts. When no human examples are available, it can also update both sides of the handoff together and stop early once extra model calls can no longer change the final fix.
+
+To evaluate our approach, we build \GraphMetaBench with executable checks across MaDI-Bench~\cite{steiner2026madi} tables and SQL views, MetaGPT class diagrams, Python import graphs, custom and Botocore service adapters, and EvolTool stateful tool sequences. We assess \GraphMeta by answering three research questions below.
+
+\noindent\MakeLinkTarget*{question-RQ1}\textbf{RQ1: Can metamorphic handoff warnings predict failures in later code generation?}
+In this RQ, we compare \GraphMeta against repeated runs and schema baselines on MaDI-Bench to test whether early handoff warnings catch mistakes before SQL code is written. Our results show that \GraphMeta predicts far more later SQL failures than repeated runs and still works when SQL writers see only public column names, confirming that early handoff testing catches real downstream risks.
+
+\noindent\MakeLinkTarget*{question-RQ2}\textbf{RQ2: When does tracing indirect links improve fault detection over direct links?}
+To see when following indirect links matters, we compare full dependency tracing against direct link checks and basic structural checks on class diagrams and Python import graphs. Our findings show that basic checks resolve most errors on class diagrams, while tracing indirect links uncovers many additional faulty Python modules missed by direct checks, validating \GraphMeta's layered design.
+
+\noindent\MakeLinkTarget*{question-RQ3}\textbf{RQ3: How well do \textsc{GraphMeta} warnings help fix faulty handoffs?}
+In this RQ, we test whether \GraphMeta's warning priorities and optional joint repair can safely fix broken handoffs by comparing them against repeat rankings, schema matchers, and ablated variants on SQL queries and adapters. Our results show that \GraphMeta guides far more SQL fixes under a small check budget, while joint repair completes more adapters with fewer broken fields and skips redundant model calls via early stopping.
+
+In summary, we make three contributions:
+\begin{itemize}
+\item[$\star$] \textbf{Metamorphic Handoff Testing.} We apply metamorphic testing to internal agent handoffs by checking data sources and reachable modules across equivalent rewrites, catching silent swaps and missing indirect links without test oracles before code is written.
+\item[$\star$] \textbf{The \textsc{GraphMeta} Framework.} We build \GraphMeta combining equivalent handoff rewrites, source and module tracing, prioritized example checks, and optional joint repair with early stopping.
+\item[$\star$] \textbf{Handoff Testing Benchmark.} We release \GraphMetaBench with executable checks across tables, software graphs, adapters, and stateful tool sequences, showing how early warnings focus review and prevent silent downstream errors.
+\end{itemize}
+
+
+
+
+
+
+
+
+
+\section{Background}
+\label{sec:background}
+
+We first explain how agents hand off intermediate interfaces in multi-agent workflows, then show how metamorphic testing applies to these handoffs, and finally formulate our testing and repair problem.
+
+\subsection{Staged handoffs in multi-agent workflows}
+
+In collaborative multi-agent workflows~\cite{metagpt,chatdev,autogen}, an upstream producer publishes an intermediate interface that a downstream consumer reads to write queries, adapters, or tool calls~\cite{pmlr-v306-wei26q}. Two handoff patterns appear widely in practice. On tables and service adapters, a producer exposes selected input columns through a dictionary using temporary internal port names, and a consumer binds each target field to an exposed port before writing code. On architectural and build tasks, an upstream role passes a list of directed module links that a downstream role follows to reason about software dependencies.
+
+Temporary internal names and flexible item order are common in real software interfaces. For instance, an Amazon DynamoDB request maps a short placeholder such as \texttt{\#c} to the public attribute \texttt{Comment} in an expression name map~\cite{aws-expression-alias}, and a SQLite view can expose a base column under an internal alias~\cite{sqlite-view}. As shown in Figure~\ref{fig:motivation}, the same pattern appears inside agent handoffs, where renaming \texttt{k1} to \texttt{k2} for \texttt{wiki\_ref} in Case~B or renaming \texttt{k3} and \texttt{k6} to \texttt{k4} and \texttt{k1} in Case~A changes only the temporary port names between the producer and the consumer while keeping the public inputs and outputs fixed. A tester can therefore safely rename internal ports or reorder items whenever the producer mapping passed to the consumer updates at the same time.
+
+\subsection{Metamorphic testing for agent handoffs}
+
+Metamorphic testing~\cite{mt-original,mt-survey} checks software without test oracles by rewriting an input in an equivalent way and verifying whether the outputs still satisfy an expected relation. Direct text comparison fails on agent handoffs because renaming an internal port legitimately changes the raw reply, while a module dependency list can appear in any order. Instead, we check whether the underlying public dependency of every output stays unchanged, meaning the public input column supplying a field on tables and adapters, or the set of reachable modules from a root on software graphs. Any mismatch across equivalent versions reveals that at least one reading is wrong without needing ground truth.
+
+\subsection{Problem formulation}
+
+Consider an intermediate handoff with a fixed upstream message $H_0$ and a downstream consumer model $F$ operating over public inputs $X$ and public outputs $Y$. Let $\mathcal{T}=\{\tau_1,\ldots,\tau_k\}$ be a set of equivalent rewrites that alter only internal port names or item order while keeping $X$ and $Y$ fixed, yielding $k$ equivalent views $H_j=\tau_j(H_0)$ for $j\in\{1,\ldots,k\}$. Given any view $H_j$ and consumer reply $F(H_j)$, a deterministic dependency tracer $D_j=\operatorname{Trace}(H_j,F(H_j))$ maps each output $u\in Y$ to its public dependency, namely the single input column $x\in X$ supplying a copied value on tables and adapters, or the set of reachable modules on software graphs, with interchangeable inputs grouped into one equivalence class or excluded. A reliable consumer should preserve every traced dependency across equivalent views such that
+\begin{equation}
+ D_j(u)=D_0(u)\qquad \forall\, j\in\{1,\ldots,k\},\;\forall\, u\in E_j,
+ \label{eq:invariance}
+\end{equation}
+where $E_j\subseteq Y$ denotes the outputs passing structural screening in views $0$ and $j$. Without access to ground truth or assuming that any single reply $F(H_j)$ is right, \GraphMeta addresses two linked tasks.
+
+\noindent\textbf{Metamorphic dependency testing.}
+Given $(H_0,F,\mathcal{T})$, identify the warning set $W\subseteq Y$ of eligible outputs violating Equation~\eqref{eq:invariance}, returning conflicting public sources or module differences while reporting structural parse errors separately.
+
+\noindent\textbf{Targeted handoff repair.}
+Because $D_j(u)\neq D_0(u)$ exposes instability without identifying which reply is right, turn $W$ into safe edits under two modes. Given a check budget $b$ and a value oracle $O$, prioritize $W$ to issue at most $b$ example queries and output verified public bindings $R:Y\rightharpoonup X\cup\{\bot\}$, where $\bot$ denotes null, that transfer across downstream layouts without introducing harm. When $O$ is unavailable and outputs require distinct inputs, compute a unique injective assignment $M^\star:Y\hookrightarrow X$ spanning both producer exports and consumer bindings while abstaining on ties.
+
+
+
+
+
+
+
+
+
+
+
+
+\section{\textsc{GraphMeta} Approach}
+\label{sec:method}
+
+As overviewed in Figure~\ref{fig:overview}, \GraphMeta evaluates an agent handoff through three core testing stages followed by two complementary resolution strategies. The graph abstraction in \GraphMeta captures what each public output depends on, representing a flat column dictionary as short paths through private ports and a software architecture as directed links that may share intermediate modules. By formulating invariance over these public dependency graphs, the same testing procedure applies uniformly across tabular interfaces, service adapters, and module dependency lists.
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig2-overview.pdf}
+\caption{Overview of \GraphMeta. Given a fixed handoff, \GraphMeta (a)~generates equivalent views via port renaming and reordering, (b)~traces each output's public source or reachable modules, and (c)~flags disagreements to guide example checks or optional joint repair with early stopping.}
+\Description{GraphMeta queries the same consumer in fresh conversations, flags changes in the sources of both traffic counters and the game ID, and detects a difference two hops from types in a Python import graph. Only the wiki\_ref cell matches the example ID dbpedia\_1, so replacing NULL with k4 restores 46,579 IDs per layout. A separate adapter editor combines name similarity with votes to select distinct inputs. It skips probes once no rival can tie or beat the current assignment.}
+\label{fig:overview}
+\end{figure}
+
+\subsection{Equivalent message perturbation}
+
+In the first stage, \GraphMeta fixes the producer's decision once and queries the same consumer model across equivalent presentations of the handoff, starting each follow-up reading in a fresh conversation with identical task instructions and public output requirements. For dictionary handoffs, \GraphMeta constructs three follow-up views by reversing declaration order, rotating private port names by one position, and composing both changes. For module dependency lists, it reverses the order in which dependency declarations appear.
+
+Formally, let $A:P\to X$ map private ports $P$ to public inputs $X$, and let $B:Y\rightharpoonup P$ denote the consumer's partial mapping from public outputs $Y$ to ports. Applying a permutation $\rho$ over private port names yields the equivalent producer mapping $A'=A\circ\rho^{-1}$. For the consumer's follow-up response $B'$, \GraphMeta enforces the metamorphic relation
+\begin{equation}
+ A'(B'(y))=A(B(y)) \qquad \text{for each }y\in Y .
+ \label{eq:mr}
+\end{equation}
+Whenever the consumer adjusts faithfully to the renamed ports such that $B'=\rho\circ B$, the permutation cancels out cleanly and Equation~\eqref{eq:mr} holds. Reversing declaration order leaves the underlying mapping $A$ unchanged while testing whether the consumer relies on positional shortcuts rather than semantic alignment.
+
+\subsection{Public dependency tracing}
+
+In the second stage, \GraphMeta resolves each public output to its underlying public dependency rather than comparing surface port names or local links. For a flat field copy in view $j$, tracing follows the path from output $y$ through its bound port to the originating input column, yielding $D_j(y)=A_j(B_j(y))$ or the sentinel \textsc{blocked} whenever either link is missing. When every path resolves and each port carries a distinct public input, comparing traced origins is equivalent to comparing port identifiers after applying the inverse renaming $\rho^{-1}$, providing an exact lightweight shortcut for flat schemas.
+
+For software dependency graphs, however, local neighbor checks can miss indirect omissions several links downstream. Given a module $u$ and its direct dependencies $L_j(u)$ reported in view $j$, \GraphMeta initializes $S_0(u)=\{u\}$ and computes transitive reachability by iterating
+\begin{equation}
+ S_{i+1}(u)=S_i(u)\,\cup\,\bigcup_{v\in S_i(u)} L_j(v)
+ \label{eq:closure}
+\end{equation}
+until a fixed point is reached, setting $D_j(u)=S_\infty(u)\setminus\{u\}$. Running breadth-first search (BFS) from each root costs $O(n+m)$ for $n$ modules and $m$ links. Transitive closure exposes an omitted or corrupted link several hops away while naturally tolerating a harmless rewrite of a direct link whenever an alternative valid path preserves reachability.
+
+\subsection{Disagreement localization}
+
+In the third stage, \GraphMeta compares traced dependencies across all $k$ equivalent views to isolate outputs whose semantics drift. Let $E_j$ denote the set of outputs eligible for metamorphic comparison against the original view $0$. Flat field copies are always eligible, and two blocked paths are treated as agreeing. For software dependency graphs, \GraphMeta separates structural parsing defects from semantic drift by reporting missing or malformed links directly before metamorphic comparison. A root module enters $E_j$ only when neither reading omits a required link reachable from it; cycles are rejected by the structural screen on class diagrams while permitted in Python import graphs where mutual imports are valid. Every eligible output whose traced dependency diverges in at least one view enters the warning set once as
+\begin{equation}
+ W=\bigcup_{j=1}^{k}\left\{u\in E_j\mid D_j(u)\ne D_0(u)\right\}.
+ \label{eq:warn}
+\end{equation}
+For every flagged output, \GraphMeta records both the conflicting public sources on flat schemas and the exact modules gained or lost on dependency graphs. Because any disagreement implies that at least one reading is faulty without identifying which side is right, while a consistently wrong answer can still agree across views, \GraphMeta pairs this warning set with principled resolution procedures below.
+
+\subsection{Targeted inspection with examples}
+
+When developers can supply a small budget of $b$ trusted example values, Algorithm~\ref{alg:inspect} converts the warning set $W$ into a prioritized inspection plan that maximizes error recovery per check. Before requesting any human feedback, \GraphMeta inspects each source table and selects a single discriminating row $r$ that maximizes the number of columns carrying values unique within that row, counting the constant \texttt{NULL} as a distinct entry and breaking ties in file order. Given a trusted output value $a=O(y,r)$ on row $r$, the candidate set of inputs consistent with that answer is
+\[
+ C_r[a]=\{x\in X\mid r[x]=a\}\cup\{\bot\mid a=\texttt{NULL}\},
+\]
+where $\bot$ represents the null constant and two nulls compare equal. Because the contract requires each target field either to copy a single public column or to emit null, the true dependency is guaranteed to lie inside $C_r[a]$. Whenever $C_r[a]$ is a singleton $\{x\}$ that is either exported in $\operatorname{im}(A)$ or equal to $\bot$, a single approved example uniquely identifies the true binding across every row in the table. Including unexported inputs inside $X$ prevents a visible wrong column from winning by default when an omitted column shares the same cell value.
+
+\begin{algorithm}[!t]
+\caption{Prioritized handoff inspection with discriminating examples}
+\label{alg:inspect}
+\begin{algorithmic}[1]
+\Require Mapping $A$, views $A_1,\ldots,A_k$, consumer $F$, fields $Y$, rows, value oracle $O$, budget $b$
+\State $D_0\gets\Call{Trace}{A,F(A)}$, \quad $W\gets\varnothing$, \quad $R\gets\varnothing$
+\For{$j=1,\ldots,k$}
+  \State $D_j\gets\Call{Trace}{A_j,F(A_j)}$
+  \State $W\gets W\cup\{y\in E_j\mid D_j(y)\ne D_0(y)\}$
+\EndFor
+\State $Q\gets\Call{Shuffle}{W}\mathbin{\Vert}\Call{Shuffle}{Y\setminus W}$ \Comment{Inspect warned outputs first}
+\For{each $y$ in the first $\min(b,|Y|)$ entries of $Q$}
+  \State Take the selected row $r$ for the table of $y$ and request $a\gets O(y,r)$
+  \If{$C_r[a]=\{x\}$ and $x\in\operatorname{im}(A)\cup\{\bot\}$}
+    \State $R[y]\gets x$ \Comment{Record the public source or null constant}
+  \EndIf
+\EndFor
+\State \Return warnings $W$ and resolved bindings $R$
+\end{algorithmic}
+\end{algorithm}
+
+\noindent\textbf{Translating resolved bindings into executable SQL.}
+Because every entry in $R$ records a public column name or $\bot$ rather than a transient alias, a single verified example transfers directly into downstream code across arbitrary view layouts. During SQL repair, \GraphMeta translates each resolved binding in $R$ to the alias assigned to that column in the generated view, emitting \texttt{NULL} for $\bot$. In the DBpedia games table, shown as Case~B in Figure~\ref{fig:motivation}, the original dictionary maps \texttt{id} through \texttt{k1} to \texttt{wiki\_ref}, renaming shifts \texttt{wiki\_ref} to \texttt{k2} while keeping the dependency intact, and reversing declarations leaves \texttt{id} unbound. \GraphMeta flags \texttt{id} before SQL synthesis begins, requests one value on the discriminating row where only \texttt{wiki\_ref} matches, and later replaces an erroneous \texttt{NULL} projection in the generated SQL view with \texttt{k4}, the alias bound to \texttt{wiki\_ref} in that layout. Ambiguous candidate sets, unexported sources, and syntactically invalid queries are skipped safely to avoid introducing harm.
+
+\subsection{Optional automatic assignment}
+
+For strict adapter contracts where every output field requires a distinct input column and no human oracle is available, \GraphMeta offers an optional automatic assignment mode that repairs both the consumer and the publisher. A key bottleneck in staged handoffs is that whenever the publisher omits an input required by the contract, no consumer edit alone can recover it because the composite image is bounded by the publisher's exports as
+\begin{equation}
+ \operatorname{im}(A\circ B)\subseteq\operatorname{im}(A).
+ \label{eq:ceiling}
+\end{equation}
+To overcome this export ceiling, \GraphMeta invokes one fresh direct query asking the consumer to match public output fields directly against all public input columns without intermediate ports, allowing the query to nominate an omitted column. Letting $d_{yx}\in\{0,1\}$ indicate whether the direct query links output $y$ to input $x$, $s_{yx}$ denote cosine similarity between encoded field names, and $p_{yx}\in[0,1]$ record the fraction of the four handoff views connecting $y$ to $x$ with blocked paths contributing zero, \GraphMeta solves the maximum weight injective assignment
+\begin{equation}
+ M^\star=\arg\max_{M:Y\hookrightarrow X}\,
+ \sum_{y\in Y}\left[s_{yM(y)}+\lambda\big(p_{yM(y)}+d_{yM(y)}\big)\right],
+ \label{eq:match}
+\end{equation}
+where $X$ spans all public inputs for joint edits or only exported columns for consumer edits. Scores are rounded to six decimals, and the editor abstains whenever the problem is infeasible or ties occur. Any missing path raises an alert unconditionally, while complete paths alert only upon disagreeing with a unique optimal proposal. When applying a joint edit, \GraphMeta preserves existing ports wherever possible, allocates ports for newly added exports, and replays both producer and consumer lookups. For any disputed output, responsibility points immediately to the publisher when $M^\star(y)$ is absent from $\operatorname{im}(A)$ and to the integrator otherwise.
+
+\noindent\textbf{Exact early stopping before all probes finish.}
+Because each metamorphic view requires an additional model call, \GraphMeta certifies when remaining views can no longer alter the optimal assignment $M^\star$. After issuing the direct query and observing $k$ handoff views, it computes current lower edge weights $L$ using a fixed denominator of four. Since only edges targeting already exported inputs can gain path votes in the remaining $4-k$ views, each eligible edge can increase by at most $\lambda(4-k)/4$. \GraphMeta computes an optimal assignment under $L$, grants this maximum possible boost to every eligible edge outside that assignment, and verifies whether the assignment remains strictly optimal over every rival. Because shared edges cancel against any competitor, this construction gives every alternative assignment its largest conceivable advantage. Testing strict uniqueness by forbidding each chosen edge in turn requires at most $m+1$ solves of $O(m^2n)$ for $m$ outputs and $n\geq m$ inputs, certifying identical automatic edits while skipping redundant probes. When a complete warning set for human inspection is needed instead, all views are still collected.
+
+
+
+
+
+
+
+
+
+
+
+\section{\textsc{GraphMeta-Bench}}
+\label{sec:benchmark}
+
+To evaluate dependency warnings, transitive graph diagnosis, and downstream editing under executable checks, we construct \GraphMetaBench across four handoff families summarized in Table~\ref{tab:benchmark}. Copied field values are verified by executing generated SQL queries and adapter lookups on concrete data rows, while architectural and module dependencies are verified against exact reachability closures. Section~\ref{sec:stateful} further extends this benchmark to stateful tool executions whose effects persist across calls.
+
+\begin{table}[!t]
+\caption{Overview of \textsc{GraphMeta-Bench}.}
+\label{tab:benchmark}
+\centering\begingroup
+\fontsize{8.4pt}{10pt}\selectfont
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\setlength{\tabcolsep}{7.5pt}\renewcommand{\arraystretch}{1.12}
+\begin{tabularx}{\linewidth}{l r >{\raggedright\arraybackslash}X l l}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{Study unit}} & \textcolor{white}{\textbf{Count}} & \textcolor{white}{\textbf{Handoff}} & \textcolor{white}{\textbf{Consumer}} & \textcolor{white}{\textbf{Order}} \\
+\midrule
+\rowcolor{RQBlue!10}\multicolumn{5}{l}{\textit{\quad Field dependencies on MaDI-Bench}} \\
+Source tables & 64 & Dictionary of columns & Flash & Shuffled \\
+Forecast queries & 60 & SQLite views & Flash & Shuffled \\
+Repair queries & 60 & New layouts of the views & Flash & Shuffled \\
+\rowcolor{RQBlue!10}\multicolumn{5}{l}{\textit{\quad Reachable dependencies in software artifacts}} \\
+Initial diagrams & 57 & Class relations & G, Q, L, Flash & Fixed \\
+Validation diagrams & 41 & Class relations & G, Q & Shuffled \\
+Test diagrams & 212 & Class relations & G, Q & Shuffled \\
+Initial graphs & 74 & Python imports & G, Q & Shuffled \\
+Validation graphs & 123 & Python imports & G, Q & Shuffled \\
+Test graphs & 115 & Python imports & G, Q & Shuffled \\
+\rowcolor{RQBlue!10}\multicolumn{5}{l}{\textit{\quad Downstream repair tasks}} \\
+Adapter schemas & 32 & Six bindings per schema & G, Q, L, Flash & Shuffled \\
+Transfer tasks & 20 & Reordered destinations & Flash, L & Shuffled \\
+\rowcolor{RQBlue!10}\multicolumn{5}{l}{\textit{\quad Extension to stateful tool replay}} \\
+EvolTool sequences & 156 & Tool arguments & Q & Fixed \\
+Client interfaces & 26 & SDK signatures & Q, Flash & Shuffled \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape Note.\enspace Counts report distinct study units independent of repeated readings. G denotes Granite-3.3-2B, Q denotes Qwen3-4B, and L denotes Qwen3-14B. Order refers to requests within a task. Main comparisons use Flash for prediction and G and Q for graph diagnosis and adapter edits. Separate controls reuse some inputs.\end{minipage}\par
+\endgroup
+\end{table}
+
+\subsection{Flat schema handoffs}
+
+For data integration handoffs, we build on MaDI-Bench~\cite{steiner2026madi}, which spans 20 integration tasks across five domains where each task aligns three or four source tables into a single target schema. Its 64 source tables derive from 16 underlying datasets and cover 892 target positions, of which 814 require copying an input column and 78 require emitting null. MaDI-Bench supplies column names, concrete records, and reference schema matches. We introduce private port aliases to decouple the publisher's column export decisions from the consumer's target field bindings.
+
+Each task runs in two executable phases. First, the consumer maps target fields to published dictionary aliases. Next, we compile the publisher's dictionaries into SQLite views and ask a fresh consumer agent to synthesize a \texttt{UNION ALL} query projecting every branch into the target schema with \texttt{NULL} for absent attributes. We execute each generated query on both tagged rows containing duplicates and nulls and the full released records, verifying exact output multisets with an independent reference evaluator.
+
+To study automated editing across both sides of a handoff, we also assemble a benchmark of 64 adapter schemas partitioned into 32 development schemas and 32 test schemas. The test cohort combines 16 newly authored schemas with 16 real service interfaces drawn from Botocore 1.27.28 by selecting one shape per service in deterministic hash order while preferring wire identifiers and member names that differ beyond capitalization. Each schema pairs six target outputs with six matching inputs alongside two distractor inputs. The publisher selects six exports from the eight inputs, and the integrator must connect all six outputs to distinct sources.
+
+\subsection{Software dependency graphs}
+
+Downstream build and refactoring agents frequently depend on architectural relations published earlier in prose or diagram form. To evaluate transitive dependency tracing under realistic software topologies, we combine class diagrams produced by agents with real Python package import graphs whose static parser labels provide exact ground truth.
+
+For architectural diagrams, we collect 1,212 MetaGPT runs across 169 issues from SWE-bench Verified and SWE-bench Multimodal~\cite{swebench,swebench-mm}, where a product manager and an architect exchange requirements and system designs over at most three rounds. After verifying artifact publication and Mermaid syntax, we extract directed class edges without labels or multiplicities and partition the diagrams across 19 initial, 17 validation, and 94 test issues with disjoint issue sets. We calibrate the structural screen on validation and additionally collect one diagram from each of 32 broader issues under a relaxed screen requiring at least one unambiguous dependency.
+
+For indirect module graphs, we verify Python source files against release metadata and extract literal imports including local and guarded imports, sampling up to two neighborhoods of at most nine modules per package distribution. We allocate 41 distributions to establish cycle handling rules and 67 distributions for validation. For the 65 test distributions, we exclude previously seen package names, repeated named graphs, and shared file digests. Among the resulting 115 test graphs, 27 contain cycles and 60 contain module pairs whose shortest dependency path spans more than two links.
+
+During testing, AutoGen queries the consumer model for the target of each node having one outgoing link while holding branching edges fixed and filtering unknown or missing answers. For every root with outgoing links, a recursive SQL query evaluates the consumer's reported reachable set against the reference closure. Holding both the model readings and reference labels identical isolates the exact contribution of transitive traversal depth.
+
+
+
+
+
+
+
+
+
+
+\section{Evaluation}
+\label{sec:evaluation}
+
+\subsection{Experimental setup}
+
+Across all primary experiments on MaDI-Bench tables and adapter schemas, we shuffle seven requests per task unit covering the original presentation, three repeats, and three metamorphic transformations, starting every request in an isolated conversation. A separate direct query exposes public input and output names without private ports.
+
+On MaDI-Bench, we evaluate DeepSeek-V4.1-Flash-1214~\cite{deepseek2026v41flash,deepseek2026flash1214} in JSON mode at temperature zero, interleaving default and high effort runs capped at 512 and 8,192 output tokens, respectively. The publisher, direct query, and primary dictionary ranking operate under default effort. We freeze the dictionary warning ranking prior to SQL synthesis. For failure prediction, we interleave three fresh joint permutations with three repeats per table and evaluate SQL across the same six shuffled layouts alongside the seven original comparisons per task. For editing guided by examples, we generate three additional fresh layouts and three repeats per task, scoring the resulting 60 new SQL queries. To test transfer without private aliases, Flash synthesizes one SQL query over aliased views and one over public column names per task using identical available columns and column orderings, scored across the same 814 required fields.
+
+For software dependency graphs, Granite-3.3-2B~\cite{ibm2025granite33} and Qwen3-4B~\cite{qwen2025qwen3} each read every test class diagram across three shuffled requests covering the original list, a repeat, and a declaration reversal. On Python import graphs, we additionally include a second repeat and a list sorted by target and then source with cyclic shifts on ties, comparing declaration reversal against the designated first repeat. A separate differential run over the same graphs pairs different reader models on identical lists.
+
+For adapter schemas, we evaluate Granite-3.3-2B, Qwen3-4B, and Qwen3-14B~\cite{qwen2025qwen3} in AutoGen using JSON mode at temperature zero with a 512 token limit and reasoning disabled. Among the 64 original adapter handoffs, seven nested Granite-3.3-2B dictionaries export zero columns under the flat contract.
+
+\subsection{Baselines}
+
+We compare \GraphMeta against repeated queries, structural shortcuts, schema matchers, and hybrid controls. Repeats query the consumer again on the unchanged handoff, inverse renaming compares flat port bindings after inverting the alias permutation, direct links compare immediate neighbors on identical graph readings, and differential testing swaps the consumer model while holding the message fixed. For dictionary ranking, we also evaluate input and port index controls comparing each proposed source against the column at the target's ordinal position, direct disagreement comparing the original reading against the portless direct mapping, and missing origin flags.
+
+For schema matching and assignment, we split field names at punctuation and case boundaries, encode them with \texttt{all-MiniLM-L6-v2}~\cite{wang2020minilm,minilmCard}, and run Cupid~\cite{madhavan2001cupid} with threshold zero alongside Similarity Flooding~\cite{melnik2002flooding} in Valentine 1.0.1~\cite{koutras2020valentine}, all enforcing distinct sources with deterministic tie breaking. On MaDI-Bench, MiniLM with the direct query flags 78 missing paths, including eight required bindings, and 19 conflicts; the Assignment union rows combine those alerts with repeat or \GraphMeta warnings. On adapters, a direct mapping must form a complete injection. We calibrate $\lambda=0.25$ on the 32 development schemas. The source vote control gives the original reading full weight $\lambda$, while the two voting policies with six calls pair the original reading with either three transformations or three repeats.
+
+\subsection{Evaluation metrics}
+
+A warning hits a required MaDI-Bench field if any reserved permutation gives it a wrong or missing origin, counting each field once, while a regression starts from a correct original. All 892 positions can consume checks under budgets of 9, 45, 89, and 178 approximating 1\%, 5\%, 10\%, and 20\% of positions. For $h$ hits in $f$ warnings and $F$ failures among $N$ positions, expected hits equal $bh/f$ when $0<b\leq f$ and $h+(b-f)(F-h)/(N-f)$ when $b>f$. During SQL editing, approved values come from reference matches and the selected row is excluded from every table regardless of whether a check occurs. One example transfers across layouts; a projection passes if all remaining evaluated values match, an invalid query fails all projections, expected program passes account for sampling without replacement, and mapping F1 averages official triple scores over tasks.
+
+Graph precision, recall, and F1 score faulty original roots passing the structural screen, retaining originals with failed probes in the denominator. Adapter tests execute both lookups on three distinct rows, counting correct bindings, harm as correct fields corrupted by an edit, and complete mappings passing all six fields. Paired bootstrap intervals at the 95\% level draw 10,000 resamples of whole schemas, issues, distributions, or underlying tables retaining associated models and views. Exact sign tests omit ties, program comparisons across domains are descriptive, batch timings run until the final reply, and policy runtimes combine concurrent request latencies with encoding and the median of five analysis passes.
+
+
+
+
+
+
+
+
+
+
+
+
+
+\section{Experimental Results}
+\label{sec:results}
+
+In this section, we evaluate \GraphMeta across our three research questions. Table~\ref{tab:main} summarizes the primary baseline comparisons across three panels covering failure prediction before SQL synthesis in Panel~A for \rqlink{RQ1}, module root diagnosis in Panel~B for \rqlink{RQ2}, and optional automatic adapter repair in Panel~C for \rqlink{RQ3}.
+
+\begin{table}[!tp]
+\caption{Main comparison across handoff tasks.}
+\label{tab:main}
+\centering\begingroup
+\fontsize{8.6pt}{10.3pt}\selectfont
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\setlength{\tabcolsep}{2.2pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrrrrr}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{A. Failure prediction}} & \multicolumn{3}{c}{\textcolor{white}{\textbf{Coverage}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{SQL hits}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{SQL transfer}}} & \multicolumn{3}{c}{\textcolor{white}{\textbf{Edits at 89}}} \\
+\textit{\quad Ranking method} & \textbf{Flags} & \textbf{Map\,$\uparrow$} & \textbf{SQL\,$\uparrow$} & \textbf{At 9\,$\uparrow$} & \textbf{At 89\,$\uparrow$} & \textbf{Alias\,$\uparrow$} & \textbf{Public\,$\uparrow$} & \textbf{Fixed\,$\uparrow$} & \textbf{Cells\,$\uparrow$} & \textbf{Pass\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta (ours)}} & \textcolor{RQBlueDark}{\textbf{85}} & \textcolor{RQBlueDark}{\textbf{57}} & \textcolor{RQBlueDark}{\textbf{51}} & \textcolor{RQBlueDark}{\textbf{5.40}} & \textcolor{RQBlueDark}{\textbf{51.50}} & \textcolor{RQBlueDark}{\textbf{47}} & \textcolor{RQBlueDark}{\textbf{46}} & \textcolor{RQBlueDark}{\textbf{142.75}} & \textcolor{RQBlueDark}{\textbf{1,858,595}} & \textcolor{RQBlueDark}{\textbf{25.03}} \\
+Three repeats & 10 & 6 & 8 & 7.20 & 20.90 & 7 & 6 & 39.90 & 384,451 & 20.49 \\
+\rowcolor{black!3}Direct disagreement & 27 & 16 & 9 & 3.00 & 19.25 & 8 & 7 & 35.85 & 742,180 & 23.24 \\
+MiniLM~\cite{wang2020minilm} + direct & 97 & 21 & 16 & 1.48 & 14.68 & 15 & 15 & 43.12 & 700,304 & 22.68 \\
+\rowcolor{black!3}Missing origin & 78 & 7 & 8 & 0.92 & 9.95 & 8 & 8 & 35.53 & 218,745 & 20.08 \\
+Input index & 193 & 27 & 24 & 1.12 & 11.07 & 17 & 16 & 22.13 & 368,491 & 22.27 \\
+\rowcolor{black!3}Port index & 92 & 11 & 10 & 0.98 & 9.67 & 8 & 5 & 22.25 & 83,352 & 20.97 \\
+Assignment or repeats & 104 & 25 & 21 & 1.82 & 17.97 & 19 & 18 & 50.49 & 751,899 & 22.44 \\
+\rowcolor{black!3}Assignment or GraphMeta & 156 & 63 & 57 & 3.29 & 32.52 & 53 & 52 & 96.99 & 1,149,545 & 22.73 \\
+Inverse renaming & 85 & 57 & 51 & 5.40 & 51.50 & 47 & 46 & 142.75 & 1,858,595 & 25.03 \\
+\end{tabularx}\par
+\setlength{\tabcolsep}{6.7pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrrr}
+\midrule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{B. Root diagnosis}} & \multicolumn{4}{c}{\textcolor{white}{\textbf{Class diagrams}}} & \multicolumn{4}{c}{\textcolor{white}{\textbf{Python imports}}} \\
+\textit{\quad Method and reader} & \textbf{TP\,$\uparrow$} & \textbf{FP\,$\downarrow$} & \textbf{P \%\,$\uparrow$} & \textbf{R \%\,$\uparrow$} & \textbf{TP\,$\uparrow$} & \textbf{FP\,$\downarrow$} & \textbf{P \%\,$\uparrow$} & \textbf{R \%\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta (ours), Granite-3.3-2B}} & \textcolor{RQBlueDark}{\textbf{7}} & \textcolor{RQBlueDark}{\textbf{9}} & \textcolor{RQBlueDark}{\textbf{43.75}} & \textcolor{RQBlueDark}{\textbf{20.59}} & \textcolor{RQBlueDark}{\textbf{70}} & \textcolor{RQBlueDark}{\textbf{43}} & \textcolor{RQBlueDark}{\textbf{61.95}} & \textcolor{RQBlueDark}{\textbf{57.85}} \\
+Unchanged, Granite-3.3-2B & 0 & 0 & -- & 0.00 & 0 & 0 & -- & 0.00 \\
+\rowcolor{black!3}Direct links, Granite-3.3-2B & 7 & 6 & 53.85 & 20.59 & 44 & 31 & 58.67 & 36.36 \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta (ours), Qwen3-4B}} & \textcolor{RQBlueDark}{\textbf{3}} & \textcolor{RQBlueDark}{\textbf{3}} & \textcolor{RQBlueDark}{\textbf{50.00}} & \textcolor{RQBlueDark}{\textbf{60.00}} & \textcolor{RQBlueDark}{\textbf{42}} & \textcolor{RQBlueDark}{\textbf{49}} & \textcolor{RQBlueDark}{\textbf{46.15}} & \textcolor{RQBlueDark}{\textbf{80.77}} \\
+\rowcolor{black!3}Unchanged, Qwen3-4B & 0 & 0 & -- & 0.00 & 6 & 1 & 85.71 & 11.54 \\
+Direct links, Qwen3-4B & 1 & 2 & 33.33 & 20.00 & 22 & 30 & 42.31 & 42.31 \\
+\end{tabularx}\par
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrr}
+\midrule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{C. Automatic edits}} & \multicolumn{3}{c}{\textcolor{white}{\textbf{64 originals}}} & \multicolumn{3}{c}{\textcolor{white}{\textbf{All 256 mappings}}} & \multicolumn{1}{c}{\textcolor{white}{\textbf{Frozen}}} \\
+\textit{\quad Adapter method} & \textbf{Correct\,$\uparrow$} & \textbf{Harm\,$\downarrow$} & \textbf{Pass\,$\uparrow$} & \textbf{Correct\,$\uparrow$} & \textbf{Harm\,$\downarrow$} & \textbf{Pass\,$\uparrow$} & \textbf{Pass\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta (ours)}} & \textcolor{RQBlueDark}{\textbf{353}} & \textcolor{RQBlueDark}{\textbf{1}} & \textcolor{RQBlueDark}{\textbf{47}} & \textcolor{RQBlueDark}{\textbf{1,412}} & \textcolor{RQBlueDark}{\textbf{5}} & \textcolor{RQBlueDark}{\textbf{188}} & \textcolor{RQBlueDark}{\textbf{72}} \\
+MiniLM~\cite{wang2020minilm} + direct + repeat votes & 344 & 0 & 44 & 1,376 & 22 & 176 & 72 \\
+\rowcolor{black!3}MiniLM~\cite{wang2020minilm} + direct + source vote & 343 & 0 & 44 & 1,372 & 22 & 176 & 72 \\
+MiniLM~\cite{wang2020minilm} + direct & 352 & 4 & 44 & 1,408 & 28 & 176 & 72 \\
+\rowcolor{black!3}MiniLM~\cite{wang2020minilm} & 312 & 26 & 34 & 1,248 & 114 & 136 & 64 \\
+Direct query & 291 & 2 & 35 & 1,164 & 9 & 144 & 68 \\
+\rowcolor{black!3}Cupid~\cite{madhavan2001cupid} & 260 & 45 & 22 & 1,040 & 201 & 88 & 52 \\
+Similarity Flooding~\cite{melnik2002flooding} & 258 & 52 & 30 & 1,032 & 220 & 120 & 44 \\
+\rowcolor{black!3}No edits & 196 & 0 & 14 & 783 & 0 & 64 & 64 \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape Note.\enspace Panel A ranks 892 positions, where Map and SQL count hits among 150 and 152 failures, At 9 and At 89 report expected SQL hits at 1\% and 10\% inspection, Alias and Public count hits among 99 and 82 required fields failing in a separate SQL pair, and Fixed, Cells, and Pass report expected corrections, restored cells, and passing programs on 60 repair queries. Panel B scores roots passing the initial structural screen. Panel C counts correct fields, harm, and complete mappings, where Frozen holds the publisher fixed across 256 mappings.\end{minipage}\par
+\endgroup
+\end{table}
+
+\subsection{\rqlink{RQ1}: Predicting failures before code generation}
+\label{sec:rq1}
+
+Testing column dictionaries under equivalent rewrites exposes fragile bindings well before SQL synthesis begins. In Panel~A of Table~\ref{tab:main}, \GraphMeta flags 85 of 892 dictionary positions and predicts 51 of 152 later SQL failures, whereas three repeated runs catch only eight. This advantage holds across all five MaDI-Bench domains and extends to latent regressions whose original dictionary bindings looked right, where \GraphMeta anticipates 28 of 122 later SQL regressions versus three for repeats and zero for MiniLM with a direct query.
+
+\noindent\textbf{Transfer to public column names.}
+Crucially, these warnings reflect genuine semantic uncertainty rather than alias artifacts alone. In the SQL transfer columns of Panel~A, the same 85 dictionary warnings predict 47 failures when the SQL writer sees aliases and 46 when it sees only public column names, maintaining 54.1\% precision without private ports. Combining them with automatic assignment alerts catches a few extra failures but nearly doubles the warning list, sharply lowering warning precision.
+
+\noindent\textbf{Efficiency under inspection budgets.}
+Panel~A also shows how warning quality scales with developer effort. At a tiny 1\% budget of nine checks, repeats briefly edge ahead because eight of their ten flags are genuine failures, yet once those ten alerts run out they fall back to uniform sampling. By a practical 10\% budget of 89 checks, \GraphMeta more than doubles expected SQL detections over repeats from 20.90 to 51.50.
+
+\noindent\textbf{Why each detector component matters.}
+Panel~A of Table~\ref{tab:testing} reports detector ablations where each indented row removes one component from \GraphMeta and $\Delta$ Fixed measures the resulting change in expected SQL fixes at 89 checks. Equivalent rewrites, alias alignment, origin tracking, and field localization are all essential, as removing any one causes steep losses of 55.97 to 114.62 fixes. Without alias alignment, most alerts become false alarms on harmless renames while silent swaps slip past, and every individual rewrite probe adds complementary coverage with the combined rename and reversal probe contributing the most.
+
+\begin{table}[!t]
+\caption{Ablation of \textsc{GraphMeta} detector components.}
+\label{tab:testing}
+\centering\begingroup
+\fontsize{8.6pt}{10.3pt}\selectfont
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\setlength{\tabcolsep}{6.5pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrr}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{A. Dictionary tests}} & \multicolumn{4}{c}{\textcolor{white}{\textbf{Prediction}}} & \multicolumn{3}{c}{\textcolor{white}{\textbf{Example-guided repair}}} \\
+\textit{\quad Variant} & \textbf{Flags} & \textbf{Map hits\,$\uparrow$} & \textbf{SQL hits\,$\uparrow$} & \textbf{At 89\,$\uparrow$} & \textbf{Fixed\,$\uparrow$} & \textbf{Pass\,$\uparrow$} & \textbf{$\Delta$ Fixed\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta (Full)}} & \textcolor{RQBlueDark}{\textbf{85}} & \textcolor{RQBlueDark}{\textbf{57}} & \textcolor{RQBlueDark}{\textbf{51}} & \textcolor{RQBlueDark}{\textbf{51.50}} & \textcolor{RQBlueDark}{\textbf{142.75}} & \textcolor{RQBlueDark}{\textbf{25.03}} & \textcolor{RQBlueDark}{\textbf{0.00}} \\
+\, -- \textit{w/o} transformations & 10 & 6 & 8 & 20.90 & 39.90 & 20.49 & $-102.85$ \\
+\rowcolor{black!3}\, -- \textit{w/o} alias alignment & 810 & 136 & 143 & 15.71 & 28.13 & 20.59 & $-114.62$ \\
+\, -- \textit{w/o} origin identity & 37 & 26 & 23 & 30.85 & 74.17 & 24.37 & $-68.58$ \\
+\rowcolor{black!3}\, -- \textit{w/o} field localization & 280 & 131 & 129 & 41.00 & 86.78 & 22.02 & $-55.97$ \\
+\, -- \textit{w/o} reversal probe & 77 & 54 & 48 & 49.53 & 133.39 & 25.06 & $-9.36$ \\
+\rowcolor{black!3}\, -- \textit{w/o} rename probe & 83 & 56 & 49 & 49.76 & 137.16 & 22.07 & $-5.59$ \\
+\, -- \textit{w/o} combined probe & 70 & 48 & 45 & 47.47 & 128.88 & 24.14 & $-13.87$ \\
+\end{tabularx}\par
+\setlength{\tabcolsep}{7.5pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrr}
+\midrule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{B. Import tests}} & \multicolumn{3}{c}{\textcolor{white}{\textbf{Diagnosis}}} & \multicolumn{4}{c}{\textcolor{white}{\textbf{Detection quality}}} \\
+\textit{\quad Variant} & \textbf{TP\,$\uparrow$} & \textbf{FP\,$\downarrow$} & \textbf{FN\,$\downarrow$} & \textbf{P \%\,$\uparrow$} & \textbf{R \%\,$\uparrow$} & \textbf{F1 \%\,$\uparrow$} & \textbf{$\Delta$ F1\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta (Full)}} & \textcolor{RQBlueDark}{\textbf{112}} & \textcolor{RQBlueDark}{\textbf{92}} & \textcolor{RQBlueDark}{\textbf{61}} & \textcolor{RQBlueDark}{\textbf{54.90}} & \textcolor{RQBlueDark}{\textbf{64.74}} & \textcolor{RQBlueDark}{\textbf{59.42}} & \textcolor{RQBlueDark}{\textbf{0.00}} \\
+\, -- \textit{w/o} transformation & 6 & 1 & 167 & 85.71 & 3.47 & 6.67 & $-52.75$ \\
+\rowcolor{black!3}\, -- \textit{w/o} transitive paths & 66 & 61 & 107 & 51.97 & 38.15 & 44.00 & $-15.42$ \\
+\, -- \textit{w/o} paths past two links & 97 & 85 & 76 & 53.30 & 56.07 & 54.65 & $-4.77$ \\
+\rowcolor{black!3}\, -- \textit{w/o} probe validity check & 150 & 117 & 23 & 56.18 & 86.71 & 68.18 & $+8.76$ \\
+\, -- \textit{w/o} root localization & 122 & 257 & 51 & 32.19 & 70.52 & 44.20 & $-15.22$ \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape Note.\enspace Each indented row removes one component from Full. Panel A covers 892 positions, reporting expected SQL hits at 10\% inspection and expected corrections and complete programs on 60 later queries given 89 examples. Panel B pools both readers from Table~\ref{tab:main} across 962 passing roots with 173 errors. $\Delta$ equals the variant minus Full, with F1 differences in percentage points.\end{minipage}\par
+\endgroup
+\end{table}
+
+\rqanswer{RQ1}{On MaDI-Bench, \GraphMeta predicts 51 of 152 later SQL failures versus eight for repeated runs, more than doubling expected detections to 51.50 at 10\% inspection while transferring with 54.1\% precision even when SQL writers see only public column names. Equivalent rewrites, alias alignment, origin tracking, and field localization each drive this gain.}
+
+\subsection{\rqlink{RQ2}: Diagnosing faulty roots via indirect dependencies}
+\label{sec:rq2}
+
+On module dependency graphs, an omitted link several hops downstream can break a root module whose direct neighbors appear intact. In \texttt{zipp} 3.23.1, for instance, \texttt{overlay} reaches \texttt{py313} indirectly through \texttt{zipp} and \texttt{glob}; Granite-3.3-2B drops \texttt{py313} originally and recovers it after reversal while Qwen3-4B does the opposite, placing the first difference three links away where direct link checks are blind.
+
+\noindent\textbf{Gains from full dependency tracing.}
+Panel~B of Table~\ref{tab:main} reports each reader's accuracy across class diagrams and Python imports, while Panel~B of Table~\ref{tab:testing} pools both readers across 962 passing Python import roots holding readings and reference labels identical. Compared with unchanged repeats that find only six faulty roots, \GraphMeta catches 112. Compared directly against checking immediate links on the exact same reversed readings, tracing full transitive paths uncovers 46 more faulty modules on balance and lifts F1 by 15.42 points from 44.00\% to 59.42\%, while localizing warnings per root avoids flagging whole graphs and saves 165 false alarms.
+
+\noindent\textbf{What instability alarms signify.}
+Because Panel~B scores errors in the original reply, all 92 false alarms correspond to roots where the original reply was right and the reversed view erred, just like Qwen3-4B on \texttt{overlay}. Every warning therefore isolates genuine consumer instability rather than certifying the reversed reply as superior, confirming why developers should inspect flagged roots instead of blindly adopting follow-up outputs.
+
+\noindent\textbf{Layered screening on class diagrams.}
+Architectural diagrams highlight why \GraphMeta layers basic structural checks ahead of metamorphic probing. Across 212 MetaGPT class diagrams, static screening already resolves 523 of 562 dependency errors before any reversal runs, and across 261 test runs publication and Mermaid syntax checks catch 100 of 101 workflow failures with zero false alarms. On the few residual diagram errors, indirect traversal yields only two extra hits on balance. In Table~\ref{tab:testing} Panel~B, skipping probe screening raises recall at the cost of extra false alarms, especially on class diagrams, confirming that separating structural screening from semantic probing lets developers control precision deliberately.
+
+\noindent\textbf{Sensitivity to graph notation.}
+Figure~\ref{fig:rates} summarizes how often initially correct outputs regress across models and equivalent handoff representations. While Flash keeps all 83 answers spanning two links intact under list reversal, switching to equivalent arrow notation breaks 21 of them and breaks up to 84.6\% on smaller models, confirming that notation style strongly affects stability. Permitting valid mutual import cycles also removes most false alarms, and when a second reader model is available, pairing differential checking with reversal lifts total pooled detections to 160 faulty roots.
+
+\begin{figure}[!th]
+\plotRates
+\caption{Regression rates among initially correct source outputs across models and equivalent handoff representations. Repeat uses one unchanged control, local adapters use randomized requests, and Flash uses the fixed schedule.}
+\label{fig:rates}
+\Description{Equivalent arrow notation breaks 11 of 13 initially correct Granite-3.3-2B queries, 48 of 73 for Qwen3-4B, 53 of 81 for Qwen3-14B and 21 of 83 for Flash. Flash loses three adapter fields across 564 comparisons.}
+\end{figure}
+
+\rqanswer{RQ2}{On Python import graphs, tracing transitive dependencies uncovers 46 additional faulty roots on balance over direct link checks and lifts F1 by 15.42 points, with 31 extra false alarms that reflect genuine reader instability. On MetaGPT class diagrams, static screening already resolves 523 of 562 errors, leaving a net gain of two from indirect traversal and demonstrating why \GraphMeta layers structural screening ahead of metamorphic probing.}
+
+\subsection{\rqlink{RQ3}: Acting on warnings for handoff repair}
+\label{sec:rq3}
+
+Warnings deliver practical value when they turn into safe downstream fixes without breaking valid outputs. Returning to the DBpedia games example, both repeated runs and MiniLM with a direct query missed the fragile \texttt{id} binding, whereas \GraphMeta flagged it early so a single approved value restored 46,579 identifiers per query layout.
+
+\noindent\textbf{Budgeted SQL repair with examples.}
+In the rightmost columns of Table~\ref{tab:main} Panel~A, spending 89 example checks on \GraphMeta warnings fixes an expected 142.75 SQL projections across 60 queries versus 39.90 for repeats, more than tripling recovery with zero harm and holding consistently across domains. Panel~A of Table~\ref{tab:editing} isolates each component of Algorithm~\ref{alg:inspect} on shared test rows, where $\Delta$ Pass reports the change in complete passing programs. Warning priority drives the largest gain, discriminating row selection adds another 25.14 fixes over checking the first record, and the uniqueness guard eliminates editing harm.
+
+\begin{table}[!t]
+\caption{Ablation of \textsc{GraphMeta} repair components.}
+\label{tab:editing}
+\centering\begingroup
+\fontsize{8.6pt}{10.3pt}\selectfont
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\setlength{\tabcolsep}{4.5pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrr}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{A. SQL editing}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{Projections}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{Cells}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{Programs}}} \\
+\textit{\quad Variant} & \textbf{Fixed\,$\uparrow$} & \textbf{Harm\,$\downarrow$} & \textbf{Fixed\,$\uparrow$} & \textbf{Harm\,$\downarrow$} & \textbf{Pass\,$\uparrow$} & \textbf{$\Delta$ Pass\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta (Full)}} & \textcolor{RQBlueDark}{\textbf{142.68}} & \textcolor{RQBlueDark}{\textbf{0.00}} & \textcolor{RQBlueDark}{\textbf{1,854,786}} & \textcolor{RQBlueDark}{\textbf{0}} & \textcolor{RQBlueDark}{\textbf{25.03}} & \textcolor{RQBlueDark}{\textbf{0.00}} \\
+\, -- \textit{w/o} warning priority & 27.94 & 0.00 & 270,915 & 0 & 20.55 & $-4.48$ \\
+\rowcolor{black!3}\, -- \textit{w/o} row selection & 117.54 & 0.00 & 1,550,711 & 0 & 25.02 & $-0.01$ \\
+\, -- \textit{w/o} uniqueness check & 143.70 & 4.53 & 1,856,790 & 9,716 & 23.47 & $-1.56$ \\
+\rowcolor{black!3}\, -- \textit{w/o} hidden candidates & 142.68 & 0.00 & 1,854,786 & 0 & 25.03 & 0.00 \\
+\end{tabularx}\par
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrr}
+\midrule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{B. Automatic assignment}} & \multicolumn{4}{c}{\textcolor{white}{\textbf{Edits on originals}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{Alerts}}} & \multicolumn{1}{c}{\textcolor{white}{\textbf{Change}}} \\
+\textit{\quad Variant} & \textbf{Proposals} & \textbf{Correct\,$\uparrow$} & \textbf{Harm\,$\downarrow$} & \textbf{Pass\,$\uparrow$} & \textbf{FP\,$\downarrow$} & \textbf{FN\,$\downarrow$} & \textbf{$\Delta$ Pass\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta (Full)}} & \textcolor{RQBlueDark}{\textbf{64}} & \textcolor{RQBlueDark}{\textbf{353}} & \textcolor{RQBlueDark}{\textbf{1}} & \textcolor{RQBlueDark}{\textbf{47}} & \textcolor{RQBlueDark}{\textbf{1}} & \textcolor{RQBlueDark}{\textbf{9}} & \textcolor{RQBlueDark}{\textbf{0}} \\
+\, -- \textit{w/o} transformed votes & 64 & 352 & 1 & 46 & 1 & 8 & $-1$ \\
+\rowcolor{black!3}\, -- \textit{w/o} original vote & 64 & 356 & 1 & 48 & 1 & 7 & $+1$ \\
+\, -- \textit{w/o} all path votes & 64 & 352 & 4 & 44 & 4 & 5 & $-3$ \\
+\rowcolor{black!3}\, -- \textit{w/o} name similarity & 52 & 306 & 2 & 35 & 2 & 28 & $-12$ \\
+\, -- \textit{w/o} direct query & 64 & 330 & 5 & 39 & 5 & 16 & $-8$ \\
+\rowcolor{black!3}\, -- \textit{w/o} joint optimization & 54 & 326 & 1 & 45 & 1 & 31 & $-2$ \\
+\, -- \textit{w/o} publisher edits & 53 & 263 & 0 & 18 & 0 & 21 & $-29$ \\
+\end{tabularx}\par
+\setlength{\tabcolsep}{7.5pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrr}
+\midrule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{C. Stopping criterion}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{Requests}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{Edits}}} & \multicolumn{1}{c}{\textcolor{white}{\textbf{Time}}} \\
+\textit{\quad Variant} & \textbf{Calls\,$\downarrow$} & \textbf{Saved\,$\uparrow$} & \textbf{Correct\,$\uparrow$} & \textbf{Pass\,$\uparrow$} & \textbf{Seconds\,$\downarrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta (Full)}} & \textcolor{RQBlueDark}{\textbf{241}} & \textcolor{RQBlueDark}{\textbf{143}} & \textcolor{RQBlueDark}{\textbf{353}} & \textcolor{RQBlueDark}{\textbf{47}} & \textcolor{RQBlueDark}{\textbf{17.97}} \\
+\, -- \textit{w/o} export restriction & 255 & 129 & 353 & 47 & 19.44 \\
+\rowcolor{black!3}\, -- \textit{w/o} early stopping & 384 & 0 & 353 & 47 & 26.79 \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape Note.\enspace Panel A evaluates all selectors on identical test rows using 89 answers per policy, changing expected corrections from 142.75 in Table~\ref{tab:main} to 142.68. Panel B evaluates 384 fields across 64 original adapters, where proposals include unchanged assignments. Panel C reports total API calls and estimated seconds per original adapter for repair alone. Differences are relative to Full.\end{minipage}\par
+\endgroup
+\end{table}
+
+\noindent\textbf{Optional joint repair on service adapters.}
+When examples are unavailable on strict adapter contracts, consumer edits alone hit the export ceiling in Equation~\eqref{eq:ceiling} because only 18 of 64 publishers export all six required inputs. Panel~C of Table~\ref{tab:main} compares automatic editors on both the 64 original handoffs and all 256 mappings across four views alongside the Frozen column holding the publisher fixed. \GraphMeta outperforms every schema matcher and voting baseline, completing 188 of 256 mappings while cutting broken fields across views from 28 for MiniLM with a direct query down to five. Figure~\ref{fig:recovery} illustrates why joint editing is decisive, lifting \GraphMeta from 72 passes with a frozen publisher to 188 across custom schemas and all 128 Botocore service mappings. Panel~B of Table~\ref{tab:editing} confirms that publisher edits, name similarity, direct queries, and path votes each contribute, with freezing publisher edits causing the sharpest drop of 29 complete adapters.
+
+\begin{figure}[!th]
+\plotRecovery
+\caption{Complete adapter mappings with a fixed publisher or joint edits on authored schemas and Botocore APIs. We resample 16 schemas per panel jointly across both models and all four views. Whiskers show 95\% bootstrap intervals and collapse for constant counts.}
+\label{fig:recovery}
+\Description{Each panel contains 128 mappings. Joint edits increase complete mappings for GraphMeta from 28 to 60 on authored schemas and from 44 to 128 on service APIs. MiniLM and both controls also yield 128 complete service mappings with joint edits.}
+\end{figure}
+
+\noindent\textbf{Cost savings from exact early stopping.}
+Panel~C of Table~\ref{tab:editing} evaluates our optimality bound, where Calls and Saved count model requests and skipped probes while Correct and Pass verify exact edit equivalence. Early stopping certifies the optimal assignment without extra metamorphic probes on 42 of 64 adapters, skipping 143 of 384 requests and reducing repair latency from 26.79 to 17.97 seconds while guaranteeing identical edits. Comparable savings hold on Qwen3-14B and randomized Flash.
+
+\rqanswer{RQ3}{Using 89 example checks guided by \GraphMeta fixes an expected 142.75 SQL projections versus 39.90 for repeated runs with zero harm. On adapters without examples, optional joint repair overcomes publisher export gaps to complete 188 of 256 mappings while cutting broken fields across views from 28 to five, and exact early stopping skips 143 of 384 extra calls with identical edits.}
+
+
+
+
+
+
+
+
+
+
+
+
+
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Configuration sensitivity}
+
+\noindent\textbf{Impact of reasoning effort.}
+Higher reasoning budgets reduce, but do not eliminate, metamorphic handoff fragility. On the 64 MaDI-Bench tables, enabling high reasoning effort cuts Flash regressions on jointly correct bindings from 24 down to three, yet five bindings still break under equivalent rewrites versus one under repeats, including four silent swaps such as exchanging \texttt{city} and \texttt{country}. Qwen3-14B shows the same trend on hard tables, breaking three bindings under rewrites with reasoning enabled versus zero under repeats.
+
+\noindent\textbf{Impact of sampling temperature.}
+Sampling randomness does not account for transformation fragility either. Varying temperature across $0$, $0.3$, and $0.7$ over 32 adapter publishers per Qwen3 model in shuffled blocks with fresh seeds, unchanged repeats break zero correct bindings at every temperature, whereas equivalent rewrites consistently expose 28 to 29 regressions on Qwen3-4B and eight to nine on Qwen3-14B.
+
+\noindent\textbf{Sensitivity to the weighting parameter $\lambda$.}
+Table~\ref{tab:lambda} evaluates how the voting weight $\lambda$ in Equation~\eqref{eq:match} affects complete adapter recovery across seven values from $0$ to $2$, comparing repeat votes against \GraphMeta path votes across all three model cohorts. Removing votes at $\lambda=0$ drops recovery sharply across every model. Across every positive weight, \GraphMeta matches or beats repeat votes on the 64 primary adapters, peaking at our calibrated setting $\lambda=0.25$ across all three cohorts. Stronger consumers stay stable across $\lambda\in[0.25,2]$, whereas setting $\lambda\ge 1$ slightly degrades Granite-3.3-2B as noisier model votes outweigh name similarity, confirming that $\lambda=0.25$ lies in a broad, robust plateau.
+
+\begin{table}[!t]
+\caption{Sensitivity of adapter recovery to voting weight $\lambda$ (0 for names only, 0.25 by default).}
+\label{tab:lambda}
+\centering\begingroup
+\fontsize{8.6pt}{10.3pt}\selectfont
+\setlength{\aboverulesep}{0pt}
+\setlength{\belowrulesep}{0pt}
+\renewcommand{\arraystretch}{1.05}
+\setlength{\tabcolsep}{2.5pt}
+\definecolor{repeatInk}{HTML}{AF472B}
+\colorlet{pathInk}{RQBlueDark}
+% Each triple gives the weight and the two counts (Repeats, GraphMeta).
+% The seven settings are categorical. All panels use the same scale per adapter.
+\newcommand{\lambdaPanel}[2]{%
+  \begin{tikzpicture}[x=.137\linewidth,y=2.25pt,inner sep=0pt,
+      font=\sffamily\fontsize{7.6pt}{9pt}\selectfont,text=RQBlueDark]
+    \fill[RQBlue!9] (2.55,-5.6) rectangle (3.45,20);
+    \draw[black!25,line width=.35pt] (-.37,16) -- (-.37,-.6) -- (6,-.6);
+    \foreach \level in {0,8,16}{
+      \draw[black!40,line width=.35pt] (-.49,\level) -- (-.37,\level);
+      \node[anchor=east,text=black!65] at (-.59,\level) {\the\numexpr#1+\level\relax};
+    }
+    \foreach \weight/\rep/\gm [count=\i from 0] in {#2}{
+      \coordinate (r\i) at (\i,\rep-#1);
+      \coordinate (g\i) at (\i,\gm-#1);
+      % Allow space for the two longest tick labels without moving the points.
+      \node[text=black!85,xshift={.35*(\i==2)-2.4*(\i==1)}]
+        at (\i,-3.4) {\ifnum\i=3 \bfseries\color{RQBlueDark}\fi\weight};
+    }
+    \draw[pathInk,line width=1pt] (g0)--(g1)--(g2)--(g3)--(g4)--(g5)--(g6);
+    \draw[repeatInk,line width=.8pt,dash pattern=on 2.4pt off 1.5pt] (r0)--(r1)--(r2)--(r3)--(r4)--(r5)--(r6);
+    \foreach \weight/\rep/\gm [count=\i from 0] in {#2}{
+      \draw[repeatInk,fill=white,line width=.75pt] (r\i) circle[radius=2pt];
+      \filldraw[fill=pathInk,draw=white,line width=.35pt] (g\i) ++(-1.25pt,-1.25pt) rectangle ++(2.5pt,2.5pt);
+      \ifnum\rep=\gm
+        \node[above=3.6pt,xshift={-1*(\i==0)}]
+          at (g\i) {\textbf{\gm}};
+      \else
+        \ifnum\rep<\gm
+          \node[below=3.5pt,text=repeatInk,xshift={2*(\i==1)}] at (r\i) {\rep};
+          \node[above=2.8pt,text=pathInk] at (g\i) {\textbf{\gm}};
+        \else
+          \node[above=3.5pt,text=repeatInk] at (r\i) {\rep};
+          \node[below=2.8pt,text=pathInk] at (g\i) {\textbf{\gm}};
+        \fi
+      \fi
+    }
+  \end{tikzpicture}%
+}
+\begin{tabularx}{\linewidth}{*{3}{>{\centering\arraybackslash}X}}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{Primary (64)\enspace Pass\,$\uparrow$}} & \textcolor{white}{\textbf{Qwen3-14B (32)\enspace Pass\,$\uparrow$}} & \textcolor{white}{\textbf{Flash (32)\enspace Pass\,$\uparrow$}} \\
+\midrule
+\lambdaPanel{32}{0/34/34,0.0625/43/44,0.125/44/45,0.25/44/47,0.5/43/46,1.0/42/46,2.0/42/44} &
+\lambdaPanel{16}{0/17/17,0.0625/26/26,0.125/28/28,0.25/30/30,0.5/30/30,1.0/30/29,2.0/30/29} &
+\lambdaPanel{16}{0/17/17,0.0625/26/26,0.125/27/27,0.25/29/29,0.5/29/29,1.0/29/29,2.0/29/29} \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape Note.\enspace
+\tikz[baseline=-2pt]{\draw[repeatInk,line width=.8pt,dash pattern=on 2.4pt off 1.5pt] (0,0)--(14pt,0);\draw[repeatInk,fill=white,line width=.75pt] (7pt,0) circle[radius=2pt];} Repeats\quad
+\tikz[baseline=-2pt]{\draw[pathInk,line width=1pt] (0,0)--(14pt,0);\fill[pathInk] (5.8pt,-1.2pt) rectangle (8.2pt,1.2pt);} \textcolor{RQBlueDark}{\textbf{\upshape GraphMeta}}.\enspace
+Labels count complete passing adapters. Ties share one label. Primary (Granite-3.3-2B and Qwen3-4B) and Qwen3-14B use randomized requests. Flash uses a fixed schedule.\end{minipage}\par
+\endgroup
+\end{table}
+
+\subsection{Downstream transfer at production scale}
+\label{sec:transfer}
+
+\noindent\textbf{Transfer to new SQL consumers.}
+Warnings collected once from default Flash dictionaries remain effective when stronger or different models write the SQL. Table~\ref{tab:transfer} compares 89 example checks across four downstream SQL writers covering default Flash, high effort Flash before and after retrying capped replies, and Qwen3-14B. Even without rerunning dictionary probes on the new consumer, \GraphMeta guides seven to nine times as many fixes as repeats on high effort Flash and nearly triples fixes on Qwen3-14B, showing that early handoff warnings transfer cleanly across models.
+
+\begin{table}[!t]
+\caption{Transfer across downstream SQL consumers.}
+\label{tab:transfer}
+\centering\begingroup
+\fontsize{8.6pt}{10.3pt}\selectfont
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrrrr}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{SQL consumer}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{Flash}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{Flash (high)}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{High, retry}}} & \multicolumn{2}{c}{\textcolor{white}{\textbf{Qwen3-14B}}} \\
+\textit{\quad Ranking method} & \textbf{Fixed\,$\uparrow$} & \textbf{Pass\,$\uparrow$} & \textbf{Fixed\,$\uparrow$} & \textbf{Pass\,$\uparrow$} & \textbf{Fixed\,$\uparrow$} & \textbf{Pass\,$\uparrow$} & \textbf{Fixed\,$\uparrow$} & \textbf{Pass\,$\uparrow$} \\
+\midrule
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{GraphMeta (ours)}} & \textcolor{RQBlueDark}{\textbf{48.23}} & \textcolor{RQBlueDark}{\textbf{10.02}} & \textcolor{RQBlueDark}{\textbf{19.02}} & \textcolor{RQBlueDark}{\textbf{13.00}} & \textcolor{RQBlueDark}{\textbf{35.10}} & \textcolor{RQBlueDark}{\textbf{13.01}} & \textcolor{RQBlueDark}{\textbf{44.42}} & \textcolor{RQBlueDark}{\textbf{3.01}} \\
+Three repeats & 13.88 & 9.28 & 2.06 & 12.00 & 5.02 & 12.00 & 16.11 & 3.19 \\
+\rowcolor{black!3}MiniLM~\cite{wang2020minilm} + direct & 15.60 & 9.00 & 2.75 & 12.00 & 9.18 & 12.00 & 11.93 & 3.00 \\
+Uniform & 9.38 & 9.31 & 2.29 & 12.00 & 5.59 & 12.00 & 12.87 & 3.21 \\
+\rowcolor{black!3}New SQL vs. direct & 67.35 & 12.05 & 19.26 & 13.01 & 46.18 & 13.02 & 70.85 & 4.58 \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape Note.\enspace Each pair reports expected projection corrections and complete passing programs out of 20 under 89 approved values. High enables reasoning and Retry replaces capped responses. GraphMeta and Three repeats derive priorities strictly from default Flash dictionaries. Only rows marked direct use the portless Flash mapping, and the bottom row also inspects synthesized SQL.\end{minipage}\par
+\endgroup
+\end{table}
+
+When confirming automatic SQL edits without examples, pairing a weaker writer with a stronger confirming model further improves safety. Verifying Qwen3-14B queries against Flash's direct mapping raises passing programs from three to seven while avoiding the 70 broken projections caused by blind reuse, whereas generating separate SQL branches performs slightly worse than synthesizing whole queries under the same call budget.
+
+\noindent\textbf{Impact on analytical reports.}
+A single silent swap distorts downstream analytical reports across thousands of records. Across all 16 MaDI-Bench base tables and 48 variants, equivalent rewrites break 34 of 842 initially correct projections versus three per repeat. In DBLP, rotating the alias of \texttt{page\_finish} shifts 5,780 page numbers into citations and corrupts 11,560 cells, zeroing out final pages across every year group in a downstream bibliographic join. Over 59 executable repair queries, 340 of 342 wrong column origins alter actual released values, and automatic confirmation backed by metamorphic views restores 1,613,947 cells while damaging only 7,002 cells versus 41,473 for repeats.
+
+\subsection{Empirical analysis of probing versus voting}
+\label{sec:probing}
+
+A core empirical takeaway is that transformations effective at exposing fragile bindings should be decoupled from unweighted majority voting. On the 16 hard MaDI-Bench tables with Qwen3-14B, equivalent rewrites expose 55 instabilities among 151 initially correct bindings where repeats expose zero, yet feeding perturbed views directly into majority voting lowers mean mapping F1 from 81.24\% to 79.90\%, as seen on the MusicBrainz field \texttt{tk}. Retaining only the original path for voting preserves 81.24\% F1 while \GraphMeta still flags all 55 instabilities for review, and Figure~\ref{fig:tasks} shows the corresponding gains and losses across domains and tiers for Qwen3-4B.
+
+\begin{figure}[!th]
+\plotTasks
+\caption{MaDI-Bench schema matching F1 for Qwen3-4B across five domains and four difficulty tiers. Blue cells report F1 while teal and red cells report gains and losses relative to the original handoff.}
+\label{fig:tasks}
+\Description{Two annotated heatmaps compare five domains across four tiers. The hard games task gains over 22 points. The medium music task loses about 12 points.}
+\end{figure}
+
+The same precision principle governs automatic SQL editing and consistently wrong handoffs. Requiring metamorphic confirmation alongside a direct public mapping cuts SQL editing harm across 60 programs from 50 down to just two projections, compared with seven for repeat confirmation. Conversely, because some mistakes remain invariant across equivalent views, such as eight of 18 fixed Flash adapter errors, pairing metamorphic probing with a direct public check or a second consumer model provides complementary coverage over both unstable and consistently wrong handoffs.
+
+\subsection{Extension to stateful tool replay}
+\label{sec:stateful}
+
+In stateful workflows, a misbound write argument can leave persistent storage stale and break later reads whose own arguments are valid, as observed on two EvolTool airline baggage sequences. Table~\ref{tab:stateful} summarizes our extension across 156 EvolTool~\cite{chen2026evoltool} sequences derived from \benchTau-bench~\cite{yao2025tau} and 26 synthesized Python SDK clients, separating stateful replay in Panel~A from generated clients in Panel~B.
+
+\begin{table}[!t]
+\caption{Stateful tool replay on EvolTool.}
+\label{tab:stateful}
+\centering\begingroup
+\fontsize{8.6pt}{10.3pt}\selectfont
+\setlength{\aboverulesep}{0pt}\setlength{\belowrulesep}{0pt}
+\setlength{\tabcolsep}{7.5pt}\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrr}
+\toprule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{A. Stateful tool replay (EvolTool)}} & \textcolor{white}{\textbf{Seq.}} & \textcolor{white}{\textbf{Reply diff\,$\downarrow$}} & \textcolor{white}{\textbf{State diff\,$\downarrow$}} & \textcolor{white}{\textbf{Passed\,$\uparrow$}} \\
+\midrule
+Missing bindings & 109 & 109 & 50 & -- \\
+\rowcolor{black!3}Flagged argument divergence & 14 & 14 & 13 & -- \\
+Agreeing argument mapping & 33 & 0 & 0 & -- \\
+\rowcolor{black!3}Direct field copies only & 156 & -- & -- & 116 \\
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{With verified typed codecs (ours)}} & \textcolor{RQBlueDark}{\textbf{156}} & \textcolor{RQBlueDark}{\textbf{--}} & \textcolor{RQBlueDark}{\textbf{--}} & \textcolor{RQBlueDark}{\textbf{156}} \\
+\end{tabularx}\par
+\setlength{\tabcolsep}{6.0pt}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}Xrrrrrr}
+\midrule
+\rowcolor{RQBlueDark}\textcolor{white}{\textbf{B. Synthesized SDK clients (26 interfaces)}} & \textcolor{white}{\textbf{Valid\,$\uparrow$}} & \textcolor{white}{\textbf{Tools\,$\uparrow$}} & \textcolor{white}{\textbf{Args\,$\uparrow$}} & \textcolor{white}{\textbf{Pass\,$\uparrow$}} & \textcolor{white}{\textbf{Fixed\,$\uparrow$}} & \textcolor{white}{\textbf{Harm\,$\downarrow$}} \\
+\midrule
+Flash, all policies & 26 & 26 & 740 & 156 & 0 & 0 \\
+\rowcolor{black!3}Qwen3-4B standard, repeats & 3 & 3 & 85 & 11 & 0 & 0 \\
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{Qwen3-4B standard, GraphMeta}} & \textcolor{RQBlueDark}{\textbf{7}} & \textcolor{RQBlueDark}{\textbf{6}} & \textcolor{RQBlueDark}{\textbf{165}} & \textcolor{RQBlueDark}{\textbf{14}} & \textcolor{RQBlueDark}{\textbf{3}} & \textcolor{RQBlueDark}{\textbf{0}} \\
+\rowcolor{black!3}Qwen3-4B inline, repeats & 8 & 6 & 158 & 16 & 7 & 0 \\
+\rowcolor{RQBlue!12}\textcolor{RQBlueDark}{\textbf{Qwen3-4B inline, GraphMeta}} & \textcolor{RQBlueDark}{\textbf{14}} & \textcolor{RQBlueDark}{\textbf{12}} & \textcolor{RQBlueDark}{\textbf{278}} & \textcolor{RQBlueDark}{\textbf{52}} & \textcolor{RQBlueDark}{\textbf{43}} & \textcolor{RQBlueDark}{\textbf{0}} \\
+\bottomrule
+\end{tabularx}\par
+\smallskip\noindent\begin{minipage}{\linewidth}\fontsize{8pt}{9.4pt}\selectfont\itshape Note.\enspace Panel A covers 740 tool calls across 156 fixed EvolTool sequences on isolated database copies. Reply and state differences count sequences that diverge from the reference within each group. Propagating write warnings raises reply detections from 381 to 383 with one extra false alarm. Panel B scores synthesized Python clients across 26 interfaces and 156 replay sequences, reporting valid clients, passing tools, matched argument tuples, passing sequences, fixes over source, and harm.\end{minipage}\par
+\endgroup
+\end{table}
+
+In Panel~A, extending \GraphMeta so every read inherits warnings from the latest attempted write on that record catches both airline baggage regressions. Among the 47 sequences without missing bindings, every one of the 14 flagged argument divergences alters a tool reply and 13 alter final database state, whereas all 33 agreeing sequences preserve both replies and storage. For the 40 sequences requiring structured conversions, verifying typed codecs $d$ and $e$ against JSON key permutations $\pi$ via
+\begin{equation}
+ d(\pi z)=d(z),\qquad e(d(z))=z
+ \label{eq:typed}
+\end{equation}
+under JSON equality that ignores key order lifts completion from 116 to all 156 sequences. In Panel~B, Flash passes every SDK interface across all presentations, whereas on positional inline Qwen3-4B clients, voting across transformed views doubles passing interfaces from six for repeats to twelve and more than triples passing sequences from 16 to 52 with zero harm.
+
+\subsection{Practical testing guidance}
+
+\noindent\ding{182}\enspace\textbf{Match tracing to interface structure.} On flat bijective column dictionaries, undoing alias renaming matches full path tracing with negligible overhead, whereas software dependency graphs require transitive reachability after static syntax screening to catch indirect omissions beyond direct neighbors. \noindent\ding{183}\enspace\textbf{Resolve instability with discriminating examples.} Whenever a small verification budget exists, spending checks on warned fields over maximally discriminating rows disambiguates bindings across layouts with zero harm; when examples are unavailable, pairing metamorphic confirmation with a direct query minimizes automatic editing regressions. \noindent\ding{184}\enspace\textbf{Combine probing with independent checks.} Because consistent errors agree across presentations, complementing \GraphMeta with a portless direct query or a second consumer model exposes both presentation fragility and stable misunderstandings.
+
+\subsection{Threats to validity}
+
+\noindent\textbf{Internal validity.}
+Primary experiments randomize treatment order within blocks, whereas initial diagrams, early Flash adapters, Qwen3-4B table matching, and EvolTool mappings use fixed schedules and import cohorts share underlying neighborhoods. Secondary bootstrap intervals are unadjusted, and timing estimates depend on concurrent serving. We fix random seeds, temperatures, and deterministic evaluators across all compared methods to minimize variance.
+
+\noindent\textbf{External validity.}
+Internal port aliases represent temporary names scoped to one interface; while public column transfer confirms that dictionary warnings hold without aliases, alias prevalence varies across deployed multi-agent systems. The 64 MaDI-Bench tables stem from 16 datasets feeding a fixed join report, and EvolTool replays fixed sequences. Extending \GraphMeta to computed expressions, free text deliverables, and dynamic tool trajectories remains future work.
+
+
+
+
+
+
+
+
+
+
+
+\section{Related Work}
+\label{sec:related}
+
+\noindent\textbf{Failure analysis in agent workflows.}
+Empirical studies document how agents fail across planning, tool use, and coordination~\cite{issue-failure-study,exploring-autonomous-agents,code-agent-behaviour,thought-action-result,traceability-agents}, while MAS-FIRE injects faults across prompts, messages, and routing to study error propagation~\cite{jia2026masfire}. To detect broken runs, graph and trace anomaly detectors model structural motifs, prototypes, and edge streams~\cite{motifcar,yang2025gladpro,slade}, while attribution methods locate faulty steps once a trajectory is known to have failed~\cite{famas}. Unlike these methods that diagnose runs only after failure occurs, \GraphMeta catches fragile handoffs before code is written and stops silent errors from cascading downstream.
+
+\noindent\textbf{Metamorphic testing for AI systems.}
+Beyond traditional software testing, metamorphic relations have been applied to graph query engines~\cite{gdsmith,graphdb-query-partitioning} and to whole trajectory behavior of agents in MorphAgent~\cite{marimuthu2026morphagent}. In contrast to trajectory perturbations that cannot isolate which field or link broke, static contracts~\cite{wang2026agentspec,wu2022contracts} that require predefined rules, and automated evaluators~\cite{geval,prometheus} that rely on unstable subjective scoring, \GraphMeta pinpoints exact faulty bindings deterministically without ground truth or manual specifications.
+
+\noindent\textbf{Data provenance analysis.}
+Data provenance and dependency analysis trace how inputs shape outputs through program slicing~\cite{cheney2011dependency} or SQL query rewriting~\cite{mueller2018sql}. Whereas these techniques require executable code or queries to run, \GraphMeta catches silent swaps and missing indirect links before code exists, even when dynamic values happen to coincide or an import never executes.
+
+\noindent\textbf{Automated schema matching.}
+Schema matching benchmarks such as Valentine~\cite{koutras2020valentine} evaluate structural and lexical matchers including Cupid~\cite{madhavan2001cupid} and Similarity Flooding~\cite{melnik2002flooding}, while Magneto~\cite{liu2024magneto} combines lightweight encoders with LLMs. While matchers alone can confidently rank a wrong column first and silently corrupt valid fields, \GraphMeta exposes uncertain bindings early and repairs faulty mappings with far less editing harm.
+
+
+
+
+
+
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+We present \GraphMeta, a metamorphic testing framework for catching and repairing broken agent handoffs before executable code exists. Treating each output's underlying data source or reachable modules as invariant across equivalent versions of a handoff, \GraphMeta pinpoints fragile bindings and turns disagreements into prioritized developer examples or safe automatic repairs. Across \GraphMetaBench, \GraphMeta anticipates 51 of 152 later SQL failures versus eight for repeated runs, more than triples downstream SQL fixes from 39.90 to 142.75 at 10\% inspection, uncovers 46 additional faulty modules on Python imports over direct links, and cuts adapter editing errors across layouts from 28 to five fields. By shifting multi-agent quality assurance from late execution checks to early handoff testing, our work offers a practical foundation for building dependable software agent teams.
+
+
+
+
+
+\section*{Data Availability}
+\label{sec:code}
+Code is available at the \faGithub\ GitHub repository \url{https://github.com/NoWall-572/GraphMeta}. The dataset and other materials are uploaded to the Hugging Face Platform \url{https://huggingface.co/datasets/NoWall-572/graphmeta-bench}.
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}

@@ -5914,3 +5914,4 @@
 | 2027-01-02 | 2612.48915 | EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses | cs.AI | 收录 |
 | 2027-01-02 | 2612.50997 | Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives | cs.CR | 收录 |
 | 2027-01-02 | 2612.51096 | Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer | cs.CL | 收录 |
+| 2027-01-02 | 2612.51150 | Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach | cs.SE | 收录 |
