@@ -22,50 +22,9 @@
 > 4. **恢复条件**：B 轨 / 作者网 / 发信**只认用户令恢复**；在用户令恢复前，任何一轮都不得自行「顺手」做 B 轨 +3 或发信。
 > 5. **记账要求（硬性 · 便于验收）**：每轮 `MEMORY_RESEARCH.md` 快照的「本轮新增」必须显式写出两行——`译介: +N 篇（LEDGER 新行 <arXiv>）` / `视频: +1 条（<arXiv> → 头条 <链接>）`；没完成就写 `0（原因）`，**不许只写「待办」**。
 
-> 🔴 **用户令 · 2026-12-27（21:5x）— 阅读 `doc/idea/EDA_Agent_Specializing_Harness_V7.html`，针对「§07 领域多模态感知」与「§09 持续学习」结合近期论文，给出意见和建议**
->
-> **用户原话**：「安排 research 阅读 EDA_Agent_Specializing_Harness_V7.html，针对 第7节领域多模态感知 和 第9节持续学习 结合近期论文，给出意见和建议。」
->
-> **输入文档**：`doc/idea/EDA_Agent_Specializing_Harness_V7.html`（61,761 B · mtime 2026-12-27 21:30）。**开工前先通读全文**（V7 共 10 节：01 基模竞争分化 / 02 RSI / 03 烛龙 / 04 三层评测 / 05 L1 / 06 L2 / 07 领域多模态感知 / 08 价值评价 / 09 持续学习 / 10 领域特化 Harness）。本次**只聚焦两节**（其余节只作上下文）：
->
-> - **§07 领域多模态感知**（HTML 锚点 `#vision`，小节眉标 `07 / DOMAIN PERCEPTION`）："结构化优先 / 视觉补位" 原则；四类工程对象（波形·时序 / 原理图 / 版图 / SEM 图像）的「关键信息 → 优先技术路径 → 感知输出」表；**Engineering State**（观测事实及来源、关联设计约束、异常位置/时间窗、测量值与单位、置信度、未确认假设）；"感知器由 Harness 按需调用、不替代主模型诊断与规划"；验证标准（不能只看图像问答准确率，要看是否改善后续诊断、减少错误归因与无效仿真 → 提升 L3 工作流成功率、缩短收敛时间）；引 "DeepSeek 官方 ApexBench 加入视觉模块后 Pass@1 26.2→36.5"。
-> - **§09 持续学习**（HTML 锚点 `#learning`，`09 / CONTINUAL LEARNING`）："持续学习 ≠ 不断积累上下文，也 ≠ 把每次成功对话保存成 Skill"；三问（什么值得学 / 如何验证 / 如何避免错误经验传播）；四类资产（**API Memory / Skill / Workflow·Trace / Negative Experience**）；晋升流程（候选经验 → 核对工具文档·日志·工程事实 → 同条件复现 → 主动找反例 → 跨任务迁移评测 → 才进生产知识库）；引 "Self-Evolving Beyond Human-Crafted Experience for EDA Scripting 的事实锚定、反证过滤和治理机制"；三个时间尺度（任务内适应 / 跨任务积累 / 参数内化）；治理与长期评测（逐级对照：无经验 / 只给原始轨迹检索 / 给验证后知识·Skill / 再加策略更新或参数内化）；5 项评价指标（跨任务迁移增益 / 经验命中率 / 错误经验率 / 重复探索减少率 / 长期能力曲线）。
->
-> **你的角色（research 线）= 从论文与文献侧给证据、挑毛病、提改进**，且**只提 research 线自己能落地的建议**。
->
-> **必须做（硬要求）**：
-> 1. **逐条对照 §07 / §09 的关键主张 → 给证据等级**（已证实 / 有争议 / 未见证据 / 有反例），每条附 **1–3 篇近期论文**（2026 年优先，其次 2024–2025 里程碑）支持或反驳。**§07 不少于 6 条、§09 不少于 6 条**（可增删；建议覆盖下列，但不限于）：
->    - §07 候选：「结构化接口优先、多模态仅补位」是否成立（有无 vision-first 的 EDA/VLSI 反证）· 「原始采样/网表·版图数据库 + 视觉模型互补」各自的能力上限 · 「感知结果应落成 Engineering State」有无可引的 schema / representation 先例 · 「感知器按需调用、不替代主模型」 vs end-to-end MLLM 的对比证据 · 「ApexBench 26.2→36.5」的原文出处与口径（是否同设置、是否可比）· 「感知收益要看下游 L3 成功率而非 VQA 准确率」有无实证 · 「波形先读原始采样、必要时再视觉」的技术前提。
->    - §09 候选：「经验先验证再入长期知识（复现 + 反例 + 迁移）」有无方法论先例（self-evolving / experience verification / negative experience）· 四类资产分层（API Memory / Skill / Workflow / Negative Experience）有无工作对应 · 「不建 API Memory 也能训出能力」的边界 · 「三时间尺度（任务内 / 跨任务 / 参数内化）」的典型工作 · 「错误经验传播」的量化证据与缓解手段 · 「学习必须有治理 + held-out 长期评测」的社区最佳实践 · 「参数内化不能直接用在线轨迹」有无反例（在线 RL / 自我训练）· 「经验检索命中率 / 重复探索减少率」这类指标是否有可复用的测量协议。
-> 2. **结合近期论文**：先查本线已有资产（`research/papers.jsonl`、`SEEN.md`、`classic/PAPERS.md`、`TOP_K*`、近 7 天日报）避免重复；再用 web search 补 arXiv（2026-06 之后优先）/ 顶会 / 官方博客 / 模型卡。**查不到就写 `TODO(BLOCKED: 原因)`，禁止编造**。每个引用带可点链接 + 日期 + 来源类型 + arXiv 号（有则给）。
-> 3. **意见和建议（可执行、可定位）**：每条给 `编号｜对应 V7 哪一节哪一句（引原句可定位）｜现状｜问题/缺口（带证据）｜建议改法（具体到可执行的 1 步）｜证据或出处｜优先级（P0/P1/P2）｜预期收益/风险`。
-> 4. **额外一小节「最小评测方案建议」**：针对 §07 的"验证标准"与 §09 的"逐级对照 + 5 项指标"，给可落地的设计（held-out 任务怎么选、预算怎么控、指标怎么算、公开 benchmark/数据集可用哪些、有哪些坑），可参考 V7 §05/§06 的 L2/L3 与现有 `L3` 设计。
-> 5. **不编造**：数字必须带来源与口径；V7 没有的不要装作 V7 有；推断明确标「推断」；引 V7 原句时给节号/小节标题（可定位）。
->
-> **交付**：一份中文 HTML 报告，落 **`doc/personal-watch/run/research/reports/report_v7_s07_s09_research_zh.html`**（报告头部写明路径）；**自包含 HTML（内联 CSS，0 script / CDN / 外链图片）**；含 ①摘要（≤10 行）②§07 主张×证据对照表 ③§09 主张×证据对照表 ④意见和建议表（含优先级）⑤最小评测方案建议 ⑥参考文献（可点链接）⑦自查清单（哪些查证过、哪些 BLOCKED）。完成后在 `research/<date>.md` / 日报里记一行链接，并**更新 MEMORY_RESEARCH.md 快照**。
-> **WAITING: 0（与每日 5 篇 / 日报 / 译介 / 视频并列，不挤掉它们；本轮内完成）**。
->
-> ⚠️ 本令写在本文件顶部（**用户资产**：loop 不应把它当本线文件提交）。若再被 auto-commit 覆盖删除，请以 git 历史恢复本段。
 
+> 📦 已归档 · 2026-12-27 两块用户令（V7 §07/§09 报告令 / V4 改进报告令，均已交付）→ `WATCH_RESEARCH_TASK_ARCHIVE.md`「归档块 · 2027-01-02」原文
 
-
-
-> 🔴 **用户令 · 2026-12-27 — 阅读 `doc/idea/从基模差距到Specializing_Harness_EDA_Agent_下一步_V4.html`，产出一份「可执行、可定位、不编造」的中文 HTML 改进建议报告**
->
-> **用户原话**：「安排 research 和 data 各自阅读 doc/idea/从基模差距到Specializing_Harness_EDA_Agent_下一步_V4.html，善用 web search 工具，产出一份可执行、可定位、不编造的中文 HTML 改进建议报告」。
->
-> **输入文档**：`C:\Users\liuyu\super_intelligence_2035\doc\idea\从基模差距到Specializing_Harness_EDA_Agent_下一步_V4.html`（10,817 字纯文本 / 43,928 B）。**开工前先通读全文**（含其 10 节：基模竞争分化 / RSI / 烛龙 / 三层评测 / Qiming / 大小模型协作 / 领域多模态 / 价值评价 / 领域特化 Harness / 参考文献）。
->
-> **你的角色（research 线）= 从论文与文献侧挑毛病、补证据、给改进**：你的报告聚焦 **学界/业界最新证据能不能支持或反驳 V4 的论断**，并且**只提 research 线自己能落地的改进**。
->
-> **必须做（硬要求）**：
-> 1. **逐条对照 V4 的关键论断 → 给证据等级**：例如「Qiming vs Cline 同模型 SWE-bench Verified 差 +29.0/+11.2/−1.6pp」（V4 §05）、「Analog Design Bench 与 DeepSWE Spearman ρ=0.90」（V4 §04 注）、「AECI 两年 133→186、2028 底 >300 情景 69%」（§01）、「Anthropic 2026-02 拦 2.4 万账号/1600 万次交互」（§01）、「DeepSWE 与 Terminal-Bench 相关性」（§04）、「Ilya 价值函数」（§06/§08）、「DeepSeek-V4-Flash ApexBench 26.2→36.5」（§06 注）等。**每一条：原citation 是否找得到原文/原文口径是否一致/有无更强或相反证据**。
-> 2. **善用 web search**：arXiv / Semantic Scholar / OpenAlex / Crossref / Google Scholar / 官方博客 / 公司报告 都要查；**查不到就写 `TODO(BLOCKED: 原因)`，禁止编造**。每个引用带可点链接 + 日期 + 来源类型。
-> 3. **改进建议必须可执行、可定位**：每条建议给 `编号｜对应 V4 哪一节哪一句｜现状｜问题/缺口（带证据）｜建议改法（具体到可执行的 1 步）｜证据或出处｜优先级（P0/P1/P2）｜预期收益/风险`；**可定位 = 能指到 V4 的行/小节 + 能指到原文 citation**。
-> 4. **不编造**：数字必须带来源与口径；V4 没有的不要装作 V4 有；引文要能给 URL 或 arXiv 号；推断明确标「推断」。
->
-> **交付**：一份中文 HTML 报告，落 `doc/personal-watch/run/research/reports/report_v4_improve_research_zh.html`（或 `doc/BaiZe-ISEDA2027/run/reports/report_v4_improve_research_zh.html`，两者取一，**报告头部写明路径**）；**自包含 HTML（内联 CSS，0 script/CDN/外链图片）**；含 ①文档摘要 ②论断×证据对照表 ③改进建议表（含优先级）④参考文献（可点）⑤自查清单（哪些查证过、哪些 BLOCKED）。
-> **WAITING: 0（与每日 5 篇/日报/译介并列，不挤掉它们；本轮内完成）**。
 
 > 🟢 **用户令 · 2026-12-19 — 每日调研论文「译成中文 → 上传先论空间」（最高优先 · 与每日 5 篇/日报并列）**
 >
@@ -81,175 +40,9 @@
 > - **口令与依赖**：`export XIANLUN_PASSWORD=$(cat ~/.xianlun_password)`（服务器 600 文件，🚫 不入库/不进日志）；服务器 `python3` 已装 `requests` + `paramiko`，直接在服务器跑 `scripts/*.py` 即可。
 
 
-> 🟢 **用户令 · 2026-11-14 11:4x — 作者请教信「值得鼓励，继续做」（最高优先）**
->
-> **用户原话**：「现在 research 线开始发邮件请教了。这是好事，值得鼓励。」
->
-> 口径：作者请教信从「B 轨的一个机会」升级为**本线常驻主线之一**（与每日日报、经典清单并列）。**不需要每轮报批**，按 `RESEARCH_MAIL_SPEC.md` §4 免审直发 —— 继续做，别缩手。
->
-> 但**鼓励的是「发得对」，不是「发得多」**。截至 2026-11-14 11:30 的实测账：
-> - 累计 **37 封**（11-11: 9 / 11-12: 12 / 11-13: 11 / 11-14: 5），**回信 0**（`mail/replies/` 目录不存在；台账「回信状态」列无一条已回复）。
-> - 37 封骨架高度同构（自我介绍 + 为什么读你这篇 + Three questions + 致谢），已逼近 §3 明令禁止的「模板群拷贝」。
-> - 署名两种写法混用：「Yang Liu」（20 封）/「Liu Yang」（最近 4 封）⇒ 收件人看到同一个人两个名字。
->
-> 因此本轮起四条**硬要求**（与发信同时生效）：
-> 1. **回信跟踪制度化**：回信落 `research/mail/replies/<arXiv_ID>.md`（原文摘录 + 可执行结论 + 归属线 pretrain/vision/data/harness/designflow/zhulong）；把 `发送记录.md` 的「回信状态」改成 `已回复 / 无应答(>14d) / 未到期`；**每轮心跳报一次累计回信率**（回复数 / 发出数）。**0 回信不得当成功**，要当待诊断信号（选题不对？问题太泛？发错人？地址过期？）。
-> 2. **署名统一为 `Yang Liu`**（与主页/论文署名一致；用户 2026-11-14 12:1x 裁定；此前混用「Yang Liu」20 封 /「Liu Yang」4 封，全部统一到前者）。落款**固定两行**：`Best regards,` / `Yang Liu`（中文信 `祝好，` / `Yang Liu`），**其后不得再有任何一行**，`Super Intelligence 2035 / BaiZe-ISEDA2027 / ZhuLong-DAC2027` 一律不进落款。
-> 3. **抗模板化**：同一轮内两封信不得共用开头句与问题句式；每封至少含一个**只对这篇论文成立**的技术细节（具体到符号 / 超参 / 失败模式 / 表格编号）。骨架雷同者重写再发。
-> 4. **语言：按「姓名 + 机构」判母语，尽量用母语外发**（姓名族属为主、机构为辅；英文只兜底）。
->    - 中文 / 日本語 / 한국어 ⇒ **全文用该语言**（≤300 字，日文です・ます、韩文습니다）；德法西意荷北欧俄 ⇒ **母语称谓问候一句 + 英文正文**（≤200 词；正式书信称谓写错比英文更失礼）；英语国家或判据冲突 ⇒ 英文（≤200 词）。
->    - **名字族属优先于机构所在地**：华人学者在 MIT 也写中文，日本学者在 Stanford 也写日文。🚫 不得以「人在海外、论文英文、邮箱 gmail」判英文。2026-11-14 事故：写给谢赛宁（NYU）用英文。
->    - 落款：英文 `Best regards,` / 中文 `祝好，` / 日文 `どうぞよろしくお願いいたします。` / 韩文 `감사합니다.`，**下一行一律拉丁 `Yang Liu`**（不译汉字/假名/谚文）。
->    - 现状：40 封里仅 7 封中文、27 封英文，至少 3 封对象是华人（Haotian Liu、`yibolin@pku.edu.cn`、Beidi Chen）⇒ **应母语而未母语即失礼**；台账备注必须写 `语言=…(判据=姓名族属+机构)`。
->
-> **案例（2026-11-14 用户指出，写给谢赛宁 Saining Xie / NYU）**：原信英文 + 自我介绍「working on BaiZe-ISEDA2027 … and ZhuLong-DAC2027 …」+ 落款三行（含项目清单）⇒ 三处不合格。正确形态：
-> ```
-> 中文正文（≤300 字），第 1 句只写身份：
->   我是刘杨，做 LLM agent 方向的研究，主页 https://foamliu.github.io/。
-> 第 2 段：为什么读您这篇（MAE + Unbundling Multimodal Vision Encoding），与我们的问题关系。
-> 第 3 段：2–3 个具体问题（掩码比例的可测数据属性 / 浅解码器 vs 编码器容量 / 有限图文对下先 MAE 还是联合训练）。
-> 结尾两行：
->   祝好，
->   Yang Liu
-> ```
->
-> 🔴 **用户令 · 2026-11-11（最高优先 · 改变本线工作结构）：经典论文 50% + 作者互动 + X 账号跟踪**
->
-> ⏸ **【2027-01-02 用户令 · 本块整体暂停】**：B 轨经典论文 +3 / 作者网 / 新作者发信 **暂停**（A 轨照旧）；本块仅在用户令恢复后重新生效 —— 见文首 🟥🟥 用户令。
->
-> **用户原话**：「让 research 除了最新论文外，也花一部分时间（比如50%）看经典论文。寻求跟经典论文作者互动的机会（比如邮件），找到这些作者的X账号并follow，把这些顶级研究者的最新言论也作为给news投料的一部分。」
->
-> ### 0. 工作结构变更：从「只追新」改为「新 + 经典 双轨」
->
-> | 轨道 | 占比 | 内容 |
-> |:--|:--:|:--|
-> | **A · 最新论文**（现行） | **50%** | arXiv 近 72h（现行流程不变） |
-> | **B · 经典论文**（新增） | **50%** | 领域奠基性/高引论文，建立**作者关系网** |
->
-> - 每轮（06:00 / 18:00）两轨都做；某轨做满可把余量让给另一轨，但**连续两轮不得缺席任一轨**。
-> - 经典轨**不占**每日 5 篇推荐额度（那是新论文的），单列产出。
->
-> ### 1. 什么算「经典论文」（定义清楚，别退化成\"老论文\"）
->
-> 满足**任一**即可候选，且须与我们在研方向相关：
->
-> | 信号 | 说明 |
-> |:--|:--|
-> | **高引** | 被引 ≥500（Semantic Scholar / Google Scholar；查不到写「未查」） |
-> | **奠基** | 开创某一范式（Transformer / Chinchilla / InstructGPT / LoRA / FlashAttention / Mamba…） |
-> | **方法论常青** | 至今仍被新论文反复引用/对比的技术报告 |
-> | **本领域权威** | EDA / LLM-for-EDA / 存储方向的标志性工作 |
->
-> **优先级**：优先选**作者仍活跃在 X / 博客 / 顶会**的人 —— 第 5 块（跟踪言论）需要他们持续发声。
->
-> ### 2. 产出 1：经典论文清单 `research/classic/PAPERS.md`
->
-> 每条 8 字段：`标题 · 作者(前3) · 年份 · 会议/期刊 · 被引数 · arXiv/DOI 链接 · 一句话贡献 · 与我们工作的关系`
-> 滚动维护（不删旧条目），新增标 `首次收录: YYYY-MM-DD`。
-> 节奏：**每轮新增 2–4 条**；累计 50+ 后转「补充/更正」为主。
->
-> ### 3. 产出 2：作者关系网 `research/classic/AUTHORS.md`（本令重点）
->
-> ```
-> 姓名 · 机构 · 代表论文(1–2) · 邮箱(如公开) · 主页 · X 账号(@handle) · 状态(待跟踪/已follow/已发信/已回复) · 备注
-> ```
->
-> **X 账号怎么找**（按优先级逐条试）：
-> 1. 论文首页 / 个人主页（很多作者挂 X 链接）
-> 2. 搜索 `<姓名> <机构> twitter OR x.com`
-> 3. 会议官网 / OpenReview 个人页
-> 4. 用已知账号反查（如实验室其他人的 following）
->
-> **找不到就写「未找到 X」**，🚫 不许猜 handle（猜错会 follow 到无关账号，比不 follow 更糟）。
->
-> ### 4. 产出 3：互动（邮件 + X follow）
->
-> **邮件**：沿用已批准机制（`RESEARCH_MAIL_SPEC.md`），红线不变：
-> - 每轮 ≤3 封 / 同作者 ≤1 / 不群发不催；草稿先入仓 `research/mail/drafts/`；发送后台账 + 心跳（没写=没发）
-> - 🚫 不承诺合作/署名/资助；🚫 不透露未公开内部信息；🚫 不夸大；🚫 不加第三方
-> - **中文作者用中文写**（2026-10-12 令）
-> - 经典论文作者的信**内容侧重不同**：不是「请教新论文细节」，而是「我们在做 X，你这篇经典论文的 Y 给了我们启发，想确认 Z 的理解是否正确」
-> - ⚠️ **年代久的论文邮箱可能失效**：先查其**当前机构主页**上的最新邮箱，别用 PDF 上的旧邮箱
->
-> **X follow**：
-> - ✅ **2026-11-11 起 X 已可达**（运维已在本机部署 Mihomo，`HTTP(S)_PROXY=http://127.0.0.1:7897`，已注入 loop 脚本与 `~/.profile`；实测 `x.com`=200、`x.com/<handle>`=200、出口 IP `178.249.213.185`）。
->   - **先自检**：`curl -s -o /dev/null -w '%{http_code}' --max-time 20 https://x.com` 应返回 `200`；返回 `000` ⇒ 代理挂了，记 `BLOCKED(proxy_down)` 并报运维（`systemctl status mihomo`）。
->   - 可达后用只读 GET 抓取作者主页 / 推文页面；**follow 动作若需登录态则仍不可自动执行** ⇒ 此时输出「待 follow 清单」，🚫 不许假装已 follow。
-> - 🚫 **不许注册新账号、不许用未授权凭据登录**。
->
-> ### 5. 产出 4：给 news 投料（第三类素材 `voice_ready`）
->
-> 现有 `news_ready`（论文类）之外，**新增 `voice_ready`（顶级研究者言论）**：
-> ```html
-> <details class=\"voice-ready\">
-> <summary>🗣 voice_ready · 研究者言论（可发头条）</summary>
-> <ul>
->   <li><b>人物</b>：姓名 @handle（机构，代表作）</li>
->   <li><b>言论</b>：原文摘录（英文原样 + 中文翻译）</li>
->   <li><b>时间</b>：YYYY-MM-DD（>30 天降级）</li>
->   <li><b>出处</b>：X 链接 / 博客 / 访谈链接</li>
->   <li><b>话题点</b>：为什么大众会关心（1 句）</li>
->   <li><b>风险</b>：易误读 / 涉未公开信息 / 需二次核实</li>
-> </ul>
-> </details>
-> ```
-> **规矩**：每期 ≤2 条，宁缺勿滥，没有写「本期无」；🚫 必须原文 + 链接，不许二手转述当原文；🚫 不许断章取义（有上下文必须一并给出）。
-> ⚠️ **X 不可达时**：可用公开二手报道，但须标「转引自 <媒体>，未见原推」，且**不能标 `voice_ready`**，只进「附录 · 相关报道」。
->
-> ### 6.5 🎯 必读经典清单（2026-11-11 用户直令 · **优先于 §1 的抽象判据**）
->
-> **用户原话**（列出 research 应关注哪些经典论文）：
-> 1. 理查德·萨顿的 **Dyna**
-> 2. 伊利亚的 **seq2seq**
-> 3. DeepMind 的 **AlphaGo**
-> 4. OpenAI 的 **RLHF / InstructGPT**
-> 5. OpenAI 的 **GPT-1 / GPT-2 / GPT-3**
-> 6. 何恺明的 **ResNet**
-> 7. 姚顺雨的 **ReAct / SWE-bench / τ-bench / Reflexion**
-> 8. DeepMind 的 **DQN / AlphaFold / AlphaGo Zero / AlphaStar / Gemini**
-> 9. Meta 的 **Llama**、月之暗面的 **Kimi**、智谱的 **GLM**、**MiniMax**、**LLaVA** 系列
-> 10. **VLA** 经典论文、OpenAI 的 **SORA**
->
-> #### 这份清单是「必读基线」，不是「候选池」
-> - **逐条覆盖**：上表每一项都要在 `research/classic/PAPERS.md` 里有对应条目（同一工作多篇论文可拆多条）。
-> - **完成度自查**：每轮在 MEMORY 记 `必读清单覆盖 N/完整条目数`，未覆盖项列出缺哪些。
-> - **优先级**：**本条 > §1 的抽象判据（被引 ≥500 / 奠基 / 常青）**。判据用于清单外的补充，不用于筛掉清单内的。
->
-> #### 展开成具体论文（目标清单，供核对；据此收录，勿漏）
->
-> | # | 组 | 具体论文（名称 · 典型出处） |
-> |:--|:--|:--|
-> | 1 | 萨顿 · 时序差分/规划 | **Dyna**（Sutton 1990/1991, \"Dyna, an integrated architecture for learning, planning, and reacting\"）· 相关：TD-Gammon（Tesauro 1995） |
-> | 2 | 伊利亚 · 序列到序列 | **Sequence to Sequence Learning with Neural Networks**（Sutskever et al., NeurIPS 2014, arXiv 1409.3215） |
-> | 3 | AlphaGo | **Mastering the game of Go with deep neural networks and tree search**（Silver et al., Nature 2016） |
-> | 4 | RLHF / InstructGPT | **Training language models to follow instructions with human feedback**（Ouyang et al., arXiv 2203.02155）· 前置：Deep RL from Human Preferences（Christiano et al. 2017, arXiv 1706.03741）· 近端：Learning to summarize from human feedback（Stiennon et al. 2020） |
-> | 5 | GPT 系列 | **GPT-1** Improving Language Understanding by Generative Pre-Training（2018）· **GPT-2** Language Models are Unsupervised Multitask Learners（2019）· **GPT-3** Language Models are Few-Shot Learners（arXiv 2005.14165）· 配套：Scaling Laws for Neural LMs（Kaplan et al. 2020, arXiv 2001.08361） |
-> | 6 | ResNet | **Deep Residual Learning for Image Recognition**（He et al., CVPR 2016, arXiv 1512.03385） |
-> | 7 | 姚顺雨 | **ReAct**（arXiv 2210.03629）· **SWE-bench**（arXiv 2310.06770）· **τ-bench**（arXiv 2406.12045）· **Reflexion**（arXiv 2303.11366）· 相关：Tree of Thoughts（arXiv 2305.10601）· SWE-agent（arXiv 2405.15793） |
-> | 8 | DeepMind 家族 | **DQN** Human-level control through deep RL（Nature 2015）· **AlphaGo Zero** Mastering the game of Go without human knowledge（Nature 2017）· **AlphaFold** Highly accurate protein structure prediction（Nature 2021）· **AlphaStar** Grandmaster level in StarCraft II（Nature 2019）· **Gemini** A Family of Highly Capable Multimodal Models（arXiv 2312.11805） |
-> | 9 | 开源/中文系 | **Llama**（arXiv 2302.13971）· **Llama 2**（2307.09288）· **Llama 3** Herd of Models（2407.21783）· **Kimi**（月之暗面报告，如 Kimi k1.5 · 2401.14185 Moonshot）· **GLM**（ChatGLM · 2406.12793 GLM-4）· **MiniMax**（MiniMax-01, 2501.08313）· **LLaVA**（2304.08485）· LLaVA-1.5（2310.03744） |
-> | 10 | VLA / 视频生成 | **VLA 经典**：RT-1（2212.06817）· RT-2（2307.15818）· OpenVLA（2406.09246）· π0（2410.24164）· Octo（2405.12213）· **SORA** Video generation models as world simulators（OpenAI 2024 技术报告） |
->
-> #### 收录时的额外要求（这份清单特有的价值）
-> - **记「在哪一层影响我们」**：每条在「与我们工作的关系」里点名归属于 **pretrain / posttrain / vision / harness / data / zhulong / designflow** 哪条线、影响哪一步。
-> - **抓作者账号优先序**：本清单里作者是**顶级研究者**，`AUTHORS.md` 要**优先**覆盖他们（Sutton、Sutskever、Silver、Ouyang、He Kaiming、Shunyu Yao、Hassabis、Karpathy 等），比清单外的作者优先级更高。
-> - 🚫 **不许因为「太老」而不收**：Dyna 1990、seq2seq 2014、AlphaGo 2016 都属于必读，不受 §0.1「arXiv 72h」时效限制（B 轨本就没有时效限制）。
 
-> ### 6. 边界（不变）
->
-> 🚫 不改其他线产物；只写本线（`research/classic/` `research/mail/` `daily/`）· 🚫 不伪造账号/邮箱/被引数/言论
-> 🚫 arXiv 限速 ≥3s，抓 X / 主页也要控频 · 📦 单文件 ≥5MB 不进 git · 每轮收尾照常（心跳 + 流水 + commit&push）
->
-> ### 7. 与现有令的关系
->
-> 不取代「每天 5 篇新论文 + 日报 HTML + news_ready」（那是 A 轨，照常）；不取代作者信既有红线。
-> 本令是**新增 B 轨**，与 A 轨各占 50%。
+> 📦 已归档（**2027-01-02 起暂停**）· 用户令 2026-11-14「作者请教信」+ 2026-11-11「经典论文 50% + 作者互动 + X 账号跟踪」→ 原文见 `WATCH_RESEARCH_TASK_ARCHIVE.md`「归档块 · 2027-01-02」；**恢复时按原文执行**
 
-
-
-> ⚠️ 本文件为指令文件，agent 只读（禁止修改）。
-> 运行时状态写 `MEMORY_RESEARCH.md` / `daily-memories-research/`；产物写 `research/`。
-> ⚠️ 本文件全文 = 每次唤醒的 prompt → 保持精简；历史轮次归档到 `daily-memories-research/`，不进 prompt。
 
 ---
 
@@ -377,28 +170,8 @@
 
 > 📦 已归档 · 2026-10-15「`pkill` 自匹配误杀 -> 重启补跑 + 防坑」块 -> `WATCH_RESEARCH_TASK_ARCHIVE.md`「归档 · 2026-11-07 瘦身」。要点：`pkill -f 'arxiv.org/pdf'` 会匹配自身 shell（本轮 exit 143 作废），必须用 `pkill -f '[a]rxiv.org/pdf'` 或先 `pgrep -af` 看清 PID 再 kill；PDF 须重下并校验 `%PDF-` 头 + `pdftotext` 可解析。
 
-### 🆕 运维指令 · 2026-10-12（🚀 作者信「免审直发」：作废「首 3 封须复核」）· 用户直令 · 覆盖 `RESEARCH_MAIL_SPEC §4` + 10-11 块 ④
+> 📦 已归档 · 2026-10-12/10-11 三块运维指令（作者信 免审直发 / 作者信语言 / 开启沟通权限）→ `WATCH_RESEARCH_TASK_ARCHIVE.md`「归档块 · 2027-01-02」；权威口径已落 `RESEARCH_MAIL_SPEC.md` §2/§4
 
-> 用户原话（2026-10-12）：「去掉『首 3 封必须先出草稿 + 报运维复核再发』规则，胆子大一点。」
-> 改判：作者请教信一律免审直发（❌ 作废「首 3 封试运行须运维复核」）。
-> 保留护栏（不变）：① 发送前草稿先入仓 `research/mail/drafts/<arXiv_ID>.md`；② 发送后当轮台账 + 心跳照写（没写=没发）；③ 频率 §3（每轮 ≤3 封 / 同作者 ≤1 / 不群发不催）；④ 红线 §8（不承诺合作署名资助 / 不透露未公开内部信息 / 不夸大 / 不加第三方）。
-> 落地：已同步改 `RESEARCH_MAIL_SPEC.md §4`（权威口径以该文件为准）。
-
-### 🆕 运维指令 · 2026-10-12（🈶 作者信语言：作者是中国人 ⇒ 用中文）· 用户直令 · 覆盖 `RESEARCH_MAIL_SPEC §2`
-
-> 用户原话（2026-10-12）：「作者信未必是英文，如果作者是中国人，就用中文。」
-> 改判：默认仍英文；若作者是中国人 ⇒ 用中文（判据：中文姓名 / 中国大陆·港澳台机构 / 主页或论文挂中国机构；不确定时按英文）。中文信 ≤300 字（英文 ≤200 词），四段式不变。
-> 落地：已同步改 `RESEARCH_MAIL_SPEC.md §2`（权威口径以该文件为准）。
-
-> 📦 已归档 · 2026-10-12「每日论文日报邮件」块 -> 同上归档。**已被 2026-11-07 10:50 用户令取代：日报不再发邮件，唯一出口 = `research/daily/<date>.html` + `daily/index.html`。**
-
-### 🆕 运维指令 · 2026-10-11（✉️ 开启沟通权限：给论文作者发邮件请教 —— 服务于 BaiZe / ZhuLong 研发改进）· 用户直令 · ⭐ 最高优先
-
-> 用户原话：「research：开启沟通权限，可以发邮件（recruit 知道如何发邮件）联系论文作者，请教问题；目标 = 请教论文细节，改进 BaiZe / ZhuLong 研发。」
-> 取代 §「运维问答」里「是否给论文作者发邮件」的登记（原：只登记、不实施）⇒ 正式授权（四项前提见规格）；🚫「未获批准绝不发信」仅对本职能解除。
-> 📄 完整规格见 `doc/personal-watch/run/RESEARCH_MAIL_SPEC.md` —— 发信前先读它（发件通道/模板/频率/先审/台账/红线全在里边）。
-> 要点：① 发件复用 recruit 通道（`~/hr_mail.py` + `~/.hr_smtp` + `foamliu@yeah.net`；凭据仓外）—— 🚫 不自造配置；本机若无则停手报运维。② 英文请教信 ≤200 词 · 四段式 · 2–3 个能回填研发决策的具体问题 · 草稿先落 `research/mail/drafts/`。③ 每轮 ≤3 封 · 同作者/论文 ≤1 封 · 不群发、不催。④ 首 3 封试运行须运维批复后再发；之后免审，但发送前草稿须已入仓。⑤ 台账 `research/mail/发送记录.md`（没写 = 没发）。⑥ 🚫 不承诺合作/署名/资助 · 不透露未公开内部信息 · 不群发 · 不发大附件。
-> 收尾：MEMORY + daily + `commit`（前缀 `research mail:`）+ push；`git add` 只加本线文件。
 
 ---
 
