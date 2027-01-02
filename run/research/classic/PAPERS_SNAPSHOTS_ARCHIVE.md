@@ -6741,3 +6741,62 @@
 | 备注 | 价值点：LayoutLMv2（文本+布局+图像联合两流 Transformer；FUNSD 0.8420 / CORD 0.9601 / SROIE 0.9781 / DocVQA 0.8672；ACL 2021；OA 1,043）→ serves **§07 / vision / data / harness / designflow / pretrain / zhulong**；未发信：xianlun 无中文版（`/abs` 与 `v1`–`v5` 全 404）。 |
 
 ---
+
+## r732 体积滚动全文归档（2027-01-02）
+
+## 1743. Three scenarios for continual learning（持续学习三场景 · Task-IL / Domain-IL / Class-IL：测试时是否给任务标识、是否须推断 · split/permuted MNIST 系统对比：Class-IL 下正则化方法 EWC/SI/LwF 仅约 20% 失败、仅 replay 类 >90% · arXiv 2019）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Three scenarios for continual learning |
+| 作者（前 3） | **Gido M. van de Ven** · **Andreas S. Tolias**（共 2 位；论文时 Baylor College of Medicine / University of Cambridge / Rice University〔PDF v1 首页〕；明文 `{ven,astolias}@bcm.edu`（仅记录，不用于发信）；新增 **#5292–#5293**） |
+| 年份 | **2019**（arXiv:1904.07734v1，published **2019-04-15**T12:22:36Z / v1 updated 2019-04-15T12:22:36Z，primary cs.LG；comment `Extended version of work presented at the NeurIPS Continual Learning workshop (2018); 18 pages, 5 figures, 6 tables.`；PDF v1 **18 页**） |
+| 会议 / 期刊 | **arXiv 预印本 2019**（NeurIPS Continual Learning workshop 2018 扩展版；无会议 DOI；arXiv DOI `10.48550/arxiv.1904.07734`；OpenAlex `preprint` W2939137134；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **1,377**（W2939137134；preprint；2019；查询日 **2027-01-02**）/ Crossref `404`（arXiv DOI 未收录；查询日 2027-01-02）/ Semantic Scholar `429`（限速未取得；查询日 2027-01-02；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/1904.07734v1>（`200`，43,098 B；PDF v1 `200`，**1,060,456 B / 18 页 / 9,185 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ arXiv DOI <https://doi.org/10.48550/arxiv.1904.07734> |
+| 一句话贡献 | 据摘要/PDF（§2–§6、Table 1–5 已核）：把持续学习评测切为**三场景**——**Task-IL**（测试时给 task-ID；最易）、**Domain-IL**（不给 task-ID，但无须推断任务身份）、**Class-IL**（既求解又须推断 task-ID，最难）；在 split MNIST 与 permuted MNIST 上系统对比 EWC / Online EWC / SI / LwF / DGR / DGR+distill / iCaRL / XdG。作者自报（split MNIST，Table 4，20 seeds）：Class-IL 下正则化方法 EWC **20.01** / Online EWC **19.96** / SI **19.99** / LwF **23.85**（接近随机下限 **19.90**），而 replay 类 DGR **90.79** / DGR+distill **91.79** / iCaRL **94.57**（offline 上限 97.94）；Domain-IL 下 EWC 63.95 / SI 65.36 / LwF 71.50 / DGR 95.72；Task-IL 下各法约 98.6–99.6。结论：在须推断任务身份（Class-IL）时「仅 replay 类方法能给出可接受结果」，正则化方法完全失败。局限：作者自报、本线未复现；仅 MNIST 级任务协议；未覆盖 LLM/工程事实。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 评测协议与场景口径）**：给 V7「逐级对照 / 长期评测」一个必须写进协议的**防作弊边界**——若不说明测试时是否给任务标识（Task-IL vs Class-IL），同一方法的分数可差 70+ 点；提醒 §09 的 held-out 评测须显式声明任务身份、防「task-ID 泄漏」；也说明**为何 replay/验证后经验**在强持续学习场景不可省。<br>**harness（主）**：三场景 × 多 seed × 均值±SEM 的评测卡，可直接借为 §09「无经验 / 轨迹 / 验证知识 / 参数内化」的分层对照。<br>**data（辅）**：split/permuted 任务序列构造（防顺序泄漏）。<br>**designflow（辅）**：任务身份可得性与失败归因的协议化。<br>**zhulong（辅）**：replay 预算 vs 性能的取舍对照。<br>**pretrain / posttrain / vision / SLM**：无直接建议（原文未做预训练/视觉/小模型实验，显式「无」）。 |
+| 首次收录 | **2027-01-02**（r731） |
+| 核验状态 | 条目级查重 0（`1904.07734` / `Three scenarios for continual learning` 在 PAPERS.md、ARCHIVE 均 0 顶层条目）；arXiv API `200` + atom（published 2019-04-15T12:22:36Z / v1 updated 2019-04-15T12:22:36Z / cs.LG / 2 作者 / comment 见上）；abs v1 `200`（43,098 B）；PDF v1 `200`（1,060,456 B / 18 页 / 9,185 词；`%PDF-` + `pdftotext` 核 3 场景 / 1377 / 19.90 / 20.01 / 19.99 / 23.85 / 90.79 / 91.79 / 94.57 / 95.72 / 63.95 / 65.36 / 71.50）；OpenAlex `200`（1,377 / W2939137134 / preprint / 2019）；Crossref arXiv DOI `404`；Semantic Scholar `429`；xianlun `/abs/1904.07734`、`v1` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：持续学习三场景（Task-IL / Domain-IL / Class-IL；Class-IL 下正则化≈随机、replay >90%；OA 1,377）→ serves **§09 / harness / data / designflow / zhulong**；语言（判据=姓名族属 + 机构）：Gido M. van de Ven 荷兰姓名族属（荷兰语称谓问候+英文正文），Andreas S. Tolias 希腊姓名族属（英文兜底）；未发信：xianlun 无中文版（`/abs/1904.07734`、`v1` 404 已核）+ 仅机构邮箱 ⇒ 只建档。 |
+
+---
+
+## 1744. Neural Module Networks（NMN · 依问题语言结构动态组装可复用神经模块成网络 · 端到端联合训练 · SHAPES 90.6 vs VIS+LSTM 65.3 / majority 63.0；VQA test-dev 54.8 vs VIS+LSTM 53.7 · CVPR 2016）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Neural Module Networks（PDF 页眉题：Deep Compositional Question Answering with Neural Module Networks） |
+| 作者（前 3） | **Jacob Andreas** · **Marcus Rohrbach** · **Trevor Darrell**（共 **4** 位：+ Dan Klein；论文时 University of California, Berkeley EECS〔PDF v4 首页〕；明文 `{jda,rohrbach,trevor,klein}@{cs,eecs,eecs,cs}.berkeley.edu`（仅记录，不用于发信）；既有 **Marcus Rohrbach** 已建档；新增 **#5294–#5296**） |
+| 年份 | **2015**（arXiv:1511.02799v4，published **2015-11-09**T18:48:39Z / v4 updated **2017-07-24**T17:15:06Z，primary cs.CV；comment `Corrects an error in the evaluation of the NMN-only ablation experiment`；PDF v4 **10 页**） |
+| 会议 / 期刊 | **CVPR 2016**（IEEE Conference on Computer Vision and Pattern Recognition，pp. **39–48**，DOI **10.1109/CVPR.2016.12**；OpenAlex `conference-paper` W2416885651；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **1,434**（W2416885651；conference-paper；2016；查询日 **2027-01-02**）/ Crossref **533**（DOI `10.1109/cvpr.2016.12`；查询日 2027-01-02）/ Semantic Scholar `429`（限速未取得；查询日 2027-01-02；禁跨源比较）— ≥500 ✔ |
+| arXiv / DOI | <https://arxiv.org/abs/1511.02799v4>（`200`，42,507 B；PDF v4 `200`，**1,081,895 B / 10 页 / 6,226 词**〔<5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.1109/CVPR.2016.12> |
+| 一句话贡献 | 据摘要/PDF（§3–§8、Table 1–3 已核）：提出**神经模块网络（NMN）**——把问题解析为语言子结构，按结构**动态实例化并组装可复用的神经模块**（find / describe / compare 等）成针对该问题的深度网络；模块由图像-答案端到端联合训练、自行特化（非人工指定）。作者自报：合成 **SHAPES**（15,616 图 / 244 题 / 是-否）NMN **90.6%** vs VIS+LSTM **65.3%** / 多数猜 **63.0%**；不含 size-6 题训练仍 **90.8%**（size-6 泛化 **85.2%** vs 61.7%）；**VQA test-dev** NMN+LSTM **54.8** vs VIS+LSTM 53.7 / LSTM 48.8；test **55.1** vs 54.1；「Other」类 **39.3** vs 36.4。局限：作者自报、本线未复现；v4 修正 NMN-only 消融评估；强依赖 parser 质量（作者称简单属性题 80–90% 解析正确、复杂题易错）。 |
+| 与我们工作的关系 | **§07 领域多模态感知（主 · 可组合感知模块与按需调用的先例）**：给 V7「感知器由 Harness 按需调用、不替代主模型」一个 2016 年的方法论原型——**先由语言/结构决定调用哪些模块，再组合成感知-推理网络**；可直接类比「按电路对象/诊断问题调度波形、原理图、版图、SEM 感知器」。同时给出其能力边界：模块组合依赖解析器质量、端到端训练仍需大量标注，不能证明「免主模型」。<br>**harness（主）**：模块调用轨迹可检查、消融（NMN-only）与组合泛化（size-6）评测。<br>**vision（主）**：模块化视觉推理基线；**data（辅）**：SHAPES/VQA 组合题构造；**designflow（辅）**：把诊断问题解析为可调用子任务；**zhulong（辅）**：模块复用 vs 单一大模型成本思路。<br>**pretrain / posttrain / SLM**：无直接建议（原文未做预训练/指令微调/小模型实验，显式「无」）。 |
+| 首次收录 | **2027-01-02**（r731） |
+| 核验状态 | 条目级查重 0（`1511.02799` / `Neural Module Networks` 在 PAPERS.md、ARCHIVE 均 0 顶层条目；注：NMN-for-Text 等后续工作非本条）；arXiv API `200` + atom（published 2015-11-09T18:48:39Z / v4 updated 2017-07-24T17:15:06Z / cs.CV / 4 作者 / comment 修正 NMN-only 消融）；abs v4 `200`（42,507 B）；PDF v4 `200`（1,081,895 B / 10 页 / 6,226 词；`%PDF-` + `pdftotext` 核 90.6 / 65.3 / 63.0 / 90.8 / 85.2 / 61.7 / 54.8 / 53.7 / 48.8 / 55.1 / 54.1 / 39.3 / 36.4）；OpenAlex `200`（1,434 / W2416885651 / conference-paper / 2016 / pp.39–48）；Crossref `200`（533 / DOI `10.1109/cvpr.2016.12`）；Semantic Scholar `429`；xianlun `/abs/1511.02799`、`v1` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：NMN（问题结构 → 动态组装可复用神经模块；SHAPES 90.6 vs 65.3；VQA test-dev 54.8；CVPR 2016；OA 1,434）→ serves **§07 / harness / vision / data / designflow / zhulong**；语言：Jacob Andreas / Trevor Darrell / Dan Klein 英文姓名族属（英文）；Marcus Rohrbach 既有建档；未发信：xianlun 无中文版（`/abs/1511.02799`、`v1` 404 已核）⇒ 只建档。 |
+
+---
+
+## 1745. Tool Learning with Foundation Models（工具学习综述 · 工具集/控制器/感知器/环境框架 + 18 个代表工具实测 · 开放问题：安全可信、工具创建、个性化 · ACM Computing Surveys 2024）
+
+| 字段 | 内容 |
+|:--|:--|
+| 标题 | Tool Learning with Foundation Models |
+| 作者（前 3） | **Yujia Qin** · **Shengding Hu** · **Yankai Lin**（共 **43** 位〔PDF v3 首页 / Crossref；arXiv API 记 41 位、缺 Xuanhe Zhou 与 Guoliang Li，已标〕：+ Weize Chen · Ning Ding · Ganqu Cui · Zheni Zeng · Xuanhe Zhou · Yufei Huang · Chaojun Xiao · Chi Han · Yi Ren Fung · Yusheng Su · Huadong Wang · Cheng Qian · Runchu Tian · Kunlun Zhu · Shihao Liang · Xingyu Shen · Bokai Xu · Zhen Zhang · Yining Ye · Bowen Li · Ziwei Tang · Jing Yi · Yuzhang Zhu · Zhenning Dai · Lan Yan · Xin Cong · Yaxi Lu · Weilin Zhao · Yuxiang Huang · Junxi Yan · Xu Han · Xian Sun · Dahai Li · Jason Phang · Cheng Yang · Tongshuang Wu · Heng Ji · Guoliang Li · Zhiyuan Liu · Maosong Sun；论文时 Tsinghua University / Renmin University of China / UIUC / NYU / BUPT / CMU / Zhihu Inc. / ModelBest Inc.〔PDF v3 首页〕；明文联系邮箱 `qyj20@mails.tsinghua.edu.cn`（仅记录）；既有 **Yujia Qin / Yankai Lin / Ning Ding / Ganqu Cui / Shihao Liang / Yining Ye / Zhiyuan Liu / Maosong Sun** 已建档；新增 **#5297–#5331**） |
+| 年份 | **2023**（arXiv:2304.08354v3，published **2023-04-17**T15:16:10Z / v3 updated **2024-08-06**T15:14:36Z，primary cs.CL；comment 无；PDF v3 **75 页**） |
+| 会议 / 期刊 | **ACM Computing Surveys** 57(4):**1–40**，2024-12-24，DOI **10.1145/3704435**（OpenAlex `article` W4404594861；查询日 **2027-01-02**） |
+| 被引数 | OpenAlex **816**（W4404594861；article；2024；查询日 **2027-01-02**）/ Crossref **179**（DOI `10.1145/3704435`；查询日 2027-01-02）/ Semantic Scholar `429`（限速未取得；查询日 2027-01-02；禁跨源比较）— ≥500 ✔（OA） |
+| arXiv / DOI | <https://arxiv.org/abs/2304.08354v3>（`200`，48,315 B；PDF v3 `200`，**12,805,320 B / 75 页 / 46,897 词**〔>5 MiB 仅 /tmp〕；`%PDF-` + `pdftotext` 核）｜ DOI <https://doi.org/10.1145/3704435> ｜ 代码/数据 <https://github.com/OpenBMB/BMTools> |
+| 一句话贡献 | 据摘要/PDF（§1–§5、Table 1 已核）：系统综述**基础模型 + 工具**的 tool learning；提出统一框架（**tool set / controller / perceiver / environment** 四要素），覆盖「理解指令 → 拆解子任务 → 推理调整计划 → 选择/调用工具」；讨论训练与泛化；用 **18 个代表工具**实测 ChatGPT 与 text-davinci-003（Table 1：简单工具零样本即可用；计算器/搜索等「模型内部知识可解」任务零样本用工具反而可能变差；few-shot 仍一致优于不用工具；KGs/Wikipedia/在线购物/3D 建模仍远不理想）；开放问题：**安全可信工具使用、用基础模型创建工具（tool creation）、个性化**。局限：综述 + 自建小规模评测，非 EDA 工具；结论为作者观察、本线未复现。 |
+| 与我们工作的关系 | **§09 持续学习（主 · 工具/Skill/API Memory 资产与治理）**：给 V7 四类资产（API Memory / Skill / Workflow·Trace / Negative Experience）一个**工具知识分层与调用框架**先例：哪些工具知识该落为可查文档、哪些留给模型推理、哪些须人工治理；其「工具创建」方向对应「把成功流程晋升为工具/Skill」。其发现「不该用工具时用了会变差」直接支持 V7「感知器/工具按需调用、不替代主模型」。<br>**harness（主）**：工具调用评测（18 工具、API 调用轨迹判定）与「无工具 / 零样本 / 少样本」对照可借。<br>**designflow（主）**：EDA 工具链（仿真/综合/版图）调用契约与失败归因。<br>**data（辅）**：工具文档/API 语料。<br>**zhulong（辅）**：工具调用成本 vs 收益。<br>**pretrain / posttrain / SLM（辅）**：工具使用训练与泛化章节。<br>**vision（辅）**：perceiver 角色涉及感知但原文未做视觉实验 ⇒ 无直接建议（显式「无」）。 |
+| 首次收录 | **2027-01-02**（r731） |
+| 核验状态 | 条目级查重 0（`2304.08354` / `Tool Learning with Foundation Models` 在 PAPERS.md、ARCHIVE 均 0 顶层条目）；arXiv API `200` + atom（published 2023-04-17T15:16:10Z / v3 updated 2024-08-06T15:14:36Z / cs.CL / 41 作者 / comment 无；与 PDF 43 作者差异已标：API 缺 Xuanhe Zhou、Guoliang Li）；abs v3 `200`（48,315 B）；PDF v3 `200`（12,805,320 B / 75 页 / 46,897 词；`%PDF-` + `pdftotext` 核 18 representative tools / Table 1 / 43 作者）；OpenAlex `200`（816 / W4404594861 / article / 2024 / ACM Computing Surveys 57(4):1–40）；Crossref `200`（179 / DOI `10.1145/3704435` / 43 作者）；Semantic Scholar `429`；xianlun `/abs/2304.08354`、`v1` 均 `404`；DO_NOT_EMAIL 0 命中。 |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：Tool Learning with Foundation Models（tool set/controller/perceiver/environment 框架 + 18 工具实测 + 安全/工具创建/个性化；ACM CSUR 2024；OA 816）→ serves **§09 / harness / designflow / data / zhulong / pretrain / posttrain / SLM**；语言：Yujia Qin 等 37 位中文姓名族属（中文，判据=拼音姓名族属 + 中国机构）；Chi Han / Yi Ren Fung / Cheng Yang / Tongshuang Wu / Heng Ji / Guoliang Li / Xuanhe Zhou 等按中文族属；Jason Phang 华裔姓氏未确认 ⇒ 英文兜底；未发信：xianlun 无中文版（`/abs/2304.08354`、`v1` 404 已核）⇒ 只建档。 |
+
+---

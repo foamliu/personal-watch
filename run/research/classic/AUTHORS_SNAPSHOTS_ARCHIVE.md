@@ -4885,3 +4885,526 @@
 | 备注 | 价值点：端到端 ASR / 流式解码与序列建模 → serves **pretrain / vision / harness / zhulong / data / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
 
 ---
+
+## r732 体积滚动归档（2027-01-02）· 早期作者条目全文（40 条，#2001–#2040）
+
+### 2001. Yu Zhang（待跟踪（只建档）· Conformer: Convolution-augmented Transformer for Speech Recognition（**#1161** 五作；Interspeech 2020，arXiv:2005.08100v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yu Zhang（`语言=中文(判据=拼音姓名族属 + 美国 Google 机构；🚫 未因论文英文/邮箱域名判英文；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Conformer: Convolution-augmented Transformer for Speech Recognition（**#1161** 五作；Interspeech 2020，arXiv:2005.08100v1） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `ngyuzh@google.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：序列建模 / 语音识别架构 → serves **pretrain / vision / harness / zhulong / data / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2002. Wei Han（待跟踪（只建档）· Conformer: Convolution-augmented Transformer for Speech Recognition（**#1161** 七作；Interspeech 2020，arXiv:2005.08100v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Wei Han（`语言=中文(判据=拼音姓名族属 + 美国 Google 机构；🚫 未因论文英文/邮箱域名判英文；未发信)`） |
+| 机构 | 论文时 Google Inc.〔PDF 首页〕；现况未核 |
+| 代表论文 | Conformer: Convolution-augmented Transformer for Speech Recognition（**#1161** 七作；Interspeech 2020，arXiv:2005.08100v1） · **Scalability in Perception for Autonomous Driving: Waymo Open Dataset（#1656，第 12 作者；CVPR 2020，arXiv:1912.04838v7）** |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `weihan@google.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：语音识别 / 序列建模 → serves **pretrain / vision / harness / zhulong / data / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2003. Qiantong Xu（待跟踪（只建档）· data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language（**#1163** 三作；ICML 2022，arXiv:2202.03555v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Qiantong Xu（`语言=中文(判据=拼音姓名族属 + 美国 Meta AI 机构；🚫 未因论文英文/邮箱域名判英文；未发信)`） |
+| 机构 | 论文时 SambaNova（work done while at Meta AI）〔PDF 首页〕；现况未核 |
+| 代表论文 | data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language（**#1163** 三作；ICML 2022，arXiv:2202.03555v3） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未见本人邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：统一多模态自监督 / 掩码目标 → serves **pretrain / vision / zhulong / data / harness / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2004. Arun Babu（待跟踪（只建档）· data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language（**#1163** 四作；ICML 2022，arXiv:2202.03555v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Arun Babu（`语言=英文(判据=印度姓名族属 + 美国 Meta AI 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Meta AI〔PDF 首页〕；现况未核 |
+| 代表论文 | data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language（**#1163** 四作；ICML 2022，arXiv:2202.03555v3） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未见本人邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：统一多模态自监督 / 自蒸馏目标 → serves **pretrain / vision / zhulong / data / harness / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2005. Jiatao Gu（待跟踪（只建档）· data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language（**#1163** 五作；ICML 2022，arXiv:2202.03555v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jiatao Gu（`语言=中文(判据=拼音姓名族属 + 美国 Meta AI 机构；🚫 未因论文英文/邮箱域名判英文；未发信)`） |
+| 机构 | 论文时 Meta AI〔PDF 首页〕；现况未核 |
+| 代表论文 | data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language（**#1163** 五作；ICML 2022，arXiv:2202.03555v3） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 未见本人邮箱） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：多模态预训练 / 序列生成 → serves **pretrain / vision / zhulong / data / harness / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2006. Alexandre Défossez（待跟踪（只建档）· High Fidelity Neural Audio Compression（**#1162** 共同一作；TMLR 2023，arXiv:2210.13438v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Alexandre Défossez（`语言=法文称谓问候+英文正文(判据=法文姓名族属 + 法国 Meta AI Paris 机构；未发信)`） |
+| 机构 | 论文时 Meta AI, FAIR Team, Paris, France〔PDF 首页〕；现况未核 |
+| 代表论文 | High Fidelity Neural Audio Compression（**#1162** 共同一作；TMLR 2023，arXiv:2210.13438v1） |
+| 邮箱 | PDF 首页明文 2022 旧邮箱 `defossez@meta.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：神经音频编解码 / RVQ / loss balancer → serves **vision / pretrain / data / harness / zhulong / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2007. Jade Copet（待跟踪（只建档）· High Fidelity Neural Audio Compression（**#1162** 共同一作；TMLR 2023，arXiv:2210.13438v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jade Copet（`语言=法文称谓问候+英文正文(判据=法文姓名族属 + 法国 Meta AI Paris 机构；未发信)`） |
+| 机构 | 论文时 Meta AI, FAIR Team, Paris, France〔PDF 首页〕；现况未核 |
+| 代表论文 | High Fidelity Neural Audio Compression（**#1162** 共同一作；TMLR 2023，arXiv:2210.13438v1） |
+| 邮箱 | PDF 首页明文 2022 旧邮箱 `jadecopet@meta.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：神经音频编解码 / 多带宽训练 → serves **vision / pretrain / data / harness / zhulong / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2008. Gabriel Synnaeve（待跟踪（只建档）· High Fidelity Neural Audio Compression（**#1162** 三作；TMLR 2023，arXiv:2210.13438v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Gabriel Synnaeve（`语言=法文称谓问候+英文正文(判据=法文姓名族属 + 法国 Meta AI Paris 机构；未发信)`） |
+| 机构 | 论文时 Meta AI, FAIR Team, Paris, France〔PDF 首页〕；现况未核 |
+| 代表论文 | High Fidelity Neural Audio Compression（**#1162** 三作；TMLR 2023，arXiv:2210.13438v1） |
+| 邮箱 | PDF 首页明文 2022 旧邮箱 `gab@meta.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：神经音频编解码 / 感知损失与判别器 → serves **vision / pretrain / data / harness / zhulong / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2009. Yossi Adi（待跟踪（只建档）· High Fidelity Neural Audio Compression（**#1162** 四作；TMLR 2023，arXiv:2210.13438v1））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yossi Adi（`语言=英文(判据=希伯来姓名族属 + 以色列 Meta AI Tel-Aviv 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Meta AI, FAIR Team, Tel-Aviv, Israel〔PDF 首页〕；现况未核 |
+| 代表论文 | High Fidelity Neural Audio Compression（**#1162** 四作；TMLR 2023，arXiv:2210.13438v1） |
+| 邮箱 | PDF 首页明文 2022 旧邮箱 `adiyoss@meta.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：音频生成 / 神经编解码 / 自监督语音 → serves **vision / pretrain / data / harness / zhulong / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2010. Han Cai（待跟踪（只建档）· Once-for-All: Train One Network and Specialize it for Efficient Deployment（**#1164** 一作；ICLR 2020，arXiv:1908.09791v5））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Han Cai（`语言=中文(判据=拼音姓名族属 + 美国 MIT 机构；未发信)`） |
+| 机构 | 论文时 Massachusetts Institute of Technology〔PDF 首页〕；现况未核 |
+| 代表论文 | Once-for-All: Train One Network and Specialize it for Efficient Deployment（**#1164** 一作；ICLR 2020，arXiv:1908.09791v5） · **ProxylessNAS（#1523，一作；ICLR 2019，arXiv:1812.00332v2）** |
+| 邮箱 | PDF 首页明文 2020 旧群组邮箱 `{hancai, chuangg, songhan}@mit.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：progressive shrinking / elastic 子网 / 高效部署 → serves **pretrain / vision / SLM / zhulong / harness / posttrain / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2011. Chuang Gan（待跟踪（只建档）· Once-for-All: Train One Network and Specialize it for Efficient Deployment（**#1164** 二作；ICLR 2020，arXiv:1908.09791v5））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Chuang Gan（`语言=中文(判据=拼音姓名族属 + 美国 MIT-IBM Watson AI Lab 机构；未发信)`） |
+| 机构 | 论文时 MIT-IBM Watson AI Lab〔PDF 首页〕；现况未核 |
+| 代表论文 | Once-for-All: Train One Network and Specialize it for Efficient Deployment（**#1164** 二作；ICLR 2020，arXiv:1908.09791v5） |
+| 邮箱 | PDF 首页明文 2020 旧群组邮箱 `{hancai, chuangg, songhan}@mit.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：one-shot 多子网训练 / 高效模型 → serves **pretrain / vision / SLM / zhulong / harness**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2012. Tianzhe Wang（待跟踪（只建档）· Once-for-All: Train One Network and Specialize it for Efficient Deployment（**#1164** 三作；ICLR 2020，arXiv:1908.09791v5））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Tianzhe Wang（`语言=中文(判据=拼音姓名族属 + 美国 MIT 机构；未发信)`） |
+| 机构 | 论文时 Massachusetts Institute of Technology〔PDF 首页〕；现况未核 |
+| 代表论文 | Once-for-All: Train One Network and Specialize it for Efficient Deployment（**#1164** 三作；ICLR 2020，arXiv:1908.09791v5） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 仅见通讯群组 `{hancai, chuangg, songhan}@mit.edu`） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：elastic 子网 / 精度-时延预测 → serves **vision / SLM / zhulong / harness**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2013. Zhekai Zhang（待跟踪（只建档）· Once-for-All: Train One Network and Specialize it for Efficient Deployment（**#1164** 四作；ICLR 2020，arXiv:1908.09791v5））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Zhekai Zhang（`语言=中文(判据=拼音姓名族属 + 美国 MIT 机构；未发信)`） |
+| 机构 | 论文时 Massachusetts Institute of Technology〔PDF 首页〕；现况未核 |
+| 代表论文 | Once-for-All: Train One Network and Specialize it for Efficient Deployment（**#1164** 四作；ICLR 2020，arXiv:1908.09791v5） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 仅见通讯群组 `{hancai, chuangg, songhan}@mit.edu`） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：弹性卷积核 / 子网训练 → serves **vision / SLM / pretrain / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2014. Sameer Kumar（待跟踪（只建档）· ST-MoE: Designing Stable and Transferable Sparse Expert Models（**#1165** 三作；arXiv:2202.08906v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Sameer Kumar（`语言=英文(判据=南亚姓名族属 + 美国 Google 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google〔PDF 首页〕；现况未核 |
+| 代表论文 | ST-MoE: Designing Stable and Transferable Sparse Expert Models（**#1165** 三作；arXiv:2202.08906v2，2022-02-17 / v2 2022-04-29） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 仅见通讯 `{barretzoph,liamfedus}@google.com`〔旧邮箱〕） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：稀疏 MoE 训练系统 / 稳定性 → serves **pretrain / posttrain / zhulong / harness / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2015. Yanping Huang（待跟踪（只建档）· ST-MoE: Designing Stable and Transferable Sparse Expert Models（**#1165** 五作；arXiv:2202.08906v2））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Yanping Huang（`语言=中文(判据=拼音姓名族属 + 美国 Google 机构；🚫 未因论文英文/邮箱域判英文；未发信)`） |
+| 机构 | 论文时 Google Brain〔PDF 首页〕；现况未核 |
+| 代表论文 | ST-MoE: Designing Stable and Transferable Sparse Expert Models（**#1165** 五作；arXiv:2202.08906v2，2022-02-17 / v2 2022-04-29） · **Mixture-of-Experts with Expert Choice Routing（#1197，五作；arXiv:2202.09368v2 / NeurIPS 2022）** · **Alpa（#1220 六作；OSDI 2022，arXiv:2201.12023v3）** · **GSPMD（#1223 五作；arXiv:2105.04663v2）** · **Regularized Evolution for Image Classifier Architecture Search（#1447 三作〔共同一作〕；AAAI 2019 33(01):4780–4789，arXiv:1802.01548v7；论文时 Google Brain）** |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 仅见通讯 `{barretzoph,liamfedus}@google.com`〔旧邮箱〕） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：MoE 稀疏缩放 / 训练稳定性 / 精度格式 → serves **pretrain / posttrain / zhulong / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2016. Lianghui Zhu（待跟踪（只建档）· Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 一作；ICML 2024，arXiv:2401.09417v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Lianghui Zhu（`语言=中文(判据=拼音姓名族属 + 中国 HUST 机构；未发信)`） |
+| 机构 | 论文时 School of EIC, Huazhong University of Science & Technology〔PDF 首页〕；现况未核 |
+| 代表论文 | Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 一作；ICML 2024，arXiv:2401.09417v3） · **JudgeLM: Fine-tuned Large Language Models are Scalable Judges**（**#1690** 一作；ICLR 2025，arXiv:2310.17631v2） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 仅见通讯 `xgwang@hust.edu.cn`〔2024 旧邮箱〕） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：双向 SSM 视觉骨干 / 高分辨率效率 → serves **vision / pretrain / SLM / zhulong / harness / posttrain / data**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2017. Bencheng Liao（待跟踪（只建档）· Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 共同一作；ICML 2024，arXiv:2401.09417v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Bencheng Liao（`语言=中文(判据=拼音姓名族属 + 中国 HUST 机构；未发信)`） |
+| 机构 | 论文时 Institute of Artificial Intelligence / School of EIC, Huazhong University of Science & Technology〔PDF 首页〕；现况未核 |
+| 代表论文 | Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 共同一作；ICML 2024，arXiv:2401.09417v3） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 仅见通讯 `xgwang@hust.edu.cn`〔2024 旧邮箱〕） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：线性 SSM 视觉表征 / 长序列建模 → serves **vision / pretrain / SLM / zhulong / harness**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2018. Qian Zhang（待跟踪（只建档）· Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 三作；ICML 2024，arXiv:2401.09417v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Qian Zhang（`语言=中文(判据=拼音姓名族属 + 中国 Horizon Robotics 机构；未发信)`） |
+| 机构 | 论文时 Horizon Robotics〔PDF 首页〕；现况未核 |
+| 代表论文 | Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 三作；ICML 2024，arXiv:2401.09417v3） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 仅见通讯 `xgwang@hust.edu.cn`〔2024 旧邮箱〕） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：视觉骨干 / 端侧部署 → serves **vision / SLM / harness / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2019. Xinlong Wang（待跟踪（只建档）· Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 四作；ICML 2024，arXiv:2401.09417v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Xinlong Wang（`语言=中文(判据=拼音姓名族属 + 中国 BAAI 机构；未发信)`） |
+| 机构 | 论文时 Beijing Academy of Artificial Intelligence〔PDF 首页〕；现况未核 |
+| 代表论文 | Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 四作；ICML 2024，arXiv:2401.09417v3） · **JudgeLM: Fine-tuned Large Language Models are Scalable Judges**（**#1690** 通讯；ICLR 2025，arXiv:2310.17631v2） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 仅见通讯 `xgwang@hust.edu.cn`〔2024 旧邮箱〕） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：视觉基础模型 / 多模态表征 → serves **vision / pretrain / SLM / harness**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2020. Wenyu Liu（待跟踪（只建档）· Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 五作；ICML 2024，arXiv:2401.09417v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Wenyu Liu（`语言=中文(判据=拼音姓名族属 + 中国 HUST 机构；未发信)`） |
+| 机构 | 论文时 School of EIC, Huazhong University of Science & Technology〔PDF 首页〕；现况未核 |
+| 代表论文 | Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 五作；ICML 2024，arXiv:2401.09417v3） |
+| 邮箱 | 未找到 A 级明文现行邮箱（不猜；PDF 仅见通讯 `xgwang@hust.edu.cn`〔2024 旧邮箱〕） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：计算机视觉 / 高效骨干 → serves **vision / pretrain / SLM / harness**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2021. Xinggang Wang（待跟踪（只建档）· Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 末位/通讯；ICML 2024，arXiv:2401.09417v3））
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Xinggang Wang（`语言=中文(判据=拼音姓名族属 + 中国 HUST 机构；未发信)`） |
+| 机构 | 论文时 School of EIC, Huazhong University of Science & Technology〔PDF 首页〕；现况未核 |
+| 代表论文 | Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model（**#1166** 末位/通讯；ICML 2024，arXiv:2401.09417v3） · **JudgeLM: Fine-tuned Large Language Models are Scalable Judges**（**#1690** 通讯；ICLR 2025，arXiv:2310.17631v2） |
+| 邮箱 | PDF 首页明文 2024 旧邮箱 `xgwang@hust.edu.cn`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：视觉骨干 / 目标检测与分割 → serves **vision / pretrain / SLM / zhulong / harness**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2022. Sara Sabour（待跟踪（只建档）· Dynamic Routing Between Capsules #1167 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Sara Sabour（`语言=英文(判据=波斯/英文姓名族属，非中/日/韩信号 + 加拿大 Google Brain 机构；英文兜底；未发信)`） |
+| 机构 | 论文时 Google Brain, Toronto〔PDF 首页〕；现况未核 |
+| 代表论文 | Dynamic Routing Between Capsules（**#1167** 一作；NIPS 2017，arXiv:1710.09829v2） |
+| 邮箱 | PDF 首页明文 2017 旧邮箱 `sasabour@google.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：胶囊网络 / 动态路由 / 向量神经元表征 → serves **vision / pretrain / zhulong / harness / data / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2023. Nicholas Frosst（待跟踪（只建档）· Dynamic Routing Between Capsules #1167 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Nicholas Frosst（`语言=英文(判据=英文姓名族属 + 加拿大 Google Brain 机构；未发信)`） |
+| 机构 | 论文时 Google Brain, Toronto〔PDF 首页〕；现况未核 |
+| 代表论文 | Dynamic Routing Between Capsules（**#1167** 二作；NIPS 2017，arXiv:1710.09829v2） |
+| 邮箱 | PDF 首页明文 2017 旧邮箱 `frosst@google.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：胶囊网络 / 动态路由 → serves **vision / pretrain / zhulong / harness / data / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2024. Tinghui Zhou（待跟踪（只建档）· Rethinking the Value of Network Pruning #1168 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Tinghui Zhou（`语言=中文(判据=拼音姓名族属 + 美国 UC Berkeley 机构；未发信)`） |
+| 机构 | 论文时 University of California, Berkeley〔PDF 首页〕；现况未核 |
+| 代表论文 | Rethinking the Value of Network Pruning（**#1168** 三作；ICLR 2019，arXiv:1810.05270v2） |
+| 邮箱 | PDF 首页未见明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：结构化剪枝 / 从零训练基线 / 架构搜索视角 → serves **SLM / zhulong / pretrain / vision / harness**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2025. Qizhe Xie（待跟踪（只建档）· Self-training with Noisy Student #1169 一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Qizhe Xie（`语言=中文(判据=拼音姓名族属 + 美国 Google / CMU 机构；未发信)`） |
+| 机构 | 论文时 Google Research, Brain Team / Carnegie Mellon University（脚注 work conducted at Google）〔PDF 首页〕；现况未核 |
+| 代表论文 | Self-training with Noisy Student improves ImageNet classification（**#1169** 一作；CVPR 2020，arXiv:1911.04252v4） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `qizhex@google.com`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：噪声自训练 / 等大或更大带噪学生 / 无标注伪标签 → serves **vision / data / pretrain / SLM / zhulong / harness**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2026. Eduard Hovy（待跟踪（只建档）· Self-training with Noisy Student #1169 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Eduard Hovy（`语言=英文(判据=英文姓名族属 + 美国 Carnegie Mellon University 机构；未发信)`） |
+| 机构 | 论文时 Carnegie Mellon University〔PDF 首页〕；现况未核 |
+| 代表论文 | Self-training with Noisy Student improves ImageNet classification（**#1169** 三作；CVPR 2020，arXiv:1911.04252v4） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `hovy@cmu.edu`〔仅记录，不用于联系〕 |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：NLP / 自训练与数据标注 → serves **data / harness / pretrain / vision / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2027. Xiaolong Wang（待跟踪（只建档）· Non-local Neural Networks #1171 一作 / Test-Time Training #1172 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Xiaolong Wang（`语言=中文(判据=拼音姓名族属 + 美国 UC San Diego / CMU 机构；未发信)`） |
+| 机构 | **UC San Diego**（ECE 副教授；并自述 Research Director, Meta Superintelligence Labs；本人主页 <https://xiaolonw.github.io/> `200` / 19,991 B，2026-12-24 核验）；论文时 Carnegie Mellon University（**#1171** 一作，*work done during internship at Facebook AI Research）/ University of California, Berkeley（**#1172**，兼 UC San Diego）〔PDF 首页〕 |
+| 代表论文 | Non-local Neural Networks（**#1171** 一作；CVPR 2018，arXiv:1711.07971v3）· Test-Time Training with Self-Supervision for Generalization under Distribution Shifts（**#1172** 二作；ICML 2020，arXiv:1909.13231v3）· **TD-MPC2: Scalable, Robust World Models for Continuous Control**（**#1464** 第 3 作者〔equal advising †〕；ICLR 2024，arXiv:2310.16828v2） |
+| 邮箱 | 未找到 A 级现行明文邮箱（主页无 `mailto:`；不猜） |
+| 主页 | <https://xiaolonw.github.io/>（`200` / 19,991 B；主页自述 PhD CMU 师从 Abhinav Gupta、UC Berkeley 博后师从 Alexei Efros / Trevor Darrell ⇒ 确认 #1171/#1172 同一人） |
+| X 账号 | 未找到 X（主页无 twitter / x.com 外链；不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：non-local 时空注意力块 / 测试时自监督在线适配 → serves **vision / pretrain / zhulong / harness / data / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2028. Abhinav Gupta（待跟踪（A 级明文）· Non-local Neural Networks #1171 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Abhinav Gupta（`语言=英文(判据=印度裔姓名族属 + 美国 Carnegie Mellon University 机构；未发信)`） |
+| 机构 | **Carnegie Mellon University**（The Robotics Institute 教授；主页自述 2022-05 起回 CMU 全职）；论文时 CMU / Facebook AI Research〔PDF 首页〕 |
+| 代表论文 | Non-local Neural Networks（**#1171** 三作；CVPR 2018，arXiv:1711.07971v3） |
+| 邮箱 | **abhinavg@cs.cmu.edu**（**A 级**：本人 CMU 官方页 <https://www.cs.cmu.edu/~abhinavg/> `200` / 73,337 B 页内明文 `abhinavg [at] cs [dot] cmu [dot] edu`，2026-12-24 核验） |
+| 主页 | <https://www.cs.cmu.edu/~abhinavg/>（`200` / 73,337 B） |
+| X 账号 | 未找到 X（主页无 X 外链；不猜） |
+| 状态 | **待跟踪（A 级邮箱；未发信）** |
+| 备注 | 价值点：视觉表征 / 自监督 / 机器人学习 / non-local 长程建模 → serves **vision / pretrain / zhulong / harness**；未发信：无 xianlun 中文版； |
+
+### 2029. John Miller（待跟踪（只建档）· Test-Time Training #1172 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | John Miller（`语言=英文(判据=英文姓名族属 + 美国 UC Berkeley 机构；未发信)`） |
+| 机构 | 论文时 University of California, Berkeley〔PDF 首页〕；现况未核 |
+| 代表论文 | Test-Time Training with Self-Supervision for Generalization under Distribution Shifts（**#1172** 四作；ICML 2020，arXiv:1909.13231v3） |
+| 邮箱 | PDF 首页未见明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（`https://johnmiller.net/` 仅跳转 parked `/lander`，非本人页；不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：测试时训练 / 分布偏移 / 自监督辅助任务 → serves **harness / vision / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2030. Moritz Hardt（待跟踪（只建档）· Test-Time Training #1172 六作/末位）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Moritz Hardt（`语言=英文(判据=德文姓名族属 + 德国 Max Planck Institute for Intelligent Systems 机构；按规范用德语称谓问候 + 英文正文；未发信)`） |
+| 机构 | **Max Planck Institute for Intelligent Systems, Tübingen**（Director, Social Foundations of Computation；Tübingen AI Center / University of Tübingen 荣誉教授；主页自述）；论文时 UC Berkeley〔PDF 首页〕 |
+| 代表论文 | Test-Time Training with Self-Supervision for Generalization under Distribution Shifts（**#1172** 六作/末位；通讯为 Yu Sun；ICML 2020，arXiv:1909.13231v3） |
+| 邮箱 | 未找到 A 级现行明文个人邮箱（主页仅公布行政邮箱 `sf-admin@is.mpg.de`；不猜） |
+| 主页 | <https://mrtz.org/>（`200` / 12,571 B） |
+| X 账号 | 未找到 X（主页无 X 外链；不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：算法公平 / 可靠机器学习 / 分布偏移 / 测试时训练 → serves **harness / vision / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2031. Ruoming Pang（待跟踪（只建档）· EfficientDet #1173 二作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ruoming Pang（`语言=中文(判据=拼音姓名族属 + 美国 Google 机构〔论文时 Google Research, Brain Team〕；未发信)`） |
+| 机构 | 论文时 Google Research, Brain Team〔PDF 首页〕；现况未核 |
+| 代表论文 | EfficientDet: Scalable and Efficient Object Detection（**#1173** 二作；CVPR 2020，arXiv:1911.09070v7） · **GSPMD（#1223 十一作；arXiv:2105.04663v2）** | · **MnasNet: Platform-Aware Neural Architecture Search for Mobile（#1244，三作；arXiv:1807.11626v3；CVPR 2019；论文时 Google Brain / Google Inc.）**
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `rpang@google.com`（仅记录，不用于联系）；未找到 A 级现行明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：BiFPN 加权双向特征融合 / 复合缩放 / 检测效率 → serves **vision / SLM / zhulong / harness / pretrain / data / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2032. Xiaocheng Feng（待跟踪（只建档）· CodeBERT #1174 五作/通讯作者）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Xiaocheng Feng（`语言=中文(判据=拼音姓名族属 + 中国 Harbin Institute of Technology 机构；未发信)`） |
+| 机构 | 论文时 Harbin Institute of Technology（Research Center for Social Computing and Information Retrieval）〔PDF 首页；致谢标注通讯作者〕；现况未核 |
+| 代表论文 | CodeBERT: A Pre-Trained Model for Programming and Natural Languages（**#1174** 五作/通讯作者；Findings of EMNLP 2020，arXiv:2002.08155v4） · **A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions**（**#1586** 第 9 作/通讯作者；ACM TOIS 43(2):1–55, 2025，arXiv:2311.05232v2） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `xcfeng@ir.hit.edu.cn`（仅记录，不用于联系）；未找到 A 级现行明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：代码预训练 / NL-PL 表征 / 通讯作者视角的代码生成数据配比 → serves **pretrain / data / harness / zhulong / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2033. Ming Gong（待跟踪（只建档）· CodeBERT #1174 六作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ming Gong（`语言=中文(判据=拼音姓名族属 + 中国 Microsoft Search Technology Center Asia 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Search Technology Center Asia, Beijing〔PDF 首页〕；现况未核 |
+| 代表论文 | CodeBERT: A Pre-Trained Model for Programming and Natural Languages（**#1174** 六作；Findings of EMNLP 2020，arXiv:2002.08155v4） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 十六作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `migon@microsoft.com`（仅记录，不用于联系）；未找到 A 级现行明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：代码预训练 / NL-PL 数据与搜索评测 → serves **pretrain / data / harness / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2034. Linjun Shou（待跟踪（只建档）· CodeBERT #1174 七作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Linjun Shou（`语言=中文(判据=拼音姓名族属 + 中国 Microsoft Search Technology Center Asia 机构；未发信)`） |
+| 机构 | 论文时 Microsoft Search Technology Center Asia, Beijing〔PDF 首页〕；现况未核 |
+| 代表论文 | CodeBERT: A Pre-Trained Model for Programming and Natural Languages（**#1174** 七作；Findings of EMNLP 2020，arXiv:2002.08155v4） | · CodeXGLUE: A Machine Learning Benchmark Dataset for Code Understanding and Generation（**#1645** 十三作；arXiv:2102.04664v2）
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `lisho@microsoft.com`（仅记录，不用于联系）；未找到 A 级现行明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：代码预训练 / NL-PL 双模态目标 / 代码检索评测 → serves **pretrain / data / harness / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2035. Bing Qin（待跟踪（只建档）· CodeBERT #1174 八作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Bing Qin（`语言=中文(判据=拼音姓名族属 + 中国 Harbin Institute of Technology 机构；未发信)`） |
+| 机构 | 论文时 Harbin Institute of Technology（Research Center for Social Computing and Information Retrieval）〔PDF 首页〕；现况未核 |
+| 代表论文 | CodeBERT: A Pre-Trained Model for Programming and Natural Languages（**#1174** 八作；Findings of EMNLP 2020，arXiv:2002.08155v4） · **A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions**（**#1586** 第 10 作；ACM TOIS 43(2):1–55, 2025，arXiv:2311.05232v2） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `qinb@ir.hit.edu.cn`（仅记录，不用于联系）；未找到 A 级现行明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：NLP/代码预训练 / 中文信息检索 → serves **pretrain / data / harness / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2036. Ting Liu（待跟踪（只建档）· CodeBERT #1174 九作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Ting Liu（`语言=中文(判据=拼音姓名族属 + 中国 Harbin Institute of Technology 机构；未发信)`） |
+| 机构 | 论文时 Harbin Institute of Technology（Research Center for Social Computing and Information Retrieval）〔PDF 首页〕；现况未核 |
+| 代表论文 | CodeBERT: A Pre-Trained Model for Programming and Natural Languages（**#1174** 九作；Findings of EMNLP 2020，arXiv:2002.08155v4） · **A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions**（**#1586** 第 11 作；ACM TOIS 43(2):1–55, 2025，arXiv:2311.05232v2） |
+| 邮箱 | PDF 首页明文 2020 旧邮箱 `tliu@ir.hit.edu.cn`（仅记录，不用于联系）；未找到 A 级现行明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：NLP/代码预训练 / 语言模型与检索 → serves **pretrain / data / harness / zhulong**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2037. Jie Huang（待跟踪（只建档）· Large Language Models Cannot Self-Correct Reasoning Yet #1175 共同一作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Jie Huang（`语言=中文(判据=拼音姓名族属 + 美国 UIUC / Google DeepMind 机构；未发信)`） |
+| 机构 | 论文时 Google DeepMind / University of Illinois at Urbana-Champaign〔PDF 首页；共同一作〕；现况未核 |
+| 代表论文 | Large Language Models Cannot Self-Correct Reasoning Yet（**#1175** 共同一作；ICLR 2024，arXiv:2310.01798v2） |
+| 邮箱 | PDF 首页明文 2024 旧邮箱 `jeffhj@illinois.edu`（仅记录，不用于联系）；未找到 A 级现行明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：LLM 推理 / 内禀自纠错评测 / 多智能体辩论与自一致性对照 → serves **harness / zhulong / posttrain / SLM / designflow**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2038. Swaroop Mishra（待跟踪（只建档）· Large Language Models Cannot Self-Correct Reasoning Yet #1175 三作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Swaroop Mishra（`语言=英文(判据=印度姓名族属 + 美国 Google DeepMind 机构；未发信)`） |
+| 机构 | 论文时 Google DeepMind〔PDF 首页〕；现况未核 |
+| 代表论文 | Large Language Models Cannot Self-Correct Reasoning Yet（**#1175** 三作；ICLR 2024，arXiv:2310.01798v2）<br>Learn to Explain: Multimodal Reasoning via Thought Chains for Science Question Answering（**#1530** 二作/共同一作；NeurIPS 2022，arXiv:2209.09513v2） |
+| 邮箱 | PDF 首页未见个人邮箱明文（仅组邮箱，不猜）；未找到 A 级现行明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：推理评测 / 自纠错实验设计 / 数据构造 → serves **harness / zhulong / posttrain / data / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2039. Huaixiu Steven Zheng（待跟踪（只建档）· Large Language Models Cannot Self-Correct Reasoning Yet #1175 四作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Huaixiu Steven Zheng（`语言=中文(判据=拼音姓名族属 + 美国 Google DeepMind 机构；未发信)`） |
+| 机构 | 论文时 Google DeepMind〔PDF 首页〕；现况未核 |
+| 代表论文 | Large Language Models Cannot Self-Correct Reasoning Yet（**#1175** 四作；ICLR 2024，arXiv:2310.01798v2） |
+| 邮箱 | PDF 首页未见个人邮箱明文（仅组邮箱，不猜）；未找到 A 级现行明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：LLM 推理 / 评测设计 → serves **harness / zhulong / posttrain**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+
+### 2040. Adams Wei Yu（待跟踪（只建档）· Large Language Models Cannot Self-Correct Reasoning Yet #1175 五作）
+
+| 字段 | 内容 |
+|:--|:--|
+| 姓名 | Adams Wei Yu（`语言=中文(判据=华人拼音姓名族属 + 美国 Google DeepMind 机构；未发信)`） |
+| 机构 | 论文时 Google DeepMind〔PDF 首页〕；现况未核 |
+| 代表论文 | Large Language Models Cannot Self-Correct Reasoning Yet（**#1175** 五作；ICLR 2024，arXiv:2310.01798v2） · SimVLM: Simple Visual Language Model Pretraining with Weak Supervision（**#1436** 三作；ICLR 2022，arXiv:2108.10904v3） |
+| 邮箱 | PDF 首页未见个人邮箱明文（仅组邮箱，不猜）；未找到 A 级现行明文邮箱（不猜） |
+| 主页 | 未找到可访问现行个人页（不猜） |
+| X 账号 | 未找到 X（不猜） |
+| 状态 | **待跟踪（只建档）** |
+| 备注 | 价值点：LLM 推理 / 自纠错 / 评测协议 → serves **harness / zhulong / posttrain / SLM**；未发信：无 A 级现行邮箱 + 无 xianlun 中文版； |
+

@@ -46,8 +46,8 @@
 <div class="wrap">
 <header class="hero">
   <h1>论文观察日报 · 2027-01-02</h1>
-  <div class="sub">research 线 · 双轨（A 最新论文 50% / B 经典论文 50%）· <b>r731（07:00 时窗 · 今日第八轮）</b> · A 轨 3/5（早报）· B 轨 今日 +6 → 1745（#1740–#1745）；作者网 5331（X 252）；发信 413（今日 0/36）</div>
-  <div class="meta">今日进度：A 轨 <b>3 / 5</b>（早报 3 篇；晚报复盘 2 篇待 18:00 时窗）｜ B 轨 <b>+6 → 1745</b> ｜ 作者网 <b>5331</b>（X 252；r730 +26 → r731 +40）｜ 发信 <b>413</b>（今日 0/36）｜ 回信 <b>0 新</b>（IMAP 125；实质 27 封/26 人 ≈6.54% + 婉拒 4 + 自动 1 = 31/30 ≈7.51%）｜ 每日译介 0/2 待办 ｜ 每日视频 0/1 待办</div>
+  <div class="sub">research 线 · 双轨（A 最新论文 50% / B 经典论文 50%）· <b>r732（08:00 时窗 · 今日第九轮）</b> · A 轨 3/5（早报；晚 2 篇待 18:00）· B 轨 今日 +9 → 1748（#1740–#1748）；作者网 5339（X 252）；发信 413（今日 0/36）</div>
+  <div class="meta">今日进度：A 轨 <b>3 / 5</b>（早报 3 篇；晚报复盘 2 篇待 18:00 时窗）｜ B 轨 <b>+9 → 1748</b> ｜ 作者网 <b>5339</b>（X 252；r730 +26 → r731 +40 → r732 +8）｜ 发信 <b>413</b>（今日 0/36）｜ 回信 <b>0 新</b>（IMAP 125；实质 27 封/26 人 ≈6.54% + 婉拒 4 + 自动 1 = 31/30 ≈7.51%）｜ 每日译介 0/2 待办 ｜ 每日视频 0/1 待办</div>
   <div class="meta">数据源：arXiv API（<code>export.arxiv.org</code>，r730 15/15 查询 <code>HTTP 200</code> + XML + 真实 <code>published</code>；<code>window_mode=override</code> 96h，kept 268 / dropped 305；A 轨 3/3 abs+PDF 实测核）· OpenAlex · Crossref · Semantic Scholar（查询日 2027-01-02，禁跨源比较）</div>
 </header>
 <div class="note">⚠️ <b>推荐 = 待读线索，非结论</b>。所有论文数字均为<b>作者自报</b>，本线<b>未复现</b>；A 轨每条 abs 均实测 <code>HTTP 200</code> + XML + 真实 <code>published</code>，PDF <code>%PDF-</code> + <code>pdftotext</code> 核；B 轨为经典论文（不计入每日 5 篇额度）。</div>
@@ -186,6 +186,42 @@
 </div>
 
 
+
+<h4 class="sec" style="margin-top:1.2em">r732 增量（+3 → 1748 · #1746–#1748）</h4>
+
+<div class="card">
+  <h4>#1746 Multimodal Machine Learning: A Survey and Taxonomy <span class="tag b">经典</span></h4>
+  <table class="kv">
+    <tr><th>作者/机构</th><td>Tadas Baltrušaitis · Chaitanya Ahuja · Louis-Philippe Morency（3 位；Carnegie Mellon University, Language Technologies Institute）</td></tr>
+    <tr><th>出处</th><td>IEEE TPAMI 41(2):423–443，2019，DOI <a href="https://doi.org/10.1109/TPAMI.2018.2798607">10.1109/TPAMI.2018.2798607</a>；arXiv:1705.09406v2（2017-05-26 / v2 2017-08-01，cs.LG；20 页 / 19,892 词）</td></tr>
+    <tr><th>被引</th><td>OpenAlex <b>8,069</b>（W2619383789）· Crossref <b>4,926</b> · S2 <b>5,722</b>（查询日 2027-01-02，禁跨源比较）— ≥500 ✔</td></tr>
+    <tr><th>一句话贡献</th><td>系统综述多模态机器学习并提出共同分类法：<b>超越 early / late fusion 二分</b>，识别五大核心挑战——representation / translation / alignment / fusion / co-learning；汇总应用（Table 1）、表示（Table 2）与翻译分类（Table 3）；综述无统一基准数字。</td></tr>
+    <tr><th>与我们工作的关系</th><td><b>§07（主）</b> 给「结构化优先 / 视觉补位」一套可引词汇（表示 / 翻译 / 对齐 / 融合 / 协同学习），提示 Engineering State 须显式记录模态、对齐依据与翻译假设；<b>vision（主）</b>；<b>harness / data / designflow / zhulong（辅）</b>；<b>pretrain / posttrain / SLM</b>：无直接建议（显式「无」）。</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h4>#1747 One-shot Learning with Memory-Augmented Neural Networks（MANN）<span class="tag b">经典</span></h4>
+  <table class="kv">
+    <tr><th>作者/机构</th><td>Adam Santoro · Sergey Bartunov · Matthew Botvinick 等 5 位（+ Daan Wierstra · Timothy Lillicrap；Google DeepMind / HSE）</td></tr>
+    <tr><th>出处</th><td>ICML 2016（PMLR 48 pp.1842–1850，题 Meta-learning with memory-augmented neural networks）；arXiv:1605.06065v1（2016-05-19，cs.LG；13 页 / 7,632 词）</td></tr>
+    <tr><th>被引</th><td>OpenAlex <b>2,661</b>（会议 W2472819217；另预印本 588）· Crossref 404（PMLR 无 DOI）· S2 429（查询日 2027-01-02，禁跨源比较）— ≥500 ✔</td></tr>
+    <tr><th>一句话贡献</th><td>记忆增强神经网络 MANN：内容寻址外部记忆（不依赖位置寻址）+ 元学习，使网络<b>不更新权重</b>即可快速绑定新类别；Omniglot 第 2 次呈现 82.8% / 第 5 次 94.9% / 第 10 次 98.1%（人类 57.3 / 92.4），正文称每实例超过人类；另做记忆擦除干扰与 curriculum 消融。</td></tr>
+    <tr><th>与我们工作的关系</th><td><b>§09（主）</b> 「任务内快速适应 ≠ 参数更新」经典先例：外置内容寻址记忆直接类比 API Memory / Workflow·Trace / Negative Experience；记忆写入需标签/上下文/时间偏移；<b>harness（主）</b> 第 k 次呈现准确率与 memory-wipe 干扰协议；<b>data / designflow / zhulong（辅）</b>；<b>pretrain / posttrain / vision / SLM</b>：无直接建议（显式「无」）。</td></tr>
+  </table>
+</div>
+
+<div class="card">
+  <h4>#1748 Multimodal Learning with Transformers: A Survey <span class="tag b">经典</span></h4>
+  <table class="kv">
+    <tr><th>作者/机构</th><td>Peng Xu · Xiatian Zhu · David A. Clifton（3 位；Tsinghua University / University of Surrey / University of Oxford）</td></tr>
+    <tr><th>出处</th><td>IEEE TPAMI 45(10):12113–12132，2023，DOI <a href="https://doi.org/10.1109/TPAMI.2023.3275156">10.1109/TPAMI.2023.3275156</a>；arXiv:2206.06488v2（2022-06-13 / v2 2023-05-10，cs.CV；21 页 / 19,707 词）</td></tr>
+    <tr><th>被引</th><td>OpenAlex <b>1,763</b>（W4376226279）· Crossref <b>1,088</b> · S2 429（查询日 2027-01-02，禁跨源比较）— ≥500 ✔</td></tr>
+    <tr><th>一句话贡献</th><td>多模态 Transformer 综述：应用 × 挑战双层分类法（挑战沿用 #1746 五挑战）；按<b>多模态预训练</b>与<b>任务专用</b>两大范式综述应用，归纳共性挑战与开放问题；综述无新实验数字。</td></tr>
+    <tr><th>与我们工作的关系</th><td><b>§07（主）</b> 为「感知器如何接入主模型」提供两范式对照（统一预训练编码 vs 结构化接口 + 任务专用融合），支持设计「纯结构化 / 结构化+视觉 / 端到端 MLLM」公平对照；<b>vision（主）</b>；<b>pretrain / posttrain / data / harness / designflow / zhulong（辅）</b>；<b>SLM</b>：无直接建议（显式「无」）。</td></tr>
+  </table>
+</div>
+
 <h3 class="sec">对各线的可执行建议（6 线 · r730 增量）</h3>
 <table class="lines">
   <tr><th>线</th><th>可执行建议（r730 增量）</th></tr>
@@ -223,8 +259,19 @@
   <tr><td>V7 §07/§09 报告</td><td>107,280 B（sha256 <code>8127b22e…</code>；0 script / 0 img）复核有效未改；V7 源副本本机本轮未见（上次 md5 <code>3e558279…</code>）</td></tr>
 </table>
 
+
+<h3 class="sec">附 · r732（08:00 时窗）核验与运行状态</h3>
+<table class="lines">
+  <tr><th>项目</th><th>结果</th></tr>
+  <tr><td>B 轨核验</td><td>OpenAlex 3/3 <code>200</code>（8,069 / 2,661+588 / 1,763；W2619383789 / W2472819217+W2399033357 / W4376226279）；Crossref DOI 2/3 <code>200</code>（4,926 / 1,088；#1747 PMLR 无 DOI）+ arXiv DOI 3/3 <code>404</code>；S2 #1746 <code>200</code> 5,722、#1747/#1748 <code>429</code>；arXiv API #1747/#1748 <code>200</code> + atom、#1746 <code>429</code>（abs 页 42,494 B + submission history + PDF 核）；abs 42,494 / 43,131 / 40,599 B；PDF 1,978,278 B / 20 页 / 19,892 词；2,250,804 B / 13 页 / 7,632 词；946,657 B / 21 页 / 19,707 词；条目级查重 0</td></tr>
+  <tr><td>作者网</td><td>+8 → <b>5339</b>（X 252 不变；新 #5332–#5339；既有 #4534 / #4588 增补 #1747 代表作；⚠️ Peng Xu #5339 与 #3085 / #4868 同名不同机构未合并；归档 #2001–#2040 全文 → <code>AUTHORS_SNAPSHOTS_ARCHIVE.md</code> 896,759 → 940,004 B）</td></tr>
+  <tr><td>发信 / 回信</td><td>发信 <b>+0 → 413</b>（今日 0/36；三篇 xianlun <code>/abs</code> 与 <code>v1</code>–<code>v5</code> 全 404 ⇒ 不发信；DO_NOT_EMAIL 0 命中）；IMAP 只读 <b>125</b>（与 r731 持平；msg123–125 为 GitHub Actions 通知，非回信）</td></tr>
+  <tr><td>体积</td><td>归档 #1743–#1745 全文 → <code>PAPERS_SNAPSHOTS_ARCHIVE.md</code>（2,455,980 → 2,471,548 B）；<code>PAPERS.md</code> <b>5,233,808 B</b> &lt; 5 MiB（余 9,072 B）；<code>AUTHORS.md</code> <b>5,178,391 B</b> &lt; 5 MiB（余 64,489 B）</td></tr>
+  <tr><td>V7 §07/§09 报告</td><td>107,280 B（sha256 <code>8127b22e…</code>；0 script / 0 img）复核有效未改；V7 源副本本轮未见（上次 md5 <code>3e558279…</code>）</td></tr>
+</table>
+
 <footer>
-  research 线 · <code>research/daily/2027-01-02.html</code> ｜ ⚠️ 推荐 = 待读线索，非结论；数字为作者自报、本线未复现 ｜ 生成：2027-01-02 07:xx CST（r730 早报 + r731 · 07:00 时窗增量）
+  research 线 · <code>research/daily/2027-01-02.html</code> ｜ ⚠️ 推荐 = 待读线索，非结论；数字为作者自报、本线未复现 ｜ 生成：2027-01-02 08:xx CST（r730 早报 + r731–r732 · 07:00–08:00 时窗增量）
 </footer>
 </div>
 </body>
