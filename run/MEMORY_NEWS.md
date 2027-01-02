@@ -15,6 +15,7 @@ PHASE:        常态采集（第 11 批 P0 已完成 · 第 13 批头条涨粉�
 - 本轮新增: **R649=3 条**（§4 1/§5 2；有图 3/无图 0；只存 URL 未下载）。R649 发布 1（带图图文文章）+ 先论引流 0（今日 2/2 已满）+ 自赞 1 + 引流评论 5/5 落库 + 回评 0/3；SEEN 6,461 / INDEX 14
 - 阻塞: ① 共享工作树正常 ② 番茄建书待人工裁断 ③ 长期：图核验用 `read` ④ CDP 9222 正常（登录态保持）⑤ push 正常（R647 `dee784a` 后 ahead 0） ⑥ `xianlun_papers/LEDGER.md` 已见（最新 12-21 `2612.28436v1`） ⑦ IT之家 首图常带站标 logo+域名 ⇒ 发布前裁去站标/域名 ⑧ 后台列表「审核中」与公开页可访问可并存（R515/R516/R636/R639–R647）⇒ 下轮刷新复核，不重复发布 ⑨ 评论提交后 reload RECHECK 可能延迟；按计数 +1 且页内见本号文本+「删除」判落库 ⑩ 跨窗/同窗续跑发微头条、发评论前先查作者页/候选页防重复 ⑪ 引流评论查重须同时读文章页内本号评论 ⑫ 部分帖禁评 toast「拉黑此用户，您不能进行此操作」⇒ 换帖不重试 ⑬ 先论引流写法改版：旧两条（MemGPT/DGPO）标「旧写法（已限流）」不重发不删 ⑭ 图文封面最小 452×352 ⑮ 台标/电视台角标属他人水印 ⇒ 发布前裁去 ⑯ 上传配图流程顺序：`upload.py`→`click_confirm_img.py`→`cap_type.py`（R647 实证；cap_type 需图插入正文后才有 textarea） ⑰ 引流微头条图片走编辑器下方上传列表，上传后等 2s 点「确定」 ⑱ 发布选题引 research daily news_ready 须标「数字为作者自报，本号未复现」+ 📄 引用 research ⑲ 纯文字发布：封面默认「单图」无图时点「预览并发布」无反应，须先改选封面「无封面」再预览发布（R648 实证） ⑳ 发布页新标签偶发 `Page.navigate` 超时停在 about:blank，重试新建标签可成功（R649 第 4 次成功，非阻塞）
 - ERROR_COUNT:  0
+- 📌 提交：`500a16e`（R649，9 files）；`git push origin main` **成功**（`08feeb3..500a16e`，ahead 0）
 - 📌 提交：`6ce2e09`（R648，8 files）；`git push origin main` **成功**（`b4fb048..6ce2e09`，ahead 0）
 - 📌 提交：`dee784a`（R647，9 files）；`git push origin main` **成功**（`8b3a80e..dee784a`，ahead 0）
 - 📌 提交：`a7b72c5`（R646，6 files）；`git push origin main` **成功**（`db2e873..a7b72c5`，ahead 0）
