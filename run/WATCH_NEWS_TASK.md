@@ -350,8 +350,8 @@ supervisor 巡检：`git pull` 读 `MEMORY_NEWS.md` 顶部 + `news/` 最新摘�
 1. 读现状：`MEMORY_NEWS.md` 顶部快照 + `news/SEEN.md`（已收录，避免重复）+ `news/<今天>.md`（已写部分）。
 2. 定窗口：确认上次采集时间（见 `MEMORY_NEWS.md` 流水）→ 本轮优先覆盖上次之后的新增。
 3. 逐类搜索：对 §1 每类跑 1~3 条查询（优先用 `search_news`；中文补充用 `web_search`），拿到候选列表。
-   - **🆕 3-b 先查 research 日报（2026-11-11 用户令）**：每轮开工先看 `run/research/daily/<今天>.html` 与 `index.html`。
-     日报里凡标了 `news_ready` 的条目（含大众化标题 + arXiv 链接 + 已核验数字 + 可选配图 URL），**直接列为候选**，
+   - **🆕 3-b 先查 research 取料台账（2026-11-11 用户令；2027-01-02 起日报 HTML 停写 ⇒ 改看 `run/research/<今天>.md`）**：每轮开工先看 `run/research/<今天>.md`（research 线的当日台账；`research/daily/*.html` 已停写）。
+     里面凡标了 `news_ready` 的条目（含大众化标题 + arXiv 链接 + 已核验数字 + 可选配图 URL），**直接列为候选**，
      按 §0.1「论文口径 A」处理。**不重复做 research 已做的核验**（PDF 下载 / 数字比对），但要自行确认
      「该论文是否已被主流媒体报道」——若已被 IT之家/量子位等报过，则改引媒体报道，不重复造标题。
 4. 筛与去重：主键 = 链接 + 标题近似（查 `SEEN.md` 中英文专名 + 译名双查）；只留有明确来源的相关条目；每轮 8~20 条（宁精勿多）。
@@ -411,7 +411,7 @@ supervisor 巡检：`git pull` 读 `MEMORY_NEWS.md` 顶部 + `news/` 最新摘�
 ## 4. 操作要点（禁令见文首「📋 禁令总表」，本节只讲**怎么做**）
 
 1. **数字先入账，再发布**：正文里任何数字/比例/奖项/金额，发布前须满足「`news/<date>.md` 有对应条目 + 可点链接 + `SEEN.md` 已登记」，否则只写定性表述。
-   - **例外（2026-11-11）**：引用 `research/daily/<date>.html` 已核验条目视为已入账，需 ① `news/<date>.md` 写 `📄 引用 research <date> · 论文 <arxiv_id> · <一句话>`；② 附 `https://arxiv.org/abs/<arxiv_id>`；③ 数字后标「论文作者自报，本号未复现」。二手转述不算。
+   - **例外（2026-11-11）**：引用 `research/<date>.md` 里已核验的条目视为已入账，需 ① `news/<date>.md` 写 `📄 引用 research <date> · 论文 <arxiv_id> · <一句话>`；② 附 `https://arxiv.org/abs/<arxiv_id>`；③ 数字后标「论文作者自报，本号未复现」。二手转述不算。
 3. **不占 GPU、不登录训练机**：本线只做网络采集与文本整理。
 4. **台账诚信**：台账/日志只记真实发生的事；允许标 `record-only(补记/自检)`；跨天重复运行只算 1 天。
 5. **指标未达标如实写**：写「未达标 + 当前实际值」，不许改口径/挑样本/刷台账/改时间戳。

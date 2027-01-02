@@ -1,22 +1,39 @@
 # WATCH_RESEARCH_TASK.md — 观察哨 · research agent 任务书
 
-> 🟥🟥 **用户令 · 2027-01-02（优先级调整 · 最高优先）** — 暂停「B 轨经典论文 +3」「作者网/发信」，每日额度让给「每日译介（→上传先论）」与「每日论文视频（→上传头条）」。
+> 🟥🟥🟥 **用户令 · 2027-01-02（🛑 主线改版 · 最高优先）— 停写日报；主线 =「找论文 → 译成中文上传先论 → 做成视频上传头条」，论文一半最新一半经典；按小时排班**
 >
-> **用户原话**：「修改任务书 调整优先级 暂停「B 轨经典论文 +3」和「作者网/发信」。确保翻译论文（上传先论）和上传视频有结果。」
+> **用户原话**：「日报不用写了 主要的工作就是找论文翻译做视频上传 这个论文一半最新一半经典 你帮我安排一下时间」
 >
-> 1. **暂停（不做）**：`research/classic/PAPERS.md` B 轨 +3 · `classic/AUTHORS.md` 作者网扩线 · 新作者发信（`RESEARCH_MAIL_SPEC` 每轮 ≤3/每日 36 封）· X 账号扩盘 · B 轨 OA/Crossref/S2 查询。**仍做**：已收到的回信归档 / 中文旁注 / DO_NOT_EMAIL / 回信建档。
-> 2. **每天必做（P0）**：
->    - **① 译介（上传先论）≥1 篇/天**：A 轨入选论文里 `curl -s -o /dev/null -w "%{http_code}" http://xianlun.cn/abs/<arXiv>v1` 非 200 的 → 按 `run/skills/xianlun-paper-translate-upload/SKILL.md` 译传 → `xianlun_papers/LEDGER.md` 加 1 行。**卡住（缺 .sty/编译不过）当轮换下一篇**，不许连卡两轮；`0807.3917v1` 直接跳过。
->    - **② 论文视频（上传头条）1 条/天**：照 `run/skills/paper2video/SKILL.md` + 本文件「用户令 · 2026-12-20」6 步；**成片必须上传**（CDP 9222 → `mp.toutiao.com` 视频发布），`research/video/out/MANIFEST.md` 加 1 行含头条链接。**积压优先**：`2612.41332`（成片已交付未发布）下一轮先发。上传不通 → 记 `BLOCKED: <原因>` 并填 MANIFEST「待 news 代发」列。
-> 3. **A 轨（每天 5 篇 + 日报 HTML）照旧**。
-> 4. **恢复只认用户令**；恢复前不得自行做 B 轨 +3 或发信。
-> 5. **记账（硬性）**：每轮 `MEMORY_RESEARCH.md` 的「本轮新增」必须写明 `译介: +N 篇（<arXiv>）` / `视频: +1 条（<arXiv> → 头条 <链接>）`；没完成写 `0（原因）`。
+> **① 停掉：** `research/daily/<date>.html` 日报 HTML **停写**（`daily/index.html` 也不再更新）；A 轨「每天 5 篇推荐论文」**不再作为交付物**（保留为取料渠道，见 ②）。
+>
+> **② 新主线（唯一交付物，每天按表走）**：**找论文 → 译中文 → 上先论 → 做视频 → 上头条**。取料**一半最新、一半经典**：
+> - **最新**：arXiv 近 72h（§1 关注领域）；每天换不同论文，不重复（查 `SEEN.md` / `xianlun_papers/LEDGER.md`）。
+> - **经典**：领域奠基/高引论文（`research/classic/PAPERS.md` 既有池子 + 必读清单；**不是**恢复 B 轨 +3，只挑「适合做视频」的 1 篇）。
+> - **两者交替**：**按小时交替**（见 ③：01,05,09,13,17,21 = 最新 / 03,07,11,15,19,23 = 经典）⇒ 每天 **6 最新 + 6 经典**，各占一半。
+>
+> **③ 24 小时排班（每小时 1 轮 = 24 时窗，`SCHEDULE_HOURS=0..23`）** —— 一条规则，**按小时奇偶分班**：
+>
+> - **奇数时窗（01,03,05,…,23）= 🔍 找论文 + ✍️ 译传先论**：找 1 篇（**最新/经典交替**：01,05,09,13,17,21 = 最新；03,07,11,15,19,23 = 经典 ⇒ 当天 6 最新 + 6 经典）；按 `run/skills/xianlun-paper-translate-upload/SKILL.md` 译成中文 → 传先论（`/abs` 与 `/pdf` 200）→ `xianlun_papers/LEDGER.md` 加 1 行。
+> - **偶数时窗（02,04,06,…,22）= 🎬 做视频 + 上传头条**：把**上一个奇数时窗**那篇 → `run/skills/paper2video/SKILL.md` → 上传头条（CDP 9222，`mp.toutiao.com`）→ `research/video/out/MANIFEST.md` 加 1 行含头条链接。
+> - **00 时窗 = 🎬 视频（23 点那篇）+ 📝 收尾**（记账 / 补推 / 清理）。
+>
+> **④ 顺延规则（硬性 · 别欠账）**：某时窗没做完（编译不过 / 视频没渲完 / 上传被拦）→ **下一轮先接着做完**（先补再做新一轮），不许跳过去；卡住换稿照旧（缺 `.sty` / 编译不过 ⇒ 当轮换下一篇，`0807.3917v1` 直接跳过）。
+>
+> **⑤ 记账（硬性）**：每轮 `MEMORY_RESEARCH.md` 的「本轮新增」必须写明 `译介: +N 篇（<arXiv>）` 或 `视频: +1 条（<arXiv> → 头条 <链接>）`；没完成写 `0（原因）`。
+>
+> **⑥ 仍然暂停**：B 轨经典 +3（`classic/PAPERS.md` 不再每日扩写；仅可从中挑片）· 作者网 / 新作者发信（只认用户令恢复）。
+>
+> ---
+>
+> > 🟥 **用户令 · 2027-01-02（早先·优先级调整）**（**已被上面「主线改版」取代**）：用户原话「修改任务书 调整优先级 暂停「B 轨经典论文 +3」和「作者网/发信」。确保翻译论文（上传先论）和上传视频有结果。」
+> > - **仍有效**：**暂停** = `classic/PAPERS.md` B 轨 +3 · `classic/AUTHORS.md` 作者网扩线 · 新作者发信（`RESEARCH_MAIL_SPEC`）· X 账号扩盘 · B 轨 OA/Crossref/S2 查询；**仍做** = 已收到的回信归档 / 中文旁注 / DO_NOT_EMAIL / 回信建档。恢复只认用户令。
+> > - **仍有效**：译传前查 `curl -s -o /dev/null -w "%{http_code}" http://xianlun.cn/abs/<arXiv>v1`；卡住（缺 .sty/编译不过）当轮换下一篇，`0807.3917v1` 直接跳过；视频上传不通 → 记 `BLOCKED: <原因>` 填 MANIFEST「待 news 代发」列；**积压优先** `2612.41332`（成片已交付未发布）。
 
 
 > 📦 已归档 · 2026-12-27 两块用户令（V7 §07/§09 报告令 / V4 改进报告令，均已交付）→ `WATCH_RESEARCH_TASK_ARCHIVE.md`「归档块 · 2027-01-02」原文
 
 
-> 🟢 **用户令 · 2026-12-19 — 每日调研论文「译成中文 → 上传先论空间」（最高优先 · 与每日 5 篇/日报并列）**
+> 🟢 **用户令 · 2026-12-19 — 每日调研论文「译成中文 → 上传先论空间」（最高优先）**
 >
 > **用户令**：「安排 research 每天调研的论文翻译上传给 xianlun；把本机的 `xianlun-paper-translate-upload` skill 拷贝给它」。
 > skill 已入仓：`doc/personal-watch/run/skills/xianlun-paper-translate-upload/`（`SKILL.md` + `scripts/submit_form.py` + `scripts/publish.py`）——**开工前先读 `SKILL.md` 全文**（五条铁律 / 决策树 / 中文适配 / 校验 / 发布 / 验收清单都在里面）。
@@ -47,7 +64,7 @@
 
 **每天 1 条，按下面 6 步走（做完当轮做满，别留碎活）：**
 
-1. **选片（每天 1 篇）**：当日 A 轨 5 篇里挑 **最适合视频化** 的 1 篇（科普口径：大众看得懂 + 有反直觉结论/直观画面 + 可讲清）。**硬前置**：该论文的 xianlun 中文版必须已在站上 ——
+1. **选片**：**取上一个奇数时窗译好的那篇**（见文首 2027-01-02 主线改版排班；不再「从当日 A 轨 5 篇里挑」）。**硬前置**：该论文的 xianlun 中文版必须已在站上 ——
    `curl -s -o /dev/null -w "%{http_code}" http://xianlun.cn/abs/<arXiv>v1` == **200**。
    不是 200 → **先按 `run/skills/xianlun-paper-translate-upload/SKILL.md` 译传**；当天来不及 → 从「近 7 天已译传但还没做过视频」的池子里挑 1 篇（在 `MANIFEST.md` 注明「顺延」）。
 2. **做视频（2–3 分钟，不必卡 120s）**：照 `run/skills/paper2video/SKILL.md`：
@@ -59,8 +76,8 @@
    - 标题 ≤30 字、钩子式、**不夸大**；封面抽成片 1 帧（🚫 水印/二维码/外链）；勾选「引用 AI」声明。
    - **简介必须带 xianlun 论文链接**：`http://xianlun.cn/abs/<arXiv>`（纯文本）。被拦 → 降级 `xianlun.cn/abs/<arXiv>` → 仍拦 →「先论空间 xianlun.cn，论文编号 <arXiv>」；实测写进 `news/toutiao/STYLE.md`「先论引流实测」节。
    - **入口不通 / 账号未登录 / 被限流** → 记 `BLOCKED: <原因>`，把「成片路径 + 标题 + 简介」填到 `MANIFEST.md` 的「待 news 代发」列 → 交 news 下一轮代发（同轮在 daily-memories 记一行）。
-5. **记账**：`research/video/out/<YYYY-MM-DD>_<arXiv>.mp4`（≤20MB 可 `git add -f` 入库；>20MB 只入 MANIFEST 外链）+ `MANIFEST.md` 增 1 行（日期/arXiv/时长/大小/MD5/头条链接/状态）+ `research/video/scripts/<arXiv>.md` + `research/daily/<date>.html` 与 `MEMORY_RESEARCH.md` 各 1 行。
-6. **节律与停止**：每天 **1 条**（建议在当日 **18:00 时窗**做，与日报同期）；**停 / 改频 / 改口径只认用户令**。
+5. **记账**：`research/video/out/<YYYY-MM-DD>_<arXiv>.mp4`（≤20MB 可 `git add -f` 入库；>20MB 只入 MANIFEST 外链）+ `MANIFEST.md` 增 1 行（日期/arXiv/时长/大小/MD5/头条链接/状态）+ `research/video/scripts/<arXiv>.md` + `MEMORY_RESEARCH.md` 1 行。（**日报 `research/daily/<date>.html` 已停写**，不再写。）
+6. **节律与停止**：**按 24 时窗排班 —— 偶数时窗（02/04/…/22）+ 00 各 1 条**（详见文首「用户令 · 2027-01-02 主线改版」）；**停 / 改频 / 改口径只认用户令**。
    - 若本机（Linux 服务器）缺 node/Chrome 无法渲染 → 先跑 `env_check.py` 按提示装（`apt install nodejs npm chromium ffmpeg fluidsynth fluid-soundfont-gm fonts-noto-cjk`；`pip install pillow numpy mido edge-tts`；`cd web && npm i puppeteer-core`）；
      实在装不了 → 只写 `spec.py` + `web/scene*.js` + 口播稿，把项目目录放进 `research/video/projects/`，在 `MANIFEST.md` 标「**待 supervisor 本机代渲**」（Windows 本机工具链已验证），**不空转**。
    - edge-tts 需联网：服务器上必要时 `export HTTPS_PROXY=http://127.0.0.1:7897`。
@@ -87,9 +104,9 @@
 
 > 用户原话：「把 research 的出口，从给 paul.liu@cxmt.com 发邮件，改成生成论文观察日报 HTML；并在 pretrain/vision/harness/data/zhulong/designflow 的任务书中常驻一个指向 research 日报的路径链接。」
 
-**① 出口**：🚫 停止一切「每日论文日报」邮件（含分包）；✅ 唯一出口 = `research/daily/<YYYY-MM-DD>.html` + 每轮更新的 `daily/index.html`。（作者请教信另走 `RESEARCH_MAIL_SPEC.md`，其发信已于 2027-01-02 暂停 — 见文首。）
+**① 出口**：🚫 停止一切「每日论文日报」邮件（含分包）；⚠️ **2027-01-02 起日报 HTML 停写** —— 出口改为「译介（先论）+ 论文视频（头条）」，本条原「唯一出口 = `research/daily/<YYYY-MM-DD>.html` + `daily/index.html`」**已废止**。（作者请教信另走 `RESEARCH_MAIL_SPEC.md`，其发信已于 2027-01-02 暂停 — 见文首。）
 
-**② 6 线联动**：每期日报必含「对各线的可执行建议」节，覆盖 6 线（无建议的显式写「无」，🚫 不许凑数）：
+**② 6 线联动**：⚠️ **已随日报停写而废止**（原「每期日报必含 6 线建议」不再要求）。下表留作参考（各线任务书与关注点）：
 
 | 线 | 任务书 | 关注点 |
 |:--|:--|:--|
@@ -164,7 +181,7 @@
 
 ### 🆕 运维指令 · 2026-11-11（给 news 供料：`news_ready` 标记）· 用户令 · 最高优先
 
-**背景**：research 与 news 两条线此前平行，news 从未引用过 research 产出。现打通：**每期日报的「科普」类条目，就地产出一条 `news_ready` 块**，供 news 直接取用。（另一类供料 `voice_ready` 见文首 §5。）
+**背景**：research 与 news 两条线此前平行，news 从未引用过 research 产出。现打通：**「科普」类条目就地产出一条 `news_ready` 块**，供 news 直接取用（写进 `research/<date>.md`；日报 HTML 已停写）。（另一类供料 `voice_ready` 见文首 §5。）
 
 **① 产出（只针对「科普」类，借鉴类不产）** —— 在论文条目后加折叠块：
 
@@ -190,21 +207,20 @@
 
 **④ 口径**：所有数字标「论文作者自报，未复现」；🚫 不改写原题（大众标题只是给 news 的建议）；🚫 不代替 news 做发布判断。
 
-**⑤ 位置**：写在当日 `research/daily/<date>.html` 内；`daily/index.html` 当日行尾加 `📰 news_ready n 条`。
+**⑤ 位置**：写在当日 `research/<date>.md`（台账）内（**日报 HTML 已停写** ⇒ 不再写 `daily/<date>.html`；`daily/index.html` 也不再更）。
 
 
-### 🎯 A 轨规范 · 每天 5 篇推荐论文（早 3 / 晚 2）→ 日报 HTML · 每轮先读
+### 🎯 A 轨规范 · 取料（找论文）· 每轮先读
 
-> 额度（2026-11-11 松绑）：**目标每天 5 篇**（06:00 出 3、18:00 出 2）。合格不足 ⇒ **少收并写明「今日合格仅 n 篇 + 为什么」**；🚫 不许拿超窗/低质/重复/非一手凑数。
-> 产出：`research/daily/<YYYY-MM-DD>.html` —— 自包含单文件（内联 CSS、零外链、离线可开）。
->   - 同一文件当天写两遍：06:00 生成 3 篇；18:00 补齐 4/5 篇 + 修订 + 追加 `## 晚报变更说明（AM → PM）`。
->   - 页头：日期 · 早报/晚报 · 进度 `3/5 → 5/5` · 数据源 · 生成时间 · 免责（「推荐 = 待读线索，非结论」）。
->   - **每条 8 字段**：① 序号 ② 原文标题（英文原题照抄，🚫 不许改写/翻译）③ 中文一句话 ④ 作者/机构（前 3 + et al）⑤ 提交/更新日期 ⑥ 分类 + 标签（`借鉴`/`科普`）⑦ arXiv abs 链接 ⑧ 推荐理由。
->   - 每篇须实测证据：`HTTP 200` + `Content-Type: XML` + 有 `published`（铁律「`200 ≠ 有料`」）；🚫 拿不到即不收。
->   - 去重：与 `SEEN.md` / `papers.jsonl` / `TOP_K.jsonl` / 近 7 天 `daily/*.html` 不重复（同一 arXiv ID 只出现一次）。
->   - 顺手：维护 `research/daily/index.html`（按日倒序，每次只动 1–2 行）。
-> 口径护栏：只写「推荐 / 待读」，🚫 不得写「已验证结论 / 可复现收益 / SOTA 已证」；🚫 不夸大（用「SOTA/首次/颠覆」须指到原文出处）；标题与摘要不得曲解原文。
-> 铁律：arXiv 限速 ≥3s · 每轮自己 `commit+push`（心跳 / 日报 / 提交推送 / `git status -sb` 自检）。
+> ⚠️ **2027-01-02 用户令：`research/daily/*.html` 日报 HTML 已停写**（`daily/index.html` 不再更新）。本节只留「找论文」的取料判据，不再要求出日报。
+>
+> - **每天找 12 篇**（排班：每个奇数时窗 1 篇：01/03/05/07/09/11/13/15/17/19/21/23 各 1 篇）。
+> - **一半最新、一半经典**：**最新** = arXiv 近 72h（§1 关注领域）；**经典** = `research/classic/PAPERS.md` 既有池子（代表作/高引/奠基，适合做科普视频的优先）。
+> - 每篇须实测证据：`HTTP 200` + `Content-Type: XML` + 有 `published`（铁律「`200 ≠ 有料`」）；🚫 拿不到即换。
+> - 去重：与 `SEEN.md` / `papers.jsonl` / `xianlun_papers/LEDGER.md` / `research/video/out/MANIFEST.md` 不重复（同一 arXiv ID 只做一次）。
+> - 选中即入 `research/<YYYY-MM-DD>.md`（§3 格式，作为台账，非日报 HTML）。
+> 口径护栏：🚫 不得写「已验证结论 / 可复现收益 / SOTA 已证」；🚫 不夸大（用「SOTA/首次/颠覆」须指到原文出处）；标题与摘要不得曲解原文。
+> 铁律：arXiv 限速 ≥3s · 每轮自己 `commit+push`（心跳 / 提交推送 / `git status -sb` 自检）。
 > 🚫 不动 loop 脚本 · 🚫 不自动发邮件（作者信除外，另见专门令）。
 
 
@@ -235,8 +251,8 @@
 
 | 项 | 当前值 |
 |:---|:---|
-| 当前指令 | 每天 5 篇推荐论文（早 3 / 晚 2）→ 日报 HTML：`research/daily/<date>.html`（自包含；06:00 生成 3 篇 / 18:00 补齐 2 篇 + `## 晚报变更说明（AM → PM）`）；当天合计 5 篇、宁少勿凑；顺手维护 `daily/index.html`。 |
-| 优先级覆盖 | **P0（2027-01-02 起）**：① A 轨 5 篇/天 + 日报 HTML（照旧）② **每日译介 → 上传先论（≥1 篇/天）** ③ **每日论文视频 → 上传头条（1 条/天；`2612.41332` 积压先发）**。<br>**已暂停**：B 轨经典论文 +3 / 作者网 / 新作者发信（只认用户令恢复）。<br>其余：常态增量采集；18:00 时窗先收口 5/5 再做视频。✅ 免 key。⚠️ 「借鉴」看与我们工作的相关性，「科普」看大众能否看懂，两口径不得混用。 |
+| 当前指令 | **主线 = 找论文 → 译中文 → 上传先论 → 做视频 → 上传头条**（24 时窗排班：**奇数时窗=找论文+译传，偶数时窗=做视频+上传**；见文首「用户令 · 2027-01-02 主线改版」）。取料**一半最新（arXiv 近 72h）、一半经典（`research/classic/PAPERS.md`）**。**日报 HTML 已停写**。 |
+| 优先级覆盖 | **P0（2027-01-02 起）**：① 译介 → 上传先论（按时窗排班）② 论文视频 → 上传头条（按时窗排班；`2612.41332` 积压先发）。<br>**停写**：`research/daily/*.html` 日报 HTML、`daily/index.html`。<br>**已暂停**：B 轨经典论文 +3 / 作者网 / 新作者发信（只认用户令恢复）。<br>⚠️ 「借鉴」看与我们工作的相关性，「科普」看大众能否看懂，两口径不得混用。 |
 | 状态索取 | `<无>`（若 supervisor 写入具体问题，本轮先答该问题再干活，答案写进 `MEMORY_RESEARCH.md` 顶部「运维问答」区） |
 | 暂停标志 | `<无>`（若写入 `STOP`，本轮只更新记忆、不做任何动作，然后退出） |
 | 采集节律 | ⏰ **每小时唤醒：每天 24 时窗（`SCHEDULE_HOURS=0..23`，2026-12-19 用户令）**；时窗内零 token 分段睡。⚠️ `WAITING` 已不影响唤醒节律（仅人读状态）；每轮当轮做满。回退旧自适应：`WATCH_SCHEDULE_HOURS=` 置空 |
@@ -301,7 +317,7 @@ supervisor 巡检方式：`git pull` 读 `MEMORY_RESEARCH.md` 顶部 + `research
 | # | 判据 | 说明 |
 |:--|:--|:--|
 | 1 | 来源 | arXiv（一手预印本）；必须给 `arXiv ID` + `abs` 链接（有 pdf 也给）。其它一手源（OpenReview / ACL Anthology）须显式标注。 |
-| 2 | 时效 | `published`（首次提交）≤ 72 小时（日报口径）。陈年经典不算（除非 supervisor 点名）。<br>⚠️ 例外：arXiv 周末不公告（见运维指令 R2′）→ 落在周末/周一早时，可放宽到「最近一次公告批次」并如实标注实际日期区间。 |
+| 2 | 时效 | **最新**：`published`（首次提交）≤ 72 小时<br>**经典**：不受时效限制（`research/classic/PAPERS.md` 池子 / 奠基·高引论文；2027-01-02 起「一半最新一半经典」）。<br>⚠️ 例外：arXiv 周末不公告 → 落在周末/周一早时，可放宽到「最近一次公告批次」并如实标注实际日期区间。 |
 | 3 | 可核验 | 齐备：`arXiv ID` + `标题` + `作者` + `提交/更新日期` + `主分类` + `链接`。 |
 | 4 | 领域相关 | 命中 §1 关注领域。 |
 
@@ -326,18 +342,23 @@ supervisor 巡检方式：`git pull` 读 `MEMORY_RESEARCH.md` 顶部 + `research
 
 ---
 
-## 2. 每轮采集 SOP（每次唤醒照此执行）
+## 2. 每轮 SOP（每次唤醒照此执行 · 24 时窗排班）
 
-1. 读现状：`MEMORY_RESEARCH.md` 顶部快照 + `research/SEEN.md`（已收录，避免重复）+ 当日日报（已写部分）。
-2. 定窗口：确认上次采集时间（见流水）→ 本轮优先覆盖上次之后的新提交。
-3. 逐领域检索：对 §1 每领域跑查询（`sortBy=submittedDate&sortOrder=descending`）；
-   ⏱ arXiv 礼貌限速：请求间隔 ≥ 3 秒；单轮查询总数受控（建议 ≤ 12 次）。
-4. 筛与去重：与 `SEEN.md` 比对 arXiv ID（主键）→ 命中即跳过；只留命中 §1 且满足 §0.1 的条目。
-5. 落盘：新条目追加到 `research/<YYYY-MM-DD>.md`（§3 格式）+ 写入 `research/papers.jsonl` + `SEEN.md`。
-6. 更新：`research/INDEX.md` 计数；`MEMORY_RESEARCH.md` 快照 + `WAITING`；当日流水。
-7. 提交：`git add` 只加本线文件（`MEMORY_RESEARCH.md` `research/` `daily-memories-research/`）→ `commit -m \"research <date> <n> 篇\"` → `push`。
+**先看本轮时窗的班次（见文首「用户令 · 2027-01-02 主线改版」表）**：
 
-> 🟥 **SOP 第 6 步之后另做两件 P0（详见文首「用户令 · 2027-01-02」）**：① 译介 ≥1 篇（`xianlun_papers/LEDGER.md` +1 行）② 视频 1 条（`research/video/out/MANIFEST.md` +1 行含头条链接，`2612.41332` 补发优先）。快照「本轮新增」必须写 `译介: +N 篇` / `视频: +1 条`。
+- **奇数时窗（01/03/…/23）= 「找论文 + 译传」**：找 1 篇（最新/经典交替，见「A 轨规范 · 取料」）→ 译中文 → 上传先论（`run/skills/xianlun-paper-translate-upload/SKILL.md`）→ `xianlun_papers/LEDGER.md` 加 1 行。
+- **偶数时窗（02/04/…/22）+ 00 = 「做视频 + 上头条」**：把上一个奇数时窗那篇 → `run/skills/paper2video/SKILL.md` 做视频 → 上传头条（CDP 9222）→ `research/video/out/MANIFEST.md` 加 1 行含头条链接。
+- **上一班有欠账 → 本轮先补做完，再开新的一班**（顺延规则）。
+
+**每轮的记账步骤（不论班次）**：
+
+1. 读现状：`MEMORY_RESEARCH.md` 顶部快照 + `research/SEEN.md` + 当日 `research/<date>.md`。
+2. 干活（按上面班次）。
+3. 落盘：`research/<YYYY-MM-DD>.md`（§3 格式）+ `research/papers.jsonl` + `SEEN.md`。
+4. 更新：`research/INDEX.md` 计数；`MEMORY_RESEARCH.md` 快照 + `WAITING`；当日流水。
+5. 提交：`git add` 只加本线文件（`MEMORY_RESEARCH.md` `research/` `daily-memories-research/`）→ `commit` → `push`。
+
+> 🟥 **快照「本轮新增」必须写**：`译介: +N 篇（<arXiv>）` 或 `视频: +1 条（<arXiv> → 头条 <链接>）`；没完成写 `0（原因）`。
 
 > ⏱ 不要 sleep / 不要等待：一轮做完就更新记忆并退出（loop 按 `WAITING` 决定何时唤醒下一轮）。
 
@@ -345,7 +366,7 @@ supervisor 巡检方式：`git pull` 读 `MEMORY_RESEARCH.md` 顶部 + `research
 
 ## 3. 输出格式
 
-### `research/<YYYY-MM-DD>.md`（当日日报）
+### `research/<YYYY-MM-DD>.md`（当日台账 · 不是日报 HTML）
 
 ```markdown
 # 论文日报 · <YYYY-MM-DD>
@@ -366,19 +387,10 @@ supervisor 巡检方式：`git pull` 读 `MEMORY_RESEARCH.md` 顶部 + `research
 
 字段硬要求：`arXiv ID` + `标题` + `作者` + `日期` + `分类` + `🔗 abs` 缺一不可。
 
-### `research/daily/<YYYY-MM-DD>.html`（⭐ P0 · 每天 5 篇推荐 · 早 3 晚 2 · 见本区顶部「第 4 批」块）
+### `research/daily/<YYYY-MM-DD>.html` — ⛔ **已停写（2027-01-02 用户令）**
 
-> 这是本线当前 P0 交付物；`research/<YYYY-MM-DD>.md`（下方）降为配套台账，两者可内容不同口径（md = 采集流水；HTML = 精选推荐）。
-
-```text
-结构（自包含单文件，内联 CSS，零外链，离线可开）：
-┌ 页头：日期 · 早报/晚报 · 今日进度 3/5 → 5/5 · 数据源(arXiv) · 生成时间 · 免责「推荐 = 待读线索，非结论」
-├ 5 条推荐（每条 8 字段：序号 / 原题 / 中文一句话 / 作者机构 / 日期 / 分类+标签(借鉴|科普) / arXiv abs 链接 / 推荐理由）
-├ 附录：本轮检索式与命中数（可核验）· 去重剔除条数
-└ 18:00 轮追加：## 晚报变更说明（AM → PM）—— 逐条写「改了什么 / 为什么」
-```
-
-硬性：① 当天合计 5 篇（3 + 2），宁少勿凑并写明原因；② 每篇必须有实测证据（`HTTP 200` + `XML` + 有 `published`）；③ 与 `SEEN.md` / `papers.jsonl` / `TOP_K.jsonl` / 近 7 天 `daily/` 不重复；④ 每轮必须提交 `research/daily/`（HTML 是交付物 ⇒ 必须入 git）；⑤ 顺手维护 `research/daily/index.html`。
+> 用户令：「日报不用写了 主要的工作就是找论文翻译做视频上传」⇒ `research/daily/*.html` 与 `daily/index.html` 不再产出/更新。
+> 取料判据见「A 轨规范 · 取料」；选中论文仍写入 `research/<YYYY-MM-DD>.md`（§3 格式，台账）。
 
 ### `research/SEEN.md`（去重台账）
 
