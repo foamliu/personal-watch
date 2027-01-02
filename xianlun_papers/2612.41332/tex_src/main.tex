@@ -1,0 +1,48 @@
+% CADFlow | single-column preprint using the BlenderWorld style
+\documentclass{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \pdfoutput=1
+  \pdfminorversion=7
+\fi
+\PassOptionsToPackage{table}{xcolor}
+\usepackage{colm2024_conference}
+\input{sections/preamble}
+
+\title{\texorpdfstring{%
+  \raisebox{-0.82em}{\includegraphics[height=2.45em]{figures/cadflow.png}}\hspace{0.55em}%
+  \parbox[c]{0.785\textwidth}{\centering CADFlow: Evaluating Multimodal Agents on\\
+    Productivity Tasks via Professional CAD Workflows}%
+}{CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows}}
+\input{authors}
+\hypersetup{
+  pdftitle={CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows},
+  pdfauthor={Yuchi Wang, Xinyu Fang, Rongyao Fang, Tiancheng Gu, Weihao Yu, Xilin Wei, Yizhou Wang, Dayiheng Liu, Hongsheng Li, Shuai Bai}
+}
+
+\begin{document}
+\vspace*{\dimexpr-\topskip-6pt\relax}
+\maketitle
+\cadAuthorNote
+\vspace{-0.75em}
+\input{figures/overview}
+\vspace{0.4em}
+\begingroup
+\setlength{\parskip}{2pt}
+\setlength{\topsep}{1pt}
+\setlength{\leftmargini}{2em}
+\input{sections/0_abstract}
+\endgroup
+\clearpage
+\input{sections/1_intro}
+\input{sections/2_related}
+\input{sections/3_ben}
+\input{sections/4_eval}
+\input{sections/5_exp}
+\input{sections/6_conclusion}
+
+\bibliography{main}
+\bibliographystyle{colm2024_conference}
+\clearpage
+\input{sections/appendix}
+\end{document}

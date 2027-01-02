@@ -1,0 +1,27 @@
+\begin{table}[H]
+\centering
+\cadTableSetup\renewcommand{\arraystretch}{1.18}
+\caption{\textbf{Sensitivity to assignment-level score aggregation.} Each rule is applied to individual assignments before averaging across assignments for each model. \textbf{Main} reports the default multiplicative score from Table~\ref{tab:main_results} of the main paper. Bottom rows report Spearman rank correlation ($\rho$) with \textbf{Main} and Pearson correlation ($r$) with holistic expert ratings (Table~\ref{tab:human-validation} of the main paper).}
+\label{tab:supp-aggregation}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+\textbf{Model} & \textbf{Main} & \textbf{Arith.} & \textbf{Geom.} & \textbf{Min.} & \textbf{Fun.} \\
+\midrule
+GPT-6 Astra & \textbf{71.93} & \textbf{82.13} & \textbf{81.35} & \textbf{70.98} & \textbf{94.42} \\
+GPT-6.1 Sol & 69.22 & 80.41 & 79.48 & 68.57 & 91.77 \\
+Claude Opus 5.5 & 66.11 & 78.59 & 77.84 & 67.67 & 86.10 \\
+Claude Fable 5.1 & 52.42 & 71.26 & 70.45 & 60.41 & 74.96 \\
+Gemini 4 Carbon & 46.25 & 67.67 & 66.67 & 56.73 & 67.42 \\
+Kimi K3.1 Pro & 43.02 & 64.81 & 63.72 & 53.75 & 64.68 \\
+DeepSeek-V4.1-Flash & 37.60 & 61.79 & 60.41 & 48.90 & 58.62 \\
+Hy4 & 30.44 & 56.44 & 54.50 & 42.29 & 50.14 \\
+Gemini 4 Argon & 28.30 & 55.28 & 53.21 & 42.04 & 46.24 \\
+Qwen3.8-Max & 25.67 & 53.01 & 51.19 & 39.05 & 43.32 \\
+GLM-5.3-Flash & 22.98 & 50.16 & 48.07 & 35.93 & 40.09 \\
+Seed2.1 Pro & 11.67 & 37.95 & 34.02 & 21.36 & 24.61 \\
+\midrule
+Rank corr.\ ($\rho$ vs.\ Main) & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\
+Human agreement ($r$) & \textbf{0.743} & 0.733 & 0.734 & 0.712 & 0.737 \\
+\bottomrule
+\end{tabular*}
+\end{table}

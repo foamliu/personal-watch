@@ -1,0 +1,35 @@
+\section*{\centering 附录概览}
+\begingroup
+\small\setlength{\parskip}{0pt}
+\definecolor{cadOverviewFill}{HTML}{EDF2F7}
+\definecolor{cadOverviewInk}{HTML}{3B5B6E}
+\setlength{\fboxsep}{4pt}
+\newcommand{\cadovheading}[2]{%
+  \par\vspace{3pt}\noindent\colorbox{cadOverviewFill}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+      \strut\hyperref[#1]{\textcolor{black}{\bfseries 附录~\ref*{#1}.\enspace #2}}}}%
+  \par\vspace{2pt}}
+\newcommand{\cadoventry}[2]{%
+  \noindent\hspace*{0.6em}\makebox[2.8em][l]{\hyperref[#1]{\textcolor{cadOverviewInk}{\bfseries\ref*{#1}}}}%
+  \hyperref[#1]{\textcolor{black}{#2}}\hfill\textcolor{cadOverviewInk}{\pageref{#1}}\hspace*{.6em}\par\vspace{3.8pt}}
+\noindent 本补充材料分为四节：\par\vspace{2pt}
+\cadovheading{app:benchmark}{基准细节}
+\cadoventry{app:composition}{领域分类与基准统计}
+\cadoventry{app:context-source}{任务上下文的来源与准备}
+\cadoventry{app:checklists}{检查清单规格与量规标准}
+\cadovheading{app:eval-setup}{评估协议与实验设置}
+\cadoventry{app:execution}{统一执行环境与模型配置}
+\cadoventry{app:inspection}{裁判智能体与专家评估协议}
+\cadovheading{app:additional-experiments}{附加实验分析}
+\cadoventry{app:domains}{表现细分}
+\cadoventry{app:agent-behavior}{智能体行为分析}
+\cadoventry{app:aggregation}{分数聚合敏感性与分项权衡}
+\cadoventry{app:judge}{裁判敏感性与可重复性}
+\cadoventry{app:ablations}{多次运行稳定性与智能体工具框架敏感性}
+\cadoventry{app:workflow}{工作流续做与接口分析细节}
+\cadovheading{app:example}{定性示例与图库}
+\cadoventry{app:task-examples}{代表性作业：指令、上下文与交付物}
+\cadoventry{app:example-workflow}{端到端轨迹与独立原生评估}
+\cadoventry{app:example-failure}{失败案例分析：受阻的排水出口}
+\cadoventry{app:gallery}{跨领域交付物图库}
+\endgroup

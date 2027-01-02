@@ -1,0 +1,13 @@
+\section{相关工作}
+\label{sec:rel}
+
+\subsection{面向专业工作的多模态智能体}
+
+多模态智能体近来已被扩展到多样的专业任务，例如数据分析与电子表格操作~\citep{hong2025data,li2023sheetcopilot}、演示文稿生成~\citep{zheng2025pptagent}、网页生成~\citep{wei2026codesignbenchmultimodalcollaborative}以及迭代式三维编辑~\citep{huang2024blenderalchemy}。此类任务的评估也发展迅速，大体遵循两种主要范式。
+\textbf{（1）集成环境中的任务执行。} 这一路线的工作~\citep{merrill2026terminal,trivedi2024appworld,boisvert2024workarena++,xu2026theagentcompany}强调在共享环境中进行跨应用操作与工具协调。例如，OSWorld 在真实桌面环境中评估任务完成~\citep{xie2024osworld}；相关基准则考察基于 MCP 的交互以及跨办公应用的工作流~\citep{jia2026osworld,wang2024officebench}。
+\textbf{（2）专业任务。} 这一范式聚焦真实的领域需求，通常在专业软件内评估智能体~\citep{phan2025humanity,starace2025paperbench,wei2026codesignbenchmultimodalcollaborative}。它既包括评估跨专业领域经济价值工作的广泛基准（如 GDPval~\citep{patwardhan2026gdpval}和 ALE~\citep{sun2026agents}），也包括考察专业输出的领域型基准，如三维建模的 BlenderWorld~\citep{fang2026blenderworld}、网页构建的 RefCraft~\citep{wang2026refcraft}以及电子表格操作的 SpreadsheetBench~\citep{ma2024spreadsheetbench}。
+在这一格局中，\benchname 以 CAD 作为代表性试验平台，评估智能体完成专业工作流的能力。
+
+\subsection{CAD 生成与评估}
+
+\looseness=-1 CAD 作为一个用于自动化设计生成与评估的专业领域已被广泛研究~\citep{zhang2026agentic,zou2026assessing}。早期工作通过学到的构造序列~\citep{wu2021deepcad,khan2409text2cad}与可执行程序~\citep{rukhovich2025cad,kolodiazhnyi2505cadrille,du2024blenderllm}建立了结构化 CAD 生成，而更近期的方法使用工具增强的智能体来构建和修改设计~\citep{mallis2025cad,hu2026itercad,alrashedy2025generating,lu2026cadforge,yang2026depthbenchcad}。BenchCAD~\citep{zhang2026benchcad}为基于 CadQuery~\citep{CadQuery}的工业零件建模提供了代表性基准，通过几何相似度指标评估生成的设计。其他基准探索了若干互补方向：有的拓展输入与任务覆盖，纳入多样模态与规格风格~\citep{li2026realcadbench,doris2026cadbench,wang2026text2cad}、既有设计的编辑~\citep{perrett2026neuralcad}、多部件装配~\citep{dong2026muse,zhu2026industrialcad,yang2026p3d}以及更广泛的三维重建与创作任务~\citep{liu20263dharnessbench,lin2026frontier3dbench}；有的在几何相似度之外强化评估：CADTests~\citep{mallis2026text}通过可执行检查验证文本要求，而 HistCAD 与 CADEngBench~\citep{dong2025histcad,singh2026cadengbench}考察编辑下的约束保持、参数鲁棒性及其他工程属性。近期工作还研究原生 CAD 环境中的多阶段任务：CADWorld~\citep{dong2026cadworld}评估长程 FreeCAD GUI 工作流，Parametric CAD Bench v3~\citep{chen2026parametric}则包含需要先创建设计再对其进行编辑的任务。然而这些基准仍与真实实践有一定偏差。\benchname 转而聚焦更真实的专业作业，将更广的领域覆盖与完整工作流结合起来。

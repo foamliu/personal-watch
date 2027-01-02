@@ -1,0 +1,81 @@
+{
+   "sources" : [
+      {
+         "usage" : "toplevel",
+         "filename" : "main.tex"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "colm2024_conference.bst"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/link_icons/github.pdf"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/link_icons/globe.pdf"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/link_icons/huggingface.pdf"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/model_logos/SOURCES.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/model_logos/claude.pdf"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/model_logos/deepseek.pdf"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/model_logos/doubao.pdf"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/model_logos/gemini.pdf"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/model_logos/hunyuan.pdf"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/model_logos/kimi.pdf"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/model_logos/openai.pdf"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/model_logos/qwen.pdf"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "figures/model_logos/zai.pdf"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "latexmkrc"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "main.bbl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "main.bib"
+      }
+   ],
+   "spec_version" : 1,
+   "texlive_version" : "2025",
+   "process" : {
+      "compiler" : "pdflatex"
+   }
+}

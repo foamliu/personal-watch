@@ -1,0 +1,64 @@
+\clearpage
+\section{定性示例与图库}
+\label{app:example}
+
+\subsection{代表性作业：指令、上下文与交付物}
+\label{app:task-examples}
+
+图~\ref{fig:supp-task-examples} 展示了两个有代表性的 \benchname{} 委托及其多模态支撑上下文与提交的原生装配体。在 (a) 中，一个快速更换式探针导向作业将新机构设计锚定在一张既有二维工程图纸上。在 (b) 中，一个建筑类作业要求从原生 FreeCAD 墙体、楼板与固定装置构件库中组装并布置一套三居室公寓，同时满足房间面积、动线与疏散约束。
+
+\begin{center}
+\begin{minipage}{\textwidth}
+\centering
+\includegraphics[width=\textwidth]{figures/task_examples.pdf}
+\captionof{figure}{\textbf{代表性 \benchname{} 作业、多模态上下文与提交的交付物。} (a) 一张 VriMech 底板工程图纸为机械与产品设计中的快速更换式探针导向装配提供锚点。(b) 提供的原生 FreeCAD 建筑构件被组装成一套带家具的三居室公寓；屋顶被隐藏以展示内部布局与动线。}
+\label{fig:supp-task-examples}
+\end{minipage}
+\end{center}
+
+\clearpage
+\subsection{端到端轨迹与独立原生评估}
+\label{app:example-workflow}
+
+图~\ref{fig:supp-example-workflow} 追踪了一个完整的皮带传动改造工作流（作业 \texttt{V23-A04}），从智能体创作到独立的原生检查。生成期间，GPT-6 Astra 检查提供的基座几何、构建可调皮带传动与防护罩、目视核验正交图纸并导出所需交接包。评估期间，一个隔离的裁判智能体重新打开提交的 \texttt{.FCStd} 装配体，复制工作副本以测试极限轴心距调整状态，并核验最小 $6\,\mathrm{mm}$ 的防护罩间隙与零实体干涉，然后记录条目级判定。
+
+\begin{center}
+\begin{minipage}{\textwidth}
+\centering
+\includegraphics[width=\textwidth]{figures/execution_evaluation.pdf}
+\captionof{figure}{\textbf{皮带传动改造（\texttt{V23-A04}）上的端到端创作轨迹与独立原生评估。} 上：GPT-6 Astra 的关键创作步骤，从上下文检查与参数化传动建模进展到 TechDraw 图纸核验（步骤~70）与交付物导出。下：隔离裁判在极限轴心距行程状态下的核验，确认在原生工作副本上最小 $6\,\mathrm{mm}$ 防护罩间隙与零实体侵入。}
+\label{fig:supp-example-workflow}
+\end{minipage}
+\end{center}
+
+\clearpage
+\subsection{失败案例分析：受阻的排水出口}
+\label{app:example-failure}
+
+图~\ref{fig:supp-drainage-failure} 凸显了为何原生几何检查在表面视觉渲染之外不可或缺。在土木作业 \texttt{V23-C02} 上，GPT-6.1 Sol 构建了一个视觉上连贯的挡土平台，并配有排水管与出口护坦，然而下层地形实体的布尔放置却无意中埋没了排放通道。尽管外观总览渲染看似合理，切换实体可见性并在通道内底上方 $1\,\mathrm{mm}$ 处执行原生点在实体内探测确认，土壤阻塞了整条出口路径，触发关键功能失败。
+
+\begin{center}
+\begin{minipage}{\textwidth}
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{figures/drainage_failure.pdf}
+\captionof{figure}{\textbf{原生实体检查揭示的隐藏功能失败（\texttt{V23-C02}）。} 上：GPT-6.1 Sol 提交的挡土平台与通行坡道装配体。下：隐藏地形实体（左）与恢复地形实体（右）时排水出口的近距检查。通道内底上方 $1\,\mathrm{mm}$ 处的三个原生点在实体内探测落入地形体积内，捕捉到一处在外观总览渲染中看似合理的埋没出口缺陷。}
+\label{fig:supp-drainage-failure}
+\end{minipage}
+\end{center}
+
+\clearpage
+\subsection{跨领域交付物图库}
+\label{app:gallery}
+
+图~\ref{fig:supp-gallery-mechanical} 展示了涵盖机械装配、建筑布局、电气设计与工程系统的代表性交付物。综合来看，这些示例说明了 \benchname{} 在设计领域与产物类型上的广泛覆盖，超越了孤立零件建模，延伸至集成的工程工作流。
+
+\begin{center}
+\begin{minipage}{\textwidth}
+\centering
+\includegraphics[width=\textwidth]{figures/gallery_compact.pdf}
+\captionof{figure}{\textbf{在 \benchname{} 全部五个领域上生成的原生交付物图库。} 代表性提交涵盖 (a--f) 机械与产品设计、(g--l) 建筑与室内、(m--r) 土木基础设施、厂站与设施布局及电路与 PCB 设计，以及 (s--t) 工业硬件部件，每件产物下方标注生成模型。}
+\label{fig:supp-gallery-mechanical}
+\label{fig:supp-gallery-architecture}
+\label{fig:supp-gallery-systems}
+\end{minipage}
+\end{center}

@@ -1,0 +1,51 @@
+\begin{table}[t]
+    \centering
+    \caption{\textbf{前沿模型在 \benchname 基准上的结果。}
+我们报告总体分与三个组成分数：功能正确性（\textit{Fun.}）、工程质量（\textit{Eng.}）与视觉质量（\textit{Vis.}）。
+Rollout 统计包括每个作业在生成阶段的轮数、总 token（按报告值）与工具调用的平均值。粗体与下划线数值分别表示各列最佳与次佳条目（分数越高越好，资源计数越低越好）。}
+    \label{tab:main_results}
+    \cadTableSetup\arrayrulecolor{cadRule}
+    \setlength{\tabcolsep}{2.5pt}
+    \renewcommand{\arraystretch}{1.56}
+    \begin{tabular}{
+        >{\raggedright\arraybackslash}p{\dimexpr.240\linewidth-2\tabcolsep\relax}
+        >{\centering\arraybackslash}p{\dimexpr.120\linewidth-2\tabcolsep\relax}
+        *{3}{>{\centering\arraybackslash}p{\dimexpr.095\linewidth-2\tabcolsep\relax}}
+        >{\centering\arraybackslash}p{\dimexpr.095\linewidth-2\tabcolsep\relax}
+        >{\centering\arraybackslash}p{\dimexpr.140\linewidth-2\tabcolsep\relax}
+        >{\centering\arraybackslash}p{\dimexpr.120\linewidth-2\tabcolsep\relax}
+    }
+    \toprule
+    & \multicolumn{4}{c}{\textcolor{cadInk}{\textbf{评估}}}
+      & \multicolumn{3}{c@{}}{\textcolor{cadInk}{\textbf{Rollout 统计}}}\\
+    \cmidrule(lr){2-5}\cmidrule(l){6-8}
+    \rowcolor{cadHeader}
+    \textbf{模型} & \textbf{总体} $\uparrow$ & Fun. $\uparrow$ & Eng. $\uparrow$ & Vis. $\uparrow$
+    & 轮数 & \textbf{Token（M）}$^{\dagger}$ & 工具调用 \\
+    \midrule
+    \rowcolor{cadRow}
+    \cadmodel{openai}{GPT-6 Astra} & \cadbar{cadOverallFill}{0.719300}{\textbf{71.93}} & \textbf{94.42} & \textbf{77.52} & \underline{74.47} & 88.4 & \cadbar{cadTokenFill}{0.205544}{9.12} & \underline{99.4} \\
+    \cadmodel{openai}{GPT-6.1 Sol} & \cadbar{cadOverallFill}{0.692200}{\underline{69.22}} & \underline{91.77} & \underline{76.91} & 72.54 & 101.5 & \cadbar{cadTokenFill}{0.248817}{11.04} & 114.7 \\
+    \rowcolor{cadRow}
+    \cadmodel{claude}{Claude Opus 5.5} & \cadbar{cadOverallFill}{0.661100}{66.11} & 86.10 & 75.05 & \textbf{74.63} & 163.6 & \cadbar{cadTokenFill}{1.000000}{44.37} & 193.4 \\
+    \cadmodel{claude}{Claude Fable 5.1} & \cadbar{cadOverallFill}{0.524200}{52.42} & 74.96 & 68.03 & 70.78 & 76.6 & \cadbar{cadTokenFill}{0.194726}{8.64} & 105.2 \\
+    \rowcolor{cadRow}
+    \cadmodel{gemini}{Gemini 4 Carbon} & \cadbar{cadOverallFill}{0.462500}{46.25} & 67.42 & 63.21 & 72.39 & \underline{73.1} & \cadbar{cadTokenFill}{0.151454}{\underline{6.72}} & 110.0 \\
+    \cadmodel{kimi}{Kimi K3.1 Pro} & \cadbar{cadOverallFill}{0.430200}{43.02} & 64.68 & 61.03 & 68.72 & 133.2 & \cadbar{cadTokenFill}{0.306964}{13.62} & 179.1 \\
+    \rowcolor{cadRow}
+    \cadmodel{deepseek}{DeepSeek-V4.1-Flash} & \cadbar{cadOverallFill}{0.376000}{37.60} & 58.62 & 59.69 & 67.07 & 296.9 & \cadbar{cadTokenFill}{0.735632}{32.64} & 318.2 \\
+    \cadmodel{hunyuan}{Hy4} & \cadbar{cadOverallFill}{0.304400}{30.44} & 50.14 & 54.30 & 64.88 & 120.4 & \cadbar{cadTokenFill}{0.293442}{13.02} & 126.8 \\
+    \rowcolor{cadRow}
+    \cadmodel{gemini}{Gemini 4 Argon} & \cadbar{cadOverallFill}{0.283000}{28.30} & 46.24 & 53.78 & 65.83 & \textbf{41.2} & \cadbar{cadTokenFill}{0.085643}{\textbf{3.80}} & \textbf{59.6} \\
+    \cadmodel{qwen}{Qwen3.8-Max} & \cadbar{cadOverallFill}{0.256700}{25.67} & 43.32 & 53.67 & 62.03 & 117.5 & \cadbar{cadTokenFill}{0.285328}{12.66} & 134.5 \\
+    \rowcolor{cadRow}
+    \cadmodel{zai}{GLM-5.3-Flash} & \cadbar{cadOverallFill}{0.229800}{22.98} & 40.09 & 49.75 & 60.65 & 176.9 & \cadbar{cadTokenFill}{0.441064}{19.57} & 198.8 \\
+    \cadmodel{doubao}{Seed2.1 Pro} & \cadbar{cadOverallFill}{0.116700}{11.67} & 24.61 & 40.58 & 48.67 & 245.5 & \cadbar{cadTokenFill}{0.553978}{24.58} & 278.1 \\
+    \bottomrule
+    \end{tabular}
+    \par\vspace{5pt}
+    \begin{minipage}{\linewidth}
+      \fontsize{8.5}{10}\selectfont
+      $^{\dagger}$ Token 计数取自 API 用量报告，汇总输入、缓存读取、缓存写入、输出与推理 token。M 表示百万。
+    \end{minipage}
+\end{table}

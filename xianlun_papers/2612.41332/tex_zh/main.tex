@@ -1,0 +1,49 @@
+% CADFlow | single-column preprint using the BlenderWorld style
+% 中文译版：原文 arXiv:2612.41332v1（CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows）
+% 授权依据：arXiv 非独占分发许可（arXiv 永久许可）；仅译，不改原模版。
+\documentclass{article}
+\usepackage{iftex}
+\ifPDFTeX
+  \pdfoutput=1
+  \pdfminorversion=7
+\fi
+\PassOptionsToPackage{table}{xcolor}
+\usepackage{colm2024_conference}
+\input{sections/preamble}
+
+\title{\texorpdfstring{%
+  \raisebox{-0.82em}{\includegraphics[height=2.45em]{figures/cadflow.png}}\hspace{0.55em}%
+  \parbox[c]{0.785\textwidth}{\centering CADFlow：通过专业 CAD 工作流\\ 评估多模态智能体的生产力任务表现}%
+}{CADFlow：通过专业 CAD 工作流评估多模态智能体的生产力任务表现}}
+\input{authors}
+\hypersetup{
+  pdftitle={CADFlow：通过专业 CAD 工作流评估多模态智能体的生产力任务表现},
+  pdfauthor={Yuchi Wang, Xinyu Fang, Rongyao Fang, Tiancheng Gu, Weihao Yu, Xilin Wei, Yizhou Wang, Dayiheng Liu, Hongsheng Li, Shuai Bai}
+}
+
+\begin{document}
+\vspace*{\dimexpr-\topskip-6pt\relax}
+\maketitle
+\cadAuthorNote
+\vspace{-0.75em}
+\input{figures/overview}
+\vspace{0.4em}
+\begingroup
+\setlength{\parskip}{2pt}
+\setlength{\topsep}{1pt}
+\setlength{\leftmargini}{2em}
+\input{sections/0_abstract}
+\endgroup
+\clearpage
+\input{sections/1_intro}
+\input{sections/2_related}
+\input{sections/3_ben}
+\input{sections/4_eval}
+\input{sections/5_exp}
+\input{sections/6_conclusion}
+
+\bibliography{main}
+\bibliographystyle{colm2024_conference}
+\clearpage
+\input{sections/appendix}
+\end{document}

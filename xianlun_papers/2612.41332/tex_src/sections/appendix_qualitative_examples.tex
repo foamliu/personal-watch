@@ -1,0 +1,64 @@
+\clearpage
+\section{Qualitative Examples and Gallery}
+\label{app:example}
+
+\subsection{Representative Assignments: Instructions, Context, and Deliverables}
+\label{app:task-examples}
+
+Figure~\ref{fig:supp-task-examples} illustrates two representative \benchname{} commissions alongside their multimodal supporting context and submitted native assemblies. In (a), a quick-change probe-guide assignment anchors new mechanism design to an existing 2D engineering drawing. In (b), an architectural assignment requires assembling and furnishing a three-bedroom apartment from a library of native FreeCAD wall, floor, and fixture components while satisfying room-area, circulation, and egress constraints.
+
+\begin{center}
+\begin{minipage}{\textwidth}
+\centering
+\includegraphics[width=\textwidth]{figures/task_examples.pdf}
+\captionof{figure}{\textbf{Representative \benchname{} assignments, multimodal context, and submitted deliverables.} (a) A VriMech base-plate engineering drawing anchors a quick-change probe-guide assembly in Mechanical \& Product Design. (b) Supplied native FreeCAD architectural components are assembled into a furnished three-bedroom apartment; the roof is hidden to reveal the interior layout and circulation.}
+\label{fig:supp-task-examples}
+\end{minipage}
+\end{center}
+
+\clearpage
+\subsection{End-to-End Trajectory and Independent Native Evaluation}
+\label{app:example-workflow}
+
+Figure~\ref{fig:supp-example-workflow} traces a complete belt-drive retrofit workflow (assignment \texttt{V23-A04}) from agentic authoring to independent native inspection. During generation, GPT-6 Astra inspects the supplied pedestal geometry, constructs an adjustable belt transmission and protective guard, visually verifies orthographic drawing sheets, and exports the required handoff package. During evaluation, an isolated judge agent reopens the submitted \texttt{.FCStd} assembly, duplicates working copies to test extreme shaft-center adjustment states, and verifies a minimum $6\,\mathrm{mm}$ guard clearance with zero solid interference before recording item-level verdicts.
+
+\begin{center}
+\begin{minipage}{\textwidth}
+\centering
+\includegraphics[width=\textwidth]{figures/execution_evaluation.pdf}
+\captionof{figure}{\textbf{End-to-end authoring trajectory and independent native evaluation on a belt-drive retrofit (\texttt{V23-A04}).} Top: key authoring steps by GPT-6 Astra, progressing from context inspection and parametric transmission modeling to TechDraw sheet verification (step~70) and deliverable export. Bottom: isolated judge verification across extreme shaft-center travel states, confirming a $6\,\mathrm{mm}$ minimum guard clearance and zero solid intrusion on native working copies.}
+\label{fig:supp-example-workflow}
+\end{minipage}
+\end{center}
+
+\clearpage
+\subsection{Failure Case Analysis: Obstructed Drainage Outlet}
+\label{app:example-failure}
+
+Figure~\ref{fig:supp-drainage-failure} highlights why native geometric inspection is indispensable beyond surface-level visual rendering. On civil assignment \texttt{V23-C02}, GPT-6.1 Sol constructs a visually coherent retaining terrace complete with a drainage pipe and outlet apron, yet boolean placement of the lower-ground terrain solid inadvertently buries the discharge channel. While exterior overview renders appear plausible, toggling solid visibility and executing native point-in-solid probes $1\,\mathrm{mm}$ above the channel invert confirm that soil obstructs the entire outlet path, triggering a critical functional failure.
+
+\begin{center}
+\begin{minipage}{\textwidth}
+\centering
+\includegraphics[width=\textwidth,height=0.72\textheight,keepaspectratio]{figures/drainage_failure.pdf}
+\captionof{figure}{\textbf{Hidden functional failure exposed by native solid inspection (\texttt{V23-C02}).} Top: submitted retaining-terrace and access-ramp assembly by GPT-6.1 Sol. Bottom: close-up inspection of the drainage outlet with the terrain solid hidden (left) versus restored (right). Three native point-in-solid probes $1\,\mathrm{mm}$ above the channel invert fall inside the terrain volume, catching a buried-outlet defect that looks plausible in exterior overview renders.}
+\label{fig:supp-drainage-failure}
+\end{minipage}
+\end{center}
+
+\clearpage
+\subsection{Cross-Domain Deliverable Gallery}
+\label{app:gallery}
+
+Figure~\ref{fig:supp-gallery-mechanical} showcases representative deliverables spanning mechanical assemblies, architectural layouts, electrical designs, and engineering systems. Together, these examples illustrate the broad coverage of \benchname{} across design domains and artifact types, extending beyond isolated part modeling to integrated engineering workflows.
+
+\begin{center}
+\begin{minipage}{\textwidth}
+\centering
+\includegraphics[width=\textwidth]{figures/gallery_compact.pdf}
+\captionof{figure}{\textbf{Gallery of native deliverables generated across all five \benchname{} domains.} Representative submissions spanning (a--f) Mechanical \& Product Design, (g--l) Architecture \& Interiors, (m--r) Civil Infrastructure, Plant \& Facility Layout, and Circuits \& PCB Design, and (s--t) industrial hardware components, labeled with the generating model beneath each artifact.}
+\label{fig:supp-gallery-mechanical}
+\label{fig:supp-gallery-architecture}
+\label{fig:supp-gallery-systems}
+\end{minipage}
+\end{center}

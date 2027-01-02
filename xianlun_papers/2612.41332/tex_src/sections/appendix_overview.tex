@@ -1,0 +1,35 @@
+\section*{\centering Appendix Overview}
+\begingroup
+\small\setlength{\parskip}{0pt}
+\definecolor{cadOverviewFill}{HTML}{EDF2F7}
+\definecolor{cadOverviewInk}{HTML}{3B5B6E}
+\setlength{\fboxsep}{4pt}
+\newcommand{\cadovheading}[2]{%
+  \par\vspace{3pt}\noindent\colorbox{cadOverviewFill}{%
+    \parbox{\dimexpr\linewidth-2\fboxsep\relax}{%
+      \strut\hyperref[#1]{\textcolor{black}{\bfseries Appendix~\ref*{#1}.\enspace #2}}}}%
+  \par\vspace{2pt}}
+\newcommand{\cadoventry}[2]{%
+  \noindent\hspace*{0.6em}\makebox[2.8em][l]{\hyperref[#1]{\textcolor{cadOverviewInk}{\bfseries\ref*{#1}}}}%
+  \hyperref[#1]{\textcolor{black}{#2}}\hfill\textcolor{cadOverviewInk}{\pageref{#1}}\hspace*{.6em}\par\vspace{3.8pt}}
+\noindent This supplementary material is organized into four sections:\par\vspace{2pt}
+\cadovheading{app:benchmark}{Benchmark Details}
+\cadoventry{app:composition}{Domain Taxonomy and Benchmark Statistics}
+\cadoventry{app:context-source}{Sources and Preparation of Task Context}
+\cadoventry{app:checklists}{Checklist Specification and Rubric Criteria}
+\cadovheading{app:eval-setup}{Evaluation Protocol and Experimental Setup}
+\cadoventry{app:execution}{Unified Execution Environment and Model Configurations}
+\cadoventry{app:inspection}{Judge Agent and Expert Evaluation Protocols}
+\cadovheading{app:additional-experiments}{Additional Experimental Analyses}
+\cadoventry{app:domains}{Performance Breakdown}
+\cadoventry{app:agent-behavior}{Agent Behavior Analysis}
+\cadoventry{app:aggregation}{Score Aggregation Sensitivity and Component Trade-Offs}
+\cadoventry{app:judge}{Judge Sensitivity and Repeatability}
+\cadoventry{app:ablations}{Multi-Rollout Stability and Agent Harness Sensitivity}
+\cadoventry{app:workflow}{Workflow Continuation and Interface Analysis Details}
+\cadovheading{app:example}{Qualitative Examples and Gallery}
+\cadoventry{app:task-examples}{Representative Assignments: Instructions, Context, and Deliverables}
+\cadoventry{app:example-workflow}{End-to-End Trajectory and Independent Native Evaluation}
+\cadoventry{app:example-failure}{Failure Case Analysis: Obstructed Drainage Outlet}
+\cadoventry{app:gallery}{Cross-Domain Deliverable Gallery}
+\endgroup

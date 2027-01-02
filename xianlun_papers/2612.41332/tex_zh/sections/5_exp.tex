@@ -1,0 +1,73 @@
+\section{实验}
+\label{sec:experiments}
+
+\subsection{实验设置}
+\label{sec:experimental-setup}
+
+我们评估十二个前沿多模态基础模型：GPT-6 Astra~\citep{openai2026gpt6astra}、Claude Fable 5.1~\citep{anthropic2026fable51}、Gemini 4 Carbon~\citep{google2026gemini4carbon}、GPT-6.1 Sol~\citep{openai2026gpt61sol}、Claude Opus 5.5~\citep{anthropic2026opus55}、Gemini 4 Argon~\citep{google2026gemini4argon}、Qwen3.8-Max~\citep{qwen38}、Hy4~\citep{tencent2026hy4}、Kimi K3.1 Pro~\citep{moonshot2026k31pro}、GLM-5.3-Flash~\citep{zai2026glm53flash}、DeepSeek-V4.1-Flash~\citep{deepseek2026v41flash}以及 Seed2.1 Pro~\citep{bytedance2026seed21}\footnote{我们使用其最新的 260915 版本。}。其中，GPT-6 Astra 与 GPT-6.1 Sol 运行在 Codex CLI~\citep{openaiCodexCLI}上，其余模型使用 Claude Code~\citep{anthropicClaudeCode}工具框架。所有模型均以最高推理强度评估。检查条目由 Claude Opus 5.5~\citep{anthropic2026opus55}生成，并由 GPT-6.1 Sol~\citep{openai2026gpt61sol}核验，GPT-6 Astra~\citep{openai2026gpt6astra}担任裁判智能体。我们报告总体分数及其三个组成指标。附录~\ref{app:eval-setup} 详述实验设置。附录~\ref{app:judge} 与附录~\ref{app:ablations} 分别分析裁判敏感性与工具框架敏感性。
+
+\input{tables/main_results}
+
+\subsection{主要结果}
+
+\Cref{tab:main_results} 总结了 12 个前沿模型在 \benchname 上的结果，同时报告总体分数、各组成分数以及资源统计。我们强调三项关键发现。
+
+\paragraph{专业 CAD 对前沿模型仍具挑战性。}
+除最强的 GPT 与 Claude 模型外，大多数受评模型的总体分数低于 50。GPT-6 Astra 以 71.93 领先，而 Seed2.1 Pro 仅达到 11.67。这些结果揭示了当前智能体在完成专业 CAD 作业能力上的巨大差异，即使对领先模型而言也仍有相当大的改进空间。尽管通用模型能力已有显著进步，将其可靠地转化为高价值专业工作流仍是一个未解挑战。
+
+\paragraph{功能完成度与设计质量揭示不同的局限。}
+功能分数的差异远大于工程质量与视觉质量分数。排名前三的模型质量分数相近，\textit{Eng.}\ 在 75.05 到 77.52 之间，\textit{Vis.}\ 在 72.54 到 74.63 之间，但它们在功能完成度上的跨度明显更大。较弱的模型同样取得中等质量分数，功能分数却低得多。这一对比表明，广泛的世界知识与编程熟练度使前沿模型能够产出看似专业、像样的产物，而满足细粒度功能规格仍是专业任务上的关键瓶颈。
+
+\paragraph{更高的资源消耗并不意味着更好的表现。}
+跨模型来看，报告的 token 用量与交互次数并不稳定地对应 CAD 表现。GPT-6 Astra 以每个作业 88.4 轮、9.12M token 取得 71.93 的最高总体分。Claude Opus 5.5 消耗 44.37M token，约为前者的 4.9 倍，得分却低 5.82 分。DeepSeek-V4.1-Flash 记录到最高的平均轮数（296.9）与工具调用数（318.2），但总体分仅 37.60。这些比较表明，大量的交互与 token 消耗可能与有限的表现并存。将总体分与报告 token 用量绘图\Cref{fig:overview}（右下）进一步描绘出帕累托前沿，突显了各模型不同的效率特征。
+
+\clearpage
+\begingroup\setlength{\intextsep}{8pt plus 2pt minus 1pt}
+\begingroup
+\setlength{\intextsep}{5pt plus 2pt minus 1pt}
+\setlength{\parskip}{2pt}
+\subsection{进一步分析}
+\subsubsection{细粒度表现分析}
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.486\linewidth,trim=0 137.3bp 0 0,clip]{figures/domain_function_average.pdf}\hfill
+    \includegraphics[width=.486\linewidth,trim=0 0 0 134.86bp,clip]{figures/domain_function_average.pdf}
+    \caption{\textbf{跨领域与功能能力的表现。}
+(a) 各领域的总体分数。
+(b) 按功能能力划分的完整功能单元通过率。}
+    \label{fig:finegrained-performance}
+\end{figure}
+
+总体分可能掩盖当前智能体在 CAD 任务进展上的细粒度模式。
+因此，我们通过在各组内平均模型各自的均值，分析跨设计领域与 CAD 能力的表现。
+\Cref{fig:finegrained-performance}(a) 显示专业 CAD 在全部五个领域上都同样具有挑战性（40.6 到 45.7）：电路与 PCB 设计得分略高（45.7），或许得益于标准化的封装与显式的拓扑规则；而大规模空间领域如厂站与设施布局（41.3）、土木工程（41.1）以及建筑与室内（40.6）得分略低。
+\Cref{fig:finegrained-performance}(b) 揭示了从基础建模到下游工程要求的持续下降：几何与布局达到 80.7\% 的功能单元通过率，而装配与连接降至 59.7\%，工程文件与导出降至 55.3\%，制造与维护降至 50.3\%。
+因此，尽管许多模型能够构建基础形状与空间布局，它们在可靠产出有效、可制造的 CAD 交付物方面仍相去甚远。
+
+\subsubsection{工作流与接口分析}
+\label{sec:workflow}
+\input{tables/workflow}
+
+在专业 CAD 中，孤立操作的熟练并不保证能在多阶段工作流中可靠执行，因为早期错误会在下游累积放大。我们在一个子集上研究这一效应：比较从原始输入执行完整工作流，与从 GPT-6 Astra 产生的中间原生 CAD 工程继续执行。两种设定共享完全相同的最终要求，并严格按下游检查清单条目评估，预先提供的上游工作不计任何得分。如表~\ref{tab:workflow-continuation} 所示，从干净的中间状态开始大幅提升了 Qwen3.8-Max（26.32 到 34.80），甚至对强大的 GPT-6.1 Sol 也带来稳定增益（68.41 到 69.94）。反过来，这些增益表明模型常常并非败在单个建模阶段本身，而是败在维持长程工作流的连贯性。
+我们还在同一子集上考察交互接口如何影响产物质量。相对于同一批条目上的完整工作流基线，表~\ref{tab:workflow-continuation} 显示仅 CadQuery（51.80 与 17.76）和仅 GUI（42.98 与 12.13）两种设定都出现大幅下降。进一步观察表明，仅 CadQuery 生成可以产出像样的基础几何，但在参数化定义、特征树与可编辑性要求上损失大量分数；而仅 GUI 交互难以完成基本功能，且运行时间长而不稳定。
+
+\input{tables/evaluation_reliability}
+\endgroup
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=.97\textwidth]{figures/qualitative_failure_cases.pdf}
+    \caption{\textbf{功能正确性、工程质量与视觉质量方面的失败案例。}
+(a) 分度转台中一个旋转紧固件与分度销发生碰撞。
+(b) 一个高书架直接挡在门口，阻碍通行。
+(c) PCB 丝印文字与焊盘轮廓相互重叠，导致测试点标注不可读。}
+    \label{fig:qualitative-failure-cases}
+\end{figure}
+
+\endgroup
+\subsubsection{评估可靠性与定性分析}
+\label{sec:reliability}
+
+为评估评估协议的可靠性，我们从 100 个模型--作业对中抽样产物，并招募十位 CAD 专家独立评估每件产物。专家以两种方式评估每件产物：对照 \benchname{} 检查清单逐项评分以衡量细粒度检查条目一致性，以及给出直接的整体分数以考察专家偏好与我们聚合分数之间的一致性。如表~\ref{tab:human-validation} 所示，无论人类--人类还是评估器--专家评估，在产物整体质量上都表现出很强的整体一致性，Pearson 相关系数分别为 $0.92$ 与 $0.74$。在各检查条目类别中，功能正确性的一致性最高，工程与视觉质量略低。这一模式在预期之内，因为工程与视觉评估比二元功能检查涉及更开放的判断。
+
+\Cref{fig:qualitative-failure-cases} 展示了有代表性的模型生成产物以及我们的评估器识别出的缺陷。当前模型常能产出整体上像样的结构，但近距离检查会揭示跨不同维度的关键缺陷。具体而言，在 \Cref{fig:qualitative-failure-cases}(a) 中，分度转台里的一个旋转紧固件即使在完全退回 $12\,\text{mm}$ 以避让旋转后，仍与分度销发生碰撞（在 $15^\circ$ 时干涉体积为 $4.90\,\text{mm}^3$）。在 (b) 中，一个高书架正立在门口，尽管功能完成度很高，却阻碍了可用通行。最后，在 (c) 中，印刷的 PCB 文字标签（丝印）相互重叠并跨过焊盘轮廓，使测试点标记无法辨认。综合来看，这些案例表明当前智能体在运动间隙、实用可用性与视觉可读性方面仍存在困难，而我们的评估器能有效捕捉这些缺陷。

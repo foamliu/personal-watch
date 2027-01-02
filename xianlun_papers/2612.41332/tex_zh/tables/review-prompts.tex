@@ -1,0 +1,30 @@
+\begin{table}[H]
+\centering
+\small
+\caption{\textbf{独立裁判智能体的核心评估指南。} 左：管理几何、电气与参数化核验的原生 CAD 检查规则。右：二元功能检查与锚定 0--3 质量量表的条目级评分原则。}
+\label{tab:supp-review-prompts}
+\begingroup
+\definecolor{reviewBlue}{HTML}{315A7B}
+\definecolor{reviewTeal}{HTML}{2F6862}
+\definecolor{reviewHeadBlue}{HTML}{E7EFF7}
+\definecolor{reviewHeadTeal}{HTML}{E6F1EE}
+\definecolor{reviewBodyBlue}{HTML}{F7FAFD}
+\definecolor{reviewBodyTeal}{HTML}{F7FBFA}
+\definecolor{reviewRule}{HTML}{7892A0}
+\arrayrulecolor{reviewRule}
+\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}>{\columncolor{reviewBodyBlue}[0pt][\tabcolsep]}p{\dimexpr.5\linewidth-\tabcolsep\relax}>{\columncolor{reviewBodyTeal}[\tabcolsep][0pt]}p{\dimexpr.5\linewidth-\tabcolsep\relax}@{}}
+\toprule
+\cellcolor{reviewHeadBlue}\rule[-0.7ex]{0pt}{3.2ex}\textcolor{reviewBlue}{\textbf{证据获取与原生检查}} & \cellcolor{reviewHeadTeal}\textcolor{reviewTeal}{\textbf{条目级评分与量表校准}} \\
+\midrule
+\textcolor{reviewBlue}{\textbf{1. 将候选文件视为待核验的声明。}} 提交中的对象名、参数标签与附注有助于定位部件，但绝不替代直接的几何或电气核验。\par\smallskip
+\textcolor{reviewBlue}{\textbf{2. 使证据与检查维度相匹配。}} 对于 \textit{Fun.}\ 与 \textit{Eng.}\ 标准，使用原生 CAD 查询、实体相交测试与精确测量；而 \textit{Vis.}\ 则直接根据渲染视图与导出图纸评估。\par\smallskip
+\textcolor{reviewBlue}{\textbf{3. 在工作副本上测试干预。}} 绝不在原位修改或修复提交的工程。在测试参数更新、运动范围或检修状态配置之前，先复制原生文件。 &
+\textcolor{reviewTeal}{\textbf{1. 独立地为每个条目评分。}} 严格依据每个检查条目所述量规标准与所需证据评分，不向目标总体分调整条目分数。\par\smallskip
+\textcolor{reviewTeal}{\textbf{2. 应用锚定分项量表。}} 对 \textit{Fun.}\ 条目给出二元 $\{0,1\}$ 判定，并依据观测证据在完整的 0--3 锚定量表上为 \textit{Eng.}\ 与 \textit{Vis.}\ 条目评分。\par\smallskip
+\textcolor{reviewTeal}{\textbf{3. 避免跨类别重复扣分。}} 除非提交表现出独立的制造、可用性或视觉可读性缺陷，否则不要在 \textit{Eng.}\ 或 \textit{Vis.}\ 下再次惩罚遗漏的功能要求。 \\
+\bottomrule
+\end{tabular}
+\arrayrulecolor{black}
+\endgroup
+\end{table}

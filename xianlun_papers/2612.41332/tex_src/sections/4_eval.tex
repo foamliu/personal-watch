@@ -1,0 +1,37 @@
+\section{Evaluation Protocol}
+\label{sec:eval}
+
+Evaluation in \benchname assesses whether agents can reliably turn an assignment into a usable CAD deliverable and how well the resulting design is realized (Figure~\ref{fig:construct}). All models are tested under a unified execution setup, and their deliverables are evaluated against the checklist through programmatic checks and independent agent inspection.
+
+\subsection{Unified Evaluation Environment}
+\label{sec:interaction}
+
+We equip each evaluated model with an agent harness and run all agents within identically configured, isolated workspaces. FreeCAD~\citep{FreeCAD}, a widely used open-source CAD platform, serves as the primary modeling software, while KiCad~\citep{KiCad} is provided for electrical assignments. Agents interact with these applications through MCP tools~\citep{FreeCADMCP} and in-application Python, enabling them to inspect document objects and hierarchies, read and update parameters, create or modify features, and render views of any state for visual inspection.
+All agents also receive identical, assignment-independent execution guidance covering the environment setup and unified CAD conventions, which instructs them to review the assignment, verify affected states after each edit, and save deliverables to the designated paths. During generation, each agent has access only to $(q_t, \mathcal{A}_t)$, while the checklist and evaluation checks remain withheld to prevent direct optimization against the private scoring criteria.
+
+\subsection{Evidence-Grounded Dual-Track Assessment}
+\label{sec:dual_track}
+
+ We adopt a \textbf{dual-track evaluation protocol} that combines fixed programmatic checks with independent agent assessment. The former efficiently verifies basic delivery conditions and directly checkable requirements, while the latter iteratively inspects the submitted artifact to assess more complex functional, engineering, and visual properties.
+
+\paragraph{Programmatic Assessment.}
+CAD assignments include explicit requirements that can be verified directly and consistently, such as whether a native CAD project opens successfully and satisfies unambiguously specified dimensions. We verify these requirements programmatically to avoid overly lenient agent judgments and accelerate evaluation. During checklist finalization, we assign each item to either programmatic or agent-based assessment and specify the inspection method and applicable tolerances for programmatic items. At evaluation time, we execute these programmatic checks to score the corresponding items and filter out unreadable or empty submissions before further evaluation.
+
+\paragraph{Agent-Based Assessment.}
+Professional CAD assignments often admit multiple valid solutions, and correctness also depends on component interactions and behavior under design changes. Evaluating these properties requires inspection tailored to the submitted design. We therefore employ an independent judge agent to assess the remaining checklist items using native CAD tools. For each item, the judge identifies the relevant objects and states and gathers evidence through targeted measurements and manipulations. When a requirement concerns behavior under parameter changes or alternative assembly states, the judge modifies a working copy of the project to test the required configurations. It is also instructed to evaluate engineering quality through both native inspection and visual evidence, and to assess visual quality from the views it directly examines. 
+
+\subsection{Hierarchical Scoring and Aggregation}
+\label{sec:scoring}
+
+We first aggregate check-item judgments across the three dimensions defined above into \textit{Fun.}, \textit{Eng.}, and \textit{Vis.}\ scores, and then combine them into an overall assignment score.
+
+\paragraph{Category Scores.}
+Since \textit{Eng.}\ and \textit{Vis.}\ involve relatively subjective judgments, each item is rated on a 0--3 scale ($y_{tk}\in\{0,\dots,3\}$), and weighted averaging yields $S_t^Q = 100\sum_{k\in\mathcal{C}_t^Q} w_{tk}(y_{tk}/3)$ for $Q\in\{\textit{Eng.},\textit{Vis.}\}$, where the normalized item weights $w_{tk}$ are assigned during checklist construction. For \textit{Fun.}, functional fulfillment is strict, so each item receives a binary verdict $y_{tk}\in\{0,1\}$. Furthermore, related functional check items are grouped into functional units $\mathcal{U}_t$, each representing a capability whose constituent conditions must all hold. We therefore score units by conjunction, $S_t^{\textit{Fun.}} = 100\sum_{u\in\mathcal{U}_t} w_{tu}\prod_{k\in u} y_{tk}$, preserving partial credit across completed capabilities while requiring each credited capability to hold in full. In addition, the most essential items are marked as \emph{critical} during checklist construction and serve as gates: a low score on any critical item caps that category score at 60, reflecting how missing a key requirement shapes human evaluators' initial impression.
+
+\paragraph{Assignment Score.}
+To consolidate the three category scores into a single assignment score, we first average \textit{Eng.}\ and \textit{Vis.}\ to obtain a design quality score. Because CAD deliverables require both detailed functional completeness and overall design quality, and a polished design remains unsatisfactory if it fails to perform its intended functions, we combine functional completion with the quality score multiplicatively rather than by averaging:
+\begin{equation*}
+    S_t = \frac{S_t^{\textit{Fun.}}}{100}\cdot\frac{S_t^{\textit{Eng.}} + S_t^{\textit{Vis.}}}{2}.
+    \label{eq:score}
+\end{equation*}
+Finally, the overall score is averaged across all $T$ assignments: $S = \frac{1}{T}\sum_{t=1}^{T} S_t$. Appendix~\ref{app:aggregation} discusses this aggregation scheme in more detail.

@@ -1,0 +1,57 @@
+\newcommand{\cadProjectURL}{https://cadflowbench.github.io/}
+% Center each symbol on the link's capital letters.
+% The optional trim removes only blank margins, in PDF points.
+\newcommand{\cadLinkIcon}[2][0 0 0 0]{%
+  \raisebox{\dimexpr.33em-.5\height\relax}{\includegraphics[trim=#1,height=.96em]{figures/link_icons/#2.pdf}}%
+  \hspace{.34em}}
+\DeclareRobustCommand{\cadGlobe}{\cadLinkIcon{globe}}
+\DeclareRobustCommand{\cadCodeIcon}{\cadLinkIcon[0 .205 0 .297]{github}}
+% https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo.svg
+\DeclareRobustCommand{\cadBenchmarkIcon}{\cadLinkIcon[0 .295 0 .395]{huggingface}}
+\newcommand{\cadProjectLabel}{\textcolor{linkskyblue}{\cadGlobe\textbf{Project Page}}}
+\DeclareRobustCommand{\cadProjectLink}{%
+  \ifx\cadProjectURL\empty
+    \cadProjectLabel
+  \else
+    \href{\cadProjectURL}{\cadProjectLabel}%
+  \fi}
+
+\author{%
+  {\normalsize\bfseries
+  \begin{tabular}{@{}c@{}}
+    Yuchi Wang\textsuperscript{1,2\thinspace*\textdaggerdbl}\hspace{0.76em}%
+    Xinyu Fang\textsuperscript{2,3\thinspace*}\hspace{0.76em}%
+    Rongyao Fang\textsuperscript{2\thinspace*}\hspace{0.76em}%
+    Tiancheng Gu\textsuperscript{2,4}\hspace{0.76em}%
+    Weihao Yu\textsuperscript{2,5}\\[0.35em]
+    Xilin Wei\textsuperscript{2,6}\hspace{0.76em}%
+    Yizhou Wang\textsuperscript{1,2}\hspace{0.76em}%
+    Dayiheng Liu\textsuperscript{2}\hspace{0.76em}%
+    Hongsheng Li\textsuperscript{1\thinspace\textdagger}\hspace{0.76em}%
+    Shuai Bai\textsuperscript{2\thinspace\textdagger}
+  \end{tabular}}\\[0.65em]
+  {\small\normalfont
+  \begin{tabular}{@{}c@{}}
+    \textsuperscript{1}MMLab, CUHK\quad
+    \textsuperscript{2}Alibaba Token Foundry\quad
+    \textsuperscript{3}Zhejiang University\\
+    \textsuperscript{4}University of Sydney\quad
+    \textsuperscript{5}Chinese University of Hong Kong\quad
+    \textsuperscript{6}Fudan University
+  \end{tabular}}\\[0.4em]
+  {\small\normalfont\Letter\enspace
+    \texttt{wangyuchi@link.cuhk.edu.hk,\ hsli@ee.cuhk.edu.hk,\ baishuai.bs@alibaba-inc.com}}\\[0.75em]
+  {\small\normalfont\cadProjectLink
+  \qquad\href{https://github.com/wangyuchi369/CADFlow_Bench}{\textcolor{linkskyblue}{\cadCodeIcon\textbf{Code}}}%
+  \qquad\href{https://huggingface.co/datasets/YuchiWang/CADFlow_Bench}{\textcolor{linkskyblue}{\cadBenchmarkIcon\textbf{Benchmark}}}}}
+
+% Keep the title note independent of the numbered body footnotes.
+\newcommand{\cadAuthorNote}{%
+  \begingroup
+  \renewcommand{\thefootnote}{}%
+  \begin{NoHyper}\footnotetext{%
+    \mbox{\textsuperscript{*}\,Equal contribution.\hspace{.85em}%
+      \textsuperscript{\textdagger}\,Corresponding authors.\hspace{.85em}%
+      \textsuperscript{\textdaggerdbl}\,Work done during an internship at Alibaba Token Foundry.}}%
+  \end{NoHyper}%
+  \endgroup}

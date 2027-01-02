@@ -1,0 +1,161 @@
+\appendix
+\begin{center}
+  \Large\bfseries 补充材料
+\end{center}
+\input{sections/appendix_overview}
+\section{基准细节}
+\label{app:benchmark}
+
+\subsection{领域分类与基准统计}
+\label{app:composition}
+
+图~\ref{fig:supp-benchmark-statistics} 详述了 \benchname{} 的构成。该基准包含 130 个专业 CAD 作业，覆盖五个工程领域与 22 个子领域：机械与产品设计（63 个作业）、建筑与室内（28）、土木工程（14）、厂站与设施布局（13）以及电路与 PCB 设计（12）。英文与中文指令数量均衡（各 65 个）。几何与空间类作业（118 个）在 FreeCAD 中执行，电气类作业（12 个）需要在 KiCad 中完成原理图绘制与 PCB 布局。
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/benchmark_statistics.pdf}
+\caption{\textbf{\benchname{} 的详细统计。}(a) 130 个作业在五个工程领域与 22 个子领域上的分布。(b) 指令语言与原生 CAD 环境之间的均衡。(c) 跨作业提供的多模态辅助材料，其中同一任务内常有多种模态共同出现。(d) 5,173 个私有检查条目与 1,085 个合取功能单元按评估维度与评估轨道的分布。}
+\label{fig:supp-benchmark-statistics}
+\end{figure}
+
+130 个作业中有 119 个附带辅助材料 $\mathcal{A}_t$，常在同一份工程委托中结合异构模态。具体而言，43 个作业提供既有原生 CAD 工程（\texttt{.FCStd} 或 KiCad 原理图与板文件），41 个包含技术说明，38 个提供标注栅格图像或图纸，36 个包含表格型规格（\texttt{.csv}/\texttt{.xlsx}），32 个提供结构化 JSON 记录，14 个附带 PDF 参考文档，且所有 12 个电气类作业都包含任务专用的 ECAD 符号与封装库。这 43 个作业约占基准的三分之一，要求检查、保留并扩展现有工程资产，而不是从空工作区开始。
+
+为进行细粒度评估，\benchname{} 为 130 个作业指定了 5,173 个私有检查条目（每个作业 17 到 78 个条目，中位数 35）。其中 3,867 个条目评估功能正确性（\textit{Fun.}）并分组成 1,085 个合取功能单元，另有 638 与 668 个条目分别评估工程质量（\textit{Eng.}）与视觉质量（\textit{Vis.}）。按评估轨道分，340 个确定性检查以程序化方式运行，4,833 个条目由独立裁判智能体评估。由于在基准级平均之前分数在每个作业内归一化，检查清单长度的变化反映任务复杂度而不会扭曲作业权重。
+
+\subsection{任务上下文的来源与准备}
+\label{app:context-source}
+
+辅助材料 $\mathcal{A}_t$ 整合了四类互补来源：自建精选工程资产、改编的公开 CAD 参考、交叉核验的技术规格，以及程序化生成的上下文包。
+
+\paragraph{自建工程资产。}
+18 个作业直接基于我们内部 CAD 库中可编辑的 FreeCAD 装配体，并配以参考视口渲染图，为修改与改造类工作流提供结构化的多零件几何。另有 8 个作业纳入内部制图集中的多视图工程图纸与局部详图，要求智能体在建模前恢复精确的基准关系与尺寸公差。
+
+\paragraph{公开参考集。}
+3 个机械类作业改编自 VriMech 桌面 CNC 铣床包的零件图纸（\texttt{8020CM-012}、\texttt{8020CM-074-L} 与 \texttt{ARC-20-P}）。\footnote{\url{https://vrimech.com/designs/}} 4 个作业纳入 Zero-to-CAD 1M\footnote{\url{https://huggingface.co/datasets/ADSKAILab/Zero-To-CAD-1m}, \url{https://arxiv.org/abs/2604.24479}} 的多视图渲染图作为视觉参考，同时隐去所有底层 CAD 程序与 STEP 实体。另有 21 个作业从 CAD 1000 Hours\footnote{\url{https://huggingface.co/datasets/markov-ai/cad-1000-hours}} 中汲取高层场景灵感，但所有尺寸参数、配合约束与交付义务均从零编写。
+
+\paragraph{规格撰写与交叉核验。}
+技术简讯、表格清单与接口规格通过一个多阶段撰写流水线起草并交叉核验，该流水线结合 GPT-6 Astra、GPT-6.1 Sol 与 Claude Opus 5.5 进行规格撰写、双语协调与独立审阅，随后由专家验证。每份生成的 Markdown、JSON、PDF 与 XLSX 文档都对照随附的 CAD 几何进行审计，以确保尺寸一致、基准定义无歧义、约束无冲突。
+
+\clearpage
+\paragraph{程序化构建的上下文。}
+对于空间规划、土木基础设施与设施布局任务，参数化 Python 生成器实例化可编辑的 FreeCAD 建筑壳体、结构框架、地形等高线、桥梁桥台与设备包络，并配以同步的坐标清单与带尺寸的二维平面图。类似地，电气任务包以程序化方式生成匹配的数据手册卡片、自定义 KiCad 符号与封装库，以及带固定连接器接口的部分填充原理图或 PCB 轮廓。每个合成输入工程在打包前都经过原生重新加载与几何校验的往返检查，而私有检查清单与评分脚本严格隔离。
+
+\subsection{检查清单规格与量规标准}
+\label{app:checklists}
+
+每个检查清单条目 $c_{tk} \in \mathcal{C}_t$ 存储为一条自包含的核验记录，包含四个字段：（i）目标要求；（ii）其在公开作业 $(q_t, \mathcal{A}_t)$ 中的支撑片段；（iii）所需的原生证据或视觉证据；（iv）重要性权重 $w_{tk}$ 及一个二元关键性标记。将每个检查条目锚定在 $(q_t, \mathcal{A}_t)$ 中可保证零隐藏要求，而以可观测的几何、拓扑或电气结果表述核验标准则可容纳多样的有效设计。
+
+\paragraph{功能单元与锚定质量量表。} 功能条目（$y_{tk} \in \{0,1\}$）刻画严格的操作义务。共同定义单一能力的相关条件——例如达到目标高度、在无实体干涉的情况下可靠锁定，以及在调整范围内保持间隙——被归入一个功能单元 $u \in \mathcal{U}_t$，并以合取方式计分（$\prod_{k \in u} y_{tk}$）。这可防止智能体通过满足平凡前置条件却未实现核心机构而收集到该能力的大部分分数。
+
+对于 \textit{Eng.}\ 与 \textit{Vis.}，每个条目按锚定的 0--3 序数量表评分：
+\begin{itemize}
+    \item \textbf{0（缺失或被击败）：}目标方面缺失、无法工作或受到严重损害（\eg，不可制造的悬浮实体、受阻的通行或不可读的视图）。
+    \item \textbf{1（重大缺陷）：}设计意图部分可辨识，但仍存在显著的制造、装配、可用性或视觉清晰度缺陷。
+    \item \textbf{2（合格实现）：}交付物满足实用的工程或视觉传达标准，最多只有轻微瑕疵。
+    \item \textbf{3（典范实现）：}结构良好、可制造且可维护的实现（对 \textit{Eng.}），或干净、连贯的几何与在各视图上清晰的视觉呈现（对 \textit{Vis.}）。
+\end{itemize}
+标为\emph{关键}的条目刻画必要要求，其失败会损害实际可接受性。\textit{Fun.} 中的二元关键项不通过，或在 \textit{Eng.}\ 或 \textit{Vis.}\ 的关键项上得分低于合格水平（$<2$），会使相应分项分数封顶于 60。
+
+\input{tables/review-prompts}
+
+\clearpage
+\section{评估协议与实验设置}
+\label{app:eval-setup}
+
+\subsection{统一执行环境与模型配置}
+\label{app:execution}
+
+全部十二个受评模型都在完全相同配置的 Linux 工作区中交互，运行 FreeCAD（v1.1.3）进行几何建模、KiCad~9 进行电子设计。通过 MCP 工具绑定与应用内 Python 执行，智能体可以检查对象树与草图约束、构造或编辑参数化特征、计算包围盒与实体布尔交集、运行电气/设计规则检查（ERC/DRC）、导出交付物（\eg，STEP、DXF、Gerber、BOM 表），并渲染多角度视口图像以进行视觉自检。
+
+每个智能体收到相同的、与作业无关的系统指引，描述工作区约定、坐标约定与交付物路径，同时收到 $(q_t, \mathcal{A}_t)$。私有检查清单 $\mathcal{C}_t$ 与程序化核验脚本与生成环境严格隔离。GPT-6 Astra 与 GPT-6.1 Sol 通过 Codex CLI（v0.153.4）评估，其余十个模型通过 Claude Code（v2.1.263）运行，全部采用其支持的最高推理强度，每个作业设有 12 小时实际耗时上限与 500 轮次上限。正文表~\ref{tab:main_results} 中报告的 token 数为未缓存输入、缓存读取、缓存写入、可见输出与推理 token 之和，且不重复计算供应商小计。
+
+\subsection{裁判智能体与专家评估协议}
+\label{app:inspection}
+
+\paragraph{双轨自动评估。} 提交后，程序化检查首先验证工程准入（非空且可读的原生文件，以及 KiCad 中一致的主工程绑定），并在预定义数值容差下评估 340 个确定性检查条目。无法读取或缺失的原生交付物得零分。对于通过准入的提交，独立的 GPT-6 Astra 裁判智能体在隔离工作区中检查已保存的交付包 $\mathcal{D}_t = (P_t, X_t)$，设有 6 小时实际耗时预算与 300 轮次上限。如表~\ref{tab:supp-review-prompts} 所总结，裁判直接查询原生 CAD 结构以进行几何与工程核验，将提交文件复制为工作副本以测试参数更新与操作范围状态而不改动提交，并严格根据渲染视图与导出图纸评估视觉质量。
+
+\paragraph{专家评估协议。} 为对照人类工程判断验证自动评分（正文 \textsection~\ref{sec:reliability} 与表~\ref{tab:human-validation}），我们抽取 100 个模型--作业交付物的分层、盲分样本，覆盖所有五个工程领域与不同模型能力层级。每个抽样提交由全部十位经验丰富的 CAD 从业者独立评估，他们检查其原生 FreeCAD/KiCad 工程与导出交付物，同时对模型身份与自动分数保持盲态。每次评审分两阶段进行：专家先根据工程合理性与交付就绪度记录一个整体质量分（0--100），然后使用相同的二元（\textit{Fun.}）与锚定 0--3（\textit{Eng.}, \textit{Vis.}）量规，对照作业检查清单 $\mathcal{C}_t$ 逐项评分。人类--人类一致性在成对的专家标注之间计算，而评估器--专家相关性则在同样的 100 个交付物上比较自动裁判分数与专家评分。
+
+\input{figures/domain_capability_heatmap}
+
+\section{附加实验分析}
+\label{app:additional-experiments}
+
+\subsection{表现细分}
+\label{app:domains}
+
+\paragraph{跨领域表现。} 图~\ref{fig:supp-domain-capabilities}(a) 比较了模型在应用领域上的表现，显示模型排名大体一致。值得注意的是，电路与 PCB 设计（\emph{电气}）在较强与较弱模型之间呈现出明显的表现分化。前十名模型在电气上均取得各自的最高领域分，由 GPT-6 Astra（82.26）、GPT-6.1 Sol（78.47）与 Claude Opus 5.5（77.36）领跑，因为一旦智能体掌握了原理图到板的同步，KiCad 的显式网表与 ERC/DRC 诊断便提供了清晰的核验信号。相反，排名最末的两个模型在相同任务上得到各自的最低领域分：GLM-5.3-Flash 为 16.34，Seed2.1 Pro 为 5.01，常常未能通过板准入或留下未布线的网络。在空间领域方面，建筑与室内对领先模型构成最大挑战，反映出多房间动线与固定装置间隙之间的权衡。最后，通过 Macro Avg.\ 对五个领域赋予相等权重，仍保持完全相同的 12 模型排名（$\rho = 1.000$）。
+
+\paragraph{跨下游能力的表现。} 图~\ref{fig:supp-domain-capabilities}(b) 精确定位了 CAD 能力在各能力维度上失效的位置。基础的\emph{几何}已广泛可及，前七个模型的功能单元通过率达到 83.5--95.3\%，即使对 Qwen3.8-Max 与 GLM-5.3-Flash 也保持在 72.3--72.6\%。一旦任务要求跨零件协调（\emph{装配}）、标准化交付打包（\emph{交接}）与制造就绪（\emph{制造}），表现便急剧分化。中游模型在这些列上损失严重：Gemini 4 Carbon 从几何的 90.7\% 降到制造的 53.2\%，DeepSeek-V4.1-Flash 从 83.5\% 降到 34.6\%。因此，Kimi K3.1 Pro 尽管在几何上落后于 Carbon（84.5\% 对 90.7\%），却在交接（60.1\% 对 52.9\%）与制造（58.4\% 对 53.2\%）上超过它。即使在前沿，能力画像也各不相同：GPT-6 Astra 是唯一在全部五个能力族上均保持 $>92\%$（92.1--97.9\%）的模型；而 GPT-6.1 Sol 取得基准最高的几何通过率（95.3\%），却在交接上降至 79.7\%，落后于 Claude Opus 5.5（88.5\%）。
+
+\subsection{智能体行为分析}
+\label{app:agent-behavior}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/completion_profiles.pdf}
+\caption{\textbf{各模型在 130 个作业上的功能分数与单元失败情况。} (a) \textit{Fun.}\ 分数达到各阈值的作业占比。(b) 按观测到的失败功能单元数量分组的作业数。``全部通过''要求每个规定单元均被核验为满足。}
+\label{fig:supp-completion}
+\end{figure}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/tool_allocation.pdf}
+\caption{\textbf{1,560 条生成轨迹上的工具使用构成与交互量。} 堆叠条形图显示每个作业的平均顶层工具调用次数，条形末端给出总数。对齐的列列出五个类别的均值，表头颜色与条形分段相匹配。}
+\label{fig:supp-tool-use}
+\end{figure}
+
+\paragraph{功能分数与失败模式。} 图~\ref{fig:supp-completion} 总结了功能分数与单元级失败：面板~(a) 显示达到各 \textit{Fun.}\ 分数阈值的作业占比，面板~(b) 按观测到的失败功能单元数量对作业分组。更高的曲线表示更强的功能分数，而更大的``全部通过''段表示更完整地通过核验的设计。随着分数阈值提高，GPT-6 Astra、GPT-6.1 Sol 与 Claude Opus 5.5 维持更高的曲线，尽管达到完美功能分数的作业更少。中低排名模型下降更快，且很少满足全部单元。面板~(b) 提供了互补视角：在存在观测失败的作业中，三个领先模型最常只漏掉一个功能单元，而较弱模型常常失败多个单元。这一模式表明，领先模型常常受限于近完整设计中的孤立缺陷，而较弱模型则遭受更广泛的崩溃，符合错误在相互依赖的工作流阶段中逐级累积的特征。
+
+\paragraph{执行风格与低效交互循环。} 图~\ref{fig:supp-tool-use} 总结了生成期间工具使用的量与构成。条形长度表示每个作业的平均调用次数，彩色分段显示工具类别，对齐的列给出相应的均值。这些画像提示弱模型中存在两种相反的失败模式：过早终止与循环式过度交互。Gemini 4 Argon 的低调用量与稀疏的视觉核验，符合过早提交构建不足的模型。相比之下，DeepSeek-V4.1-Flash、Seed2.1 Pro 与 GLM-5.3-Flash 耗费大量原生 CAD 与 shell 调用，功能完成度却有限，暗示反复的恢复尝试并未解决底层的设计冲突。GPT-6 Astra 与 GPT-6.1 Sol 在构建与检查之间呈现更紧凑的平衡，符合高效的``构建-核验''循环。Claude Opus 5.5 更重的图像访问与 shell 活动表明更密集的视觉自检与编排；而 Kimi K3.1 Pro 偏向 shell 的画像则指向相比直接原生 MCP 交互更依赖批处理脚本。
+
+\subsection{分数聚合敏感性与分项权衡}
+\label{app:aggregation}
+\input{tables/aggregation}
+
+在 \benchname{} 中，作业总体分以相乘方式结合功能正确性与设计质量：$S_t = \frac{F_t}{100}\cdot\frac{E_t + V_t}{2}$，其中 $F_t$、$E_t$ 与 $V_t$ 表示经门槛化的 \textit{Fun.}、\textit{Eng.} 与 \textit{Vis.}\ 分数。这一表述体现了工程直觉：功能失败会严重削弱设计，无论其视觉或结构多么精致。表~\ref{tab:supp-aggregation} 将这一默认规则与应用于每个作业的四种替代规则进行比较：算术平均 $(F_t + E_t + V_t)/3$、几何平均 $(F_tE_tV_t)^{1/3}$、最小分项 $\min(F_t,E_t,V_t)$ 以及仅功能分数 $F_t$。与 \textsection~\ref{sec:scoring} 一致，每条规则都应用于单个作业，所得分数再对每个模型跨作业取平均。\textbf{Main} 报告默认的相乘分数。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.48\linewidth]{figures/component_tradeoffs.pdf}
+\caption{\textbf{功能正确性与设计质量的联合分布。} 六边形分箱使用对数计数。}
+\label{fig:supp-component-tradeoffs}
+\end{figure}
+
+全部四种替代规则都保持完整的 12 模型排名（Spearman $\rho = 1.000$），GPT-6 Astra、GPT-6.1 Sol 与 Claude Opus 5.5 保持前三名。尽管绝对分数取决于聚合规则——例如 Qwen3.8-Max 在默认表述下得 25.67，在算术平均下得 53.01，在最小分项下得 39.05——但模型排序在所测试的作业级聚合规则下保持稳定。此外，人工一致性行单独报告了与正文表~\ref{tab:human-validation} 人工评估中专家整体评分的 Pearson 相关系数。我们可以看到，我们的聚合方法与人类判断的一致性最强，支持我们表述的有效性。
+
+图~\ref{fig:supp-component-tradeoffs} 进一步展示了产物层面经门槛化的功能分数 $F_t$ 与平均设计质量 $(E_t + V_t)/2$ 之间的关系。尽管两个维度正相关（$\rho = 0.651$），仍有 38 件交付物在平均设计质量较高（$(E_t + V_t)/2 \ge 75$）的同时未通过关键或广泛的功能要求（$F_t < 60$）。相反，有 13 件交付物满足几乎所有功能单元（$F_t \ge 90$），但结构实现或视觉可读性较差（$(E_t + V_t)/2 < 60$）。这些权衡凸显了同时评估并耦合这两个维度的重要性。
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.94\textwidth]{figures/judge_sensitivity.pdf}
+\caption{\textbf{跨评估器骨干的交叉裁判敏感性。} 在 GPT-6 Astra、Claude Opus 5.5 与 Gemini 4 Carbon 下，使用相同的原生检查环境与冻结的作业检查清单评估的模型级总体分。相对模型排名在所有三个评估器下均保持不变。}
+\label{fig:supp-judge-sensitivity}
+\end{figure}
+
+\subsection{裁判敏感性与可重复性}
+\label{app:judge}
+
+\paragraph{跨裁判骨干敏感性。} 为考察基准结论是否依赖评估器骨干，图~\ref{fig:supp-judge-sensitivity} 比较了三个前沿裁判骨干——GPT-6 Astra、Claude Opus 5.5 与 Gemini 4 Carbon——在相同原生检查工具与冻结检查清单下给出的模型级总体分。我们可以看到，Claude Opus 5.5 在全部 12 个模型上都紧密跟随 GPT-6 Astra，分数变化在两个方向上均衡，表明自家族偏好有限。这也缓解了``GPT-6 Astra 排名第一是因为 GPT-6 Astra 裁判偏爱自身输出''的担忧。Gemini 4 Carbon 对某些模型表现出略大的校准偏移，但三个裁判骨干产生的 12 模型排名完全相同。
+
+\paragraph{裁判内可重复性。} 由于智能体式检查涉及多轮工具探索与渲染视图解读，我们在一个 20 件交付物的分层子集上，从干净工作区让独立的 GPT-6 Astra 裁判重复运行三次，以量化随机评分方差。重复评估得到平均成对 Spearman 秩相关 $\rho = 0.97$，总体分平均绝对差为 $1.35$ 分，表明相对于跨模型能力差距具有高可重复性。
+
+\subsection{多次运行稳定性与智能体工具框架敏感性}
+\label{app:ablations}
+\input{tables/generation-dispersion}
+
+\paragraph{多次生成稳定性。} 我们在 20 个作业、覆盖四个几何领域的分层子集上，在相同的 12 小时、500 轮次预算下，对 GPT-6 Astra 与 Kimi K3.1 Pro 各从头进行三次独立运行，以评估端到端生成方差。表~\ref{tab:supp-generation-dispersion} 报告三次运行的总体分均值与极差。相对于模型间分数差异，两个模型都表现出较低的运行间波动。
+
+\input{tables/feedback-final-scores}
+\paragraph{智能体工具框架敏感性。} 在主要评估中（\textsection~\ref{sec:experimental-setup}），GPT-6 Astra 与 GPT-6.1 Sol 通过 Codex CLI 运行，其余十个模型通过 Claude Code 运行。为核验基准排名反映的是模型能力而非工具框架脚手架，我们在保持原生 FreeCAD/KiCad MCP 工具、系统指引与 12 小时/500 轮次预算固定的情况下，在两种工具框架下对全部 130 个作业评估 GPT-6 Astra 与 Claude Opus 5.5（表~\ref{tab:supp-feedback-final-scores}）。每个模型在其原生工具框架下表现略好（GPT-6 Astra 在 Codex CLI 上 $+1.08$ 分，Claude Opus 5.5 在 Claude Code 上 $+0.87$ 分），但工具框架效应仍约为一分，且 GPT-6 Astra 在任一脚手架下均保持对 Claude Opus 5.5 的明显 $4.74$--$6.69$ 分领先。
+
+\clearpage
+\subsection{工作流续做与接口分析细节}
+\label{app:workflow}
+
+正文 \textsection~\ref{sec:workflow} 与表~\ref{tab:workflow-continuation} 在一个 20 个作业的 FreeCAD 子集上考察了多阶段工作流中的错误累积以及交互接口的影响；该子集包含 12 个机械、4 个建筑、2 个土木与 2 个设施任务（10 个英文简讯与 10 个中文简讯均衡分配）。
+
+\input{tables/stage_boundaries}
+\paragraph{上游检查点与下游评分。} 对于该子集中的每个作业，我们在预先声明的阶段边界处划分工作流 $\mathcal{W}_t(\delta_t)$，将初始结构搭建与下游机构集成、空间布置及交付物导出分开（表~\ref{tab:supp-stage-boundaries}）。在\emph{续做}设定中，智能体从由 GPT-6 Astra 生成的经验证的中间 \texttt{.FCStd} 检查点开始，该检查点满足上游搭建。关键在于，\emph{基线}（从零执行完整工作流）与\emph{续做}都严格按完全相同的下游检查清单条目评分，因此预先提供的上游几何不计任何直接分数。因此，观测到的续做增益（GPT-6.1 Sol 上 $+1.53$，Qwen3.8-Max 上 $+8.48$）隔离出了防止早期基准与尺寸漂移累积到后续阶段的收益。
+
+\paragraph{仅 CadQuery 与仅 GUI 接口。} 在同样的 20 个作业与下游检查清单条目上，我们将统一的原生 FreeCAD MCP + Python 接口与两种替代范式进行比较：（i）\emph{仅 CadQuery}，智能体编写独立 CadQuery 脚本并导入静态 BREP 实体，不具备原生 FreeCAD 参数化特征或文档层级控制；（ii）\emph{仅 GUI}，智能体纯通过屏幕空间的鼠标/键盘动作与视口截图操作 FreeCAD，不使用 Python 或 MCP API。仅 CadQuery 在参数化可编辑性、命名装配层级与原生工程约定上损失大量分数（Sol 上 $-16.61$，Qwen3.8-Max 上 $-8.56$），而仅 GUI 遭受严重的精度与长程瓶颈（Sol 上 $-25.43$，Qwen3.8-Max 上 $-14.19$）。
+
+\input{sections/appendix_qualitative_examples}

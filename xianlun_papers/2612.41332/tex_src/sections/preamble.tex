@@ -1,0 +1,55 @@
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{graphicx,booktabs,multirow,tabularx,colortbl}
+\usepackage{marvosym,enumitem,xspace,xurl}
+\usepackage{caption,float}
+\usepackage[capitalize,noabbrev]{cleveref}
+\renewcommand*\ttdefault{cmtt}
+\newcommand{\benchname}{\textbf{\textsc{CADFlow}}\xspace}
+\newcommand{\eg}{\textit{e.g.}\xspace}
+\newcommand{\ie}{\textit{i.e.}\xspace}
+% Original CADFlow palette, including hyperlinks and table panels.
+\definecolor{linkskyblue}{HTML}{3AA0D8}
+\hypersetup{allcolors=linkskyblue}
+\definecolor{cadInk}{HTML}{293E48}
+\definecolor{cadRule}{HTML}{52626A}
+\definecolor{cadHeader}{HTML}{EDF2F7}
+\definecolor{cadRow}{HTML}{EDF2F7}
+\definecolor{cadOverallFill}{HTML}{BDDCD5}
+\definecolor{cadTokenFill}{HTML}{D7D2E8}
+\definecolor{cadGain}{HTML}{32CB00}
+\definecolor{cadLoss}{HTML}{FF0000}
+\setlength{\heavyrulewidth}{.85pt}
+\setlength{\lightrulewidth}{.4pt}
+\captionsetup{font={small,stretch=1.08},labelfont=bf,skip=6pt,hypcap=false}
+\captionsetup[table]{position=top}
+\setlength{\textfloatsep}{14pt plus 2pt minus 3pt}
+\setlength{\floatsep}{12pt plus 2pt minus 2pt}
+\setlength{\intextsep}{12pt plus 2pt minus 3pt}
+\renewcommand{\floatpagefraction}{0.68}
+\renewcommand{\bottomfraction}{0.8}
+\setcounter{topnumber}{3}
+\raggedbottom
+\clubpenalty=6000
+\widowpenalty=6000
+\emergencystretch=1.5em
+\renewcommand{\bibfont}{\small\raggedright\urlstyle{same}}
+\setlength{\bibsep}{4.35pt plus 1pt minus 1pt}
+
+\DeclareFontShape{T1}{cmtt}{b}{n}{<->ssub*cmtt/m/n}{}
+\newcommand{\cadTableSetup}{%
+  \small\centering\arrayrulecolor{black}%
+  \setlength{\tabcolsep}{5pt}%
+  \renewcommand{\arraystretch}{1.25}%
+}
+\AddToHook{env/table/after}{\arrayrulecolor{black}}
+\newcommand{\cadmodel}[2]{%
+  \makebox[11pt][c]{\raisebox{-1.35pt}{\includegraphics[width=8pt,height=8pt,keepaspectratio]{figures/model_logos/#1.pdf}}}%
+  \hspace{3pt}{#2}}
+% CADFlow solid bars. Scores use 0--100, mean tokens use 0--44.37M.
+\newcommand{\cadbar}[3]{%
+  \begin{tikzpicture}[baseline=0pt,x=1pt,y=1pt]
+    \path[use as bounding box] (0,-3.2) rectangle (46,9.2);
+    \fill[#1,rounded corners=1.1pt] (0,-2.6) rectangle ({46*#2},8.6);
+    \node[anchor=base,inner sep=0pt] at (23,0) {#3};
+  \end{tikzpicture}%
+}

@@ -1,0 +1,30 @@
+\begin{table}[H]
+\centering
+\small
+\caption{\textbf{Core evaluation guidelines for the independent judge agent.} Left: native CAD inspection rules governing geometric, electrical, and parametric verification. Right: item-level grading principles for binary functional checks and anchored 0--3 quality scales.}
+\label{tab:supp-review-prompts}
+\begingroup
+\definecolor{reviewBlue}{HTML}{315A7B}
+\definecolor{reviewTeal}{HTML}{2F6862}
+\definecolor{reviewHeadBlue}{HTML}{E7EFF7}
+\definecolor{reviewHeadTeal}{HTML}{E6F1EE}
+\definecolor{reviewBodyBlue}{HTML}{F7FAFD}
+\definecolor{reviewBodyTeal}{HTML}{F7FBFA}
+\definecolor{reviewRule}{HTML}{7892A0}
+\arrayrulecolor{reviewRule}
+\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}>{\columncolor{reviewBodyBlue}[0pt][\tabcolsep]}p{\dimexpr.5\linewidth-\tabcolsep\relax}>{\columncolor{reviewBodyTeal}[\tabcolsep][0pt]}p{\dimexpr.5\linewidth-\tabcolsep\relax}@{}}
+\toprule
+\cellcolor{reviewHeadBlue}\rule[-0.7ex]{0pt}{3.2ex}\textcolor{reviewBlue}{\textbf{Evidence Acquisition \& Native Inspection}} & \cellcolor{reviewHeadTeal}\textcolor{reviewTeal}{\textbf{Item-Level Grading \& Scale Calibration}} \\
+\midrule
+\textcolor{reviewBlue}{\textbf{1. Treat candidate files as claims to verify.}} Object names, parameter labels, and accompanying notes in the submission help locate components, but never substitute for direct geometric or electrical verification.\par\smallskip
+\textcolor{reviewBlue}{\textbf{2. Match evidence to the check dimension.}} Use native CAD queries, solid-intersection tests, and exact measurements for \textit{Fun.}\ and \textit{Eng.}\ criteria, while assessing \textit{Vis.}\ directly from rendered views and exported drawings.\par\smallskip
+\textcolor{reviewBlue}{\textbf{3. Test interventions on working copies.}} Never modify or repair the submitted project in place. Duplicate the native file before testing parameter updates, motion ranges, or service-state configurations. &
+\textcolor{reviewTeal}{\textbf{1. Grade each item independently.}} Score every check item strictly against its stated rubric criterion and required evidence, without adjusting item grades toward a target overall score.\par\smallskip
+\textcolor{reviewTeal}{\textbf{2. Apply anchored category scales.}} Assign binary $\{0,1\}$ verdicts to \textit{Fun.}\ items, and rate \textit{Eng.}\ and \textit{Vis.}\ items on the anchored 0--3 scale across the full range warranted by observed evidence.\par\smallskip
+\textcolor{reviewTeal}{\textbf{3. Avoid cross-category double penalties.}} Do not penalize a missed functional requirement again under \textit{Eng.}\ or \textit{Vis.}\ unless the submission exhibits a distinct fabrication, usability, or visual legibility defect. \\
+\bottomrule
+\end{tabular}
+\arrayrulecolor{black}
+\endgroup
+\end{table}

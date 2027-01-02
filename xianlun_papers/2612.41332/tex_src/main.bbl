@@ -1,0 +1,362 @@
+\begin{thebibliography}{69}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Alrashedy et~al.(2025)Alrashedy, Tambwekar, Zaidi, Langwasser, Xu, and Gombolay]{alrashedy2025generating}
+Kamel Alrashedy, Pradyumna Tambwekar, Zulfiqar~Haider Zaidi, Megan Langwasser, Wei Xu, and Matthew Gombolay.
+\newblock Generating cad code with vision-language models for 3d designs.
+\newblock In \emph{International Conference on Learning Representations}, volume 2025, pp.\  52236--52262, 2025.
+
+\bibitem[{Anthropic}(2026{\natexlab{a}})]{anthropic2026fable51}
+{Anthropic}.
+\newblock System card: {Claude Fable 5.1} and {Claude Mythos 5.1}.
+\newblock \url{https://www.anthropic.com/claude-fable-5-1-system-card}, September 2026{\natexlab{a}}.
+
+\bibitem[{Anthropic}(2026{\natexlab{b}})]{anthropic2026fable52}
+{Anthropic}.
+\newblock System card: {Claude Fable 5.2} \& {Claude Mythos 5.2}.
+\newblock \url{https://www.anthropic.com/claude-fable-5-2-mythos-5-2-system-card}, November 2026{\natexlab{b}}.
+
+\bibitem[{Anthropic}(2026{\natexlab{c}})]{anthropic2026opus55}
+{Anthropic}.
+\newblock Introducing {Claude Opus 5.5}.
+\newblock \url{https://www.anthropic.com/claude-opus-5-5}, September 2026{\natexlab{c}}.
+
+\bibitem[{Anthropic}(n.d.)]{anthropicClaudeCode}
+{Anthropic}.
+\newblock {Claude Code}: Overview.
+\newblock \url{https://code.claude.com/docs/en/overview}, n.d.
+\newblock Accessed: 2026-11-17.
+
+\bibitem[{BenchCAD Team}(2026)]{benchcad2_2026}
+{BenchCAD Team}.
+\newblock Benchcad 2.0: Benchmarking programmatic cad on real engineering work.
+\newblock \url{https://benchcad.com/blog/benchcad-2.html}, 2026.
+\newblock Blog post.
+
+\bibitem[Bi \& Wang(2020)Bi and Wang]{bi2020computer}
+Zhuming Bi and Xiaoqin Wang.
+\newblock \emph{Computer aided design and manufacturing}.
+\newblock John Wiley \& Sons, 2020.
+
+\bibitem[Boisvert et~al.(2024)Boisvert, Thakkar, Gasse, Caccia, De~Chezelles, Cappart, Chapados, Lacoste, and Drouin]{boisvert2024workarena++}
+L{\'e}o Boisvert, Megh Thakkar, Maxime Gasse, Massimo Caccia, Thibault~L De~Chezelles, Quentin Cappart, Nicolas Chapados, Alexandre Lacoste, and Alexandre Drouin.
+\newblock Workarena++: Towards compositional planning and reasoning-based common knowledge work tasks.
+\newblock \emph{Advances in Neural Information Processing Systems}, 37:\penalty0 5996--6051, 2024.
+
+\bibitem[{ByteDance Seed Team}(2026)]{bytedance2026seed21}
+{ByteDance Seed Team}.
+\newblock {Seed2.1} officially released: Advancing {AI} productivity.
+\newblock \url{https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity}, June 2026.
+
+\bibitem[{CadQuery contributors}(n.d.)]{CadQuery}
+{CadQuery contributors}.
+\newblock {CadQuery}.
+\newblock \url{https://github.com/CadQuery/cadquery}, n.d.
+\newblock Accessed: 2026-11-15.
+
+\bibitem[Chen et~al.(2026)Chen, Xia, and Mao]{chen2026parametric}
+Mei Chen, Yu~Xia, and Haipeng Mao.
+\newblock Parametric cad bench v3: Evaluating agentic parametric cad authoring from text and engineering drawings.
+\newblock \emph{arXiv preprint arXiv:2611.02659}, 2026.
+
+\bibitem[{DeepSeek}(2026)]{deepseek2026v41flash}
+{DeepSeek}.
+\newblock {DeepSeek-V4.1-Flash}: Smarter, faster, more efficient.
+\newblock \url{https://api-docs.deepseek.com/news/news260910/}, September 2026.
+
+\bibitem[Dong et~al.(2026{\natexlab{a}})Dong, Chenbo, Li, and Wu]{dong2026muse}
+Xiaoyu Dong, Zeng Chenbo, Zhi Li, and Xiao-Ming Wu.
+\newblock {MUSE}: Benchmarking assembly structure and interface geometry in multi-component text-to-{CAD} generation.
+\newblock \emph{arXiv preprint arXiv:2605.28579}, 2026{\natexlab{a}}.
+
+\bibitem[Dong et~al.(2025)Dong, Li, Zheng, Han, Jing, Shen, Song, and Yang]{dong2025histcad}
+Xintong Dong, Chuanyang Li, Peng Zheng, Chuqi Han, Jiaxin Jing, Hailong Shen, Yanzhi Song, and Zhouwang Yang.
+\newblock Histcad: A constraint-aware parametric history-based cad representation, dataset, and benchmark with industrial complexity.
+\newblock \emph{arXiv preprint arXiv:2602.19171}, 2025.
+
+\bibitem[Dong et~al.(2026{\natexlab{b}})Dong, Liu, Ma, Zhan, Kong, Li, and Li]{dong2026cadworld}
+Zihan Dong, Yuanzhe Liu, Zhiyuan Ma, Qishi Zhan, Dehan Kong, Guohao Li, and Kaixin Li.
+\newblock Cadworld: Computer-use benchmark for long-horizon computer-aided design.
+\newblock \emph{arXiv preprint arXiv:2609.16251}, 2026{\natexlab{b}}.
+
+\bibitem[Doris et~al.(2026)Doris, Sony, Nehme, Syla, Nobari, and Ahmed]{doris2026cadbench}
+Anna~C Doris, Jacob~Thomas Sony, Ghadi Nehme, Era Syla, Amin~Heyrani Nobari, and Faez Ahmed.
+\newblock Cadbench: A multimodal benchmark for ai-assisted cad program generation.
+\newblock \emph{arXiv preprint arXiv:2605.10873}, 2026.
+
+\bibitem[Du et~al.(2024)Du, Chen, Zan, Li, Wang, Song, Li, Hu, and Wang]{du2024blenderllm}
+Yuhao Du, Shunian Chen, Wenbo Zan, Peizhao Li, Mingxuan Wang, Dingjie Song, Bo~Li, Yan Hu, and Benyou Wang.
+\newblock Blenderllm: Training large language models for computer-aided design with self-improvement.
+\newblock \emph{arXiv preprint arXiv:2412.14203}, 2024.
+
+\bibitem[Fang et~al.(2026)Fang, Wang, Yu, Fang, Li, Li, Gu, Wei, Zang, Li, et~al.]{fang2026blenderworld}
+Xinyu Fang, Yuchi Wang, Weihao Yu, Rongyao Fang, Zhaohai Li, Zhixun Li, Tiancheng Gu, Xilin Wei, Yuhang Zang, Hongsheng Li, et~al.
+\newblock Blenderworld: Benchmarking visual agents for 3d creation from real-world references.
+\newblock \emph{arXiv preprint arXiv:2610.23986}, 2026.
+
+\bibitem[{FreeCAD Project}(n.d.)]{FreeCAD}
+{FreeCAD Project}.
+\newblock {FreeCAD}: An open-source parametric {3D} modeler.
+\newblock \url{https://www.freecad.org/}, n.d.
+\newblock Accessed: 2026-11-14.
+
+\bibitem[{Google DeepMind}(2026{\natexlab{a}})]{google2026gemini4argon}
+{Google DeepMind}.
+\newblock {Gemini 4 Argon}: Model card.
+\newblock \url{https://deepmind.google/models/model-cards/gemini-4-argon/}, October 2026{\natexlab{a}}.
+
+\bibitem[{Google DeepMind}(2026{\natexlab{b}})]{google2026gemini4carbon}
+{Google DeepMind}.
+\newblock {Gemini 4 Carbon}: Model card.
+\newblock \url{https://deepmind.google/models/model-cards/gemini-4-carbon/}, November 2026{\natexlab{b}}.
+
+\bibitem[Hashemi et~al.(2024)Hashemi, Eisner, Rosset, Van~Durme, and Kedzie]{hashemi2024llm}
+Helia Hashemi, Jason Eisner, Corby Rosset, Benjamin Van~Durme, and Chris Kedzie.
+\newblock Llm-rubric: A multidimensional, calibrated approach to automated evaluation of natural language texts.
+\newblock In \emph{Proceedings of the 62nd annual meeting of the association for computational linguistics (volume 1: Long papers)}, pp.\  13806--13834, 2024.
+
+\bibitem[Hong et~al.(2025)Hong, Lin, Liu, Liu, Wu, Zhang, Li, Chen, Zhang, Wang, et~al.]{hong2025data}
+Sirui Hong, Yizhang Lin, Bang Liu, Bangbang Liu, Binhao Wu, Ceyao Zhang, Danyang Li, Jiaqi Chen, Jiayi Zhang, Jinlin Wang, et~al.
+\newblock Data interpreter: An llm agent for data science.
+\newblock In \emph{Findings of the association for computational linguistics: ACL 2025}, pp.\  19796--19821, 2025.
+
+\bibitem[Hu et~al.(2026)Hu, Ai, Wen, Li, Zou, Li, Deng, Cai, Zhou, Cai, et~al.]{hu2026itercad}
+Tao Hu, Jiaxin Ai, Licheng Wen, Xueheng Li, Shu Zou, Siqi Li, Nianchen Deng, Xinyu Cai, Hongbin Zhou, Pinlong Cai, et~al.
+\newblock Itercad: An iterative multimodal agent for visually-grounded cad generation and editing.
+\newblock \emph{arXiv preprint arXiv:2606.13368}, 2026.
+
+\bibitem[Huang et~al.(2024)Huang, Yang, and Guibas]{huang2024blenderalchemy}
+Ian Huang, Guandao Yang, and Leonidas Guibas.
+\newblock Blenderalchemy: Editing 3d graphics with vision-language models.
+\newblock In \emph{European Conference on Computer Vision}, pp.\  297--314. Springer, 2024.
+
+\bibitem[Jia et~al.(2026)Jia, Liao, Zhang, Xu, Xie, Jiang, Yan, Liu, Ye, and Huang]{jia2026osworld}
+Hongrui Jia, Jitong Liao, Xi~Zhang, Haiyang Xu, Tianbao Xie, Chaoya Jiang, Ming Yan, Si~Liu, Wei Ye, and Fei Huang.
+\newblock Osworld-mcp: Benchmarking mcp tool invocation in computer-use agents.
+\newblock In \emph{International Conference on Learning Representations}, volume 2026, pp.\  63734--63768, 2026.
+
+\bibitem[Khan et~al.(2024)Khan, Sinha, Sheikh, Stricker, Ali, and Afzal]{khan2409text2cad}
+MS~Khan, S~Sinha, TU~Sheikh, D~Stricker, SA~Ali, and MZ~Afzal.
+\newblock {Text2CAD}: Generating sequential {CAD} models from beginner-to-expert level text prompts.
+\newblock \emph{arXiv preprint arXiv:2409.17106}, 2024.
+
+\bibitem[{KiCad Development Team}(n.d.)]{KiCad}
+{KiCad Development Team}.
+\newblock {KiCad}: Open-source electronic design automation.
+\newblock \url{https://www.kicad.org/about/kicad/}, n.d.
+\newblock Accessed: 2026-11-14.
+
+\bibitem[Kolodiazhnyi et~al.(2026)Kolodiazhnyi, Tarasov, Zhemchuzhnikov, Nikulin, Zisman, Vorontsova, Konushin, Kurenkov, and Rukhovich]{kolodiazhnyi2505cadrille}
+M~Kolodiazhnyi, D~Tarasov, D~Zhemchuzhnikov, A~Nikulin, I~Zisman, A~Vorontsova, A~Konushin, V~Kurenkov, and D~Rukhovich.
+\newblock {cadrille}: Multi-modal {CAD} reconstruction with reinforcement learning.
+\newblock \emph{arXiv preprint arXiv:2505.22914}, 2026.
+
+\bibitem[Li et~al.(2026)Li, Huang, Yu, Long, Liu, Cai, Hong, Li, Wang, Zhong, et~al.]{li2026realcadbench}
+Guanlin Li, Zhichao Huang, Huimu Yu, Yichen Long, Hongsen Liu, Linxin Cai, Qiuhe Hong, Zongzhen Li, Wei Wang, Xianwen Zhong, et~al.
+\newblock Realcadbench: Benchmarking parametric cad modeling from industrial design intents.
+\newblock \emph{arXiv preprint arXiv:2609.03773}, 2026.
+
+\bibitem[Li et~al.(2023)Li, Su, Chen, Li, and Zhang]{li2023sheetcopilot}
+Hongxin Li, Jingran Su, Yuntao Chen, Qing Li, and Zhao-Xiang Zhang.
+\newblock Sheetcopilot: Bringing software productivity to the next level through large language models.
+\newblock \emph{Advances in Neural Information Processing Systems}, 36:\penalty0 4952--4984, 2023.
+
+\bibitem[Lin et~al.(2026)Lin, Liu, Li, Lam, Wang, Hong, Gao, Jiang, Chi, Zheng, et~al.]{lin2026frontier3dbench}
+Xinjie Lin, Qingle Liu, Wenyi Li, John Lam, Xiaoqiu Wang, Deyao Hong, Mingju Gao, Zheng Jiang, Yizhe Chi, Youjie Zheng, et~al.
+\newblock Frontier3dbench: Benchmarking coding agents for 3d creation across objects, scenes, and interactive open worlds.
+\newblock \emph{arXiv preprint arXiv:2611.09017}, 2026.
+
+\bibitem[Liu et~al.(2026)Liu, Gong, Parakkat, and Ovsjanikov]{liu20263dharnessbench}
+Ling Liu, Bingchen Gong, Amal~Dev Parakkat, and Maks Ovsjanikov.
+\newblock 3dharnessbench: Probing agentic 3d-to-code capabilities of frontier vision-language models.
+\newblock \emph{arXiv preprint arXiv:2609.06535}, 2026.
+
+\bibitem[Lu et~al.(2026)Lu, Yang, Dong, Xing, Xiao, and Wang]{lu2026cadforge}
+Keyang Lu, Zhifei Yang, Tianao Dong, Mingzhe Xing, Zhen Xiao, and Yikai Wang.
+\newblock Cadforge: Agentic single-view cad reconstruction with explicit geometry reasoning.
+\newblock \emph{arXiv preprint arXiv:2610.04262}, 2026.
+
+\bibitem[Ma et~al.(2024)Ma, Zhang, Zhang, Yu, Zhang, Zhang, Luo, Wang, and Tang]{ma2024spreadsheetbench}
+Zeyao Ma, Bohan Zhang, Jing Zhang, Jifan Yu, Xiaokang Zhang, Xiaohan Zhang, Sijia Luo, Xi~Wang, and Jie Tang.
+\newblock Spreadsheetbench: Towards challenging real world spreadsheet manipulation.
+\newblock \emph{Advances in Neural Information Processing Systems}, 37:\penalty0 94871--94908, 2024.
+
+\bibitem[Mallis et~al.(2025)Mallis, Karadeniz, Cavada, Rukhovich, Foteinopoulou, Cherenkova, Kacem, and Aouada]{mallis2025cad}
+Dimitrios Mallis, Ahmet~Serda Karadeniz, Sebastian Cavada, Danila Rukhovich, Niki Foteinopoulou, Kseniya Cherenkova, Anis Kacem, and Djamila Aouada.
+\newblock Cad-assistant: Tool-augmented vllms as generic cad task solvers.
+\newblock In \emph{2025 IEEE/CVF International Conference on Computer Vision (ICCV)}, pp.\  7284--7294. IEEE, 2025.
+
+\bibitem[Mallis et~al.(2026)Mallis, Wang, Karadeniz, Ricci, Kacem, and Aouada]{mallis2026text}
+Dimitrios Mallis, Marco Wang, Ahmet~Serdar Karadeniz, Elisa Ricci, Anis Kacem, and Djamila Aouada.
+\newblock Text-to-cad evaluation with cadtests.
+\newblock \emph{arXiv preprint arXiv:2605.07807}, 2026.
+
+\bibitem[Merrill et~al.(2026)Merrill, Shaw, Carlini, Li, Raj, Bercovich, Shi, Shin, Walshe, Buchanan, et~al.]{merrill2026terminal}
+Mike Merrill, Alexander Shaw, Nicholas Carlini, Boxuan Li, Harsh Raj, Ivan Bercovich, Lin Shi, Jeong Shin, Thomas Walshe, E~Kelly Buchanan, et~al.
+\newblock Terminal-bench: Benchmarking agents on hard, realistic tasks in command line interfaces.
+\newblock In \emph{International Conference on Learning Representations}, volume 2026, pp.\  40903--40986, 2026.
+
+\bibitem[{Moonshot AI}(2026)]{moonshot2026k31pro}
+{Moonshot AI}.
+\newblock {Kimi K3.1 Pro}.
+\newblock \url{https://platform.kimi.com/docs/guide/kimi-k3-1-pro-quickstart}, 2026.
+\newblock Accessed: 2026-11-15.
+
+\bibitem[{neka-nat}(n.d.)]{FreeCADMCP}
+{neka-nat}.
+\newblock {FreeCAD MCP}: Model context protocol server for {FreeCAD}.
+\newblock \url{https://github.com/neka-nat/freecad-mcp}, n.d.
+\newblock Accessed: 2026-11-17.
+
+\bibitem[{OpenAI}(2026{\natexlab{a}})]{openai2026gpt61sol}
+{OpenAI}.
+\newblock {GPT-6.1 Sol}.
+\newblock \url{https://developers.openai.com/api/docs/models/gpt-6.1-sol}, 2026{\natexlab{a}}.
+
+\bibitem[{OpenAI}(2026{\natexlab{b}})]{openai2026gpt6astra}
+{OpenAI}.
+\newblock {GPT-6 Astra Model}.
+\newblock \url{https://developers.openai.com/api/docs/models/gpt-6-astra}, 2026{\natexlab{b}}.
+\newblock Accessed: 2026-09-12.
+
+\bibitem[{OpenAI}(n.d.)]{openaiCodexCLI}
+{OpenAI}.
+\newblock {Codex CLI}.
+\newblock \url{https://developers.openai.com/codex/cli/}, n.d.
+
+\bibitem[Patwardhan et~al.(2026)Patwardhan, Dias, Proehl, Kim, Wang, Watkins, Fishman, Aljubeh, Thacker, Fauconnet, et~al.]{patwardhan2026gdpval}
+Tejal Patwardhan, Rachel Dias, Elizabeth Proehl, Grace Kim, Michele Wang, Olivia Watkins, Simon Fishman, Marwan Aljubeh, Phoebe Thacker, Laurance Fauconnet, et~al.
+\newblock Gdpval: Evaluating ai model performance on real-world economically valuable tasks.
+\newblock In \emph{International Conference on Learning Representations}, volume 2026, pp.\  24005--24040, 2026.
+
+\bibitem[Perrett et~al.(2026)Perrett, Bouchard, and McCarthy]{perrett2026neuralcad}
+Toby Perrett, Matthew Bouchard, and William McCarthy.
+\newblock neuralcad-edit: An expert benchmark for multimodal-instructed 3d cad model editing.
+\newblock \emph{arXiv preprint arXiv:2604.16170}, 2026.
+
+\bibitem[Phan et~al.(2025)Phan, Gatti, Han, Li, Hu, Zhang, Zhang, Shaaban, Ling, Shi, et~al.]{phan2025humanity}
+Long Phan, Alice Gatti, Ziwen Han, Nathaniel Li, Josephina Hu, Hugh Zhang, Chen Bo~Calvin Zhang, Mohamed Shaaban, John Ling, Sean Shi, et~al.
+\newblock Humanity's last exam.
+\newblock \emph{arXiv preprint arXiv:2501.14249}, 2025.
+
+\bibitem[{Qwen Team}(2026)]{qwen38}
+{Qwen Team}.
+\newblock {Qwen3.8-Max}: A new bar for coding and cowork.
+\newblock \url{https://qwen.ai/blog?id=qwen3.8}, August 2026.
+
+\bibitem[Rukhovich et~al.(2025)Rukhovich, Dupont, Mallis, Cherenkova, Kacem, and Aouada]{rukhovich2025cad}
+Danila Rukhovich, Elona Dupont, Dimitrios Mallis, Kseniya Cherenkova, Anis Kacem, and Djamila Aouada.
+\newblock Cad-recode: Reverse engineering cad code from point clouds.
+\newblock In \emph{2025 IEEE/CVF International Conference on Computer Vision (ICCV)}, pp.\  9801--9811. IEEE, 2025.
+
+\bibitem[Singh et~al.(2026)Singh, Dubey, and Herrera]{singh2026cadengbench}
+Harmanjot Singh, Abhra Dubey, and Jorge Alejandro~Amador Herrera.
+\newblock Cadengbench: It looks like cad, but does it work? evaluating parametric design, assembly reasoning, and physics simulation.
+\newblock \emph{arXiv preprint arXiv:2608.09296}, 2026.
+
+\bibitem[Starace et~al.(2025)Starace, Jaffe, Sherburn, Aung, Chan, Maksin, Dias, Mays, Kinsella, Thompson, et~al.]{starace2025paperbench}
+Giulio Starace, Oliver Jaffe, Dane Sherburn, James Aung, Jun~Shern Chan, Leon Maksin, Rachel Dias, Evan Mays, Benjamin Kinsella, Wyatt Thompson, et~al.
+\newblock Paperbench: evaluating ai's ability to replicate ai research.
+\newblock \emph{arXiv preprint arXiv:2504.01848}, 2025.
+
+\bibitem[Sun et~al.(2026)Sun, Han, Zhang, Liu, Pang, Wang, Cao, Huang, Zhang, Duroiu, et~al.]{sun2026agents}
+Yiyou Sun, Xinyang Han, Weichen Zhang, Xiang Liu, Yuanbo Pang, Tianyu Wang, Yuhan Cao, Yixiao Huang, Zhaowei Zhang, Chris Duroiu, et~al.
+\newblock Agents' last exam.
+\newblock \emph{arXiv preprint arXiv:2606.05405}, 2026.
+
+\bibitem[{Tencent Hy Team}(2026)]{tencent2026hy4}
+{Tencent Hy Team}.
+\newblock Introducing {Hy4}.
+\newblock \url{https://hunyuan.tencent.com/research/hy4}, November 2026.
+
+\bibitem[Trivedi et~al.(2024)Trivedi, Khot, Hartmann, Manku, Dong, Li, Gupta, Sabharwal, and Balasubramanian]{trivedi2024appworld}
+Harsh Trivedi, Tushar Khot, Mareike Hartmann, Ruskin Manku, Vinty Dong, Edward Li, Shashank Gupta, Ashish Sabharwal, and Niranjan Balasubramanian.
+\newblock Appworld: A controllable world of apps and people for benchmarking interactive coding agents.
+\newblock In \emph{Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)}, pp.\  16022--16076, 2024.
+
+\bibitem[Wang et~al.(2026{\natexlab{a}})Wang, Meng, Xiang, Liu, Zhou, Chen, and Tang]{wang2026text2cad}
+Liang Wang, Heng Meng, Zekai Xiang, Jin Liu, Pingyi Zhou, Litao Chen, and Yongqiang Tang.
+\newblock Text2cad-bench: A benchmark for llm-based text-to-parametric cad generation.
+\newblock \emph{arXiv preprint arXiv:2605.18430}, 2026{\natexlab{a}}.
+
+\bibitem[Wang et~al.(2026{\natexlab{b}})Wang, Fang, Yu, Wei, Gu, Yang, Zhang, Liu, Li, and Bai]{wang2026refcraft}
+Yuchi Wang, Rongyao Fang, Weihao Yu, Xilin Wei, Tiancheng Gu, Dingkang Yang, Hang Zhang, Dayiheng Liu, Hongsheng Li, and Shuai Bai.
+\newblock Refcraft: Benchmarking visual-reference-conditioned agentic generation through web development.
+\newblock \emph{arXiv preprint arXiv:2610.26826}, 2026{\natexlab{b}}.
+
+\bibitem[Wang et~al.(2024)Wang, Cui, Zhong, Zhang, Yin, Lin, and Shang]{wang2024officebench}
+Zilong Wang, Yuedong Cui, Li~Zhong, Zimin Zhang, Da~Yin, Bill~Yuchen Lin, and Jingbo Shang.
+\newblock Officebench: Benchmarking language agents across multiple applications for office automation.
+\newblock \emph{arXiv preprint arXiv:2407.19056}, 2024.
+
+\bibitem[Wei et~al.(2026)Wei, Ding, Fang, Gu, Wang, Li, Liu, Zang, Yu, Lu, Sun, Zhou, Lin, Zhang, Bai, and Liu]{wei2026codesignbenchmultimodalcollaborative}
+Xilin Wei, Shengyuan Ding, Xinyu Fang, Tiancheng Gu, Yuchi Wang, Zhixun Li, Ziyu Liu, Yuhang Zang, Weixiang Yu, Cheng Lu, Chonggao Sun, Tong Zhou, Dahua Lin, Hang Zhang, Shuai Bai, and Dayiheng Liu.
+\newblock Co-design bench: Multimodal collaborative coding evaluation for agentic models, 2026.
+\newblock URL \url{https://arxiv.org/abs/2610.35138}.
+
+\bibitem[Wu et~al.(2021)Wu, Xiao, and Zheng]{wu2021deepcad}
+Rundi Wu, Chang Xiao, and Changxi Zheng.
+\newblock Deepcad: A deep generative network for computer-aided design models.
+\newblock In \emph{2021 IEEE/CVF International Conference on Computer Vision (ICCV)}, pp.\  6752--6762. IEEE, 2021.
+
+\bibitem[Xie et~al.(2024)Xie, Zhang, Chen, Li, Zhao, Cao, Hua, Cheng, Shin, Lei, et~al.]{xie2024osworld}
+Tianbao Xie, Danyang Zhang, Jixuan Chen, Xiaochuan Li, Siheng Zhao, Ruisheng Cao, Toh~J Hua, Zhoujun Cheng, Dongchan Shin, Fangyu Lei, et~al.
+\newblock Osworld: Benchmarking multimodal agents for open-ended tasks in real computer environments.
+\newblock \emph{Advances in Neural Information Processing Systems}, 37:\penalty0 52040--52094, 2024.
+
+\bibitem[Xu et~al.(2026)Xu, Song, Li, Tang, Jain, Bao, Wang, Zhou, Guo, Cao, et~al.]{xu2026theagentcompany}
+Frank~Fangzheng Xu, Yufan Song, Boxuan Li, Yuxuan Tang, Kritanjali Jain, Mengxue Bao, Zora Wang, Xuhui Zhou, Zhitong Guo, Murong Cao, et~al.
+\newblock Theagentcompany: benchmarking llm agents on consequential real world tasks.
+\newblock \emph{Advances in Neural Information Processing Systems}, 38, 2026.
+
+\bibitem[Yang et~al.(2026{\natexlab{a}})Yang, Xie, Xiong, and Huang]{yang2026depthbenchcad}
+Hongye Yang, Zhihao Xie, Shengjun Xiong, and Boxiao Huang.
+\newblock Depthbenchcad: When does deeper auditing yield more reliable conclusions?
+\newblock \emph{arXiv preprint arXiv:2609.15122}, 2026{\natexlab{a}}.
+
+\bibitem[Yang et~al.(2026{\natexlab{b}})Yang, Hu, Lin, Zhou, Xu, Zhang, Liu, and Yao]{yang2026p3d}
+Yikang Yang, Zhanpeng Hu, Youtian Lin, Mengqi Zhou, Jingxi Xu, Feihu Zhang, Jiaheng Liu, and Yao Yao.
+\newblock P3d-bench: Benchmarking mllms for parametric 3d generation and structural reasoning.
+\newblock \emph{arXiv preprint arXiv:2606.11152}, 2026{\natexlab{b}}.
+
+\bibitem[Yu et~al.(2026)Yu, Fang, Cai, Huang, Yang, Zhuang, Lin, Yuan, and Bai]{yu2026specv}
+Weihao Yu, Rongyao Fang, Yuxuan Cai, Linjiang Huang, Yuhuan Yang, Xianwei Zhuang, Junyang Lin, Yixuan Yuan, and Shuai Bai.
+\newblock Specv: Specification verification for robust unified multimodal evaluation.
+\newblock In \emph{European Conference on Computer Vision}, pp.\  59--75. Springer, 2026.
+
+\bibitem[{Z.ai}(2026)]{zai2026glm53flash}
+{Z.ai}.
+\newblock {GLM-5.3-Flash/FlashX}: Overview.
+\newblock \url{https://docs.z.ai/guides/vlm/glm-5.3-flash}, 2026.
+\newblock Accessed: 2026-11-15.
+
+\bibitem[Zhang et~al.(2026{\natexlab{a}})Zhang, Liu, Chen, Li, Yang, Peng, and Chen]{zhang2026benchcad}
+Haozhe Zhang, Kaichen Liu, Miaomiao Chen, Lei Li, Shaojie Yang, Cheng Peng, and Hanjie Chen.
+\newblock Benchcad: A comprehensive, industry-standard benchmark for programmatic cad.
+\newblock \emph{arXiv preprint arXiv:2605.10865}, 2026{\natexlab{a}}.
+
+\bibitem[Zhang et~al.(2026{\natexlab{b}})Zhang, He, Zhou, Deng, Qu, Wang, Lin, Fan, Lei, and Wan]{zhang2026agentic}
+Xuecheng Zhang, Fazhi He, Xiaolu Zhou, Enxi Deng, GuanLin Qu, Haokun Wang, Qingyuan Lin, Rubin Fan, Yixiang Lei, and Ruibo Wan.
+\newblock Agentic cad: A survey.
+\newblock \emph{Available at SSRN 7524898}, 2026{\natexlab{b}}.
+
+\bibitem[Zheng et~al.(2025)Zheng, Guan, Kong, Zhang, Zheng, Zhou, Lin, Lu, Han, and Sun]{zheng2025pptagent}
+Hao Zheng, Xinyan Guan, Hao Kong, Wenkai Zhang, Jia Zheng, Weixiang Zhou, Hongyu Lin, Yaojie Lu, Xianpei Han, and Le~Sun.
+\newblock Pptagent: Generating and evaluating presentations beyond text-to-slides.
+\newblock In \emph{Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing}, pp.\  14402--14418, 2025.
+
+\bibitem[Zhu et~al.(2026)Zhu, An, Liao, Qian, Wang, Chen, and Ren]{zhu2026industrialcad}
+Hebao Zhu, Kang An, Zhuoke Liao, Faqiang Qian, Ziliang Wang, Mingang Chen, and Qibing Ren.
+\newblock Industrialcad-1400: Benchmarking detailed industrial assemblies from text.
+\newblock \emph{arXiv preprint arXiv:2610.24789}, 2026.
+
+\bibitem[Zou et~al.(2026)Zou, Shen, Yang, Wang, Leng, and Yin]{zou2026assessing}
+Qiang Zou, Jiajun Shen, Zhijie Yang, Yuhao Wang, Shitianyi Leng, and Dongshuo Yin.
+\newblock Assessing the cad capabilities of general-purpose ai models: A case study of gpt-6 astra.
+\newblock \emph{arXiv preprint arXiv:2610.24451}, 2026.
+
+\end{thebibliography}

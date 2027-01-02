@@ -1,0 +1,18 @@
+\begin{table}[H]
+    \centering
+    \caption{\textbf{Workflow and interface comparison on a subset.} Parentheses show changes from the baseline.}
+    \label{tab:workflow-continuation}
+    \cadTableSetup
+    \newcommand{\impro}[1]{\,{\small\textcolor{cadGain}{($+#1$)}}}
+    \newcommand{\degra}[1]{\,{\small\textcolor{cadLoss}{($-#1$)}}}
+    \renewcommand{\arraystretch}{1.36}
+    \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.20\linewidth}>{\centering\arraybackslash}p{.115\linewidth}*{3}{>{\centering\arraybackslash}X}}
+        \toprule
+        \rowcolor{cadHeader}
+        \textbf{Model} & \textbf{Baseline} & \textbf{Continuation} & \textbf{CadQuery} & \textbf{GUI} \\
+        \midrule
+        \cadmodel{openai}{GPT-6.1 Sol} & 68.41 & 69.94\impro{1.53} & 51.80\degra{16.61} & 42.98\degra{25.43} \\
+        \cadmodel{qwen}{Qwen3.8-Max} & 26.32 & 34.80\impro{8.48} & 17.76\degra{8.56} & 12.13\degra{14.19} \\
+        \bottomrule
+    \end{tabularx}
+\end{table}

@@ -1,0 +1,24 @@
+\begin{table}[H]
+  \cadTableSetup
+  \caption{\textbf{人工评估一致性。} 数值为 Pearson 相关系数（$r$）。}
+  \label{tab:evaluation-reliability}
+  \label{tab:human-validation}
+  \renewcommand{\arraystretch}{1.08}
+  \setlength{\aboverulesep}{.3ex}
+  \setlength{\belowrulesep}{.4ex}
+  \begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{.38\linewidth}*{2}{>{\centering\arraybackslash}X}}
+    \toprule
+    \textbf{类别} & \textbf{人类--人类} & \textbf{评估器--专家} \\
+    \midrule
+    \rowcolor{cadHeader}
+    \multicolumn{3}{l}{\strut\textbf{(a) 检查条目相关性}} \\
+    \quad 功能（\textit{Fun.}） & \textbf{0.84} & \textbf{0.79} \\
+    \quad 工程（\textit{Eng.}） & 0.69 & 0.73 \\
+    \quad 视觉（\textit{Vis.}） & 0.59 & 0.57 \\
+    \midrule
+    \rowcolor{cadHeader}
+    \multicolumn{3}{l}{\strut\textbf{(b) 整体分数相关性}} \\
+    \quad 产物整体质量 & 0.92 & 0.74 \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
