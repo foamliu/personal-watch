@@ -1,0 +1,214 @@
+\documentclass[10pt]{article}
+
+\usepackage[top=0.72in,bottom=0.75in,left=0.80in,right=0.80in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[font=small,labelfont=bf,skip=4pt]{caption}
+\usepackage{titlesec}
+\usepackage{float}
+\usepackage{tcolorbox}
+
+\titlespacing*{\section}{0pt}{8pt plus 2pt minus 2pt}{4pt}
+\titlespacing*{\subsection}{0pt}{6pt plus 1pt minus 1pt}{3pt}
+\setlength{\textfloatsep}{7pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+\begin{document}
+
+\begin{center}
+  \rule{\linewidth}{1.6pt}\vspace{6pt}
+  {\Large\bfseries Scaffolding Compression, Not Latent Composition:\\[2pt]
+  Controlled GRPO Token Squeezing on a Variable-Loop Transformer\par}
+  \vspace{4pt}
+  \rule{\linewidth}{0.6pt}\vspace{8pt}
+  {\normalsize\bfseries Shivesh Rane}\\[2pt]
+  {\small Independent Researcher %quad $\cdot$ \quad \texttt{github.com/Shiveshrane/Inkling-2-RLTuning}
+  }\\[2pt]
+  {\small December 2026}
+\end{center}
+\vspace{2pt}
+
+\begin{abstract}
+\noindent Variable-loop transformers can spend extra test-time compute vertically by repeating a recurrent block of layers $L$ times per token, rather than horizontally through longer Chain-of-Thought (CoT) traces. One might expect that length-penalized reinforcement learning (RL) to push multi-loop models ($L>1$) to shift sequential reasoning steps out of text into the hidden loop passes. I test this directly through a controlled GRPO experiment on \texttt{TML-d24-varloop-research} (Thinking Machines Lab's 26.4B MoE variable-loop model with 12 looped core layers), holding base weights, prompts, LoRA layout, and seed fixed across all runs on procedurally generated $d$-hop directed pointer chasing ($d \in \{2,4,6,8,12,16\}$). Comparing an unconstrained $L=3$ control (\texttt{R0}), a budget-squeezed $L=1$ policy (\texttt{R1}), and an identically squeezed $L=3$ policy (\texttt{R2}), I find that \texttt{R2} uses 30-37\% lesser tokens than \texttt{R1} across depths (93.9 vs.\ 148.5 tokens at $d=12$; 129.8 vs.\ 185.5 at unseen $d=16$) while holding 95.8-100\% accuracy within a 320-token generation cap where \texttt{R0} truncates (12.5\% at $d=12$, 0\% at $d=16$). Reducing \texttt{R2} from $L=3$ to $L=1$ at test time causes its CoT to re-expand by +63.0\% ($93.9 \to 153.1$ tokens on $d=12$), while extrapolating to $L \in \{5,7\}$ keeps $d=12$ steady and lifts unseen $d=16$ from 95.8\% to 100.0\%. Yet transcripts and dual-layer per-loop factored linear probes (400 unseen $d=6$ prompts; Layers 11 and 17) rule out latent multi-hop composition: squeezing boosts prompt-end decodability of the start node $s_0$ by +21\,pp letter and +16\,pp digit in Loop~2 vs.\ \texttt{R0}, while all future hops $s_1 \dots s_6$ remain at chance across every loop. In text, \texttt{R2} still prints every hop verbally, using its extra loops for \emph{scaffolding compression} ($\sim 5$ vs.\ $\sim 9$ tokens/hop). Because \texttt{R2} removes a constant share of scaffolding while paying a $\sim 2.45\times$ per-token decode cost ($71.7$ vs.\ $29.3$\,ms/tok on an A100-40GB), it runs $3.14\times$ faster than \texttt{R0} ($21.12\,\text{s} \to 6.73\,\text{s}$ at $d=12$) and leads on KV-cache footprint, yet still trails squeezed \texttt{R1} in raw wall-clock latency ($4.35\,\text{s}$ vs.\ $6.73\,\text{s}$).
+\end{abstract}
+
+\section{Introduction}
+Reasoning language models usually scale test-time compute horizontally by emitting longer Chain-of-Thought (CoT) traces. This approach makes both decode latency and KV-cache memory to grow linearly. Looped transformers \citep{dehghani2019universal,geiping2025scaling,fishman2026dory,tml2026varloop} add a vertical compute axis by repeating a shared block of layers $L$ times per token. In November 2026, Thinking Machines Lab released \texttt{TML-d24-varloop-research} \citep{tml2026varloop}, a 26.4B Mixture-of-Experts (MoE) model whose middle 12 layers can run for any pass count $L$, explicitly leaving matched RL across pass counts to future work.
+
+This raises a direct question: when verifiable RL squeezes the visible CoT budget of a variable-loop model, do extra loops absorb sequential reasoning steps into hidden passes? Prior work only looks at pieces of this question. In non-looped LLMs, progressive token-budget GRPO compresses verbal traces  \citep{hammoud2025trainlong}. On pretrained looped models, \citet{xu2026selflooprl} apply staged length-shaped GRPO (\textsc{SelfLoop-RL}) at fixed loop depth on Ouro-Thinking checkpoints and observe shorter outputs, but explicitly avoid testing whether omitted steps moved into hidden states. Meanwhile, \citet{sesodia2026insidetheloop} probe small from-scratch looped models on permutation traversal, while \citet{zhu2026doloops} evaluate frozen \texttt{TML-d24-varloop-research} weights on in-context lookups. \citet{depthwithoutcomp2026} likewise argue that frozen pretrained looped models rarely compose multiple hops inside hidden passes.
+
+I evaluate the behavioral, hardware, and internal-state effects in one controlled setup. I run three matched GRPO runs from the exact same \texttt{TML-d24-varloop-research} weights, prompt stream, LoRA architecture, and seed, varying only loop count ($L=1$ vs.\ $L=3$) and token squeezing ($\lambda=0$ vs.\ progressive curriculum). Across held-out depths up to unseen $d=16$, test-time loop sweeps ($L \in \{1,3,5,7\}$), A100 latency benchmarks, transcripts, and dual-layer per-loop linear probes, I find that extra loops causally enable 30-37\% tighter CoT compression via \emph{scaffolding compression} (stronger start-node retrieval and terser per-hop syntax) rather than silent multi-hop composition, which directly explains why $L=3$ dominates KV-cache efficiency yet still loses raw A100 wall-clock latency to squeezed $L=1$.
+
+\section{Experimental Setup}
+\textbf{Model and Verified Loop Control:} I used Thinking Machines Lab's \texttt{TML-d24-varloop-research} \citep{tml2026varloop}, a 26.4B MoE transformer with 24 decoder layers ($d_{\text{model}}=2304$) whose middle 12 layers (core\_start=6, core\_end=18) loop $L=\texttt{num\_passes}$ times per token. Forward-hook call counts on \texttt{layers[17]}, logit differences, and monotonic latency scaling across $L \in \{1,3,5\}$ confirmed that changing \texttt{num\_passes} modifies execution as expected. The base model is loaded in 4-bit QLoRA \citep{dettmers2023qlora} via Unsloth \texttt{FastModel} (\texttt{max\_seq\_length}=1024) on a single NVIDIA A100-SXM4-40GB GPU, with attention-only LoRA adapters \citep{hu2022lora} on \texttt{q\_proj}, \texttt{k\_proj}, \texttt{v\_proj}, and \texttt{o\_proj} across all 24 layers ($r=16, \alpha=32$, dropout $0$; 8.75M trainable params, 0.03\%). Prompts use the native chat template with \texttt{reasoning\_effort="low"} and EOS token ID \texttt{[200006]} (excluding \texttt{200010} to prevent mid-CoT cutoff).
+
+\textbf{Task (N-Hop Directed Pointer Chasing):} A deterministic generator creates directed graphs over 2-character node IDs (\texttt{A1}-\texttt{Z9}, 234 states) with out-degree $\le 1$, cycle-free target paths $s_0 \to s_1 \to \dots \to s_d$, shuffled edge lists (preventing left to right scanning), and 4-8 distractor edges (preventing sink-node guessing). The final node $s_d$ must appear inside \texttt{\textbackslash boxed\{\}}. Disjoint seeds separate all splits: \emph{Train} (\texttt{seed}=42, $d \in \{6,8,10,12\}$), \emph{Fixed Val} (5 unseen prompts, $d \in \{6,8,10,12,6\}$, logged every 15--30 steps), \emph{Held-Out Test} (\texttt{seed}=2000, $n=24$/depth across $d \in \{2,4,6,8,12,16\}$, 144/model, with $d=16$ strictly OOD), and \emph{Probe Set} (\texttt{seed}=5000, 400 unseen $d=6$ prompts logging $s_0 \dots s_6$).
+
+\textbf{Anti-Collapse GRPO Curriculum:} I train with GRPO \citep{shao2024deepseekmath} ($G=4$, effective batch size 4 prompts/step, micro-batch 2, grad-accum 2, $\text{lr}=4\times 10^{-5}$ cosine with 5\% warmup, $\beta=0.01$, temperature $0.8$). To prevent zero-token reward collapse, the length penalty applies only when the boxed answer is right:
+\begin{equation}
+  R(y, y^\star; B_t, \lambda_t) =
+  \begin{cases}
+    0.0 & \text{no valid \texttt{\textbackslash boxed\{\}},} \\
+    0.1 & \hat{y} \neq y^\star, \\
+    1.0 - \min\!\bigl(0.5,\; \lambda_t \max(0,\, \text{tok}(y) - B_t)\bigr) & \hat{y} = y^\star,
+  \end{cases}
+  \label{eq:reward}
+\end{equation}
+using exact tokenizer length $\text{tok}(y)$. Every correct answer scores in $[0.5, 1.0]$ and strictly beats every wrong answer ($\le 0.1$). Squeezed runs (\texttt{R1}, \texttt{R2}) tighten target budget $B_t$, dynamic slope $\lambda_t$, and generation cap $C_t$ over 90 steps: Phase~A (steps 0-24: $B=160, C=320, \lambda=0.00313$), Phase~B (steps 25-59: $B=80, C=288, \lambda=0.005$), and Phase~C (steps 60-89: $B=25, C=224, \lambda=0.010$). The three matched runs are \texttt{R2} ($L=3$, squeezed, 90 steps, 96.0\,s/step, 35.02\,GiB), \texttt{R1} ($L=1$, squeezed, 90 steps, 46.9\,s/step, 34.95\,GiB), and \texttt{R0} ($L=3$, unconstrained $\lambda=0, C=320$, 30 steps, 141.7\,s/step, 35.02\,GiB). Base accuracy on $d \in \{4,6,8\}$ already exceeded 93\% with $>93\%$ valid boxes, so no SFT warm-start was needed.
+
+\textbf{Dual-Layer Per-Loop Linear Probing:} Over the 400 unseen $d=6$ probe prompts at $L=3$, prefill forward hooks (\texttt{use\_cache=False}, left-padded batch size 8) capture the final prompt-token residual state $h^{(\ell)} \in \mathbb{R}^{2304}$ after each pass $\ell \in \{1,2,3\}$ at both core exit (Block~3, \texttt{layers[17]}) and core midpoint (Block~2, \texttt{layers[11]}), asserting hook calls $= L$. Each state $s_k$ is factored into Digit (1--9, chance 11.1\%) and Letter (\texttt{A}-\texttt{Z}, chance 3.8\%). On a 75/25 split ($N_{\text{train}}=300, N_{\text{test}}=100$), $h^{(\ell)}$ is standardized on train only, rotated into its exact orthogonal row space via thin SVD ($Z_{\text{train}}=U\Sigma \in \mathbb{R}^{300\times 300}$, $Z_{\text{test}}=X_{\text{test}}V^\top$, preserving L2 norms with zero leakage), and fit with closed-form \texttt{RidgeClassifierCV} ($\alpha \in \{10^{-1}\dots 10^4\}$, exact LOOCV).
+
+\section{Results}
+
+\subsection{Training Dynamics and Held-Out Generalization}
+Figure~\ref{fig:train} shows training dynamics across GRPO steps. Unconstrained \texttt{R0} ($L=3$) stays verbose (248-291 tokens, 65-80\% accuracy; Step~30 fixed-val: 80.0\%, 247.8 tokens) as long $d=12$ traces hit the 320-token cap. Under squeezing, \texttt{R2} ($L=3$) achieves \textbf{200/200 (100.0\%)} training accuracy over Steps~41-90 and ends at 98.1 train tokens (76.6 fixed-val tokens, a $3.47\times$ drop from Step~1's 265.8), whereas \texttt{R1} ($L=1$) scores \textbf{187/200 (93.5\%)} and ends at 125.3 train tokens (103.8 fixed-val).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.90\linewidth]{figures/fig1_training_curves.png}
+  \caption{\textbf{GRPO training dynamics ($d \in \{6,8,10,12\}$).} Dotted lines mark Phase~B (step~25, $B=80$) and Phase~C (step~60, $B=25$). \texttt{R0} stays verbose ($\sim 290$ tok), while \texttt{R2} ($L=3$) reaches 100\% accuracy and compresses 27--30 tokens further than \texttt{R1} ($L=1$).}
+  \label{fig:train}
+\end{figure}
+
+Table~\ref{tab:heldout} and Figure~\ref{fig:depth} report greedy held-out evaluation ($n=24$/depth, batch size~8, 320-token cap). Both untuned base runs and \texttt{R0} drop to 12.5-37.5\% at $d=12$ and 0.0\% at $d=16$. Checking the logged format rate (\texttt{Boxed\%}) shows that for \texttt{Base} ($L=1,3$) and \texttt{R0}, \texttt{Boxed\%} is equal to greedy accuracy at every depth (e.g., 12.5\% boxed and 12.5\% correct for \texttt{R0} at $d=12$; 0.0\% boxed at $d=16$). Whenever those models finished within 320 tokens, they were right; their drop at $d=12,16$ is strictly fixed-budget truncation rather than inability under an unbounded budget. By contrast, \texttt{R1} and \texttt{R2} finish far below the 320-token cap with 100\% \texttt{Boxed\%} across all depths (135-226 tokens to spare even at unseen $d=16$). \texttt{R1} reaches 100.0\% (144/144) and \texttt{R2} holds 95.8-100.0\%, with \texttt{R2} using \textbf{31.3\%, 31.5\%, 36.8\%, and 30.0\%} fewer tokens than \texttt{R1} at $d \in \{6,8,12,16\}$ ($\sim 5.0$ vs.\ $\sim 9.0$ tokens/hop for $d \le 12$).
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Held-out greedy evaluation ($n=24$/depth, A100-40GB, batch size 8, cap 320 tokens).} Depth $d=16$ is unseen OOD (train max $d=12$). \textbf{Bold} marks lowest tokens (Tok) and fastest latency (Lat) among models with $\ge 95\%$ accuracy.}
+\label{tab:heldout}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}l ccc ccc ccc ccc ccc@{}}
+\toprule
+& \multicolumn{3}{c}{\textbf{Base ($L=1$)}} & \multicolumn{3}{c}{\textbf{Base ($L=3$)}} & \multicolumn{3}{c}{\textbf{R0 ($L=3$, unconst.)}} & \multicolumn{3}{c}{\textbf{R1 ($L=1$, sqz.)}} & \multicolumn{3}{c}{\textbf{R2 ($L=3$, sqz.)}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10} \cmidrule(lr){11-13} \cmidrule(lr){14-16}
+$d$ & Acc & Tok & Lat & Acc & Tok & Lat & Acc & Tok & Lat & Acc & Tok & Lat & Acc & Tok & Lat \\
+\midrule
+2  & 100\% & 174.6 & 6.36s & 100\% & 130.6 & 8.98s  & 100\% & 127.7 & 9.24s  & 100\% & 60.1  & \textbf{1.93s} & 100\% & \textbf{49.5}  & 3.82s \\
+4  & 100\% & 186.3 & 6.33s & 100\% & 168.5 & 12.13s & 100\% & 159.1 & 11.93s & 100\% & 75.3  & \textbf{2.39s} & 100\% & \textbf{64.1}  & 5.24s \\
+6  & 100\% & 235.2 & 7.58s & 95.8\% & 255.6 & 18.68s & 95.8\% & 202.2 & 18.26s & 100\% & 97.0  & \textbf{3.30s} & 95.8\% & \textbf{66.6}  & 4.57s \\
+8  & 79.2\% & 273.8 & 9.13s & 100\% & 254.8 & 17.98s & 95.8\% & 250.1 & 20.30s & 100\% & 111.0 & \textbf{3.63s} & 100\% & \textbf{76.0}  & 5.24s \\
+12 & 29.2\% & 313.0 & 8.25s & 37.5\% & 318.8 & 19.34s & 12.5\% & 319.5 & 21.12s & 100\% & 148.5 & \textbf{4.35s} & 95.8\% & \textbf{93.9}  & 6.73s \\
+16* & 0.0\%  & 320.0 & 8.29s & 0.0\%  & 320.0 & 19.31s & 0.0\%  & 320.0 & 21.11s & 100\% & 185.5 & \textbf{5.53s} & 95.8\% & \textbf{129.8} & 13.79s \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.90\linewidth]{figures/fig2_depth_vs_accuracy.png}
+  \caption{\textbf{Held-out evaluation across hop depths $d \in \{2,4,6,8,12,16\}$.} Base and \texttt{R0} truncate at the 320-token cap; \texttt{R1} and \texttt{R2} hold 95.8--100\% through OOD $d=16$, with \texttt{R2} using 30--37\% fewer tokens than \texttt{R1} at every depth $d \ge 6$.}
+  \label{fig:depth}
+\end{figure}
+
+\subsection{A100 Wall-Clock Latency Paradox and Zero-Shot Loop Extrapolation}
+Figure~\ref{fig:pareto} compares real A100 40GB wall-clock latency per problem (batched at 8). Within $L=3$, squeezing gives a \textbf{$3.14\times$ real speedup} on $d=12$ (\texttt{R0}: 21.12\,s $\to$ \texttt{R2}: 6.73\,s) while lifting fixed-budget accuracy from 12.5\% to 95.8\%. Across loop counts, however, running the 12-layer core three times costs $\sim 2.45\times$ more per token (68.6-77.1\,ms/tok vs.\ 29.3-34.0\,ms/tok for \texttt{R1}), so saving 30-37\% of tokens is not enough to beat $L=1$ in wall-clock time. \texttt{R1} wins raw latency at every depth ($4.35\,\text{s}$ vs.\ $6.73\,\text{s}$ at $d=12$; $5.53\,\text{s}$ vs.\ $13.79\,\text{s}$ at $d=16$), while \texttt{R2} wins on output-token and KV-cache budget.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.90\linewidth]{figures/fig3_systems_pareto.png}
+  \caption{\textbf{Systems latency paradox on A100-40GB.} Squeezing speeds up $L=3$ by $3.14\times$ (\texttt{R0} $\to$ \texttt{R2} on $d=12$), yet \texttt{R1} ($L=1$) stays fastest in raw wall-clock seconds while \texttt{R2} leads on output tokens (Figure~\ref{fig:depth}b).}
+  \label{fig:pareto}
+\end{figure}
+
+Evaluating the trained \texttt{R2} adapter untouched across $L \in \{1,3,5,7\}$ on $d \in \{12,16\}$ (Table~\ref{tab:extrap}, Figure~\ref{fig:extrap}) confirms causal loop dependence. Dropping loops ($L=3 \to 1$) preserves accuracy (100.0\% on $d=12$, 95.8\% on $d=16$) but immediately forces \texttt{R2} to re-expand CoT by \textbf{+63.0\%} on $d=12$ ($93.9 \to 153.1$ tokens, matching \texttt{R1}'s 148.5) and \textbf{+33.0\%} on $d=16$. Extrapolating upward ($L=5,7$) causes zero collapse on $d=12$ (95.8\%, 93.0-93.5 tokens) and raises unseen $d=16$ from 95.8\% to \textbf{100.0\%}, with longer outputs (164-184 tokens) and linear decode latency growth ($38 \to 72 \to 105 \to 149$\,ms/tok on $d=12$).
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Zeroshot test-time loop sweep of \texttt{R2} (trained only at $L=3$).} Ablating to $L=1$ triggers $+63.0\%$ CoT re-expansion on $d=12$; extrapolating to $L=5,7$ lifts unseen $d=16$ accuracy to 100\%.}
+\label{tab:extrap}
+\scriptsize
+\begin{tabular}{@{}c cccc cccc@{}}
+\toprule
+& \multicolumn{4}{c}{\textbf{Depth $d=12$ (In-Distribution Max)}} & \multicolumn{4}{c}{\textbf{Depth $d=16$ (Unseen OOD)}} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+Test $L$ & Acc & Mean Tok & ms/tok & Lat (s) & Acc & Mean Tok & ms/tok & Lat (s) \\
+\midrule
+1 (ablation) & 100.0\% & 153.1 (+63.0\%) & 39.2  & 6.00  & 95.8\%  & 172.6 (+33.0\%) & 38.2  & 6.59  \\
+\textbf{3 (train)} & \textbf{95.8\%} & \textbf{93.9} & \textbf{71.8} & \textbf{6.74} & \textbf{95.8\%} & \textbf{129.8} & \textbf{106.4} & \textbf{13.80} \\
+5 (extrap.)  & 95.8\%  & 93.0 (-1.0\%)   & 105.3 & 9.79  & \textbf{100.0\%} & 184.1 (+41.8\%) & 142.6 & 26.25 \\
+7 (extrap.)  & 95.8\%  & 93.5 (-0.4\%)   & 148.9 & 13.92 & \textbf{100.0\%} & 164.4 (+26.7\%) & 217.9 & 35.82 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.86\linewidth]{figures/fig4_loop_extrapolation.png}
+  \caption{\textbf{Zeroshot loop ablation and extrapolation of \texttt{R2} (trained at $L=3$).} Removing loops ($L=3 \to 1$) inflates CoT by $+63\%$ on $d=12$ and $+33\%$ on $d=16$; $L=5,7$ keeps $d=12$ steady and lifts OOD $d=16$ to 100\%.}
+  \label{fig:extrap}
+\end{figure}
+
+\subsection{Mechanistic Analysis: Transcripts and Per-Loop Linear Probes}
+Inspecting Step-90 transcripts on identical validation prompts immediately shows how \texttt{R2} saves tokens:
+
+\begin{tcolorbox}[colback=gray!6,colframe=gray!50,title=\textbf{Qualitative CoT Compression (\texttt{nhop\_d12\_00000}, start \texttt{E6}, GT \texttt{N1})},fonttitle=\footnotesize,boxsep=3pt,top=3pt,bottom=3pt]
+\footnotesize
+\textbf{\texttt{R0} ($L=3$, unconst., Step 30; 320 tok, \textcolor{red!70!black}{WRONG / truncated}):} \texttt{We need answer directed graph path. Need compute node after exactly 12 hops from E6. Need be careful. We can think here inside tool. Need...}\\
+\textbf{\texttt{R1} ($L=1$, squeezed, Step 90; 91--131 tok on $d=6\text{-}10$, \textcolor{green!50!black}{CORRECT}):} \texttt{We need answer graph path. Need follow edges... O2->G6 (1) G6->N6 (2) N6->T7 (3) T7->B1 (4)...} \emph{(repeats both ends \texttt{A->B}; $\sim 9$ tok/hop)}\\
+\textbf{\texttt{R2} ($L=3$, squeezed, Step 90; 93 tok on $d=12$, \textcolor{green!50!black}{CORRECT}):} \texttt{We need answer directed map hops. Need compute. Start E6. hop1 V1, 2 A7, 3 N2, 4 M5, 5 K6, 6 Q9, 7 X2, 8 Y1, 9 O9, 10 R5, 11 V9, 12 N1. Final boxed N1...} \emph{(all 12 hops verbalized; $\sim 5$ tok/hop)}
+\end{tcolorbox}
+
+Even under a 25-token target, \texttt{R2} doesn't skip the intermediate hops in text. Instead, it deletes $\sim 150$ tokens of preamble and shortens explicit edge copies (\texttt{V1->A7 (2)}) into bare destination listings (\texttt{2 A7}). Figure~\ref{fig:probes} and Table~\ref{tab:probes} confirm the exact mechanism inside the recurrent core. At core exit (Layer~17), squeezing raises linear decodability of the start node $s_0$ on every loop pass: Letter jumps from $14\% \to 30\%$ ($+16$\,pp) in Loop~1, $35\% \to \textbf{56\%}$ ($+21$\,pp) in Loop~2, and $40\% \to \textbf{54\%}$ ($+14$\,pp) in Loop~3, with Digit rising $+12, +16, +6$\,pp. Across all six future hops $s_1 \dots s_6$, however, probe accuracy stays flat at chance in both \texttt{R0} and \texttt{R2}, at both Layer~11 and Layer~17 ($\overline{s_{1..6}} = 10.7$-$13.5\%$ Digit vs.\ 11.1\% chance; $3.0$-$5.2\%$ Letter vs.\ 3.8\% chance).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\linewidth]{figures/fig5_probe_heatmaps.png}
+  \caption{\textbf{Factored linear probe accuracy at core exit (Block~3, Layer~17; $N=400$ unseen $d=6$ prompts).} Top: Digit (chance 11.1\%). Bottom: Letter (chance 3.8\%). Right column ($\Delta = \texttt{R2} - \texttt{R0}$, pp) shows strong start-node $s_0$ amplification ($+21$\,pp letter, $+16$\,pp digit in Loop~2), while future hops $s_1 \dots s_6$ stay at chance.}
+  \label{fig:probes}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{Factored linear probe accuracy (\%) for $s_0$ vs.\ mean over $s_1 \dots s_6$ ($N=400$ unseen $d=6$ prompts, 75/25 split).} Chance: 11.1\% (Digit), 3.8\% (Letter). Both Layer~17 and Layer~11 show stronger $s_0$ encoding with zero prefill emergence of $s_1 \dots s_6$.}
+\label{tab:probes}
+\scriptsize
+\begin{tabular}{@{}l cc cc cc cc@{}}
+\toprule
+& \multicolumn{4}{c}{\textbf{Block 3: Core Exit (Layer 17)}} & \multicolumn{4}{c}{\textbf{Block 2: Core Midpoint (Layer 11)}} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+& \multicolumn{2}{c}{\texttt{R0} (Unconst.)} & \multicolumn{2}{c}{\texttt{R2} (Squeezed)} & \multicolumn{2}{c}{\texttt{R0} (Unconst.)} & \multicolumn{2}{c}{\texttt{R2} (Squeezed)} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+Metric / Loop & $s_0$ & $\overline{s_{1..6}}$ & $s_0$ ($\Delta$) & $\overline{s_{1..6}}$ & $s_0$ & $\overline{s_{1..6}}$ & $s_0$ ($\Delta$) & $\overline{s_{1..6}}$ \\
+\midrule
+\textbf{Digit (chance 11.1\%)} & & & & & & & & \\
+\quad Loop 1 & 27.0 & 12.5 & \textbf{39.0} (+12) & 11.0 & 47.0 & 11.3 & 47.0 (+0)  & 12.2 \\
+\quad Loop 2 & 24.0 & 13.5 & \textbf{40.0} (+16) & 13.5 & 31.0 & 12.2 & \textbf{40.0} (+9)  & 12.5 \\
+\quad Loop 3 & 33.0 & 11.2 & \textbf{39.0} (+6)  & 10.7 & 33.0 & 11.3 & 33.0 (+0)  & 12.7 \\
+\midrule
+\textbf{Letter (chance 3.8\%)} & & & & & & & & \\
+\quad Loop 1 & 14.0 & 3.7  & \textbf{30.0} (+16) & 3.3  & 49.0 & 4.3  & \textbf{54.0} (+5)  & 3.0  \\
+\quad Loop 2 & 35.0 & 5.0  & \textbf{56.0} (+21) & 4.7  & 39.0 & 5.2  & 37.0 (-2)  & 3.8  \\
+\quad Loop 3 & 40.0 & 4.7  & \textbf{54.0} (+14) & 4.8  & 39.0 & 3.7  & \textbf{48.0} (+9)  & 4.8  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Discussion, Limitations, and Conclusion}
+Put alongside the open mechanism question in \citet{xu2026selflooprl} and the frozen-model analysis of \citet{depthwithoutcomp2026}, every result fits one explanation. Unconstrained \texttt{R0} starts with $\sim 150$ tokens of filler, so its prompt-end state barely encodes $s_0$. Squeezing strips that preamble, forcing \texttt{R2} to retrieve $s_0$ on token~1 (+21\,pp in Loop~2) without building a zero-CoT multi-hop prefill circuit. During decoding, three recurrent passes per token let \texttt{R2} perform single-hop pointer lookups reliably from bare destination tokens (\texttt{2 A7, 3 N2}), whereas $L=1$ falls back to redundant edge syntax (+63\% re-expansion when \texttt{R2} is ablated to $L=1$). Because scaffolding compression scales CoT by a constant factor ($\sim 0.63\times$ tokens/hop) while keeping $O(d)$ emitted tokens, a $2.45\times$ per-token decode cost cannot beat $L=1$ in raw A100 wall-clock latency; beating $L=1$ on latency will require either sub-linear hop skipping ($o(d)$ tokens) or adaptive per-token early exit.
+
+\textbf{Limitations.} This study tests one synthetic linear state-tracking task (contrasting branching search or GSM8K math is left to future work), probes only the final prefill token (not mid-generation decode tokens), and adapts 0.03\% of parameters via 4-bit attention-only QLoRA over 90 GRPO steps on a single seed ($n=24$/depth). Still, every primary effect (30-37\% token reduction, +63\% ablation re-expansion, $3.14\times$ speedup over \texttt{R0}, and +21\,pp $s_0$ probe shift) is large and consistent across depths.
+
+\textbf{Conclusion.} Controlled GRPO token-squeezing on \texttt{TML-d24-varloop-research} shows that $L=3$ causally enables 30-37\% tighter CoT compression than $L=1$ and clean generalization to unseen depth $d=16$. However, traces and dual-layer per-loop probes show this comes from scaffolding compression rather than latent multi-hop composition, explaining why $L=3$ leads on output tokens and KV-cache footprint yet still trails squeezed $L=1$ on raw A100 wall-clock latency.
+
+\small
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

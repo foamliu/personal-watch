@@ -1,0 +1,229 @@
+% 中文译版：原文 arXiv:2612.51096v1 (cs.CL, 2026-12-31)
+% Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer
+% 原作者：Shivesh Rane（独立研究者）
+% 授权：CC BY 4.0（原文许可）；仅译正文，不改原模版。
+\documentclass[10pt]{article}
+
+\usepackage[top=0.72in,bottom=0.75in,left=0.80in,right=0.80in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[font=small,labelfont=bf,skip=4pt]{caption}
+\usepackage{titlesec}
+\usepackage{float}
+\usepackage{tcolorbox}
+
+\titlespacing*{\section}{0pt}{8pt plus 2pt minus 2pt}{4pt}
+\titlespacing*{\subsection}{0pt}{6pt plus 1pt minus 1pt}{3pt}
+\setlength{\textfloatsep}{7pt plus 2pt minus 2pt}
+\setlength{\floatsep}{6pt plus 2pt minus 2pt}
+\setlength{\intextsep}{6pt plus 2pt minus 2pt}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=blue!60!black,
+  citecolor=blue!60!black,
+  urlcolor=blue!60!black
+}
+
+% ---------------- 中文适配（唯一允许的新增）----------------
+\usepackage{xeCJK}
+\setCJKmainfont{Noto Serif CJK SC}[BoldFont=Noto Sans CJK SC]
+\setCJKsansfont{Noto Sans CJK SC}
+\setCJKmonofont{Noto Sans Mono CJK SC}
+\xeCJKsetup{CJKecglue={\hskip 0.08em plus 0.04em minus 0.02em}}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\AtBeginDocument{\renewcommand{\refname}{参考文献}\renewcommand{\abstractname}{摘要}\renewcommand{\figurename}{图}\renewcommand{\tablename}{表}}
+% ----------------------------------------------------------
+
+\begin{document}
+
+\begin{center}
+  \rule{\linewidth}{1.6pt}\vspace{6pt}
+  {\Large\bfseries 脚手架压缩，而非潜空间组合：\\[2pt]
+  在可变循环 Transformer 上的受控 GRPO 词元压缩\par}
+  \vspace{4pt}
+  \rule{\linewidth}{0.6pt}\vspace{8pt}
+  {\normalsize\bfseries Shivesh Rane}\\[2pt]
+  {\small 独立研究者 %quad $\cdot$ \quad \texttt{github.com/Shiveshrane/Inkling-2-RLTuning}
+  }\\[2pt]
+  {\small 2026 年 12 月}
+\end{center}
+\vspace{2pt}
+
+\begin{abstract}
+\noindent 可变循环 Transformer 可以以「垂直」方式花费额外的测试时算力：对每个词元把一段循环层块重复执行 $L$ 次，而不是通过更长的思维链（CoT）轨迹以「水平」方式展开。人们或许会预期，带长度惩罚的强化学习（RL）会推动多循环模型（$L>1$）把顺序推理步骤从文本转移到隐藏的循环迭代中。我在 \texttt{TML-d24-varloop-research}（Thinking Machines Lab 的 26.4B MoE 可变循环模型，含 12 个循环核心层）上通过受控 GRPO 实验直接检验这一点：在程序化生成的 $d$ 跳有向指针追踪任务（$d \in \{2,4,6,8,12,16\}$）上，所有运行都固定基座权重、提示流、LoRA 结构与随机种子。比较无约束的 $L=3$ 对照（\texttt{R0}）、预算压缩的 $L=1$ 策略（\texttt{R1}）以及同样压缩的 $L=3$ 策略（\texttt{R2}），我发现 \texttt{R2} 在各深度上比 \texttt{R1} 少用 30-37\% 的词元（$d=12$ 时 93.9 对 148.5 个词元；未见过的 $d=16$ 时 129.8 对 185.5），并在 320 词元生成上限内保持 95.8-100\% 的准确率，而 \texttt{R0} 在该上限下被截断（$d=12$ 时 12.5\%，$d=16$ 时 0\%）。在测试时把 \texttt{R2} 从 $L=3$ 降到 $L=1$，其 CoT 会重新膨胀 +63.0\%（$d=12$ 时从 $93.9 \to 153.1$ 个词元），而外推到 $L \in \{5,7\}$ 时 $d=12$ 保持稳定，并将未见过的 $d=16$ 从 95.8\% 提升到 100.0\%。然而，转录文本与双层逐循环因子化线性探针（400 条未见过的 $d=6$ 提示；第 11 与第 17 层）排除了潜在多跳组合：压缩使起始节点 $s_0$ 在提示末端的可解码性（相对 \texttt{R0}）在第 2 个循环中字母提升 +21\,pp、数字提升 +16\,pp，而所有未来跳 $s_1 \dots s_6$ 在每个循环中都保持在随机水平。在文本中，\texttt{R2} 仍然逐跳口头打印每一个跳，把额外的循环用于\emph{脚手架压缩}（每跳 $\sim 5$ 对 $\sim 9$ 个词元）。由于 \texttt{R2} 削减了恒定比例的脚手架，同时支付约 $2.45\times$ 的每词元解码成本（A100-40GB 上 $71.7$ 对 $29.3$\,ms/tok），它比 \texttt{R0} 快 $3.14\times$（$d=12$ 时 $21.12\,\text{s} \to 6.73\,\text{s}$），并在 KV 缓存占用上领先，但在原始实际耗时上仍落后于压缩后的 \texttt{R1}（$4.35\,\text{s}$ 对 $6.73\,\text{s}$）。
+\end{abstract}
+
+\section{引言}
+推理语言模型通常以「水平」方式扩展测试时算力：输出更长的思维链（CoT）轨迹。这种做法让解码时延与 KV 缓存内存都线性增长。循环 Transformer \citep{dehghani2019universal,geiping2025scaling,fishman2026dory,tml2026varloop} 增加了一条「垂直」算力轴：对每个词元把共享的一段层重复 $L$ 次。2026 年 11 月，Thinking Machines Lab 发布了 \texttt{TML-d24-varloop-research} \citep{tml2026varloop}，这是一个 26.4B 的混合专家（MoE）模型，其中间 12 层可以运行任意次数 $L$，并明确把跨循环次数的匹配 RL 留作未来工作。
+
+这引出一个直接的问题：当可验证 RL 压缩可变循环模型的可见 CoT 预算时，额外的循环是否会把顺序推理步骤吸收进隐藏迭代？已有工作只触及该问题的片段。在非循环 LLM 上，渐进式词元预算 GRPO 会压缩口头轨迹 \citep{hammoud2025trainlong}。在预训练循环模型上，\citet{xu2026selflooprl} 在 Ouro-Thinking 检查点上以固定循环深度施加分阶段的长度整形 GRPO（\textsc{SelfLoop-RL}），观察到更短的输出，但明确回避检验被省略的步骤是否移入了隐藏状态。与此同时，\citet{sesodia2026insidetheloop} 在排列遍历任务上探测小型从头训练的循环模型，而 \citet{zhu2026doloops} 在上下文查找任务上评估冻结的 \texttt{TML-d24-varloop-research} 权重。\citet{depthwithoutcomp2026} 同样主张，冻结的预训练循环模型很少在隐藏迭代内部完成多跳组合。
+
+我在一个受控设置中评估行为、硬件与内部状态三方面效应。我从完全相同的 \texttt{TML-d24-varloop-research} 权重、提示流、LoRA 结构与随机种子出发，运行三次匹配的 GRPO 训练，只改变循环次数（$L=1$ 对 $L=3$）与词元压缩（$\lambda=0$ 对渐进式课程）。在直至未见深度 $d=16$ 的留出深度、测试时循环扫描（$L \in \{1,3,5,7\}$）、A100 时延基准、转录文本以及双层逐循环线性探针上，我发现额外循环因果地通过\emph{脚手架压缩}（更强的起始节点检索与更简洁的逐跳语法）实现了紧 30-37\% 的 CoT 压缩，而非静默的多跳组合，这直接解释了为什么 $L=3$ 在 KV 缓存效率上占优，却在原始 A100 实际耗时上仍落后于压缩后的 $L=1$。
+
+\section{实验设置}
+\textbf{模型与已验证的循环控制：}我使用 Thinking Machines Lab 的 \texttt{TML-d24-varloop-research} \citep{tml2026varloop}，这是一个 26.4B 的 MoE Transformer，含 24 个解码层（$d_{\text{model}}=2304$），其中间 12 层（core\_start=6，core\_end=18）对每个词元循环 $L=\texttt{num\_passes}$ 次。对 \texttt{layers[17]} 的前向钩子调用计数、logit 差异，以及在 $L \in \{1,3,5\}$ 上的单调时延扩展，共同确认了改变 \texttt{num\_passes} 会按预期改变执行。基座模型在一张 NVIDIA A100-SXM4-40GB GPU 上，通过 Unsloth \texttt{FastModel}（\texttt{max\_seq\_length}=1024）以 4 比特 QLoRA \citep{dettmers2023qlora} 加载，注意力 LoRA 适配器 \citep{hu2022lora} 加在全部 24 层的 \texttt{q\_proj}、\texttt{k\_proj}、\texttt{v\_proj} 与 \texttt{o\_proj} 上（$r=16, \alpha=32$，dropout $0$；8.75M 可训练参数，0.03\%）。提示使用原生聊天模板并设 \texttt{reasoning\_effort="low"}，EOS 词元 ID 为 \texttt{[200006]}（排除 \texttt{200010} 以防 CoT 中途截断）。
+
+\textbf{任务（N 跳有向指针追踪）：}一个确定性生成器在 2 字符节点 ID（\texttt{A1}-\texttt{Z9}，234 个状态）上生成有向图，出度 $\le 1$，目标路径 $s_0 \to s_1 \to \dots \to s_d$ 无环，边列表被打乱（防止从左到右扫描），并加入 4-8 条干扰边（防止猜测汇点节点）。最终节点 $s_d$ 必须出现在 \texttt{\textbackslash boxed\{\}} 内。互不相交的种子划分所有数据集：\emph{训练}（\texttt{seed}=42，$d \in \{6,8,10,12\}$）、\emph{固定验证}（5 条未见提示，$d \in \{6,8,10,12,6\}$，每 15--30 步记录）、\emph{留出测试}（\texttt{seed}=2000，每深度 $n=24$ 条，覆盖 $d \in \{2,4,6,8,12,16\}$，每模型 144 条，其中 $d=16$ 严格为分布外）、\emph{探针集}（\texttt{seed}=5000，400 条未见过的 $d=6$ 提示，记录 $s_0 \dots s_6$）。
+
+\textbf{防坍缩 GRPO 课程：}我用 GRPO \citep{shao2024deepseekmath} 训练（$G=4$，有效批大小每步 4 条提示，微批 2，梯度累积 2，学习率 $\text{lr}=4\times 10^{-5}$ 余弦衰减含 5\% 预热，$\beta=0.01$，温度 $0.8$）。为防止零词元奖励坍缩，长度惩罚仅在 boxed 答案正确时施加：
+\begin{equation}
+  R(y, y^\star; B_t, \lambda_t) =
+  \begin{cases}
+    0.0 & \text{没有合法的 \texttt{\textbackslash boxed\{\}},} \\
+    0.1 & \hat{y} \neq y^\star, \\
+    1.0 - \min\!\bigl(0.5,\; \lambda_t \max(0,\, \text{tok}(y) - B_t)\bigr) & \hat{y} = y^\star,
+  \end{cases}
+  \label{eq:reward}
+\end{equation}
+其中使用精确的分词器长度 $\text{tok}(y)$。每个正确答案的得分位于 $[0.5, 1.0]$，且严格优于每个错误答案（$\le 0.1$）。压缩运行（\texttt{R1}、\texttt{R2}）在 90 步内逐步收紧目标预算 $B_t$、动态斜率 $\lambda_t$ 与生成上限 $C_t$：阶段 A（第 0-24 步：$B=160, C=320, \lambda=0.00313$）、阶段 B（第 25-59 步：$B=80, C=288, \lambda=0.005$）、阶段 C（第 60-89 步：$B=25, C=224, \lambda=0.010$）。三次匹配运行分别为 \texttt{R2}（$L=3$，压缩，90 步，96.0\,s/步，35.02\,GiB）、\texttt{R1}（$L=1$，压缩，90 步，46.9\,s/步，34.95\,GiB）与 \texttt{R0}（$L=3$，无约束 $\lambda=0, C=320$，30 步，141.7\,s/步，35.02\,GiB）。基座模型在 $d \in \{4,6,8\}$ 上的准确率已超过 93\%，且合法 boxed 率 $>93\%$，因此无需 SFT 热启动。
+
+\textbf{双层逐循环线性探测：}在 400 条未见过的 $d=6$ 探针提示上，取 $L=3$，在预填充前向钩子（\texttt{use\_cache=False}，左填充批大小 8）中，于核心出口（块 3，\texttt{layers[17]}）与核心中点（块 2，\texttt{layers[11]}）两处，抓住每次循环 $\ell \in \{1,2,3\}$ 之后的最终提示词元残差状态 $h^{(\ell)} \in \mathbb{R}^{2304}$，并断言钩子调用次数 $= L$。每个状态 $s_k$ 被因子化为数字（1--9，随机 11.1\%）与字母（\texttt{A}-\texttt{Z}，随机 3.8\%）。在 75/25 划分（$N_{\text{train}}=300, N_{\text{test}}=100$）上，$h^{(\ell)}$ 仅在训练集上标准化，经薄 SVD 旋转到其精确正交行空间（$Z_{\text{train}}=U\Sigma \in \mathbb{R}^{300\times 300}$，$Z_{\text{test}}=X_{\text{test}}V^\top$，保持 L2 范数且零泄漏），再用闭式 \texttt{RidgeClassifierCV} 拟合（$\alpha \in \{10^{-1}\dots 10^4\}$，精确 LOOCV）。
+
+\section{结果}
+
+\subsection{训练动态与留出泛化}
+图~\ref{fig:train} 展示了各 GRPO 步的训练动态。无约束的 \texttt{R0}（$L=3$）保持冗长（248-291 个词元，准确率 65-80\%；第 30 步固定验证：80.0\%，247.8 个词元），因为较长的 $d=12$ 轨迹会撞上 320 词元上限。在压缩下，\texttt{R2}（$L=3$）在第 41-90 步取得 \textbf{200/200（100.0\%）}的训练准确率，结束时训练词元数为 98.1（固定验证 76.6 个词元，相比第 1 步的 265.8 下降 $3.47\times$），而 \texttt{R1}（$L=1$）得分为 \textbf{187/200（93.5\%）}，结束时为 125.3 个训练词元（固定验证 103.8）。
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.90\linewidth]{figures/fig1_training_curves.png}
+  \caption{\textbf{GRPO 训练动态（$d \in \{6,8,10,12\}$）。}虚线标记阶段 B（第 25 步，$B=80$）与阶段 C（第 60 步，$B=25$）。\texttt{R0} 保持冗长（$\sim 290$ 词元），而 \texttt{R2}（$L=3$）达到 100\% 准确率，比 \texttt{R1}（$L=1$）再多压缩 27--30 个词元。}
+  \label{fig:train}
+\end{figure}
+
+表~\ref{tab:heldout} 与图~\ref{fig:depth} 报告贪心留出评估（每深度 $n=24$，批大小 8，320 词元上限）。两个未微调基座运行与 \texttt{R0} 在 $d=12$ 时跌至 12.5-37.5\%，在 $d=16$ 时为 0.0\%。检查记录的格式率（\texttt{Boxed\%}）可见，对 \texttt{Base}（$L=1,3$）与 \texttt{R0} 而言，\texttt{Boxed\%} 在每个深度上都等于贪心准确率（例如 \texttt{R0} 在 $d=12$ 时 12.5\% boxed、12.5\% 正确；$d=16$ 时 0.0\% boxed）。只要这些模型在 320 词元内完成，它们就是对的；它们在 $d=12,16$ 的下跌严格是固定预算截断所致，而非在无界预算下的能力不足。相比之下，\texttt{R1} 与 \texttt{R2} 结束时远低于 320 词元上限，在所有深度上都有 100\% \texttt{Boxed\%}（即便在未见过的 $d=16$ 也还剩 135-226 个词元）。\texttt{R1} 达到 100.0\%（144/144），\texttt{R2} 保持 95.8-100.0\%，且 \texttt{R2} 在 $d \in \{6,8,12,16\}$ 上比 \texttt{R1} 少用 \textbf{31.3\%、31.5\%、36.8\% 与 30.0\%} 的词元（$d \le 12$ 时每跳 $\sim 5.0$ 对 $\sim 9.0$ 个词元）。
+
+\begin{table}[H]
+\centering
+\caption{\textbf{留出贪心评估（每深度 $n=24$，A100-40GB，批大小 8，上限 320 词元）。}深度 $d=16$ 为未见分布外（训练最大 $d=12$）。\textbf{粗体}标出准确率 $\ge 95\%$ 的模型中最低词元数（词元）与最快时延（时延）。}
+\label{tab:heldout}
+\scriptsize
+\setlength{\tabcolsep}{3.0pt}
+\begin{tabular}{@{}l ccc ccc ccc ccc ccc@{}}
+\toprule
+& \multicolumn{3}{c}{\textbf{Base（$L=1$）}} & \multicolumn{3}{c}{\textbf{Base（$L=3$）}} & \multicolumn{3}{c}{\textbf{R0（$L=3$，无约束）}} & \multicolumn{3}{c}{\textbf{R1（$L=1$，压缩）}} & \multicolumn{3}{c}{\textbf{R2（$L=3$，压缩）}} \\
+\cmidrule(lr){2-4} \cmidrule(lr){5-7} \cmidrule(lr){8-10} \cmidrule(lr){11-13} \cmidrule(lr){14-16}
+$d$ & 准确率 & 词元 & 时延 & 准确率 & 词元 & 时延 & 准确率 & 词元 & 时延 & 准确率 & 词元 & 时延 & 准确率 & 词元 & 时延 \\
+\midrule
+2  & 100\% & 174.6 & 6.36s & 100\% & 130.6 & 8.98s  & 100\% & 127.7 & 9.24s  & 100\% & 60.1  & \textbf{1.93s} & 100\% & \textbf{49.5}  & 3.82s \\
+4  & 100\% & 186.3 & 6.33s & 100\% & 168.5 & 12.13s & 100\% & 159.1 & 11.93s & 100\% & 75.3  & \textbf{2.39s} & 100\% & \textbf{64.1}  & 5.24s \\
+6  & 100\% & 235.2 & 7.58s & 95.8\% & 255.6 & 18.68s & 95.8\% & 202.2 & 18.26s & 100\% & 97.0  & \textbf{3.30s} & 95.8\% & \textbf{66.6}  & 4.57s \\
+8  & 79.2\% & 273.8 & 9.13s & 100\% & 254.8 & 17.98s & 95.8\% & 250.1 & 20.30s & 100\% & 111.0 & \textbf{3.63s} & 100\% & \textbf{76.0}  & 5.24s \\
+12 & 29.2\% & 313.0 & 8.25s & 37.5\% & 318.8 & 19.34s & 12.5\% & 319.5 & 21.12s & 100\% & 148.5 & \textbf{4.35s} & 95.8\% & \textbf{93.9}  & 6.73s \\
+16* & 0.0\%  & 320.0 & 8.29s & 0.0\%  & 320.0 & 19.31s & 0.0\%  & 320.0 & 21.11s & 100\% & 185.5 & \textbf{5.53s} & 95.8\% & \textbf{129.8} & 13.79s \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.90\linewidth]{figures/fig2_depth_vs_accuracy.png}
+  \caption{\textbf{跨跳深度 $d \in \{2,4,6,8,12,16\}$ 的留出评估。}Base 与 \texttt{R0} 在 320 词元上限处被截断；\texttt{R1} 与 \texttt{R2} 直到分布外 $d=16$ 都保持 95.8--100\%，且 \texttt{R2} 在每个深度 $d \ge 6$ 上比 \texttt{R1} 少用 30--37\% 的词元。}
+  \label{fig:depth}
+\end{figure}
+
+\subsection{A100 实际时延悖论与零样本循环外推}
+图~\ref{fig:pareto} 比较了在 A100 40GB 上每题的真实实际耗时（批大小 8）。在 $L=3$ 内部，压缩在 $d=12$ 上带来 \textbf{$3.14\times$ 的真实加速}（\texttt{R0}：21.12\,s $\to$ \texttt{R2}：6.73\,s），同时把固定预算准确率从 12.5\% 提升到 95.8\%。然而跨循环次数比较，把 12 层核心跑三遍会让每词元成本高出 $\sim 2.45\times$（68.6-77.1\,ms/tok 对 \texttt{R1} 的 29.3-34.0\,ms/tok），因此省下 30-37\% 的词元不足以在实际耗时上击败 $L=1$。\texttt{R1} 在每个深度上都赢得原始时延（$d=12$ 时 $4.35\,\text{s}$ 对 $6.73\,\text{s}$；$d=16$ 时 $5.53\,\text{s}$ 对 $13.79\,\text{s}$），而 \texttt{R2} 在输出词元与 KV 缓存预算上占优。
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.90\linewidth]{figures/fig3_systems_pareto.png}
+  \caption{\textbf{A100-40GB 上的系统时延悖论。}压缩把 $L=3$ 加速 $3.14\times$（$d=12$ 上 \texttt{R0} $\to$ \texttt{R2}），但 \texttt{R1}（$L=1$）在原始实际耗时秒数上仍最快，而 \texttt{R2} 在输出词元上领先（图~\ref{fig:depth}b）。}
+  \label{fig:pareto}
+\end{figure}
+
+在 $d \in \{12,16\}$ 上原样评估训练好的 \texttt{R2} 适配器跨 $L \in \{1,3,5,7\}$（表~\ref{tab:extrap}，图~\ref{fig:extrap}），确认了因果的循环依赖。减少循环（$L=3 \to 1$）保持准确率（$d=12$ 为 100.0\%，$d=16$ 为 95.8\%），但立刻迫使 \texttt{R2} 在 $d=12$ 上把 CoT 重新膨胀 \textbf{+63.0\%}（$93.9 \to 153.1$ 个词元，与 \texttt{R1} 的 148.5 相当），在 $d=16$ 上膨胀 \textbf{+33.0\%}。向上外推（$L=5,7$）在 $d=12$ 上零坍缩（95.8\%，93.0-93.5 个词元），并把未见过的 $d=16$ 从 95.8\% 提升到 \textbf{100.0\%}，同时输出更长（164-184 个词元）、解码时延线性增长（$d=12$ 上 $38 \to 72 \to 105 \to 149$\,ms/tok）。
+
+\begin{table}[H]
+\centering
+\caption{\textbf{\texttt{R2} 的零样本测试时循环扫描（仅在 $L=3$ 上训练）。}消融到 $L=1$ 会在 $d=12$ 上触发 $+63.0\%$ 的 CoT 再膨胀；外推到 $L=5,7$ 把未见过的 $d=16$ 准确率提升到 100\%。}
+\label{tab:extrap}
+\scriptsize
+\begin{tabular}{@{}c cccc cccc@{}}
+\toprule
+& \multicolumn{4}{c}{\textbf{深度 $d=12$（分布内最大值）}} & \multicolumn{4}{c}{\textbf{深度 $d=16$（未见 OOD）}} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+测试 $L$ & 准确率 & 平均词元 & ms/tok & 时延 (s) & 准确率 & 平均词元 & ms/tok & 时延 (s) \\
+\midrule
+1（消融） & 100.0\% & 153.1 (+63.0\%) & 39.2  & 6.00  & 95.8\%  & 172.6 (+33.0\%) & 38.2  & 6.59  \\
+\textbf{3（训练）} & \textbf{95.8\%} & \textbf{93.9} & \textbf{71.8} & \textbf{6.74} & \textbf{95.8\%} & \textbf{129.8} & \textbf{106.4} & \textbf{13.80} \\
+5（外推）  & 95.8\%  & 93.0 (-1.0\%)   & 105.3 & 9.79  & \textbf{100.0\%} & 184.1 (+41.8\%) & 142.6 & 26.25 \\
+7（外推）  & 95.8\%  & 93.5 (-0.4\%)   & 148.9 & 13.92 & \textbf{100.0\%} & 164.4 (+26.7\%) & 217.9 & 35.82 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.86\linewidth]{figures/fig4_loop_extrapolation.png}
+  \caption{\textbf{\texttt{R2}（在 $L=3$ 上训练）的零样本循环消融与外推。}去掉循环（$L=3 \to 1$）使 CoT 在 $d=12$ 上膨胀 $+63\%$、在 $d=16$ 上膨胀 $+33\%$；$L=5,7$ 保持 $d=12$ 稳定并把 OOD $d=16$ 提升到 100\%。}
+  \label{fig:extrap}
+\end{figure}
+
+\subsection{机制分析：转录文本与逐循环线性探针}
+检视相同验证提示上的第 90 步转录文本，立刻就能看出 \texttt{R2} 如何省词元：
+
+\begin{tcolorbox}[colback=gray!6,colframe=gray!50,title=\textbf{定性 CoT 压缩（\texttt{nhop\_d12\_00000}，起点 \texttt{E6}，标准答案 \texttt{N1}）},fonttitle=\footnotesize,boxsep=3pt,top=3pt,bottom=3pt]
+\footnotesize
+\textbf{\texttt{R0}（$L=3$，无约束，第 30 步；320 词元，\textcolor{red!70!black}{错误 / 截断}）：} \texttt{We need answer directed graph path. Need compute node after exactly 12 hops from E6. Need be careful. We can think here inside tool. Need...}\\
+\textbf{\texttt{R1}（$L=1$，压缩，第 90 步；$d=6\text{-}10$ 上 91--131 词元，\textcolor{green!50!black}{正确}）：} \texttt{We need answer graph path. Need follow edges... O2->G6 (1) G6->N6 (2) N6->T7 (3) T7->B1 (4)...} \emph{（两端都重复 \texttt{A->B}；$\sim 9$ 词元/跳）}\\
+\textbf{\texttt{R2}（$L=3$，压缩，第 90 步；$d=12$ 上 93 词元，\textcolor{green!50!black}{正确}）：} \texttt{We need answer directed map hops. Need compute. Start E6. hop1 V1, 2 A7, 3 N2, 4 M5, 5 K6, 6 Q9, 7 X2, 8 Y1, 9 O9, 10 R5, 11 V9, 12 N1. Final boxed N1...} \emph{（全部 12 跳都口头写出；$\sim 5$ 词元/跳）}
+\end{tcolorbox}
+
+即使在 25 词元的目标下，\texttt{R2} 也没有在文本中跳过中间跳。它删除的是约 150 个词元的开场白，并把显式的边拷贝（\texttt{V1->A7 (2)}）缩短为裸目标列表（\texttt{2 A7}）。图~\ref{fig:probes} 与表~\ref{tab:probes} 证实了循环核心内部的精确机制。在核心出口（第 17 层），压缩提升了起始节点 $s_0$ 在每个循环迭代上的线性可解码性：字母从 $14\% \to 30\%$（$+16$\,pp）出现在循环 1，$35\% \to \textbf{56\%}$（$+21$\,pp）出现在循环 2，$40\% \to \textbf{54\%}$（$+14$\,pp）出现在循环 3，数字分别上升 $+12, +16, +6$\,pp。然而，对所有六个未来跳 $s_1 \dots s_6$，探针准确率在 \texttt{R0} 与 \texttt{R2} 中都平贴随机水平，在第 11 层与第 17 层都是如此（$\overline{s_{1..6}} = 10.7$-$13.5\%$ 数字 对 11.1\% 随机；$3.0$-$5.2\%$ 字母 对 3.8\% 随机）。
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\linewidth]{figures/fig5_probe_heatmaps.png}
+  \caption{\textbf{核心出口（块 3，第 17 层；$N=400$ 条未见过 $d=6$ 提示）的因子化线性探针准确率。}上：数字（随机 11.1\%）。下：字母（随机 3.8\%）。右列（$\Delta = \texttt{R2} - \texttt{R0}$，pp）显示强烈的起始节点 $s_0$ 放大（循环 2 中字母 $+21$\,pp、数字 $+16$\,pp），而未来跳 $s_1 \dots s_6$ 保持随机。}
+  \label{fig:probes}
+\end{figure}
+
+\begin{table}[H]
+\centering
+\caption{\textbf{$s_0$ 与 $s_1 \dots s_6$ 均值的因子化线性探针准确率（\%，$N=400$ 条未见过 $d=6$ 提示，75/25 划分）。}随机水平：11.1\%（数字），3.8\%（字母）。第 17 层与第 11 层都显示更强的 $s_0$ 编码，而 $s_1 \dots s_6$ 在预填充中零涌现。}
+\label{tab:probes}
+\scriptsize
+\begin{tabular}{@{}l cc cc cc cc@{}}
+\toprule
+& \multicolumn{4}{c}{\textbf{块 3：核心出口（第 17 层）}} & \multicolumn{4}{c}{\textbf{块 2：核心中点（第 11 层）}} \\
+\cmidrule(lr){2-5} \cmidrule(lr){6-9}
+& \multicolumn{2}{c}{\texttt{R0}（无约束）} & \multicolumn{2}{c}{\texttt{R2}（压缩）} & \multicolumn{2}{c}{\texttt{R0}（无约束）} & \multicolumn{2}{c}{\texttt{R2}（压缩）} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9}
+指标 / 循环 & $s_0$ & $\overline{s_{1..6}}$ & $s_0$（$\Delta$） & $\overline{s_{1..6}}$ & $s_0$ & $\overline{s_{1..6}}$ & $s_0$（$\Delta$） & $\overline{s_{1..6}}$ \\
+\midrule
+\textbf{数字（随机 11.1\%）} & & & & & & & & \\
+\quad 循环 1 & 27.0 & 12.5 & \textbf{39.0} (+12) & 11.0 & 47.0 & 11.3 & 47.0 (+0)  & 12.2 \\
+\quad 循环 2 & 24.0 & 13.5 & \textbf{40.0} (+16) & 13.5 & 31.0 & 12.2 & \textbf{40.0} (+9)  & 12.5 \\
+\quad 循环 3 & 33.0 & 11.2 & \textbf{39.0} (+6)  & 10.7 & 33.0 & 11.3 & 33.0 (+0)  & 12.7 \\
+\midrule
+\textbf{字母（随机 3.8\%）} & & & & & & & & \\
+\quad 循环 1 & 14.0 & 3.7  & \textbf{30.0} (+16) & 3.3  & 49.0 & 4.3  & \textbf{54.0} (+5)  & 3.0  \\
+\quad 循环 2 & 35.0 & 5.0  & \textbf{56.0} (+21) & 4.7  & 39.0 & 5.2  & 37.0 (-2)  & 3.8  \\
+\quad 循环 3 & 40.0 & 4.7  & \textbf{54.0} (+14) & 4.8  & 39.0 & 3.7  & \textbf{48.0} (+9)  & 4.8  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{讨论、局限与结论}
+把本工作与 \citet{xu2026selflooprl} 提出的开放机制问题，以及 \citet{depthwithoutcomp2026} 的冻结模型分析并置，所有结果都可以用一个解释来统一。无约束的 \texttt{R0} 从约 150 个词元的填充语开始，因此其提示末端状态几乎不编码 $s_0$。压缩去掉了这段开场白，迫使 \texttt{R2} 在第 1 个词元就检索 $s_0$（循环 2 中 $+21$\,pp），却没有建立起零 CoT 的多跳预填充电路。在解码过程中，每个词元三次循环迭代让 \texttt{R2} 能够从裸目标词元（\texttt{2 A7, 3 N2}）可靠地完成单跳指针查找，而 $L=1$ 则退回到冗余的边语法（当把 \texttt{R2} 消融到 $L=1$ 时再膨胀 +63\%）。由于脚手架压缩把 CoT 按恒定因子缩放（每跳 $\sim 0.63\times$ 词元），同时保持 $O(d)$ 个输出词元，$2.45\times$ 的每词元解码成本无法在原始 A100 实际耗时上击败 $L=1$；要在时延上击败 $L=1$，将需要亚线性的跳跳过（$o(d)$ 个词元）或逐词元的自适应早退。
+
+\textbf{局限。}本研究只测试一个合成线性状态追踪任务（与分支搜索或 GSM8K 数学的对比留待未来工作），只探测最终的预填充词元（而非生成中途的解码词元），并且只在单一种子上用 4 比特仅注意力 QLoRA 经 90 步 GRPO 适配 0.03\% 的参数（每深度 $n=24$）。尽管如此，每个主要效应（30-37\% 的词元缩减、消融后 +63\% 的再膨胀、相对 \texttt{R0} 的 $3.14\times$ 加速，以及 $+21$\,pp 的 $s_0$ 探针偏移）都很大，且在各深度上一致。
+
+\textbf{结论。}在 \texttt{TML-d24-varloop-research} 上的受控 GRPO 词元压缩表明，$L=3$ 因果地实现了比 $L=1$ 紧 30-37\% 的 CoT 压缩，并干净地泛化到未见深度 $d=16$。然而，转录文本与双层逐循环探针显示这来自脚手架压缩，而非潜在多跳组合，这解释了为什么 $L=3$ 在输出词元与 KV 缓存占用上领先，却在原始 A100 实际耗时上仍落后于压缩后的 $L=1$。
+
+\small
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\end{document}

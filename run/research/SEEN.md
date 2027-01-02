@@ -5913,3 +5913,4 @@
 | 2027-01-02 | 2612.49797 | Language models infer atomic structures from multimodal characterization data | cond-mat.mtrl-sci | 收录 |
 | 2027-01-02 | 2612.48915 | EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses | cs.AI | 收录 |
 | 2027-01-02 | 2612.50997 | Two Parsers, One Tool Call: Measuring Whether Agent Governance Layers See the Arguments the Tool Receives | cs.CR | 收录 |
+| 2027-01-02 | 2612.51096 | Scaffolding Compression, Not Latent Composition: Controlled GRPO Token Squeezing on a Variable-Loop Transformer | cs.CL | 收录 |

@@ -1,0 +1,88 @@
+\begin{thebibliography}{12}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Chandradevan and Ghosh(2026)]{depthwithoutcomp2026}
+Ramraj Chandradevan and Sayontan Ghosh.
+\newblock Depth without composition: Limits of recurrent depth in pretrained
+  looped transformers.
+\newblock \emph{arXiv preprint arXiv:2612.17704}, 2026.
+
+\bibitem[Dehghani et~al.(2019)Dehghani, Gouws, Vinyals, Uszkoreit, and
+  Kaiser]{dehghani2019universal}
+Mostafa Dehghani, Stephan Gouws, Oriol Vinyals, Jakob Uszkoreit, and {\L}ukasz
+  Kaiser.
+\newblock Universal transformers.
+\newblock \emph{International Conference on Learning Representations (ICLR)},
+  2019.
+
+\bibitem[Dettmers et~al.(2023)Dettmers, Pagnoni, Holtzman, and
+  Zettlemoyer]{dettmers2023qlora}
+Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, and Luke Zettlemoyer.
+\newblock {QLoRA}: Efficient finetuning of quantized {LLMs}.
+\newblock \emph{Advances in Neural Information Processing Systems (NeurIPS)},
+  2023.
+
+\bibitem[Fishman et~al.(2026)]{fishman2026dory}
+Maxim Fishman et~al.
+\newblock Dory1.0-4b: A looped normalized-{GPT}.
+\newblock \emph{arXiv preprint arXiv:2611.03998}, 2026.
+
+\bibitem[Geiping et~al.(2025)Geiping, McLeish, Jain, Kirchenbauer, Singh,
+  Bartoldson, Kailkhura, Bhatele, and Goldstein]{geiping2025scaling}
+Jonas Geiping, Sean McLeish, Neel Jain, John Kirchenbauer, Siddharth Singh,
+  Brian~R. Bartoldson, Bhavya Kailkhura, Abhinav Bhatele, and Tom Goldstein.
+\newblock Scaling up test-time compute with latent reasoning: A recurrent depth
+  approach.
+\newblock \emph{arXiv preprint arXiv:2502.05171}, 2025.
+
+\bibitem[Hammoud et~al.(2025)]{hammoud2025trainlong}
+Hasan Abed Al~Kader Hammoud et~al.
+\newblock Train long, think short: Curriculum learning for efficient reasoning.
+\newblock \emph{arXiv preprint arXiv:2508.08940}, 2025.
+
+\bibitem[Hu et~al.(2022)Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, and
+  Chen]{hu2022lora}
+Edward~J. Hu, Yelong Shen, Phillip Wallis, Zeyuan Allen-Zhu, Yuanzhi Li, Shean
+  Wang, Lu~Wang, and Weizhu Chen.
+\newblock {LoRA}: Low-rank adaptation of large language models.
+\newblock \emph{International Conference on Learning Representations (ICLR)},
+  2022.
+
+\bibitem[Sesodia et~al.(2026)]{sesodia2026insidetheloop}
+A.~Sesodia et~al.
+\newblock Inside the loop: Mechanistic probing of recurrent depth in looped
+  transformers.
+\newblock \emph{Advances in Neural Information Processing Systems (NeurIPS) /
+  arXiv:2610.24135}, 2026.
+
+\bibitem[Shao et~al.(2024)Shao, Wang, Zhu, Xu, Song, Bi, Zhang, Zhang, Li, Wu,
+  and Guo]{shao2024deepseekmath}
+Zhihong Shao, Peiyi Wang, Qihao Zhu, Runxin Xu, Junxiao Song, Xiao Bi, Haowei
+  Zhang, Mingchuan Zhang, Y.~K. Li, Y.~Wu, and Daya Guo.
+\newblock {DeepSeekMath}: Pushing the limits of mathematical reasoning in open
+  language models.
+\newblock \emph{arXiv preprint arXiv:2402.03300}, 2024.
+
+\bibitem[{Thinking Machines Lab}(2026)]{tml2026varloop}
+{Thinking Machines Lab}.
+\newblock {Inkling-2-Mini} and {TML-d24-varloop-research}: Open-weights
+  variable-loop transformers.
+\newblock Hugging Face Model Release
+  (\texttt{thinkingmachines/TML-d24-varloop-research}), November 2026.
+
+\bibitem[Xu et~al.(2026)]{xu2026selflooprl}
+Z.~Xu et~al.
+\newblock {SelfLoop-RL}: Staged length-shaped verifiable reinforcement learning
+  for looped language models.
+\newblock \emph{arXiv preprint arXiv:2612.28220}, 2026.
+
+\bibitem[Zhu et~al.(2026)]{zhu2026doloops}
+Y.~Zhu et~al.
+\newblock Do loops count as reasoning steps?
+\newblock \emph{arXiv preprint arXiv:2612.25599}, 2026.
+
+\end{thebibliography}
