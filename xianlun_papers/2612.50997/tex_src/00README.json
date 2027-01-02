@@ -1,0 +1,537 @@
+{
+   "sources" : [
+      {
+         "usage" : "toplevel",
+         "filename" : "p1.tex"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/HARNESS-README.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/README.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/analysis/analyze.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/analysis/crosscheck.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/analysis/figures.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/analysis/peek.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/analysis/views.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/adk.in"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/adk.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/autogen.in"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/autogen.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/crewai.in"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/crewai.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/invariant.in"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/invariant.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/langchain.in"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/langchain.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/llamaindex.in"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/llamaindex.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/mcp_py.in"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/mcp_py.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/openai_agents.in"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/openai_agents.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/pydantic_ai.in"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/pydantic_ai.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/smolagents.in"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/envs/smolagents.txt"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/fixtures/build_corpus.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/fixtures/corpus.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/common/guards_py.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/common/mockllm.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/common/pdp_server.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/common/runner.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/common/tool_schemas.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/common/tv.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/py/fw_adk.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/py/fw_autogen.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/py/fw_crewai.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/py/fw_langchain.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/py/fw_llamaindex.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/py/fw_mcp_py.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/py/fw_openai_agents.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/py/fw_pydantic_ai.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/py/fw_smolagents.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/py/gw_invariant.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/py/mcp_server_py.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/ts/common.ts"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/ts/fw_langchain_js.ts"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/ts/fw_mastra.ts"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/ts/fw_mcp_ts.ts"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/ts/fw_openai_agents_js.ts"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/ts/fw_vercel_ai.ts"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/ts/gw_js.ts"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/ts/install_oathpost.py"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/ts/mcp_server_ts.ts"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/ts/oathpost.ts"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/ts/package-lock.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/harness/ts/package.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/adk.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/adk.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/autogen.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/autogen.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/crewai.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/crewai.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/gateway_invariant.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/gateway_invariant.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/gateway_js.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/gateway_js.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/langchain.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/langchain.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/langchain_js.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/langchain_js.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/llamaindex.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/llamaindex.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/mastra.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/mastra.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/mcp_py.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/mcp_py.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/mcp_ts.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/mcp_ts.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/openai_agents.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/openai_agents.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/openai_agents_js.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/openai_agents_js.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/pydantic_ai.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/pydantic_ai.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/smolagents.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/smolagents.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/vercel_ai.env.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/raw/vercel_ai.jsonl"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/numbers.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_cases.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_cases.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_causes.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_causes.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_classes.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_classes.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_frameworks.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_frameworks.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_gateways.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_gateways.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_guards.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_guards.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_hooks.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/p_hooks.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/summary.json"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t1_frameworks.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t1_frameworks.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t2_executed_by_class.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t2_executed_by_class.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t3_cross_framework.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t3_cross_framework.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t3b_values.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t3b_values.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t4_hook_positions.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t4_hook_positions.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t4b_hook_flips.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t4b_hook_flips.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t5_gateway_positions.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t5_gateway_positions.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t5b_gateway_flips.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t5b_gateway_flips.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t6_guards.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t6_guards.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t6b_guard_outcomes.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t6b_guard_outcomes.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t6c_guard_causes.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t6c_guard_causes.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t7_config_variants.csv"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/results/tables/t7_config_variants.md"
+      },
+      {
+         "usage" : "ignore",
+         "filename" : "anc/run_all.py"
+      }
+   ],
+   "spec_version" : 1,
+   "texlive_version" : "2025",
+   "process" : {
+      "compiler" : "pdflatex"
+   }
+}

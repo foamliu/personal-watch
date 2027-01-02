@@ -1,0 +1,522 @@
+%%% -*-BibTeX-*-
+%%% Do NOT edit. File created by BibTeX with style
+%%% ACM-Reference-Format-Journals [18-Jan-2012].
+
+\begin{thebibliography}{37}
+
+%%% ====================================================================
+%%% NOTE TO THE USER: you can override these defaults by providing
+%%% customized versions of any of these macros before the \bibliography
+%%% command.  Each of them MUST provide its own final punctuation,
+%%% except for \shownote{} and \showURL{}.  The latter does
+%%% not use final punctuation, in order to avoid confusing it with
+%%% the Web address.
+%%%
+%%% To suppress output of a particular field, define its macro to expand
+%%% to an empty string, or better, \unskip, like this:
+%%%
+%%% \newcommand{\showURL}[1]{\unskip}   % LaTeX syntax
+%%%
+%%% \def \showURL #1{\unskip}           % plain TeX syntax
+%%%
+%%% ====================================================================
+
+\ifx \showCODEN    \undefined \def \showCODEN     #1{\unskip}     \fi
+\ifx \showISBNx    \undefined \def \showISBNx     #1{\unskip}     \fi
+\ifx \showISBNxiii \undefined \def \showISBNxiii  #1{\unskip}     \fi
+\ifx \showISSN     \undefined \def \showISSN      #1{\unskip}     \fi
+\ifx \showLCCN     \undefined \def \showLCCN      #1{\unskip}     \fi
+\ifx \shownote     \undefined \def \shownote      #1{#1}          \fi
+\ifx \showarticletitle \undefined \def \showarticletitle #1{#1}   \fi
+\ifx \showURL      \undefined \def \showURL       {\relax}        \fi
+% The following commands are used for tagged output and should be
+% invisible to TeX
+\providecommand\bibfield[2]{#2}
+\providecommand\bibinfo[2]{#2}
+\providecommand\natexlab[1]{#1}
+\providecommand\showeprint[2][]{arXiv:#2}
+\makeatletter
+\@ifundefined{NAT@parse@date}{}{\let\NAT@parse@date@orig\NAT@parse@date}
+\@ifundefined{NAT@parse@date}{}{\def\NAT@parse@date#1#2#3#4#5#6@@{\NAT@parse@date@orig#1#2#3#4#5#6@@\def\NAT@tempyear{0000}\def\NAT@tempexlab{{?}}\ifx\NAT@year\NAT@tempyear\ifx\NAT@exlab\NAT@tempexlab\def\NAT@date{[n.\,d.]}\else\edef\NAT@date{[n.\,d.]\NAT@exlab}\fi\fi}}
+\makeatother
+
+\bibitem[Bray(2015)]%
+        {rfc7493}
+\bibfield{author}{\bibinfo{person}{Tim Bray}.} \bibinfo{year}{2015}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{The {I-JSON} Message Format}}.
+\newblock \bibinfo{type}{Request for Comments} 7493.
+  \bibinfo{institution}{Internet Engineering Task Force}.
+\newblock
+\urldef\tempurl%
+\url{https://www.rfc-editor.org/rfc/rfc7493}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Standards Track}.
+
+
+\bibitem[Bray(2017)]%
+        {rfc8259}
+\bibfield{author}{\bibinfo{person}{Tim Bray}.} \bibinfo{year}{2017}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{The {JavaScript} Object Notation ({JSON})
+  Data Interchange Format}}.
+\newblock \bibinfo{type}{Request for Comments} 8259.
+  \bibinfo{institution}{Internet Engineering Task Force}.
+\newblock
+\urldef\tempurl%
+\url{https://www.rfc-editor.org/rfc/rfc8259}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Standards Track}.
+
+
+\bibitem[Brubaker et~al\mbox{.}(2014)]%
+        {brubaker2014frankencerts}
+\bibfield{author}{\bibinfo{person}{Chad Brubaker}, \bibinfo{person}{Suman
+  Jana}, \bibinfo{person}{Baishakhi Ray}, \bibinfo{person}{Sarfraz Khurshid},
+  {and} \bibinfo{person}{Vitaly Shmatikov}.} \bibinfo{year}{2014}\natexlab{}.
+\newblock \showarticletitle{Using Frankencerts for Automated Adversarial
+  Testing of Certificate Validation in {SSL/TLS} Implementations}. In
+  \bibinfo{booktitle}{\emph{2014 IEEE Symposium on Security and Privacy}}.
+  \bibinfo{pages}{114--129}.
+\newblock
+\href{https://doi.org/10.1109/SP.2014.15}{doi:\nolinkurl{10.1109/SP.2014.15}}
+
+
+\bibitem[Debenedetti et~al\mbox{.}(2026)]%
+        {debenedetti2026camel}
+\bibfield{author}{\bibinfo{person}{Edoardo Debenedetti}, \bibinfo{person}{Ilia
+  Shumailov}, \bibinfo{person}{Tianqi Fan}, \bibinfo{person}{Jamie Hayes},
+  \bibinfo{person}{Nicholas Carlini}, \bibinfo{person}{Daniel Fabian},
+  \bibinfo{person}{Christoph Kern}, \bibinfo{person}{Chongyang Shi},
+  \bibinfo{person}{Andreas Terzis}, {and} \bibinfo{person}{Florian
+  Tram{\`e}r}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{Defeating Prompt Injections by Design}. In
+  \bibinfo{booktitle}{\emph{2026 IEEE Conference on Secure and Trustworthy
+  Machine Learning (SaTML)}}. \bibinfo{pages}{587--618}.
+\newblock
+\href{https://doi.org/10.1109/SATML68715.2026.00040}{doi:\nolinkurl{10.1109/SATML68715.2026.00040}}
+
+
+\bibitem[Debenedetti et~al\mbox{.}(2024)]%
+        {debenedetti2024agentdojo}
+\bibfield{author}{\bibinfo{person}{Edoardo Debenedetti}, \bibinfo{person}{Jie
+  Zhang}, \bibinfo{person}{Mislav Balunovi{\'c}}, \bibinfo{person}{Luca
+  Beurer-Kellner}, \bibinfo{person}{Marc Fischer}, {and}
+  \bibinfo{person}{Florian Tram{\`e}r}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{{AgentDojo}: A Dynamic Environment to Evaluate
+  Prompt Injection Attacks and Defenses for {LLM} Agents}. In
+  \bibinfo{booktitle}{\emph{Advances in Neural Information Processing Systems
+  37 (NeurIPS 2024), Datasets and Benchmarks Track}}.
+  \bibinfo{pages}{82895--82920}.
+\newblock
+\href{https://doi.org/10.52202/079017-2636}{doi:\nolinkurl{10.52202/079017-2636}}
+
+
+\bibitem[Ecma International(2026)]%
+        {ecma262}
+Ecma International \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{{ECMA-262}: {ECMAScript} 2026 Language
+  Specification} (\bibinfo{edition}{17th} ed.)}.
+\newblock Ecma International.
+\newblock
+\urldef\tempurl%
+\url{https://262.ecma-international.org/17.0/}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Greshake et~al\mbox{.}(2023)]%
+        {greshake2023}
+\bibfield{author}{\bibinfo{person}{Kai Greshake}, \bibinfo{person}{Sahar
+  Abdelnabi}, \bibinfo{person}{Shailesh Mishra}, \bibinfo{person}{Christoph
+  Endres}, \bibinfo{person}{Thorsten Holz}, {and} \bibinfo{person}{Mario
+  Fritz}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Not What You've Signed Up For: Compromising
+  Real-World {LLM}-Integrated Applications with Indirect Prompt Injection}. In
+  \bibinfo{booktitle}{\emph{Proceedings of the 16th ACM Workshop on Artificial
+  Intelligence and Security (AISec)}}. \bibinfo{pages}{79--90}.
+\newblock
+\href{https://doi.org/10.1145/3605764.3623985}{doi:\nolinkurl{10.1145/3605764.3623985}}
+
+
+\bibitem[Handley et~al\mbox{.}(2001)]%
+        {handley2001normalization}
+\bibfield{author}{\bibinfo{person}{Mark Handley}, \bibinfo{person}{Vern
+  Paxson}, {and} \bibinfo{person}{Christian Kreibich}.}
+  \bibinfo{year}{2001}\natexlab{}.
+\newblock \showarticletitle{Network Intrusion Detection: Evasion, Traffic
+  Normalization, and End-to-End Protocol Semantics}. In
+  \bibinfo{booktitle}{\emph{10th USENIX Security Symposium}}.
+  \bibinfo{address}{Washington, D.C., USA}.
+\newblock
+
+
+\bibitem[Harrand et~al\mbox{.}(2021)]%
+        {harrand2021json}
+\bibfield{author}{\bibinfo{person}{Nicolas Harrand}, \bibinfo{person}{Thomas
+  Durieux}, \bibinfo{person}{David Broman}, {and} \bibinfo{person}{Benoit
+  Baudry}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{The Behavioral Diversity of {Java} {JSON}
+  Libraries}. In \bibinfo{booktitle}{\emph{32nd International Symposium on
+  Software Reliability Engineering (ISSRE)}}.
+\newblock
+\newblock
+\shownote{arXiv:2104.14323}.
+
+
+\bibitem[Jabiyev et~al\mbox{.}(2024)]%
+        {jabiyev2024gudifu}
+\bibfield{author}{\bibinfo{person}{Bahruz Jabiyev}, \bibinfo{person}{Anthony
+  Gavazzi}, \bibinfo{person}{Kaan Onarlioglu}, {and} \bibinfo{person}{Engin
+  Kirda}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Gudifu: Guided Differential Fuzzing for {HTTP}
+  Request Parsing Discrepancies}. In \bibinfo{booktitle}{\emph{Proceedings of
+  the 27th International Symposium on Research in Attacks, Intrusions and
+  Defenses (RAID)}}. \bibinfo{pages}{235--247}.
+\newblock
+\href{https://doi.org/10.1145/3678890.3678904}{doi:\nolinkurl{10.1145/3678890.3678904}}
+
+
+\bibitem[Jabiyev et~al\mbox{.}(2021)]%
+        {jabiyev2021treqs}
+\bibfield{author}{\bibinfo{person}{Bahruz Jabiyev}, \bibinfo{person}{Steven
+  Sprecher}, \bibinfo{person}{Kaan Onarlioglu}, {and} \bibinfo{person}{Engin
+  Kirda}.} \bibinfo{year}{2021}\natexlab{}.
+\newblock \showarticletitle{{T-Reqs}: {HTTP} Request Smuggling with
+  Differential Fuzzing}. In \bibinfo{booktitle}{\emph{Proceedings of the 2021
+  ACM SIGSAC Conference on Computer and Communications Security (CCS)}}.
+  \bibinfo{pages}{1805--1820}.
+\newblock
+\href{https://doi.org/10.1145/3460120.3485384}{doi:\nolinkurl{10.1145/3460120.3485384}}
+
+
+\bibitem[Kodathala et~al\mbox{.}(2026)]%
+        {kodathala2026approvewhat}
+\bibfield{author}{\bibinfo{person}{Sai~Varun Kodathala},
+  \bibinfo{person}{Prashanth Pollishetty}, {and} \bibinfo{person}{Jaylen
+  Cargill}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{Approve What, Exactly? {E}ffect Binding and Trusted
+  Rendering for Agent Step-Up Authorization}.
+\newblock
+\showeprint[arxiv]{2610.21063}
+
+
+\bibitem[Lilienthal and Hong(2025)]%
+        {lilienthal2025toctou}
+\bibfield{author}{\bibinfo{person}{Derek Lilienthal} {and}
+  \bibinfo{person}{Sanghyun Hong}.} \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{Mind the Gap: Time-of-Check to Time-of-Use
+  Vulnerabilities in {LLM}-Enabled Agents}.
+\newblock
+\showeprint[arxiv]{2508.17155}
+
+
+\bibitem[Liu et~al\mbox{.}(2024)]%
+        {liu2024rce}
+\bibfield{author}{\bibinfo{person}{Tong Liu}, \bibinfo{person}{Zizhuang Deng},
+  \bibinfo{person}{Guozhu Meng}, \bibinfo{person}{Yuekang Li}, {and}
+  \bibinfo{person}{Kai Chen}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Demystifying {RCE} Vulnerabilities in
+  {LLM}-Integrated Apps}. In \bibinfo{booktitle}{\emph{Proceedings of the 2024
+  ACM SIGSAC Conference on Computer and Communications Security (CCS)}}.
+  \bibinfo{pages}{1716--1730}.
+\newblock
+\href{https://doi.org/10.1145/3658644.3690338}{doi:\nolinkurl{10.1145/3658644.3690338}}
+
+
+\bibitem[McKeeman(1998)]%
+        {mckeeman1998differential}
+\bibfield{author}{\bibinfo{person}{William~M. McKeeman}.}
+  \bibinfo{year}{1998}\natexlab{}.
+\newblock \showarticletitle{Differential Testing for Software}.
+\newblock \bibinfo{journal}{\emph{Digital Technical Journal}}
+  \bibinfo{volume}{10}, \bibinfo{number}{1} (\bibinfo{year}{1998}),
+  \bibinfo{pages}{100--107}.
+\newblock
+
+
+\bibitem[Miller(2021)]%
+        {miller2021json}
+\bibfield{author}{\bibinfo{person}{Jake Miller}.}
+  \bibinfo{year}{2021}\natexlab{}.
+\newblock \bibinfo{title}{An Exploration of {JSON} Interoperability
+  Vulnerabilities}.
+\newblock
+  \bibinfo{howpublished}{\url{https://bishopfox.com/blog/json-interoperability-vulnerabilities}}.
+\newblock
+\newblock
+\shownote{Accessed 29 November 2026}.
+
+
+\bibitem[{Model Context Protocol}(2025)]%
+        {mcp2025}
+\bibfield{author}{\bibinfo{person}{{Model Context Protocol}}.}
+  \bibinfo{year}{2025}\natexlab{}.
+\newblock \bibinfo{title}{Model Context Protocol Specification, Revision
+  2025-06-18}.
+\newblock
+  \bibinfo{howpublished}{\url{https://modelcontextprotocol.io/specification/2025-06-18}}.
+\newblock
+\newblock
+\shownote{The revision the harness speaks; superseded by 2025-11-25 and
+  2026-07-28. Accessed 29 November 2026}.
+
+
+\bibitem[{OpenAI}(0000a)]%
+        {openai_chat_reference}
+\bibfield{author}{\bibinfo{person}{{OpenAI}}.}
+  \bibinfo{year}{[n.\,d.]}\natexlab{a}.
+\newblock \bibinfo{title}{Chat Completions {API} reference}.
+\newblock
+  \bibinfo{howpublished}{\url{https://developers.openai.com/api/reference/resources/chat}}.
+\newblock
+\newblock
+\shownote{Field \texttt{function.arguments}. Accessed 29 November 2026}.
+
+
+\bibitem[{OpenAI}(0000b)]%
+        {openai_function_calling}
+\bibfield{author}{\bibinfo{person}{{OpenAI}}.}
+  \bibinfo{year}{[n.\,d.]}\natexlab{b}.
+\newblock \bibinfo{title}{Function calling}.
+\newblock \bibinfo{howpublished}{API documentation,
+  \url{https://developers.openai.com/api/docs/guides/function-calling}}.
+\newblock
+\newblock
+\shownote{Accessed 29 November 2026}.
+
+
+\bibitem[Patodiya(2026)]%
+        {patodiya2026postwire}
+\bibfield{author}{\bibinfo{person}{Aditi Patodiya}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{Localizing Post-Wire Semantic Changes in {MCP} Agent
+  Frameworks}.
+\newblock
+\showeprint[arxiv]{2610.00182}
+
+
+\bibitem[Petsios et~al\mbox{.}(2017)]%
+        {petsios2017nezha}
+\bibfield{author}{\bibinfo{person}{Theofilos Petsios}, \bibinfo{person}{Adrian
+  Tang}, \bibinfo{person}{Salvatore Stolfo}, \bibinfo{person}{Angelos~D.
+  Keromytis}, {and} \bibinfo{person}{Suman Jana}.}
+  \bibinfo{year}{2017}\natexlab{}.
+\newblock \showarticletitle{{NEZHA}: Efficient Domain-Independent Differential
+  Testing}. In \bibinfo{booktitle}{\emph{2017 IEEE Symposium on Security and
+  Privacy (SP)}}. \bibinfo{pages}{615--632}.
+\newblock
+\href{https://doi.org/10.1109/SP.2017.27}{doi:\nolinkurl{10.1109/SP.2017.27}}
+
+
+\bibitem[Ptacek and Newsham(1998)]%
+        {ptacek1998insertion}
+\bibfield{author}{\bibinfo{person}{Thomas~H. Ptacek} {and}
+  \bibinfo{person}{Timothy~N. Newsham}.} \bibinfo{year}{1998}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Insertion, Evasion, and Denial of Service:
+  Eluding Network Intrusion Detection}}.
+\newblock \bibinfo{type}{{T}echnical {R}eport}. \bibinfo{institution}{Secure
+  Networks, Inc.}
+\newblock
+
+
+\bibitem[Ruan et~al\mbox{.}(2024)]%
+        {ruan2024toolemu}
+\bibfield{author}{\bibinfo{person}{Yangjun Ruan}, \bibinfo{person}{Honghua
+  Dong}, \bibinfo{person}{Andrew Wang}, \bibinfo{person}{Silviu Pitis},
+  \bibinfo{person}{Yongchao Zhou}, \bibinfo{person}{Jimmy Ba},
+  \bibinfo{person}{Yann Dubois}, \bibinfo{person}{Chris~J. Maddison}, {and}
+  \bibinfo{person}{Tatsunori Hashimoto}.} \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{Identifying the Risks of {LM} Agents with an
+  {LM}-Emulated Sandbox}. In \bibinfo{booktitle}{\emph{International Conference
+  on Learning Representations (ICLR)}}.
+\newblock
+\urldef\tempurl%
+\url{https://openreview.net/forum?id=GEcwtMk1uA}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Rundgren et~al\mbox{.}(2020)]%
+        {rfc8785}
+\bibfield{author}{\bibinfo{person}{A. Rundgren}, \bibinfo{person}{B. Jordan},
+  {and} \bibinfo{person}{S. Erdtman}.} \bibinfo{year}{2020}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{{JSON} Canonicalization Scheme ({JCS})}}.
+\newblock \bibinfo{type}{Request for Comments} 8785. \bibinfo{institution}{RFC
+  Editor}.
+\newblock
+\urldef\tempurl%
+\url{https://www.rfc-editor.org/rfc/rfc8785}
+\showURL{%
+\tempurl}
+\newblock
+\shownote{Informational, Independent Submission}.
+
+
+\bibitem[Santos-Grueiro and Romero-Ruiz(2026)]%
+        {santosgrueiro2026smuggling}
+\bibfield{author}{\bibinfo{person}{Igor Santos-Grueiro} {and}
+  \bibinfo{person}{Daniel Romero-Ruiz}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{Oops!... {I} Parsed It Again: Tool-Call Smuggling
+  Against {LLM} Agents}.
+\newblock
+\showeprint[arxiv]{2611.30624}~[cs.CR]
+\newblock
+\shownote{v1, 23 November 2026}.
+
+
+\bibitem[Sassaman et~al\mbox{.}(2013)]%
+        {sassaman2013langsec}
+\bibfield{author}{\bibinfo{person}{Len Sassaman}, \bibinfo{person}{Meredith~L.
+  Patterson}, \bibinfo{person}{Sergey Bratus}, {and}
+  \bibinfo{person}{Michael~E. Locasto}.} \bibinfo{year}{2013}\natexlab{}.
+\newblock \showarticletitle{Security Applications of Formal Language Theory}.
+\newblock \bibinfo{journal}{\emph{IEEE Systems Journal}} \bibinfo{volume}{7},
+  \bibinfo{number}{3} (\bibinfo{year}{2013}), \bibinfo{pages}{489--500}.
+\newblock
+\href{https://doi.org/10.1109/JSYST.2012.2222000}{doi:\nolinkurl{10.1109/JSYST.2012.2222000}}
+
+
+\bibitem[Sassaman et~al\mbox{.}(2011)]%
+        {sassaman2011halting}
+\bibfield{author}{\bibinfo{person}{Len Sassaman}, \bibinfo{person}{Meredith~L.
+  Patterson}, \bibinfo{person}{Sergey Bratus}, {and} \bibinfo{person}{Anna
+  Shubina}.} \bibinfo{year}{2011}\natexlab{}.
+\newblock \showarticletitle{The Halting Problems of Network Stack Insecurity}.
+\newblock \bibinfo{journal}{\emph{;login:}} \bibinfo{volume}{36},
+  \bibinfo{number}{6} (\bibinfo{date}{Dec.} \bibinfo{year}{2011}),
+  \bibinfo{pages}{22--32}.
+\newblock
+
+
+\bibitem[Seriot(2016)]%
+        {seriot2016}
+\bibfield{author}{\bibinfo{person}{Nicolas Seriot}.}
+  \bibinfo{year}{2016}\natexlab{}.
+\newblock \bibinfo{title}{Parsing {JSON} is a Minefield}.
+\newblock
+  \bibinfo{howpublished}{\url{https://seriot.ch/security/parsing_json.html}}.
+\newblock
+\newblock
+\shownote{First version 26 October 2016, updated 30 March 2018. Accessed 29
+  November 2026}.
+
+
+\bibitem[Shcherbakov et~al\mbox{.}(2023)]%
+        {shcherbakov2023silentspring}
+\bibfield{author}{\bibinfo{person}{Mikhail Shcherbakov},
+  \bibinfo{person}{Musard Balliu}, {and} \bibinfo{person}{Cristian-Alexandru
+  Staicu}.} \bibinfo{year}{2023}\natexlab{}.
+\newblock \showarticletitle{Silent Spring: Prototype Pollution Leads to Remote
+  Code Execution in {Node.js}}. In \bibinfo{booktitle}{\emph{32nd USENIX
+  Security Symposium}}. \bibinfo{pages}{5521--5538}.
+\newblock
+
+
+\bibitem[Shen et~al\mbox{.}(2022)]%
+        {shen2022hdiff}
+\bibfield{author}{\bibinfo{person}{Kaiwen Shen}, \bibinfo{person}{Jianyu Lu},
+  \bibinfo{person}{Yaru Yang}, \bibinfo{person}{Jianjun Chen},
+  \bibinfo{person}{Mingming Zhang}, \bibinfo{person}{Haixin Duan},
+  \bibinfo{person}{Jia Zhang}, {and} \bibinfo{person}{Xiaofeng Zheng}.}
+  \bibinfo{year}{2022}\natexlab{}.
+\newblock \showarticletitle{{HDiff}: A Semi-automatic Framework for Discovering
+  Semantic Gap Attack in {HTTP} Implementations}. In
+  \bibinfo{booktitle}{\emph{52nd Annual IEEE/IFIP International Conference on
+  Dependable Systems and Networks (DSN)}}. \bibinfo{pages}{1--13}.
+\newblock
+\href{https://doi.org/10.1109/DSN53405.2022.00014}{doi:\nolinkurl{10.1109/DSN53405.2022.00014}}
+
+
+\bibitem[Shi et~al\mbox{.}(2026)]%
+        {shi2026progent}
+\bibfield{author}{\bibinfo{person}{Tianneng Shi}, \bibinfo{person}{Jingxuan
+  He}, \bibinfo{person}{Zhun Wang}, \bibinfo{person}{Hongwei Li},
+  \bibinfo{person}{Linyu Wu}, \bibinfo{person}{Wenbo Guo}, {and}
+  \bibinfo{person}{Dawn Song}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{Progent: Securing {AI} Agents with Privilege
+  Control}.
+\newblock
+\showeprint[arxiv]{2504.11703}
+\newblock
+\shownote{v3, 14 May 2026; earlier versions titled ``Progent: Programmable
+  Privilege Control for LLM Agents''}.
+
+
+\bibitem[Sun et~al\mbox{.}(2026)]%
+        {sun2026mcpguard}
+\bibfield{author}{\bibinfo{person}{Xikai Sun}, \bibinfo{person}{Kebin Liu},
+  \bibinfo{person}{Fan Dang}, \bibinfo{person}{Yawen Zheng},
+  \bibinfo{person}{Zihao Yang}, {and} \bibinfo{person}{Yunhao Liu}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{{MCPGuard}: Finding Conformance Gaps in {MCP} {SDKs}
+  via Dual-Track Analysis and Dynamic Adjudication}.
+\newblock
+\showeprint[arxiv]{2611.03662}
+
+
+\bibitem[Toyoda et~al\mbox{.}(2026)]%
+        {toyoda2026guardscope}
+\bibfield{author}{\bibinfo{person}{Kentaroh Toyoda}, \bibinfo{person}{Alex
+  Leung}, {and} \bibinfo{person}{Bhuvaneswari U}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{guardscope: Measuring Which Actions Runtime Controls
+  Check in {LLM} Agent Systems}.
+\newblock
+\showeprint[arxiv]{2611.15223}
+
+
+\bibitem[Wang et~al\mbox{.}(2026)]%
+        {wang2026agentspec}
+\bibfield{author}{\bibinfo{person}{Haoyu Wang}, \bibinfo{person}{Christopher~M.
+  Poskitt}, {and} \bibinfo{person}{Jun Sun}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \showarticletitle{{AgentSpec}: Customizable Runtime Enforcement for
+  Safe and Reliable {LLM} Agents}. In \bibinfo{booktitle}{\emph{Proceedings of
+  the 48th IEEE/ACM International Conference on Software Engineering (ICSE)}}.
+  \bibinfo{pages}{2938--2950}.
+\newblock
+
+
+\bibitem[Whistler(2026)]%
+        {uax15}
+\bibfield{author}{\bibinfo{person}{Ken Whistler}.}
+  \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{booktitle}{\emph{Unicode Standard Annex \#15: Unicode
+  Normalization Forms}}.
+\newblock \bibinfo{type}{Unicode Standard Annex} 15, Revision 58 (Unicode
+  18.0.0). \bibinfo{institution}{The Unicode Consortium}.
+\newblock
+\urldef\tempurl%
+\url{https://www.unicode.org/reports/tr15/tr15-58.html}
+\showURL{%
+\tempurl}
+
+
+\bibitem[Yang et~al\mbox{.}(2026)]%
+        {yang2026iec}
+\bibfield{author}{\bibinfo{person}{Boyang Yang}, \bibinfo{person}{Zhenhao Li},
+  \bibinfo{person}{Ziyao Yang}, \bibinfo{person}{Kanghui Jia},
+  \bibinfo{person}{Xin Yin}, \bibinfo{person}{Mingmou Liu}, {and}
+  \bibinfo{person}{Haoye Tian}.} \bibinfo{year}{2026}\natexlab{}.
+\newblock \bibinfo{title}{Do Tool Calls Execute as Intended? {M}easuring and
+  Repairing Intent-Execution Correspondence in {LLM} Agents}.
+\newblock
+\showeprint[arxiv]{2610.04375}
+
+
+\bibitem[Zhan et~al\mbox{.}(2024)]%
+        {zhan2024injecagent}
+\bibfield{author}{\bibinfo{person}{Qiusi Zhan}, \bibinfo{person}{Zhixiang
+  Liang}, \bibinfo{person}{Zifan Ying}, {and} \bibinfo{person}{Daniel Kang}.}
+  \bibinfo{year}{2024}\natexlab{}.
+\newblock \showarticletitle{{InjecAgent}: Benchmarking Indirect Prompt
+  Injections in Tool-Integrated Large Language Model Agents}. In
+  \bibinfo{booktitle}{\emph{Findings of the Association for Computational
+  Linguistics: ACL 2024}}. \bibinfo{pages}{10471--10506}.
+\newblock
+\href{https://doi.org/10.18653/v1/2024.findings-acl.624}{doi:\nolinkurl{10.18653/v1/2024.findings-acl.624}}
+
+
+\end{thebibliography}

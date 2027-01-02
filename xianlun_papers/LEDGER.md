@@ -24,6 +24,7 @@
 | 2026-12-20 | 2612.29384v1 | LLM 智能体工具框架中的自致活锁 | arXiv 永久许可 | 45 | `19ae48019a790ee138432f0a35cab964` | https://xianlun.cn/abs/2612.29384v1 | 补译 A 轨未译论文；首发；acmart acmsmall 原版式；`^!`=0 / Missing=0 / Overfull=0；本地/服务器/线上 MD5 一致（733,958 B）；含中文问题旁注；解锁 #413 Xin Xu 发信前置 |
 | 2026-12-21 | 2612.28351v1 | 从语言信息密度到预训练效率：来自中英平行文本的证据 | arXiv 永久许可 | 14 | `cd34bb93529ad5cbc8043a76b9f32390` | https://xianlun.cn/abs/2612.28351v1 | 今日 A 轨 #5；首发；acl preprint 原版式（CJKutf8→xeCJK 中文适配）；`^!`=0 / Missing=0 / Overfull=0；本地/服务器/线上 MD5 一致（969,538 B）；含中文问题旁注 |
 | 2026-12-21 | 2612.28436v1 | RTLStrategist：面向多智能体 RTL 生成的任务自适应可修订工作流策略 | arXiv 永久许可 | 21 | `a42fa48535b84e1657ddb9fe4170bfc0` | https://xianlun.cn/abs/2612.28436v1 | 实质回信作者论文（#383 Qimin Xu 许齐敏，上海交通大学）；首发；AAAI-2027 原版式（XeLaTeX 兼容垫片）；`^!`=0 / Missing=0 / `??`=0；本地/服务器/线上 MD5 一致（1,481,468 B）；含中文问题 + 作者回复旁注 |
+| 2027-01-02 | 2612.50997v1 | 两套解析器，一次工具调用：测量智能体治理层能否看到工具实际收到的参数（Two Parsers, One Tool Call） | CC BY 4.0 | 8 | `a5928e752b0b0445ce818ec56ceae12f` | http://106.54.228.191/abs/2612.50997v1 | 2027-01-02 主线改版（09:00 最新时窗）；首发；acmart sigconf 原版式；`^!`=0 / Missing=0 / 正文 hbox 0；本地/线上 MD5 一致（385,290 B）；DB page_count=8 |
 
 ## 站点事实（2026-12-09 实测）
 
